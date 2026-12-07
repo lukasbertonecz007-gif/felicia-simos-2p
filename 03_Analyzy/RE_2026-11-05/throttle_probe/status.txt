@@ -1,0 +1,4 @@
+program=OK4326.bin
+mode=readOnly/noanalysis
+DPP_context=UNKNOWN_NOT_INJECTED; normal mapping applied conditionally in reports
+EXT/BFLDL and low-bitoff labels require recorded ISA errata

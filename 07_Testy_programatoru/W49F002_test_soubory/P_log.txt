@@ -1,0 +1,6 @@
+
+APP Version : 13.16   Model : T48  MFG:2025-12-30
+     Device : AM27C010   @PLCC32
+Pin in incorrect postion! 
+Note£ºThis is different locations of T48 and TL866
+Placement mark on the programmer shell

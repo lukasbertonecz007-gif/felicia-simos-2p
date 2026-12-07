@@ -1,0 +1,472 @@
+{
+  "date": "2026-11-03",
+  "schema": "simos_aux_corrections_v1",
+  "source_sha256": {
+    "own4326": "67baa02cfbe5416d2473581156769a3996ffba78fbd8342ed33129a7c96a6d06",
+    "OK4326": "c852f0d413a6c8b5bdb2dda33b7c1fd7010ce78a486fbec67e8ca70bec179fa7",
+    "AC4329": "5016ee83ee804a98d2bba5feab3d0c9e0c6f65e5fae411e61bfeb1291b278056"
+  },
+  "new_structure_count": 6,
+  "new_cell_count": 120,
+  "structures": [
+    {
+      "id": "timer_addend_11052",
+      "table_offset": "0x11052",
+      "end_exclusive": "0x1105A",
+      "cell_count": 8,
+      "value_type": "u8",
+      "dimensions": [
+        8
+      ],
+      "axes": [
+        {
+          "offset": "0x105EC",
+          "count": 8,
+          "header_and_node_type": "u8",
+          "nodes": [
+            49,
+            63,
+            77,
+            92,
+            107,
+            122,
+            138,
+            153
+          ],
+          "raw_hex": "08 31 3F 4D 5C 6B 7A 8A 99"
+        }
+      ],
+      "values_row_major": [
+        191,
+        89,
+        57,
+        40,
+        30,
+        22,
+        18,
+        15
+      ],
+      "table_sha256_by_image": {
+        "own4326": "819e396a9c92d6be53c89947ab30fcc99b60aa6d5362d60aad8de634f7d3106c",
+        "OK4326": "819e396a9c92d6be53c89947ab30fcc99b60aa6d5362d60aad8de634f7d3106c",
+        "AC4329": "819e396a9c92d6be53c89947ab30fcc99b60aa6d5362d60aad8de634f7d3106c"
+      },
+      "tables_and_axes_equal_all_three": true,
+      "static_role": "lookup(E252) << 3 -> F746; added to compare-time calculations",
+      "engineering_units": "UNPROVEN",
+      "callsite_anchors": [
+        "0x043DE",
+        "0x07C54"
+      ]
+    },
+    {
+      "id": "coefficient_1104A",
+      "table_offset": "0x1104A",
+      "end_exclusive": "0x11052",
+      "cell_count": 8,
+      "value_type": "u8",
+      "dimensions": [
+        8
+      ],
+      "axes": [
+        {
+          "offset": "0x107B2",
+          "count": 8,
+          "header_and_node_type": "u8",
+          "nodes": [
+            37,
+            64,
+            77,
+            91,
+            104,
+            124,
+            144,
+            171
+          ],
+          "raw_hex": "08 25 40 4D 5B 68 7C 90 AB"
+        }
+      ],
+      "values_row_major": [
+        63,
+        83,
+        100,
+        126,
+        128,
+        128,
+        128,
+        128
+      ],
+      "table_sha256_by_image": {
+        "own4326": "c53607c821ceb2b666283afe23c9b76e34ba62a70361ddff2f452b9e3e708ba5",
+        "OK4326": "c53607c821ceb2b666283afe23c9b76e34ba62a70361ddff2f452b9e3e708ba5",
+        "AC4329": "c53607c821ceb2b666283afe23c9b76e34ba62a70361ddff2f452b9e3e708ba5"
+      },
+      "tables_and_axes_equal_all_three": true,
+      "static_role": "lookup(E254) + 128 -> multiplier in E122/E291 preparation",
+      "engineering_units": "UNPROVEN",
+      "callsite_anchors": [
+        "0x04132"
+      ]
+    },
+    {
+      "id": "coefficient_114D4",
+      "table_offset": "0x114D4",
+      "end_exclusive": "0x11514",
+      "cell_count": 64,
+      "value_type": "u8",
+      "dimensions": [
+        8,
+        8
+      ],
+      "axes": [
+        {
+          "offset": "0x10B58",
+          "count": 8,
+          "header_and_node_type": "u16le",
+          "nodes": [
+            38,
+            110,
+            220,
+            330,
+            438,
+            550,
+            660,
+            768
+          ],
+          "raw_hex": "08 00 26 00 6E 00 DC 00 4A 01 B6 01 26 02 94 02 00 03"
+        },
+        {
+          "offset": "0x108C3",
+          "count": 8,
+          "header_and_node_type": "u8",
+          "nodes": [
+            0,
+            20,
+            40,
+            60,
+            80,
+            100,
+            120,
+            140
+          ],
+          "raw_hex": "08 00 14 28 3C 50 64 78 8C"
+        }
+      ],
+      "values_row_major": [
+        117,
+        132,
+        139,
+        171,
+        216,
+        237,
+        254,
+        254,
+        107,
+        121,
+        126,
+        143,
+        183,
+        218,
+        240,
+        247,
+        96,
+        101,
+        108,
+        127,
+        147,
+        176,
+        216,
+        238,
+        63,
+        66,
+        71,
+        85,
+        110,
+        124,
+        146,
+        173,
+        37,
+        40,
+        43,
+        58,
+        84,
+        97,
+        112,
+        143,
+        29,
+        29,
+        35,
+        45,
+        65,
+        77,
+        83,
+        109,
+        22,
+        23,
+        25,
+        34,
+        53,
+        63,
+        68,
+        91,
+        8,
+        12,
+        15,
+        22,
+        40,
+        50,
+        57,
+        76
+      ],
+      "table_sha256_by_image": {
+        "own4326": "c64dd0b29d55cb40bd9dc27c59535d36cfb97155476f1e06780af4203116f5b9",
+        "OK4326": "c64dd0b29d55cb40bd9dc27c59535d36cfb97155476f1e06780af4203116f5b9",
+        "AC4329": "c64dd0b29d55cb40bd9dc27c59535d36cfb97155476f1e06780af4203116f5b9"
+      },
+      "tables_and_axes_equal_all_three": true,
+      "static_role": "lookup(E1EE,E28D) -> E122/E291 preparation",
+      "engineering_units": "UNPROVEN",
+      "callsite_anchors": [
+        "0x0414C"
+      ]
+    },
+    {
+      "id": "alternate_base_11E9C",
+      "table_offset": "0x11E9C",
+      "end_exclusive": "0x11EAC",
+      "cell_count": 8,
+      "value_type": "u16le",
+      "dimensions": [
+        8
+      ],
+      "axes": [
+        {
+          "offset": "0x10661",
+          "count": 8,
+          "header_and_node_type": "u8",
+          "nodes": [
+            24,
+            44,
+            64,
+            91,
+            117,
+            144,
+            177,
+            211
+          ],
+          "raw_hex": "08 18 2C 40 5B 75 90 B1 D3"
+        }
+      ],
+      "values_row_major": [
+        17500,
+        10000,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "table_sha256_by_image": {
+        "own4326": "74055637a59a30177d0b2e66b8055f35b877280c75576decd66509fbac09e02e",
+        "OK4326": "74055637a59a30177d0b2e66b8055f35b877280c75576decd66509fbac09e02e",
+        "AC4329": "74055637a59a30177d0b2e66b8055f35b877280c75576decd66509fbac09e02e"
+      },
+      "tables_and_axes_equal_all_three": true,
+      "static_role": "lookup(E253), later scaled -> E0E6 in branch 4354",
+      "engineering_units": "UNPROVEN",
+      "callsite_anchors": [
+        "0x0439C",
+        "0x043BE"
+      ]
+    },
+    {
+      "id": "sensor_transfer_10C33",
+      "table_offset": "0x10C33",
+      "end_exclusive": "0x10C43",
+      "cell_count": 16,
+      "value_type": "u8",
+      "dimensions": [
+        16
+      ],
+      "axes": [
+        {
+          "offset": "0x105F5",
+          "count": 16,
+          "header_and_node_type": "u8",
+          "nodes": [
+            4,
+            7,
+            11,
+            15,
+            20,
+            27,
+            36,
+            48,
+            65,
+            86,
+            111,
+            139,
+            168,
+            194,
+            215,
+            232
+          ],
+          "raw_hex": "10 04 07 0B 0F 14 1B 24 30 41 56 6F 8B A8 C2 D7 E8"
+        }
+      ],
+      "values_row_major": [
+        237,
+        210,
+        184,
+        171,
+        158,
+        145,
+        131,
+        118,
+        104,
+        91,
+        78,
+        64,
+        51,
+        37,
+        24,
+        11
+      ],
+      "table_sha256_by_image": {
+        "own4326": "0c10daaf513679e81a9a6769c3ccac393bdeb9c062d2d71d7a835c788a283452",
+        "OK4326": "0c10daaf513679e81a9a6769c3ccac393bdeb9c062d2d71d7a835c788a283452",
+        "AC4329": "0c10daaf513679e81a9a6769c3ccac393bdeb9c062d2d71d7a835c788a283452"
+      },
+      "tables_and_axes_equal_all_three": true,
+      "static_role": "lookup((F7AE & 0x3FF) >> 2) -> E254 before validity/fallback branches",
+      "engineering_units": "UNPROVEN",
+      "callsite_anchors": [
+        "0x15360"
+      ]
+    },
+    {
+      "id": "sensor_transfer_10E7C",
+      "table_offset": "0x10E7C",
+      "end_exclusive": "0x10E8C",
+      "cell_count": 16,
+      "value_type": "u8",
+      "dimensions": [
+        16
+      ],
+      "axes": [
+        {
+          "offset": "0x10A52",
+          "count": 16,
+          "header_and_node_type": "u16le",
+          "nodes": [
+            26,
+            52,
+            64,
+            82,
+            109,
+            137,
+            181,
+            244,
+            398,
+            500,
+            597,
+            720,
+            808,
+            874,
+            933,
+            972
+          ],
+          "raw_hex": "10 00 1A 00 34 00 40 00 52 00 6D 00 89 00 B5 00 F4 00 8E 01 F4 01 55 02 D0 02 28 03 6A 03 A5 03 CC 03"
+        }
+      ],
+      "values_row_major": [
+        251,
+        211,
+        198,
+        185,
+        171,
+        159,
+        145,
+        130,
+        104,
+        91,
+        78,
+        64,
+        51,
+        37,
+        24,
+        11
+      ],
+      "table_sha256_by_image": {
+        "own4326": "8d71b13fa34468c56bd04bd6ccd0d5faa9acd2036133945156882b9cb138d41a",
+        "OK4326": "8d71b13fa34468c56bd04bd6ccd0d5faa9acd2036133945156882b9cb138d41a",
+        "AC4329": "8d71b13fa34468c56bd04bd6ccd0d5faa9acd2036133945156882b9cb138d41a"
+      },
+      "tables_and_axes_equal_all_three": true,
+      "static_role": "lookup(F7B0 & 0x3FF) -> E253 before validity/fallback branches",
+      "engineering_units": "UNPROVEN",
+      "callsite_anchors": [
+        "0x15442"
+      ]
+    }
+  ],
+  "helper_01_C11A": {
+    "raw_hex": "F6 FC 0C FE F2 07 1C FF 7B DD 5D 02 F2 07 1E FF F2 F4 0E FE 7C 84 DB 00",
+    "formula_nonzero_divisor": "min(255, floor(256*u16(R12)/u16(R13)))",
+    "instruction_subset_vs_algebra_cases_passed": 10210,
+    "limits": [
+      "Not a physical CPU execution",
+      "Normal SFR addressing assumed",
+      "No interrupts or peripheral state",
+      "Zero divisor outside modeled scope"
+    ]
+  },
+  "E291_chain": {
+    "constants": {
+      "0x10193": 91,
+      "0x101A5": 0
+    },
+    "scope": "Complete OK4326/AC4329 reference path; boot DPP0=4 must remain active for ROM literals. Own 0x4132 lies in an FF block.",
+    "formula_given_nonwrapping_input": "E291=min(255,floor(256*455/(2*(E122+364))))",
+    "E122_meaning": "E254 + scaled lookup 114D4 + ROM byte 101A5, saturating additions",
+    "next_stage": "E0F0=min(65535,floor(E0EE*(2*E291)/256))",
+    "conservative_E122_upper_bound_from_tables": 509,
+    "examples_are_synthetic_raw_inputs_not_live_measurements": true,
+    "engineering_units": "UNPROVEN",
+    "examples": [
+      {
+        "E122_raw": 40,
+        "E291_raw": 144,
+        "effective_E0EE_multiplier": "2*144/256"
+      },
+      {
+        "E122_raw": 91,
+        "E291_raw": 128,
+        "effective_E0EE_multiplier": "2*128/256"
+      },
+      {
+        "E122_raw": 144,
+        "E291_raw": 114,
+        "effective_E0EE_multiplier": "2*114/256"
+      },
+      {
+        "E122_raw": 200,
+        "E291_raw": 103,
+        "effective_E0EE_multiplier": "2*103/256"
+      },
+      {
+        "E122_raw": 400,
+        "E291_raw": 76,
+        "effective_E0EE_multiplier": "2*76/256"
+      },
+      {
+        "E122_raw": 509,
+        "E291_raw": 66,
+        "effective_E0EE_multiplier": "2*66/256"
+      }
+    ]
+  },
+  "hardware_access": false,
+  "patched_bin_written": false
+}

@@ -1,0 +1,87 @@
+{
+  "date_local": "2026-10-23 Europe/Prague",
+  "inputs": [
+    {
+      "role": "nove_cteni",
+      "path": "AM27C010@PLCC32(nový).BIN",
+      "bytes": 131072,
+      "sha256_before": "5016ee83ee804a98d2bba5feab3d0c9e0c6f65e5fae411e61bfeb1291b278056",
+      "sha256_after": "5016ee83ee804a98d2bba5feab3d0c9e0c6f65e5fae411e61bfeb1291b278056"
+    },
+    {
+      "role": "puvodni_5WP4326",
+      "path": "01_Originalni_dumpy\\AM27C010@PLCC32(0).BIN",
+      "bytes": 131072,
+      "sha256_before": "67baa02cfbe5416d2473581156769a3996ffba78fbd8342ed33129a7c96a6d06",
+      "sha256_after": "67baa02cfbe5416d2473581156769a3996ffba78fbd8342ed33129a7c96a6d06"
+    },
+    {
+      "role": "reference_OK4326",
+      "path": "02_Stazene_podklady\\OKSkodn___S.4326",
+      "bytes": 131072,
+      "sha256_before": "c852f0d413a6c8b5bdb2dda33b7c1fd7010ce78a486fbec67e8ca70bec179fa7",
+      "sha256_after": "c852f0d413a6c8b5bdb2dda33b7c1fd7010ce78a486fbec67e8ca70bec179fa7"
+    },
+    {
+      "role": "drive_ulozena_AC4329",
+      "path": "01_Originalni_dumpy\\AM27C010@PLCC32(1.3MPI 50kw)(klimatizace)(5WP4329 06)(047 906 030 N)(Benzin SIMONS2.3D.BIN",
+      "bytes": 131072,
+      "sha256_before": "5016ee83ee804a98d2bba5feab3d0c9e0c6f65e5fae411e61bfeb1291b278056",
+      "sha256_after": "5016ee83ee804a98d2bba5feab3d0c9e0c6f65e5fae411e61bfeb1291b278056"
+    },
+    {
+      "role": "archivni_50TUN",
+      "path": "02_Stazene_podklady\\felda50mpi_898_7z\\Felda50MPI\\50.TUN",
+      "bytes": 131072,
+      "sha256_before": "268ff44e09c289ed3a6f39ba6a553b568f96aef7ebbee24053702d86d609b762",
+      "sha256_after": "268ff44e09c289ed3a6f39ba6a553b568f96aef7ebbee24053702d86d609b762"
+    }
+  ],
+  "comparisons": {
+    "puvodni_5WP4326": {
+      "identical": false,
+      "different_bytes": 2420,
+      "low_64KiB_equal": false,
+      "upper_64KiB_equal": false
+    },
+    "reference_OK4326": {
+      "identical": false,
+      "different_bytes": 383,
+      "low_64KiB_equal": true,
+      "upper_64KiB_equal": false
+    },
+    "drive_ulozena_AC4329": {
+      "identical": true,
+      "different_bytes": 0,
+      "low_64KiB_equal": true,
+      "upper_64KiB_equal": true
+    },
+    "archivni_50TUN": {
+      "identical": false,
+      "different_bytes": 171,
+      "low_64KiB_equal": true,
+      "upper_64KiB_equal": false
+    }
+  },
+  "identification": [
+    {
+      "offset": "0x10060",
+      "text": "            SIMOS 2P           7016"
+    },
+    {
+      "offset": "0x18000",
+      "text": "5WP4329   SK2P0S9001047906030N             d 500000"
+    },
+    {
+      "offset": "0x1D43A",
+      "text": "SIMOS OTP V2.3"
+    }
+  ],
+  "previous_suspicious_blocks_still_all_FF": [],
+  "conclusion": "New read is exactly the previously saved AC4329 image; firmware identifies 5WP4329 / SIMOS 2P 7016. It is not the old own 4326 image or the OK4326 reference.",
+  "limitations": [
+    "Content equality does not independently prove hardware identity, checksum validity, safe tuning, or physical read accuracy.",
+    "This is a different software variant from the old suspicious own 4326; that old read is still unresolved."
+  ],
+  "all_input_hashes_unchanged": true
+}

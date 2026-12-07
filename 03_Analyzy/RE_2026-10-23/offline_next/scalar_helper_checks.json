@@ -1,0 +1,40 @@
+{
+  "inputs": [
+    {
+      "path": "01_Originalni_dumpy\\AM27C010@PLCC32(0).BIN",
+      "sha256": "67baa02cfbe5416d2473581156769a3996ffba78fbd8342ed33129a7c96a6d06",
+      "helpers_byte_equal": true
+    },
+    {
+      "path": "02_Stazene_podklady\\OKSkodn___S.4326",
+      "sha256": "c852f0d413a6c8b5bdb2dda33b7c1fd7010ce78a486fbec67e8ca70bec179fa7",
+      "helpers_byte_equal": true
+    },
+    {
+      "path": "01_Originalni_dumpy\\AM27C010@PLCC32(1.3MPI 50kw)(klimatizace)(5WP4329 06)(047 906 030 N)(Benzin SIMONS2.3D.BIN",
+      "sha256": "5016ee83ee804a98d2bba5feab3d0c9e0c6f65e5fae411e61bfeb1291b278056",
+      "helpers_byte_equal": true
+    }
+  ],
+  "source_architecture": "Infineon C166 ISA V2.0 MULU and DIVLU descriptions",
+  "source_url": "https://www.keil.com/dd/docs/datashts/infineon/c166ism.pdf",
+  "helpers": {
+    "01:C106": {
+      "raw": "1B CD E6 FD 00 01 7B DD 5D 02 F2 07 1E FF F2 F4 0E FE DB 00",
+      "formula": "min(65535, floor(u16(R12) * u16(R13) / 256))",
+      "cases_passed": 10121
+    },
+    "01:C160": {
+      "raw": "1B CD 7B EE 5D 03 F2 F4 1E FF 0D 02 F2 F4 0E FE DB 00",
+      "formula": "min(65535, floor(u16(R12) * u16(R13) / u16(R14))) for R14 > 0",
+      "cases_passed": 10726
+    }
+  },
+  "main_map_followup": "At 0x041DE-0x041E8, E0F0 = min(65535, floor(E0EE * (2 * u8(E291)) / 256)); this establishes raw arithmetic only.",
+  "limits": [
+    "Not run on a physical C167 CPU",
+    "Architectural subset model and independent algebraic reduction share the stated ISA assumptions",
+    "No physical map units or actuator association established",
+    "No division-by-zero or interrupted MDU execution modeled"
+  ]
+}

@@ -1,0 +1,376 @@
+{
+  "schema": "simos_diagnostic_binding_evidence_v1",
+  "date": "2026-11-03",
+  "source_sha256_before_and_after": {
+    "own4326": "67baa02cfbe5416d2473581156769a3996ffba78fbd8342ed33129a7c96a6d06",
+    "OK4326": "c852f0d413a6c8b5bdb2dda33b7c1fd7010ce78a486fbec67e8ca70bec179fa7",
+    "AC4329": "5016ee83ee804a98d2bba5feab3d0c9e0c6f65e5fae411e61bfeb1291b278056"
+  },
+  "raw_checks_passed": 33,
+  "checks": [
+    {
+      "source": "own4326",
+      "offset": "0x190F0",
+      "length": 16,
+      "raw_hex": "47 F8 11 00 EA 20 A6 94 47 F8 12 00 EA 20 A6 94",
+      "purpose": "commands 11/12 -> decimal snapshot builder 1:94A6",
+      "matches": true
+    },
+    {
+      "source": "own4326",
+      "offset": "0x19100",
+      "length": 16,
+      "raw_hex": "47 F8 28 00 EA 20 40 95 47 F8 29 00 EA 20 40 95",
+      "purpose": "commands 28/29 -> numbered-group handler 1:9540",
+      "matches": true
+    },
+    {
+      "source": "own4326",
+      "offset": "0x198EA",
+      "length": 6,
+      "raw_hex": "49 65 EA 20 74 9C",
+      "purpose": "group 5 -> 1:9C74",
+      "matches": true
+    },
+    {
+      "source": "own4326",
+      "offset": "0x198F0",
+      "length": 6,
+      "raw_hex": "49 64 EA 20 98 9C",
+      "purpose": "group 4 -> 1:9C98",
+      "matches": true
+    },
+    {
+      "source": "own4326",
+      "offset": "0x19C74",
+      "length": 36,
+      "raw_hex": "F3 F8 4E E2 F7 F8 7A E6 F3 FA 52 E2 F7 FA 7B E6 F3 F6 53 E2 F7 F6 7C E6 F3 F4 54 E2 F7 F4 7D E6 EA 00 00 9E",
+      "purpose": "group 005: E24E,E252,E253,E254 -> four buffer bytes; shared finalizer",
+      "matches": true
+    },
+    {
+      "source": "own4326",
+      "offset": "0x194A6",
+      "length": 14,
+      "raw_hex": "E1 D8 F7 F8 77 E6 E7 FA F4 00 F7 FA 79 E6",
+      "purpose": "snapshot length 13, title F4",
+      "matches": true
+    },
+    {
+      "source": "own4326",
+      "offset": "0x194B4",
+      "length": 32,
+      "raw_hex": "F3 F6 54 E2 F7 F6 7A E6 F3 F4 52 E2 F7 F4 7B E6 F3 F2 53 E2 F7 F2 7C E6 F3 F8 58 E2 F7 F8 7D E6",
+      "purpose": "group 000 fields 1..4: E254,E252,E253,E258",
+      "matches": true
+    },
+    {
+      "source": "own4326",
+      "offset": "0x1951E",
+      "length": 18,
+      "raw_hex": "F2 F4 E8 E0 7C 84 F7 F8 82 E6 F3 F6 4E E2 F7 F6 83 E6",
+      "purpose": "group 000 fields 9/10: E0E8>>8, E24E",
+      "matches": true
+    },
+    {
+      "source": "own4326",
+      "offset": "0x19CA8",
+      "length": 8,
+      "raw_hex": "DA 01 A8 B9 F7 F8 7C E6",
+      "purpose": "group 004 field 3 calls 01:B9A8, not 00:B9A8",
+      "matches": true
+    },
+    {
+      "source": "own4326",
+      "offset": "0x1B9A8",
+      "length": 34,
+      "raw_hex": "F2 FC E8 E0 E6 F4 19 00 F6 FC 0E FE 5B 44 F2 FC 0E FE 46 FC FF 00 9D 02 F0 4C DB 00 E7 F8 FF 00 DB 00",
+      "purpose": "injection readout helper divides E0E8 by 25, clamps output to FF",
+      "matches": true
+    },
+    {
+      "source": "own4326",
+      "offset": "0x1702C",
+      "length": 10,
+      "raw_hex": "F2 F4 B6 F7 7C 24 F7 F8 52 E2",
+      "purpose": "E252 from averaged ADC buffer F7B6 >> 2",
+      "matches": true
+    },
+    {
+      "source": "OK4326",
+      "offset": "0x190F0",
+      "length": 16,
+      "raw_hex": "47 F8 11 00 EA 20 A6 94 47 F8 12 00 EA 20 A6 94",
+      "purpose": "commands 11/12 -> decimal snapshot builder 1:94A6",
+      "matches": true
+    },
+    {
+      "source": "OK4326",
+      "offset": "0x19100",
+      "length": 16,
+      "raw_hex": "47 F8 28 00 EA 20 40 95 47 F8 29 00 EA 20 40 95",
+      "purpose": "commands 28/29 -> numbered-group handler 1:9540",
+      "matches": true
+    },
+    {
+      "source": "OK4326",
+      "offset": "0x198EA",
+      "length": 6,
+      "raw_hex": "49 65 EA 20 74 9C",
+      "purpose": "group 5 -> 1:9C74",
+      "matches": true
+    },
+    {
+      "source": "OK4326",
+      "offset": "0x198F0",
+      "length": 6,
+      "raw_hex": "49 64 EA 20 98 9C",
+      "purpose": "group 4 -> 1:9C98",
+      "matches": true
+    },
+    {
+      "source": "OK4326",
+      "offset": "0x19C74",
+      "length": 36,
+      "raw_hex": "F3 F8 4E E2 F7 F8 7A E6 F3 FA 52 E2 F7 FA 7B E6 F3 F6 53 E2 F7 F6 7C E6 F3 F4 54 E2 F7 F4 7D E6 EA 00 00 9E",
+      "purpose": "group 005: E24E,E252,E253,E254 -> four buffer bytes; shared finalizer",
+      "matches": true
+    },
+    {
+      "source": "OK4326",
+      "offset": "0x194A6",
+      "length": 14,
+      "raw_hex": "E1 D8 F7 F8 77 E6 E7 FA F4 00 F7 FA 79 E6",
+      "purpose": "snapshot length 13, title F4",
+      "matches": true
+    },
+    {
+      "source": "OK4326",
+      "offset": "0x194B4",
+      "length": 32,
+      "raw_hex": "F3 F6 54 E2 F7 F6 7A E6 F3 F4 52 E2 F7 F4 7B E6 F3 F2 53 E2 F7 F2 7C E6 F3 F8 58 E2 F7 F8 7D E6",
+      "purpose": "group 000 fields 1..4: E254,E252,E253,E258",
+      "matches": true
+    },
+    {
+      "source": "OK4326",
+      "offset": "0x1951E",
+      "length": 18,
+      "raw_hex": "F2 F4 E8 E0 7C 84 F7 F8 82 E6 F3 F6 4E E2 F7 F6 83 E6",
+      "purpose": "group 000 fields 9/10: E0E8>>8, E24E",
+      "matches": true
+    },
+    {
+      "source": "OK4326",
+      "offset": "0x19CA8",
+      "length": 8,
+      "raw_hex": "DA 01 A8 B9 F7 F8 7C E6",
+      "purpose": "group 004 field 3 calls 01:B9A8, not 00:B9A8",
+      "matches": true
+    },
+    {
+      "source": "OK4326",
+      "offset": "0x1B9A8",
+      "length": 34,
+      "raw_hex": "F2 FC E8 E0 E6 F4 19 00 F6 FC 0E FE 5B 44 F2 FC 0E FE 46 FC FF 00 9D 02 F0 4C DB 00 E7 F8 FF 00 DB 00",
+      "purpose": "injection readout helper divides E0E8 by 25, clamps output to FF",
+      "matches": true
+    },
+    {
+      "source": "OK4326",
+      "offset": "0x1702C",
+      "length": 10,
+      "raw_hex": "F2 F4 B6 F7 7C 24 F7 F8 52 E2",
+      "purpose": "E252 from averaged ADC buffer F7B6 >> 2",
+      "matches": true
+    },
+    {
+      "source": "AC4329",
+      "offset": "0x190F0",
+      "length": 16,
+      "raw_hex": "47 F8 11 00 EA 20 A6 94 47 F8 12 00 EA 20 A6 94",
+      "purpose": "commands 11/12 -> decimal snapshot builder 1:94A6",
+      "matches": true
+    },
+    {
+      "source": "AC4329",
+      "offset": "0x19100",
+      "length": 16,
+      "raw_hex": "47 F8 28 00 EA 20 40 95 47 F8 29 00 EA 20 40 95",
+      "purpose": "commands 28/29 -> numbered-group handler 1:9540",
+      "matches": true
+    },
+    {
+      "source": "AC4329",
+      "offset": "0x198EA",
+      "length": 6,
+      "raw_hex": "49 65 EA 20 74 9C",
+      "purpose": "group 5 -> 1:9C74",
+      "matches": true
+    },
+    {
+      "source": "AC4329",
+      "offset": "0x198F0",
+      "length": 6,
+      "raw_hex": "49 64 EA 20 98 9C",
+      "purpose": "group 4 -> 1:9C98",
+      "matches": true
+    },
+    {
+      "source": "AC4329",
+      "offset": "0x19C74",
+      "length": 36,
+      "raw_hex": "F3 F8 4E E2 F7 F8 7A E6 F3 FA 52 E2 F7 FA 7B E6 F3 F6 53 E2 F7 F6 7C E6 F3 F4 54 E2 F7 F4 7D E6 EA 00 00 9E",
+      "purpose": "group 005: E24E,E252,E253,E254 -> four buffer bytes; shared finalizer",
+      "matches": true
+    },
+    {
+      "source": "AC4329",
+      "offset": "0x194A6",
+      "length": 14,
+      "raw_hex": "E1 D8 F7 F8 77 E6 E7 FA F4 00 F7 FA 79 E6",
+      "purpose": "snapshot length 13, title F4",
+      "matches": true
+    },
+    {
+      "source": "AC4329",
+      "offset": "0x194B4",
+      "length": 32,
+      "raw_hex": "F3 F6 54 E2 F7 F6 7A E6 F3 F4 52 E2 F7 F4 7B E6 F3 F2 53 E2 F7 F2 7C E6 F3 F8 58 E2 F7 F8 7D E6",
+      "purpose": "group 000 fields 1..4: E254,E252,E253,E258",
+      "matches": true
+    },
+    {
+      "source": "AC4329",
+      "offset": "0x1951E",
+      "length": 18,
+      "raw_hex": "F2 F4 E8 E0 7C 84 F7 F8 82 E6 F3 F6 4E E2 F7 F6 83 E6",
+      "purpose": "group 000 fields 9/10: E0E8>>8, E24E",
+      "matches": true
+    },
+    {
+      "source": "AC4329",
+      "offset": "0x19CA8",
+      "length": 8,
+      "raw_hex": "DA 01 A8 B9 F7 F8 7C E6",
+      "purpose": "group 004 field 3 calls 01:B9A8, not 00:B9A8",
+      "matches": true
+    },
+    {
+      "source": "AC4329",
+      "offset": "0x1B9A8",
+      "length": 34,
+      "raw_hex": "F2 FC E8 E0 E6 F4 19 00 F6 FC 0E FE 5B 44 F2 FC 0E FE 46 FC FF 00 9D 02 F0 4C DB 00 E7 F8 FF 00 DB 00",
+      "purpose": "injection readout helper divides E0E8 by 25, clamps output to FF",
+      "matches": true
+    },
+    {
+      "source": "AC4329",
+      "offset": "0x1702C",
+      "length": 10,
+      "raw_hex": "F2 F4 B6 F7 7C 24 F7 F8 52 E2",
+      "purpose": "E252 from averaged ADC buffer F7B6 >> 2",
+      "matches": true
+    }
+  ],
+  "primary_local_manual": "02_Stazene_podklady/MPI_Simos_2P.pdf",
+  "manual_pdf_pages": [
+    26,
+    27
+  ],
+  "manual_printed_pages": [
+    "01-20",
+    "01-21"
+  ],
+  "important_group000_order": "1 IAT, 2 battery, 3 coolant, 4 MAP, 5 lambda voltage, 6 additive correction, 7 lambda state, 8 throttle, 9 injection, 10 speed",
+  "signals": [
+    {
+      "ram": "E24E",
+      "role": "engine speed, quantized diagnostic byte",
+      "unit": "rpm",
+      "linear_formula": "raw*32",
+      "group005_field": 1,
+      "group000_field": 10,
+      "limit": "E002>>5 with saturation; above the saturation threshold this byte is not an exact speed."
+    },
+    {
+      "ram": "E002",
+      "role": "engine speed input to the lookup axes",
+      "unit": "rpm",
+      "linear_formula": "raw",
+      "evidence": "E24E is E002>>5 in the normal range; diagnostic speed mapping and RPM divide chain."
+    },
+    {
+      "ram": "E252",
+      "role": "battery voltage",
+      "unit": "V",
+      "linear_formula": "raw*0.1",
+      "group005_field": 2,
+      "group000_field": 2,
+      "manual_range": "128..144 -> 12.8..14.4 V"
+    },
+    {
+      "ram": "E253",
+      "role": "coolant temperature",
+      "unit": "degC",
+      "linear_formula": "raw*0.75-48",
+      "group005_field": 3,
+      "group000_field": 3,
+      "manual_range": "170..218 -> approximately 80..115 degC",
+      "scale_note": "Same documented raw-temperature convention as IAT; coolant endpoints in manual are rounded."
+    },
+    {
+      "ram": "E254",
+      "role": "intake air temperature",
+      "unit": "degC",
+      "linear_formula": "raw*0.75-48",
+      "group005_field": 4,
+      "group000_field": 1,
+      "manual_range": "84..144 -> 15..60 degC"
+    },
+    {
+      "ram": "E258",
+      "role": "absolute intake manifold pressure",
+      "unit": "kPa",
+      "linear_formula": "raw*0.5",
+      "group000_field": 4,
+      "manual_range": "60..110 -> 0.030..0.055 MPa"
+    },
+    {
+      "ram": "E0E8",
+      "role": "injection duration diagnostic source",
+      "unit": "internal duration count",
+      "group000_field": 9,
+      "group000_raw_formula": "raw_word>>8",
+      "group004_field": 3,
+      "group004_raw_formula": "min(255,floor(raw_word/25))",
+      "manual_group000_scale_approx_ms_per_byte": 1.02,
+      "nominal_inference_ms_per_internal_count": 0.004,
+      "scale_status": "NOMINAL_INFERENCE, not measured CPU clock",
+      "reason": "256 internal counts correspond to about 1.02 ms in the manual, consistent with 1.024 ms; T1 is configured fCPU/64, so the corresponding nominal CPU clock is 16 MHz."
+    }
+  ],
+  "main_map_axis_binding": {
+    "table": "0x11EAC",
+    "row_input": "E002: rpm",
+    "column_input_normal_branch": "E258: 0.5 kPa/count",
+    "fallback_column_input": "E01B under FD2E.11, not independently bound here",
+    "role": "base of injection-duration calculation in common reference program",
+    "own_table_bytes_match_reference": true
+  },
+  "other_map_axis_binding": {
+    "table": "0x111BA",
+    "row_input": "E002: rpm",
+    "column_input": "E258: 0.5 kPa/count",
+    "output_angle_scale": "UNRESOLVED"
+  },
+  "limits": [
+    "Static code and workshop-manual correlation; no live diagnostic trace was supplied.",
+    "Manual calibration scale is distinguished from measured electrical timing.",
+    "DPP0=4 and DPP2=6 are the stated boot-context assumptions for ROM data.",
+    "All diagnostic instruction probes above are present identically in own/OK/AC; main lookup producer has FF gaps in own, studied in the complete shared reference.",
+    "Generic E7 three-byte-value parser is not substituted for the F4 format actually present here."
+  ],
+  "hardware_access": false,
+  "modified_bin_written": false
+}

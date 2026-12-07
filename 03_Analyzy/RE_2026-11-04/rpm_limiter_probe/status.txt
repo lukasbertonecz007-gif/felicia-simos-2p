@@ -1,0 +1,4 @@
+program=OK4326.bin
+project_mode=read_only; probe disassembly is transient
+analysis_mode=noanalysis; only the two RPM-threshold windows are seeded
+DPP_context=UNKNOWN_NOT_INJECTED

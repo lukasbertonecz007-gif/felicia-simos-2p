@@ -1,0 +1,68 @@
+﻿offset;bytes;encoding;dimensions;cells;lookup_mode;axis_offsets;evidence_records;changed_cells_own_vs_AC;physical_output_unit;selection_conditions
+0x10C28;3;u8;3;3;interpolating;0x105E8;1;0;RPM = raw*32 before later threshold modifiers;"{""state"":""FD26.9=1 and FD48.3=1"",""physical_mode_name"":""UNASSIGNED"",""runtime_state_not_observed"":true}"
+0x10C2B;8;u8;8;8;interpolating;0x105EC;1;0;"Dimensionless gain raw/128; current128 is exact identity";{}
+0x10C33;16;u8;16;16;interpolating;0x105F5;1;0;UNPROVEN;{}
+0x10C50;16;u8;16;16;interpolating;0x1099A;2;0;Steady contribution to multiplier = raw/256 (0.390625 percentagepoint/raw);"{""consumer_branch"":""FD12.1=0 and FD2E.1=0"",""ramp_target_condition"":""FD16.10=1 gives target E0FE=16*v; current E0FE can lag target"",""runtime_state_not_observed"":true}"
+0x10CE0;16;u8;16;16;discrete;0x1099A;1;0;"Throttle-angle threshold in degrees = raw*0.5; discrete bands";"{""FD34_0"":0,""E275"":""at least selected threshold"",""E24E_min"":31,""E002_RPM_lower_bin_start"":992,""E253_min"":104,""coolant_min_degC"":30,""FD36_15"":0}"
+0x10D31;4;u8;4;4;interpolating;0x10652;1;4;"Counter ticks=raw*4; tick=2500 T8 counts; nominal ms=raw*40 if T8=4us";"{""lookup"":""FD12.0=0, FD34.0=1, FD30.0=0, F6E8=0"",""cadence_limit"":""Timely scheduler flag consumption; jitter/coalescing can delay expiry"",""physical_role_of_FD30_0"":""UNASSIGNED""}"
+0x10D35;24;u8;3x8;24;interpolating;0x109E0,0x10661;1;11;UNPROVEN;"{""decoded_path"":""FD4C.4=1 and (FD12.0=1 or FD12.1=1); bothFD12 bits0 bypassmatrix"",""physical_names_of_mode_bits"":""UNASSIGNED"",""runtime_state_not_observed"":true}"
+0x10D55;4;u8;4;4;interpolating;0x1067E;1;1;RPM = raw*32 in E24E domain;{}
+0x10D59;8;u8;8;8;interpolating;0x109E8;1;0;UNPROVEN;{}
+0x10DC1;16;u8;16;16;discrete;0x106A2;1;0;Internal knock adaptation units;{}
+0x10DD1;16;u8;16;16;discrete;0x106A2;1;0;Internal knock adaptation units;{}
+0x10E64;6;u8;6;6;interpolating;0x10A44;1;2;Internal request component = raw*256;{}
+0x10E6A;6;u8;6;6;interpolating;0x10A44;1;0;Internal request component = raw*256;{}
+0x10E70;6;u8;6;6;interpolating;0x10673;1;0;Internal component counts = interpolated byte*256;"{""variant"":""FD18.15=0"",""selector_or_role"":""reserve value for E09E path"",""destination"":""E0A0"",""stored_scale"":256,""final_request"":""Other components, ramps and nonlinear11E5C remain active"",""runtime_state_not_observed"":true}"
+0x10E76;6;u8;6;6;interpolating;0x10673;1;0;Internal component counts = interpolated byte*256;"{""variant"":""FD18.15=1"",""selector_or_role"":""reserve value for E09E path"",""destination"":""E0A0"",""stored_scale"":256,""final_request"":""Other components, ramps and nonlinear11E5C remain active"",""runtime_state_not_observed"":true}"
+0x10E7C;16;u8;16;16;interpolating;0x10A52;1;0;UNPROVEN;{}
+0x10FCE;64;u8;8x8;64;discrete;0x1077E,0x10787;1;0;UNPROVEN;{}
+0x1104A;8;u8;8;8;interpolating;0x107B2;1;0;UNPROVEN;{}
+0x11052;8;u8;8;8;interpolating;0x105EC;1;0;T1 timer counts = interpolated raw*8;{}
+0x111BA;256;u8;16x16;256;interpolating;0x10AF6,0x1081D;2;0;UNPROVEN;{}
+0x112BA;8;u8;8;8;interpolating;0x1082E;1;0;"Q8 weight raw/256; q=floor(v*raw/256)";{}
+0x1137A;32;u8;8x4;32;interpolating;0x10859,0x10862;1;0;UNPROVEN;{}
+0x1139A;32;u8;8x4;32;interpolating;0x10859,0x10867;1;0;UNPROVEN;{}
+0x113BA;8;u8;8;8;discrete;0x1086C;2;0;UNPROVEN;{}
+0x11448;64;u8;8x8;64;interpolating;0x108A8,0x108B1;1;0;Combined gain contribution=floor(raw*r/256)/256, r from112BA;"{""consumer_branch"":""FD12.1=0"",""altitude_signal_engineering_scale"":""unassigned; diagnosed role E25A"",""runtime_state_not_observed"":true}"
+0x11488;6;u8;6;6;interpolating;0x10673;1;0;Internal component counts = interpolated byte*256;"{""variant"":""FD18.15=1"",""selector_or_role"":""FD18&0x50==0x40"",""destination"":""E08E"",""stored_scale"":256,""final_request"":""Other components, ramps and nonlinear11E5C remain active"",""runtime_state_not_observed"":true}"
+0x1148E;6;u8;6;6;interpolating;0x10673;1;0;Internal component counts = interpolated byte*256;"{""variant"":""FD18.15=0"",""selector_or_role"":""FD18&0x50==0x10"",""destination"":""E090"",""stored_scale"":256,""final_request"":""Other components, ramps and nonlinear11E5C remain active"",""runtime_state_not_observed"":true}"
+0x114D4;64;u8;8x8;64;interpolating;0x10B58,0x108C3;1;0;UNPROVEN;{}
+0x11514;6;u8;6;6;interpolating;0x10673;1;0;Internal component counts = interpolated byte*256;"{""variant"":""FD18.15=1"",""selector_or_role"":""FD18&0x50==0"",""destination"":""E08C"",""stored_scale"":256,""final_request"":""Other components, ramps and nonlinear11E5C remain active"",""runtime_state_not_observed"":true}"
+0x1151A;6;u8;6;6;interpolating;0x10673;1;3;Internal component counts = interpolated byte*256;"{""variant"":""FD18.15=0"",""selector_or_role"":""FD18&0x50==0"",""destination"":""E08C"",""stored_scale"":256,""final_request"":""Other components, ramps and nonlinear11E5C remain active"",""runtime_state_not_observed"":true}"
+0x11520;24;u8;4x6;24;discrete;0x108CC,0x108D1;1;0;UNPROVEN;{}
+0x11570;16;u8;4x4;16;interpolating;0x10B18,0x1065C;1;9;UNPROVEN;{}
+0x115A8;16;u8;4x4;16;interpolating;0x108F9,0x108FE;1;0;Internal opening-request counts = interpolated byte*32;"{""variant"":""producer path at9348"",""selector_or_role"":""Final use also depends on the previously documented E09A/E094 state gates"",""destination"":""E0A4"",""stored_scale"":32,""final_request"":""Other components, ramps and nonlinear11E5C remain active"",""runtime_state_not_observed"":true}"
+0x116E8;4;u8;4;4;discrete;0x1090F;2;0;UNPROVEN;{}
+0x116EC;4;u8;4;4;discrete;0x1090F;2;0;UNPROVEN;{}
+0x118F0;6;u8;6;6;interpolating;0x10673;1;0;Internal component counts = interpolated byte*256;"{""variant"":""FD18.15=1"",""selector_or_role"":""FD18&0x50==0x50"",""destination"":""E092"",""stored_scale"":256,""final_request"":""Other components, ramps and nonlinear11E5C remain active"",""runtime_state_not_observed"":true}"
+0x118F6;6;u8;6;6;interpolating;0x10673;1;0;Internal component counts = interpolated byte*256;"{""variant"":""FD18.15=1"",""selector_or_role"":""FD18&0x50==0x10"",""destination"":""E090"",""stored_scale"":256,""final_request"":""Other components, ramps and nonlinear11E5C remain active"",""runtime_state_not_observed"":true}"
+0x118FC;6;u8;6;6;interpolating;0x10673;1;0;Internal ramp component counts = interpolated byte;"{""variant"":""both variants"",""selector_or_role"":""negative/ramp step component"",""destination"":""E0C6"",""stored_scale"":1,""final_request"":""Other components, ramps and nonlinear11E5C remain active"",""runtime_state_not_observed"":true}"
+0x11902;6;u8;6;6;interpolating;0x10673;1;0;Internal ramp component counts = interpolated byte;"{""variant"":""both variants"",""selector_or_role"":""positive/ramp step component"",""destination"":""E0C8"",""stored_scale"":1,""final_request"":""Other components, ramps and nonlinear11E5C remain active"",""runtime_state_not_observed"":true}"
+0x11914;8;u8;8;8;interpolating;0x10661;1;0;UNPROVEN;{}
+0x11950;64;u8;16x4;64;discrete;0x10932,0x10943;1;0;Internal knock adaptation units;{}
+0x11990;64;u8;16x4;64;discrete;0x10932,0x10943;1;0;Internal knock adaptation units;{}
+0x11A34;12;u8;12;12;interpolating;0x10BE8;1;0;UNPROVEN;{}
+0x11AD4;8;u8;8;8;interpolating;0x10C0C;1;0;UNPROVEN;{}
+0x11B02;8;u16le;4;4;interpolating;0x1063D;1;0;UNPROVEN;{}
+0x11B0A;8;u16le;4;4;discrete;0x10652;1;0;UNPROVEN;{}
+0x11B2A;12;u16le;6;6;interpolating;0x10673;1;0;RPM before later controller modifiers;"{""variant"":""FD18.15=1"",""state"":""FD18 & 0x50 == 0x50"",""stored_loader_default_FD18_15"":0,""runtime_state_not_observed"":true}"
+0x11B36;12;u16le;6;6;interpolating;0x10673;1;0;RPM before later controller modifiers;"{""variant"":""FD18.15=1"",""state"":""FD18 & 0x50 == 0x40"",""stored_loader_default_FD18_15"":0,""runtime_state_not_observed"":true}"
+0x11D88;16;u16le;8;8;interpolating;0x105EC;2;0;"T1 timer counts; nominal ms=raw*0.004 if T1=4us";"{""role"":""11D98 when E24E<41 and E253<77, otherwise11D88"",""final_timing"":""Later limits, phase clipping and recovery can change the realized pulse"",""physical_coil_not_measured"":true}"
+0x11D98;16;u16le;8;8;interpolating;0x105EC;2;0;"T1 timer counts; nominal ms=raw*0.004 if T1=4us";"{""role"":""11D98 when E24E<41 and E253<77, otherwise11D88"",""final_timing"":""Later limits, phase clipping and recovery can change the realized pulse"",""physical_coil_not_measured"":true}"
+0x11DA8;32;u16le;16;16;discrete;0x106EB;1;0;Internal knock adaptation units;{}
+0x11DE0;12;u16le;6;6;interpolating;0x10673;1;0;RPM before later controller modifiers;"{""variant"":""FD18.15=0"",""state"":""FD18 & 0x50 == 0"",""stored_loader_default_FD18_15"":0,""runtime_state_not_observed"":true}"
+0x11DEC;12;u16le;6;6;interpolating;0x10673;1;0;RPM before later controller modifiers;"{""variant"":""FD18.15=0"",""state"":""FD18 & 0x50 == 0x10"",""stored_loader_default_FD18_15"":0,""runtime_state_not_observed"":true}"
+0x11E18;12;u16le;6;6;discrete;0x1071C;1;0;RPM before later controller modifiers;"{""variant"":""both paths reach this lookup"",""state"":""E253 < ROM[1017C] required before writing E0D0"",""stored_loader_default_FD18_15"":0,""runtime_state_not_observed"":true}"
+0x11E24;12;u16le;6;6;interpolating;0x10673;1;0;RPM before later controller modifiers;"{""variant"":""FD18.15=1"",""state"":""FD18 & 0x50 == 0"",""stored_loader_default_FD18_15"":0,""runtime_state_not_observed"":true}"
+0x11E30;12;u16le;6;6;interpolating;0x10673;1;0;RPM before later controller modifiers;"{""variant"":""FD18.15=1"",""state"":""FD18 & 0x50 == 0x10"",""stored_loader_default_FD18_15"":0,""runtime_state_not_observed"":true}"
+0x11E5C;16;u16le;8;8;interpolating;0x10A86;1;0;Programmed throttle-angle degrees = raw/512;"{""domain"":""Normal calibrated E275 angular convention; E024 can be selected/overridden by mode"",""E094_input_magnitude_unit"":""UNASSIGNED"",""mechanical_angle_not_measured"":true}"
+0x11E8C;16;u16le;8;8;interpolating;0x105EC;1;0;"T1 timer counts; nominal ms=raw*0.004 if T1=4us";"{""role"":""Repeated sequence guarded by FD4E.1 and other states"",""final_timing"":""Later limits, phase clipping and recovery can change the realized pulse"",""physical_coil_not_measured"":true}"
+0x11E9C;16;u16le;8;8;interpolating;0x10661;1;0;UNPROVEN;{}
+0x11EAC;512;u16le;16x16;256;interpolating;0x1099A,0x107A1;1;0;"T1 counts in explicit neutral reference state; seconds require active T1 clock";"{""reference_state"":""fuel_factor_paths.json: neutral_reference_assumptions"",""runtime_state_not_observed"":true}"
+0x121CC;12;u16le;6;6;discrete;0x107E1;1;0;UNPROVEN;{}
+0x12478;16;u16le;8;8;interpolating;0x10B22;1;0;Normalized increment percentagepoints/update=(raw-32768)*100/32768;"{""stage"":""P/I controller state gates must allow D158..D248; fault gate may zero E044"",""hardware_quantization"":""Normalized command precedes PW2 quantization and output enable"",""runtime_state_not_observed"":true}"
+0x12488;16;u16le;8;8;interpolating;0x10B34;1;0;Normalized signed command percent=(raw-32768)*100/32768;"{""stage"":""P/I controller state gates must allow D158..D248; fault gate may zero E044"",""hardware_quantization"":""Normalized command precedes PW2 quantization and output enable"",""runtime_state_not_observed"":true}"
+0x12498;200;u16le;10x10;100;interpolating;0x10B7C,0x108E4;1;4;Unsigned factor term before subsequent multipliers and additive bias;{}
+0x12560;16;u16le;8;8;interpolating;0x10BB6;1;0;UNPROVEN;{}
+0x12570;16;u16le;8;8;interpolating;0x10BC8;1;0;UNPROVEN;{}
+0x125A6;4;u8;4;4;interpolating;0x10995;1;0;UNPROVEN;{}

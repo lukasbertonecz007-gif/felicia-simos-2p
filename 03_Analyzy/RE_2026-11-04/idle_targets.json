@@ -1,0 +1,877 @@
+{
+  "date": "2026-11-04",
+  "source_manifest": {
+    "own_5WP4326": {
+      "path": "01_Originalni_dumpy/AM27C010@PLCC32(0).BIN",
+      "length_bytes": 131072,
+      "sha256": "67BAA02CFBE5416D2473581156769A3996FFBA78FBD8342ED33129A7C96A6D06"
+    },
+    "OK4326": {
+      "path": "02_Stazene_podklady/OKSkodn___S.4326",
+      "length_bytes": 131072,
+      "sha256": "C852F0D413A6C8B5BDB2DDA33B7C1FD7010CE78A486FBEC67E8CA70BEC179FA7"
+    },
+    "AC4329": {
+      "path": "01_Originalni_dumpy/AM27C010@PLCC32(1.3MPI 50kw)(klimatizace)(5WP4329 06)(047 906 030 N)(Benzin SIMONS2.3D.BIN",
+      "length_bytes": 131072,
+      "sha256": "5016EE83EE804A98D2BBA5FEAB3D0C9E0C6F65E5FAE411E61BFEB1291B278056"
+    }
+  },
+  "tables": [
+    {
+      "table_offset": 73184,
+      "table_offset_hex": "0x11DE0",
+      "value_encoding": "u16le",
+      "dimensions": [
+        6
+      ],
+      "cell_count": 6,
+      "lookup_mode": "interpolating",
+      "axis_offset": 67187,
+      "axis_count": 6,
+      "axis_nodes_raw": [
+        24,
+        44,
+        64,
+        91,
+        117,
+        171
+      ],
+      "axis_display_degC": [
+        -30.0,
+        -15.0,
+        0.0,
+        20.25,
+        39.75,
+        80.25
+      ],
+      "axis_input": "E253 coolant-temperature byte",
+      "destination": "E0D2",
+      "variant_condition": "FD18.15=0",
+      "selection_condition": "FD18 & 0x50 == 0",
+      "output_unit": "intended idle target RPM before later ramp/limits/modifiers",
+      "per_image": {
+        "own_5WP4326": {
+          "raw_hex": "7E041A04AC03840334031603",
+          "sha256": "AB9871CF38D1E140E0AD47408FE86ED773B2F3E8525F001B1A14D59D7056AF4A",
+          "values_raw": [
+            1150,
+            1050,
+            940,
+            900,
+            820,
+            790
+          ],
+          "axis_raw_hex": "06182C405B75AB"
+        },
+        "OK4326": {
+          "raw_hex": "7E041A04AC03840334031603",
+          "sha256": "AB9871CF38D1E140E0AD47408FE86ED773B2F3E8525F001B1A14D59D7056AF4A",
+          "values_raw": [
+            1150,
+            1050,
+            940,
+            900,
+            820,
+            790
+          ],
+          "axis_raw_hex": "06182C405B75AB"
+        },
+        "AC4329": {
+          "raw_hex": "7E041A04AC03840334031603",
+          "sha256": "AB9871CF38D1E140E0AD47408FE86ED773B2F3E8525F001B1A14D59D7056AF4A",
+          "values_raw": [
+            1150,
+            1050,
+            940,
+            900,
+            820,
+            790
+          ],
+          "axis_raw_hex": "06182C405B75AB"
+        }
+      }
+    },
+    {
+      "table_offset": 73196,
+      "table_offset_hex": "0x11DEC",
+      "value_encoding": "u16le",
+      "dimensions": [
+        6
+      ],
+      "cell_count": 6,
+      "lookup_mode": "interpolating",
+      "axis_offset": 67187,
+      "axis_count": 6,
+      "axis_nodes_raw": [
+        24,
+        44,
+        64,
+        91,
+        117,
+        171
+      ],
+      "axis_display_degC": [
+        -30.0,
+        -15.0,
+        0.0,
+        20.25,
+        39.75,
+        80.25
+      ],
+      "axis_input": "E253 coolant-temperature byte",
+      "destination": "E0DA",
+      "variant_condition": "FD18.15=0",
+      "selection_condition": "FD18 & 0x50 == 0x10",
+      "output_unit": "intended idle target RPM before later ramp/limits/modifiers",
+      "per_image": {
+        "own_5WP4326": {
+          "raw_hex": "70042004B003B003B003B003",
+          "sha256": "C667F1CC70B1A6F12E4E8BB942E4608358AD101FF2624C15CE734ED4D22B3BDE",
+          "values_raw": [
+            1136,
+            1056,
+            944,
+            944,
+            944,
+            944
+          ],
+          "axis_raw_hex": "06182C405B75AB"
+        },
+        "OK4326": {
+          "raw_hex": "70042004B003B003B003B003",
+          "sha256": "C667F1CC70B1A6F12E4E8BB942E4608358AD101FF2624C15CE734ED4D22B3BDE",
+          "values_raw": [
+            1136,
+            1056,
+            944,
+            944,
+            944,
+            944
+          ],
+          "axis_raw_hex": "06182C405B75AB"
+        },
+        "AC4329": {
+          "raw_hex": "70042004B003B003B003B003",
+          "sha256": "C667F1CC70B1A6F12E4E8BB942E4608358AD101FF2624C15CE734ED4D22B3BDE",
+          "values_raw": [
+            1136,
+            1056,
+            944,
+            944,
+            944,
+            944
+          ],
+          "axis_raw_hex": "06182C405B75AB"
+        }
+      }
+    },
+    {
+      "table_offset": 73252,
+      "table_offset_hex": "0x11E24",
+      "value_encoding": "u16le",
+      "dimensions": [
+        6
+      ],
+      "cell_count": 6,
+      "lookup_mode": "interpolating",
+      "axis_offset": 67187,
+      "axis_count": 6,
+      "axis_nodes_raw": [
+        24,
+        44,
+        64,
+        91,
+        117,
+        171
+      ],
+      "axis_display_degC": [
+        -30.0,
+        -15.0,
+        0.0,
+        20.25,
+        39.75,
+        80.25
+      ],
+      "axis_input": "E253 coolant-temperature byte",
+      "destination": "E0D2",
+      "variant_condition": "FD18.15=1",
+      "selection_condition": "FD18 & 0x50 == 0",
+      "output_unit": "intended idle target RPM before later ramp/limits/modifiers",
+      "per_image": {
+        "own_5WP4326": {
+          "raw_hex": "880460042004E00390032003",
+          "sha256": "AB1A9B6BD77DB51089406D8736B1B5201858F79ED7C7BFCAC2E894ADE780499A",
+          "values_raw": [
+            1160,
+            1120,
+            1056,
+            992,
+            912,
+            800
+          ],
+          "axis_raw_hex": "06182C405B75AB"
+        },
+        "OK4326": {
+          "raw_hex": "880460042004E00390032003",
+          "sha256": "AB1A9B6BD77DB51089406D8736B1B5201858F79ED7C7BFCAC2E894ADE780499A",
+          "values_raw": [
+            1160,
+            1120,
+            1056,
+            992,
+            912,
+            800
+          ],
+          "axis_raw_hex": "06182C405B75AB"
+        },
+        "AC4329": {
+          "raw_hex": "880460042004E00390032003",
+          "sha256": "AB1A9B6BD77DB51089406D8736B1B5201858F79ED7C7BFCAC2E894ADE780499A",
+          "values_raw": [
+            1160,
+            1120,
+            1056,
+            992,
+            912,
+            800
+          ],
+          "axis_raw_hex": "06182C405B75AB"
+        }
+      }
+    },
+    {
+      "table_offset": 72502,
+      "table_offset_hex": "0x11B36",
+      "value_encoding": "u16le",
+      "dimensions": [
+        6
+      ],
+      "cell_count": 6,
+      "lookup_mode": "interpolating",
+      "axis_offset": 67187,
+      "axis_count": 6,
+      "axis_nodes_raw": [
+        24,
+        44,
+        64,
+        91,
+        117,
+        171
+      ],
+      "axis_display_degC": [
+        -30.0,
+        -15.0,
+        0.0,
+        20.25,
+        39.75,
+        80.25
+      ],
+      "axis_input": "E253 coolant-temperature byte",
+      "destination": "E0D8",
+      "variant_condition": "FD18.15=1",
+      "selection_condition": "FD18 & 0x50 == 0x40",
+      "output_unit": "intended idle target RPM before later ramp/limits/modifiers",
+      "per_image": {
+        "own_5WP4326": {
+          "raw_hex": "520352035203520352035703",
+          "sha256": "41C452E09258B5799A558FDBF579FD1DE7F2E61C1C09D2EC204026222BE97357",
+          "values_raw": [
+            850,
+            850,
+            850,
+            850,
+            850,
+            855
+          ],
+          "axis_raw_hex": "06182C405B75AB"
+        },
+        "OK4326": {
+          "raw_hex": "520352035203520352035703",
+          "sha256": "41C452E09258B5799A558FDBF579FD1DE7F2E61C1C09D2EC204026222BE97357",
+          "values_raw": [
+            850,
+            850,
+            850,
+            850,
+            850,
+            855
+          ],
+          "axis_raw_hex": "06182C405B75AB"
+        },
+        "AC4329": {
+          "raw_hex": "520352035203520352035703",
+          "sha256": "41C452E09258B5799A558FDBF579FD1DE7F2E61C1C09D2EC204026222BE97357",
+          "values_raw": [
+            850,
+            850,
+            850,
+            850,
+            850,
+            855
+          ],
+          "axis_raw_hex": "06182C405B75AB"
+        }
+      }
+    },
+    {
+      "table_offset": 73264,
+      "table_offset_hex": "0x11E30",
+      "value_encoding": "u16le",
+      "dimensions": [
+        6
+      ],
+      "cell_count": 6,
+      "lookup_mode": "interpolating",
+      "axis_offset": 67187,
+      "axis_count": 6,
+      "axis_nodes_raw": [
+        24,
+        44,
+        64,
+        91,
+        117,
+        171
+      ],
+      "axis_display_degC": [
+        -30.0,
+        -15.0,
+        0.0,
+        20.25,
+        39.75,
+        80.25
+      ],
+      "axis_input": "E253 coolant-temperature byte",
+      "destination": "E0DA",
+      "variant_condition": "FD18.15=1",
+      "selection_condition": "FD18 & 0x50 == 0x10",
+      "output_unit": "intended idle target RPM before later ramp/limits/modifiers",
+      "per_image": {
+        "own_5WP4326": {
+          "raw_hex": "0F04EC03B20379033103CD02",
+          "sha256": "0F048A6E8F5996743F454B5470E0DA18D24BB77ED4228C8096E490E1FBE0C80B",
+          "values_raw": [
+            1039,
+            1004,
+            946,
+            889,
+            817,
+            717
+          ],
+          "axis_raw_hex": "06182C405B75AB"
+        },
+        "OK4326": {
+          "raw_hex": "0F04EC03B20379033103CD02",
+          "sha256": "0F048A6E8F5996743F454B5470E0DA18D24BB77ED4228C8096E490E1FBE0C80B",
+          "values_raw": [
+            1039,
+            1004,
+            946,
+            889,
+            817,
+            717
+          ],
+          "axis_raw_hex": "06182C405B75AB"
+        },
+        "AC4329": {
+          "raw_hex": "0F04EC03B20379033103CD02",
+          "sha256": "0F048A6E8F5996743F454B5470E0DA18D24BB77ED4228C8096E490E1FBE0C80B",
+          "values_raw": [
+            1039,
+            1004,
+            946,
+            889,
+            817,
+            717
+          ],
+          "axis_raw_hex": "06182C405B75AB"
+        }
+      }
+    },
+    {
+      "table_offset": 72490,
+      "table_offset_hex": "0x11B2A",
+      "value_encoding": "u16le",
+      "dimensions": [
+        6
+      ],
+      "cell_count": 6,
+      "lookup_mode": "interpolating",
+      "axis_offset": 67187,
+      "axis_count": 6,
+      "axis_nodes_raw": [
+        24,
+        44,
+        64,
+        91,
+        117,
+        171
+      ],
+      "axis_display_degC": [
+        -30.0,
+        -15.0,
+        0.0,
+        20.25,
+        39.75,
+        80.25
+      ],
+      "axis_input": "E253 coolant-temperature byte",
+      "destination": "E0DC",
+      "variant_condition": "FD18.15=1",
+      "selection_condition": "FD18 & 0x50 == 0x50",
+      "output_unit": "intended idle target RPM before later ramp/limits/modifiers",
+      "per_image": {
+        "own_5WP4326": {
+          "raw_hex": "880460042004E00390032003",
+          "sha256": "AB1A9B6BD77DB51089406D8736B1B5201858F79ED7C7BFCAC2E894ADE780499A",
+          "values_raw": [
+            1160,
+            1120,
+            1056,
+            992,
+            912,
+            800
+          ],
+          "axis_raw_hex": "06182C405B75AB"
+        },
+        "OK4326": {
+          "raw_hex": "880460042004E00390032003",
+          "sha256": "AB1A9B6BD77DB51089406D8736B1B5201858F79ED7C7BFCAC2E894ADE780499A",
+          "values_raw": [
+            1160,
+            1120,
+            1056,
+            992,
+            912,
+            800
+          ],
+          "axis_raw_hex": "06182C405B75AB"
+        },
+        "AC4329": {
+          "raw_hex": "880460042004E00390032003",
+          "sha256": "AB1A9B6BD77DB51089406D8736B1B5201858F79ED7C7BFCAC2E894ADE780499A",
+          "values_raw": [
+            1160,
+            1120,
+            1056,
+            992,
+            912,
+            800
+          ],
+          "axis_raw_hex": "06182C405B75AB"
+        }
+      }
+    },
+    {
+      "table_offset": 73240,
+      "table_offset_hex": "0x11E18",
+      "value_encoding": "u16le",
+      "dimensions": [
+        6
+      ],
+      "cell_count": 6,
+      "lookup_mode": "discrete",
+      "axis_offset": 67356,
+      "axis_count": 6,
+      "axis_nodes_raw": [
+        108,
+        111,
+        116,
+        118,
+        124,
+        129
+      ],
+      "axis_display_V": [
+        10.8,
+        11.1,
+        11.6,
+        11.8,
+        12.4,
+        12.9
+      ],
+      "axis_input": "E252 battery-voltage byte",
+      "destination": "R9, conditional lower bound for E0D0",
+      "variant_condition": "both paths reach this lookup",
+      "selection_condition": "E253 < ROM[1017C] required before writing E0D0",
+      "output_unit": "intended minimum idle RPM; E0D0 assignment disabled by stock temperature threshold zero",
+      "per_image": {
+        "own_5WP4326": {
+          "raw_hex": "8403520320030C030C030C03",
+          "sha256": "A71330EB3AB10C085E2CEC52DAC98AF714B42E188CAE578779B5E6519E4DE8E9",
+          "values_raw": [
+            900,
+            850,
+            800,
+            780,
+            780,
+            780
+          ],
+          "axis_raw_hex": "066C6F74767C81"
+        },
+        "OK4326": {
+          "raw_hex": "8403520320030C030C030C03",
+          "sha256": "A71330EB3AB10C085E2CEC52DAC98AF714B42E188CAE578779B5E6519E4DE8E9",
+          "values_raw": [
+            900,
+            850,
+            800,
+            780,
+            780,
+            780
+          ],
+          "axis_raw_hex": "066C6F74767C81"
+        },
+        "AC4329": {
+          "raw_hex": "8403520320030C030C030C03",
+          "sha256": "A71330EB3AB10C085E2CEC52DAC98AF714B42E188CAE578779B5E6519E4DE8E9",
+          "values_raw": [
+            900,
+            850,
+            800,
+            780,
+            780,
+            780
+          ],
+          "axis_raw_hex": "066C6F74767C81"
+        }
+      }
+    }
+  ],
+  "raw_checks_passed": 51,
+  "checks": [
+    {
+      "image": "own_5WP4326",
+      "offset": "0x156FC",
+      "raw_hex": "9A0C47F0E6FC7306C2FD53E2DA0164C2",
+      "matches": true
+    },
+    {
+      "image": "own_5WP4326",
+      "offset": "0x1575C",
+      "raw_hex": "E6FC241EDA01C4C3F6F4D2E0E6FC361BDA01C4C3F6F4D8E0E6FC301EDA01C4C3F6F4DAE0E6FC2A1BDA01C4C3F6F4DCE0",
+      "matches": true
+    },
+    {
+      "image": "own_5WP4326",
+      "offset": "0x1578E",
+      "raw_hex": "E6FC7306C2FD53E2DA0164C2",
+      "matches": true
+    },
+    {
+      "image": "own_5WP4326",
+      "offset": "0x157D2",
+      "raw_hex": "E6FCE01DDA01C4C3F6F4D2E0F68ED8E0E6FCEC1DDA01C4C3F6F4DAE0F68EDCE0",
+      "matches": true
+    },
+    {
+      "image": "own_5WP4326",
+      "offset": "0x0A064",
+      "raw_hex": "F2F418FD66F45000",
+      "matches": true
+    },
+    {
+      "image": "own_5WP4326",
+      "offset": "0x0A082",
+      "raw_hex": "F2F4D2E0F6F4E0E0",
+      "matches": true
+    },
+    {
+      "image": "own_5WP4326",
+      "offset": "0x0A08C",
+      "raw_hex": "F2F4D8E0F6F4E0E0",
+      "matches": true
+    },
+    {
+      "image": "own_5WP4326",
+      "offset": "0x0A096",
+      "raw_hex": "F2F4DAE0F6F4E0E0",
+      "matches": true
+    },
+    {
+      "image": "own_5WP4326",
+      "offset": "0x0A0A0",
+      "raw_hex": "F2F4DCE0F6F4E0E0",
+      "matches": true
+    },
+    {
+      "image": "own_5WP4326",
+      "offset": "0x0A0C6",
+      "raw_hex": "F2F4E0E05C24F6F4E0E0",
+      "matches": true
+    },
+    {
+      "image": "own_5WP4326",
+      "offset": "0x0A11E",
+      "raw_hex": "F2F4DEE07C24F6F4D0E0",
+      "matches": true
+    },
+    {
+      "image": "own_5WP4326",
+      "offset": "0x19BFA",
+      "raw_hex": "F2F4D0E07C54F7F87BE6",
+      "matches": true
+    },
+    {
+      "image": "own_5WP4326",
+      "offset": "0x05DDE",
+      "raw_hex": "F3F84C00F7F8BDE2F3FA4D00F7FABEE2",
+      "matches": true
+    },
+    {
+      "image": "own_5WP4326",
+      "offset": "0x05E24",
+      "raw_hex": "C2F4BEE268413D04E00CDA0032600D03E01CDA003260",
+      "matches": true
+    },
+    {
+      "image": "own_5WP4326",
+      "offset": "0x06032",
+      "raw_hex": "F04C49803D06E7F8FE0065F8BEE2FE0CDB00E11875F8BEE2FF0CEF146F0FDB00",
+      "matches": true
+    },
+    {
+      "image": "own_5WP4326",
+      "offset": "0x0A128",
+      "raw_hex": "E6FC1C07C2FD52E2DA01BAC4E6FC181EDA013EC5",
+      "matches": true
+    },
+    {
+      "image": "own_5WP4326",
+      "offset": "0x0A158",
+      "raw_hex": "F3F853E243F87C019D0A",
+      "matches": true
+    },
+    {
+      "image": "OK4326",
+      "offset": "0x156FC",
+      "raw_hex": "9A0C47F0E6FC7306C2FD53E2DA0164C2",
+      "matches": true
+    },
+    {
+      "image": "OK4326",
+      "offset": "0x1575C",
+      "raw_hex": "E6FC241EDA01C4C3F6F4D2E0E6FC361BDA01C4C3F6F4D8E0E6FC301EDA01C4C3F6F4DAE0E6FC2A1BDA01C4C3F6F4DCE0",
+      "matches": true
+    },
+    {
+      "image": "OK4326",
+      "offset": "0x1578E",
+      "raw_hex": "E6FC7306C2FD53E2DA0164C2",
+      "matches": true
+    },
+    {
+      "image": "OK4326",
+      "offset": "0x157D2",
+      "raw_hex": "E6FCE01DDA01C4C3F6F4D2E0F68ED8E0E6FCEC1DDA01C4C3F6F4DAE0F68EDCE0",
+      "matches": true
+    },
+    {
+      "image": "OK4326",
+      "offset": "0x0A064",
+      "raw_hex": "F2F418FD66F45000",
+      "matches": true
+    },
+    {
+      "image": "OK4326",
+      "offset": "0x0A082",
+      "raw_hex": "F2F4D2E0F6F4E0E0",
+      "matches": true
+    },
+    {
+      "image": "OK4326",
+      "offset": "0x0A08C",
+      "raw_hex": "F2F4D8E0F6F4E0E0",
+      "matches": true
+    },
+    {
+      "image": "OK4326",
+      "offset": "0x0A096",
+      "raw_hex": "F2F4DAE0F6F4E0E0",
+      "matches": true
+    },
+    {
+      "image": "OK4326",
+      "offset": "0x0A0A0",
+      "raw_hex": "F2F4DCE0F6F4E0E0",
+      "matches": true
+    },
+    {
+      "image": "OK4326",
+      "offset": "0x0A0C6",
+      "raw_hex": "F2F4E0E05C24F6F4E0E0",
+      "matches": true
+    },
+    {
+      "image": "OK4326",
+      "offset": "0x0A11E",
+      "raw_hex": "F2F4DEE07C24F6F4D0E0",
+      "matches": true
+    },
+    {
+      "image": "OK4326",
+      "offset": "0x19BFA",
+      "raw_hex": "F2F4D0E07C54F7F87BE6",
+      "matches": true
+    },
+    {
+      "image": "OK4326",
+      "offset": "0x05DDE",
+      "raw_hex": "F3F84C00F7F8BDE2F3FA4D00F7FABEE2",
+      "matches": true
+    },
+    {
+      "image": "OK4326",
+      "offset": "0x05E24",
+      "raw_hex": "C2F4BEE268413D04E00CDA0032600D03E01CDA003260",
+      "matches": true
+    },
+    {
+      "image": "OK4326",
+      "offset": "0x06032",
+      "raw_hex": "F04C49803D06E7F8FE0065F8BEE2FE0CDB00E11875F8BEE2FF0CEF146F0FDB00",
+      "matches": true
+    },
+    {
+      "image": "OK4326",
+      "offset": "0x0A128",
+      "raw_hex": "E6FC1C07C2FD52E2DA01BAC4E6FC181EDA013EC5",
+      "matches": true
+    },
+    {
+      "image": "OK4326",
+      "offset": "0x0A158",
+      "raw_hex": "F3F853E243F87C019D0A",
+      "matches": true
+    },
+    {
+      "image": "AC4329",
+      "offset": "0x156FC",
+      "raw_hex": "9A0C47F0E6FC7306C2FD53E2DA0164C2",
+      "matches": true
+    },
+    {
+      "image": "AC4329",
+      "offset": "0x1575C",
+      "raw_hex": "E6FC241EDA01C4C3F6F4D2E0E6FC361BDA01C4C3F6F4D8E0E6FC301EDA01C4C3F6F4DAE0E6FC2A1BDA01C4C3F6F4DCE0",
+      "matches": true
+    },
+    {
+      "image": "AC4329",
+      "offset": "0x1578E",
+      "raw_hex": "E6FC7306C2FD53E2DA0164C2",
+      "matches": true
+    },
+    {
+      "image": "AC4329",
+      "offset": "0x157D2",
+      "raw_hex": "E6FCE01DDA01C4C3F6F4D2E0F68ED8E0E6FCEC1DDA01C4C3F6F4DAE0F68EDCE0",
+      "matches": true
+    },
+    {
+      "image": "AC4329",
+      "offset": "0x0A064",
+      "raw_hex": "F2F418FD66F45000",
+      "matches": true
+    },
+    {
+      "image": "AC4329",
+      "offset": "0x0A082",
+      "raw_hex": "F2F4D2E0F6F4E0E0",
+      "matches": true
+    },
+    {
+      "image": "AC4329",
+      "offset": "0x0A08C",
+      "raw_hex": "F2F4D8E0F6F4E0E0",
+      "matches": true
+    },
+    {
+      "image": "AC4329",
+      "offset": "0x0A096",
+      "raw_hex": "F2F4DAE0F6F4E0E0",
+      "matches": true
+    },
+    {
+      "image": "AC4329",
+      "offset": "0x0A0A0",
+      "raw_hex": "F2F4DCE0F6F4E0E0",
+      "matches": true
+    },
+    {
+      "image": "AC4329",
+      "offset": "0x0A0C6",
+      "raw_hex": "F2F4E0E05C24F6F4E0E0",
+      "matches": true
+    },
+    {
+      "image": "AC4329",
+      "offset": "0x0A11E",
+      "raw_hex": "F2F4DEE07C24F6F4D0E0",
+      "matches": true
+    },
+    {
+      "image": "AC4329",
+      "offset": "0x19BFA",
+      "raw_hex": "F2F4D0E07C54F7F87BE6",
+      "matches": true
+    },
+    {
+      "image": "AC4329",
+      "offset": "0x05DDE",
+      "raw_hex": "F3F84C00F7F8BDE2F3FA4D00F7FABEE2",
+      "matches": true
+    },
+    {
+      "image": "AC4329",
+      "offset": "0x05E24",
+      "raw_hex": "C2F4BEE268413D04E00CDA0032600D03E01CDA003260",
+      "matches": true
+    },
+    {
+      "image": "AC4329",
+      "offset": "0x06032",
+      "raw_hex": "F04C49803D06E7F8FE0065F8BEE2FE0CDB00E11875F8BEE2FF0CEF146F0FDB00",
+      "matches": true
+    },
+    {
+      "image": "AC4329",
+      "offset": "0x0A128",
+      "raw_hex": "E6FC1C07C2FD52E2DA01BAC4E6FC181EDA013EC5",
+      "matches": true
+    },
+    {
+      "image": "AC4329",
+      "offset": "0x0A158",
+      "raw_hex": "F3F853E243F87C019D0A",
+      "matches": true
+    }
+  ],
+  "target_chain": "table -> E0D2/D8/DA/DC -> E0E0 -> Q2 ramp E0DE -> E0D0 -> group008 field2 (E0D0>>5)",
+  "axis_inheritance": "The first six tables use E253 axis10673 with C264; intermediate value helpers preserve its index/weights. The seventh uses its own voltage axis1071C and discrete helper family.",
+  "configuration_default": {
+    "ROM_file_1004D": "0x80 in all three images",
+    "loader": "5DE6 -> E2BE; 5E24 tests bit0 and calls 00:6032 with 0/1",
+    "helper_6032": "zero clears E2BE.0 and FD18.15; nonzero sets both",
+    "default_selected_variant_bit": 0,
+    "scope": "When this configuration loader executes with normal DPP0=4; later runtime/diagnostic changes are not excluded."
+  },
+  "minimum_voltage_guard": {
+    "ROM_file_1017C": 0,
+    "comparison": "unsigned E253 < threshold",
+    "all_256_u8_values_skip_assignment": true,
+    "limit": "Only this writer's E0D0 lower-bound use is shown inactive; table lookup/scratch side effects or other consumers are not globally excluded."
+  },
+  "air_conditioning_bit": "FD18.4 is group019 field3 A/C status; FD18.5 is compressor status but is not part of this selector mask.",
+  "unknown_bits": [
+    "FD18.6: selector's second state bit, physical meaning not assigned",
+    "FD18.15: variant-branch selector, meaning not assigned"
+  ],
+  "limits": [
+    "Normal DPP0=4 mapping is assumed for calibration pointers.",
+    "Tables are base targets. Ramp, low-voltage minimum, other flags and minimum/floor logic can change the final E0D0.",
+    "Do not select a table for a vehicle just from the AC/non-AC name; active variant and state bits matter.",
+    "No modification or running-engine validation was performed."
+  ],
+  "hardware_access": false,
+  "modified_bin_written": false
+}

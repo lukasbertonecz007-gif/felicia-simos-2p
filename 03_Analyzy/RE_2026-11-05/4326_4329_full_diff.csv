@@ -1,0 +1,384 @@
+file_offset_hex;4326_hex;4329_hex;classification;object_offset_hex;verified_use
+10007;36;62;identity_text;10000;Firmware filename text
+10082;34;36;identity_text;1006C;SIMOS software identity text
+100E7;3C;64;scalar;100E7;abs16(E004) threshold for FD30.3 at 99BC
+10131;50;3C;scalar;10131;E0E2 countdown reload at 99F0 and 99FA
+1020E;14;28;scalar;1020E;RPM increment above tracked E0D6 minimum at 9AF0
+10216;CD;9A;scalar;10216;absolute-value result threshold for FD30.4 at 99B0
+10217;0C;19;scalar;10216;absolute-value result threshold for FD30.4 at 99B0
+10296;14;00;scalar;10296;E042 lower ADC range limit at 578E
+10298;32;47;scalar;10298;E042 upper ADC range limit at 5794
+1029A;BB;D0;scalar;1029A;E038/E03C upper ADC range limit at 5440/5844
+1029C;CC;B8;scalar;1029C;E038/E03C lower ADC range limit at 543A/583E
+1029E;7A;66;scalar;1029E;E03E lower ADC range limit at 55C8
+102A0;EB;FF;scalar;102A0;E03E upper ADC range limit at 55CE
+102A2;2D;18;scalar;102A2;E040 lower ADC range limit at 5716, also compared at 553E
+102A4;FB;10;scalar;102A4;E040 upper ADC range limit at 571C, also compared at 553A
+102A5;02;03;scalar;102A4;E040 upper ADC range limit at 571C, also compared at 553A
+102A6;8A;A3;scalar;102A6;E036/E03A upper ADC range limit at 53CA/581C
+102A8;87;72;scalar;102A8;E036/E03A lower ADC range limit at 53C4/5816
+102B2;00;06;inactive_copy_slot;102B0;"Count zero; helper 16D28..16D3E skips these slots"
+102B3;00;F6;inactive_copy_slot;102B0;"Count zero; helper 16D28..16D3E skips these slots"
+102B4;00;07;inactive_copy_slot;102B0;"Count zero; helper 16D28..16D3E skips these slots"
+102B5;00;F6;inactive_copy_slot;102B0;"Count zero; helper 16D28..16D3E skips these slots"
+102B6;00;F0;inactive_copy_slot;102B0;"Count zero; helper 16D28..16D3E skips these slots"
+102B7;00;FD;inactive_copy_slot;102B0;"Count zero; helper 16D28..16D3E skips these slots"
+102B8;00;F1;inactive_copy_slot;102B0;"Count zero; helper 16D28..16D3E skips these slots"
+102B9;00;FD;inactive_copy_slot;102B0;"Count zero; helper 16D28..16D3E skips these slots"
+102BA;00;04;inactive_copy_slot;102B0;"Count zero; helper 16D28..16D3E skips these slots"
+102BB;00;F6;inactive_copy_slot;102B0;"Count zero; helper 16D28..16D3E skips these slots"
+102BC;00;05;inactive_copy_slot;102B0;"Count zero; helper 16D28..16D3E skips these slots"
+102BD;00;F6;inactive_copy_slot;102B0;"Count zero; helper 16D28..16D3E skips these slots"
+102BE;00;91;inactive_copy_slot;102B0;"Count zero; helper 16D28..16D3E skips these slots"
+102BF;00;F6;inactive_copy_slot;102B0;"Count zero; helper 16D28..16D3E skips these slots"
+102C0;00;26;inactive_copy_slot;102B0;"Count zero; helper 16D28..16D3E skips these slots"
+102C1;00;FD;inactive_copy_slot;102B0;"Count zero; helper 16D28..16D3E skips these slots"
+102C2;00;27;inactive_copy_slot;102B0;"Count zero; helper 16D28..16D3E skips these slots"
+102C3;00;FD;inactive_copy_slot;102B0;"Count zero; helper 16D28..16D3E skips these slots"
+103CC;32;78;scalar;103CC;conditional E0D0 idle target increment at A1A4
+103DD;E8;E5;scalar;103DC;signed lower bound for E0AC/E0AE update at 9A26/9A82
+103DF;F5;F2;scalar;103DE;signed lower bound for E0B0 update at 9A48
+103E6;C3;7E;scalar;103E6;signed lower bound for E0B2 target at 9DEE
+103E7;F5;E8;scalar;103E6;signed lower bound for E0B2 target at 9DEE
+103E8;C3;85;scalar;103E8;signed lower bound for E0B2 target at 9E00
+103E9;F5;EB;scalar;103E8;signed lower bound for E0B2 target at 9E00
+103EA;C3;7E;scalar;103EA;signed lower bound for E0BC target at 9DAC
+103EB;F5;E8;scalar;103EA;signed lower bound for E0BC target at 9DAC
+10404;00;26;counted_copy_list;10404;Count and source addresses for helper 16D28..16D3E
+10406;00;10;counted_copy_list;10404;Count and source addresses for helper 16D28..16D3E
+10407;00;E0;counted_copy_list;10404;Count and source addresses for helper 16D28..16D3E
+10408;00;11;counted_copy_list;10404;Count and source addresses for helper 16D28..16D3E
+10409;00;E0;counted_copy_list;10404;Count and source addresses for helper 16D28..16D3E
+1040A;00;75;counted_copy_list;10404;Count and source addresses for helper 16D28..16D3E
+1040B;00;E2;counted_copy_list;10404;Count and source addresses for helper 16D28..16D3E
+1040C;00;22;counted_copy_list;10404;Count and source addresses for helper 16D28..16D3E
+1040D;00;E0;counted_copy_list;10404;Count and source addresses for helper 16D28..16D3E
+1040E;00;23;counted_copy_list;10404;Count and source addresses for helper 16D28..16D3E
+1040F;00;E0;counted_copy_list;10404;Count and source addresses for helper 16D28..16D3E
+10410;00;E8;counted_copy_list;10404;Count and source addresses for helper 16D28..16D3E
+10411;00;E0;counted_copy_list;10404;Count and source addresses for helper 16D28..16D3E
+10412;00;E9;counted_copy_list;10404;Count and source addresses for helper 16D28..16D3E
+10413;00;E0;counted_copy_list;10404;Count and source addresses for helper 16D28..16D3E
+10414;00;4F;counted_copy_list;10404;Count and source addresses for helper 16D28..16D3E
+10415;00;E2;counted_copy_list;10404;Count and source addresses for helper 16D28..16D3E
+10416;00;54;counted_copy_list;10404;Count and source addresses for helper 16D28..16D3E
+10417;00;E2;counted_copy_list;10404;Count and source addresses for helper 16D28..16D3E
+10418;00;53;counted_copy_list;10404;Count and source addresses for helper 16D28..16D3E
+10419;00;E2;counted_copy_list;10404;Count and source addresses for helper 16D28..16D3E
+1041A;00;C5;counted_copy_list;10404;Count and source addresses for helper 16D28..16D3E
+1041B;00;E2;counted_copy_list;10404;Count and source addresses for helper 16D28..16D3E
+1041C;00;02;counted_copy_list;10404;Count and source addresses for helper 16D28..16D3E
+1041D;00;E0;counted_copy_list;10404;Count and source addresses for helper 16D28..16D3E
+1041E;00;03;counted_copy_list;10404;Count and source addresses for helper 16D28..16D3E
+1041F;00;E0;counted_copy_list;10404;Count and source addresses for helper 16D28..16D3E
+10420;00;34;counted_copy_list;10404;Count and source addresses for helper 16D28..16D3E
+10421;00;FD;counted_copy_list;10404;Count and source addresses for helper 16D28..16D3E
+10422;00;35;counted_copy_list;10404;Count and source addresses for helper 16D28..16D3E
+10423;00;FD;counted_copy_list;10404;Count and source addresses for helper 16D28..16D3E
+10424;00;4E;counted_copy_list;10404;Count and source addresses for helper 16D28..16D3E
+10425;00;E2;counted_copy_list;10404;Count and source addresses for helper 16D28..16D3E
+10426;00;2E;counted_copy_list;10404;Count and source addresses for helper 16D28..16D3E
+10427;00;FD;counted_copy_list;10404;Count and source addresses for helper 16D28..16D3E
+10428;00;2F;counted_copy_list;10404;Count and source addresses for helper 16D28..16D3E
+10429;00;FD;counted_copy_list;10404;Count and source addresses for helper 16D28..16D3E
+1042A;00;30;counted_copy_list;10404;Count and source addresses for helper 16D28..16D3E
+1042B;00;E4;counted_copy_list;10404;Count and source addresses for helper 16D28..16D3E
+1042C;00;31;counted_copy_list;10404;Count and source addresses for helper 16D28..16D3E
+1042D;00;E4;counted_copy_list;10404;Count and source addresses for helper 16D28..16D3E
+1042E;00;58;counted_copy_list;10404;Count and source addresses for helper 16D28..16D3E
+1042F;00;E2;counted_copy_list;10404;Count and source addresses for helper 16D28..16D3E
+10430;00;16;counted_copy_list;10404;Count and source addresses for helper 16D28..16D3E
+10431;00;FD;counted_copy_list;10404;Count and source addresses for helper 16D28..16D3E
+10432;00;17;counted_copy_list;10404;Count and source addresses for helper 16D28..16D3E
+10433;00;FD;counted_copy_list;10404;Count and source addresses for helper 16D28..16D3E
+10434;00;06;counted_copy_list;10404;Count and source addresses for helper 16D28..16D3E
+10435;00;F6;counted_copy_list;10404;Count and source addresses for helper 16D28..16D3E
+10436;00;07;counted_copy_list;10404;Count and source addresses for helper 16D28..16D3E
+10437;00;F6;counted_copy_list;10404;Count and source addresses for helper 16D28..16D3E
+10438;00;F0;counted_copy_list;10404;Count and source addresses for helper 16D28..16D3E
+10439;00;FD;counted_copy_list;10404;Count and source addresses for helper 16D28..16D3E
+1043A;00;F1;counted_copy_list;10404;Count and source addresses for helper 16D28..16D3E
+1043B;00;FD;counted_copy_list;10404;Count and source addresses for helper 16D28..16D3E
+1043C;00;04;counted_copy_list;10404;Count and source addresses for helper 16D28..16D3E
+1043D;00;F6;counted_copy_list;10404;Count and source addresses for helper 16D28..16D3E
+1043E;00;05;counted_copy_list;10404;Count and source addresses for helper 16D28..16D3E
+1043F;00;F6;counted_copy_list;10404;Count and source addresses for helper 16D28..16D3E
+10440;00;18;counted_copy_list;10404;Count and source addresses for helper 16D28..16D3E
+10441;00;FD;counted_copy_list;10404;Count and source addresses for helper 16D28..16D3E
+10442;00;1A;counted_copy_list;10404;Count and source addresses for helper 16D28..16D3E
+10443;00;FD;counted_copy_list;10404;Count and source addresses for helper 16D28..16D3E
+10444;00;1B;counted_copy_list;10404;Count and source addresses for helper 16D28..16D3E
+10445;00;FD;counted_copy_list;10404;Count and source addresses for helper 16D28..16D3E
+10446;00;51;counted_copy_list;10404;Count and source addresses for helper 16D28..16D3E
+10447;00;E2;counted_copy_list;10404;Count and source addresses for helper 16D28..16D3E
+10448;00;91;counted_copy_list;10404;Count and source addresses for helper 16D28..16D3E
+10449;00;F6;counted_copy_list;10404;Count and source addresses for helper 16D28..16D3E
+1044A;00;0E;counted_copy_list;10404;Count and source addresses for helper 16D28..16D3E
+1044B;00;FD;counted_copy_list;10404;Count and source addresses for helper 16D28..16D3E
+1044C;00;0F;counted_copy_list;10404;Count and source addresses for helper 16D28..16D3E
+1044D;00;FD;counted_copy_list;10404;Count and source addresses for helper 16D28..16D3E
+1044E;00;26;counted_copy_list;10404;Count and source addresses for helper 16D28..16D3E
+1044F;00;FD;counted_copy_list;10404;Count and source addresses for helper 16D28..16D3E
+10450;00;27;counted_copy_list;10404;Count and source addresses for helper 16D28..16D3E
+10451;00;FD;counted_copy_list;10404;Count and source addresses for helper 16D28..16D3E
+1047C;00;25;counted_copy_list;1047C;Count and source addresses for helper 16D28..16D3E
+1047E;00;10;counted_copy_list;1047C;Count and source addresses for helper 16D28..16D3E
+1047F;00;E0;counted_copy_list;1047C;Count and source addresses for helper 16D28..16D3E
+10480;00;11;counted_copy_list;1047C;Count and source addresses for helper 16D28..16D3E
+10481;00;E0;counted_copy_list;1047C;Count and source addresses for helper 16D28..16D3E
+10482;00;75;counted_copy_list;1047C;Count and source addresses for helper 16D28..16D3E
+10483;00;E2;counted_copy_list;1047C;Count and source addresses for helper 16D28..16D3E
+10484;00;22;counted_copy_list;1047C;Count and source addresses for helper 16D28..16D3E
+10485;00;E0;counted_copy_list;1047C;Count and source addresses for helper 16D28..16D3E
+10486;00;23;counted_copy_list;1047C;Count and source addresses for helper 16D28..16D3E
+10487;00;E0;counted_copy_list;1047C;Count and source addresses for helper 16D28..16D3E
+10488;00;E8;counted_copy_list;1047C;Count and source addresses for helper 16D28..16D3E
+10489;00;E0;counted_copy_list;1047C;Count and source addresses for helper 16D28..16D3E
+1048A;00;E9;counted_copy_list;1047C;Count and source addresses for helper 16D28..16D3E
+1048B;00;E0;counted_copy_list;1047C;Count and source addresses for helper 16D28..16D3E
+1048C;00;4F;counted_copy_list;1047C;Count and source addresses for helper 16D28..16D3E
+1048D;00;E2;counted_copy_list;1047C;Count and source addresses for helper 16D28..16D3E
+1048E;00;C5;counted_copy_list;1047C;Count and source addresses for helper 16D28..16D3E
+1048F;00;E2;counted_copy_list;1047C;Count and source addresses for helper 16D28..16D3E
+10490;00;02;counted_copy_list;1047C;Count and source addresses for helper 16D28..16D3E
+10491;00;E0;counted_copy_list;1047C;Count and source addresses for helper 16D28..16D3E
+10492;00;03;counted_copy_list;1047C;Count and source addresses for helper 16D28..16D3E
+10493;00;E0;counted_copy_list;1047C;Count and source addresses for helper 16D28..16D3E
+10494;00;34;counted_copy_list;1047C;Count and source addresses for helper 16D28..16D3E
+10495;00;FD;counted_copy_list;1047C;Count and source addresses for helper 16D28..16D3E
+10496;00;35;counted_copy_list;1047C;Count and source addresses for helper 16D28..16D3E
+10497;00;FD;counted_copy_list;1047C;Count and source addresses for helper 16D28..16D3E
+10498;00;4E;counted_copy_list;1047C;Count and source addresses for helper 16D28..16D3E
+10499;00;E2;counted_copy_list;1047C;Count and source addresses for helper 16D28..16D3E
+1049A;00;2E;counted_copy_list;1047C;Count and source addresses for helper 16D28..16D3E
+1049B;00;FD;counted_copy_list;1047C;Count and source addresses for helper 16D28..16D3E
+1049C;00;2F;counted_copy_list;1047C;Count and source addresses for helper 16D28..16D3E
+1049D;00;FD;counted_copy_list;1047C;Count and source addresses for helper 16D28..16D3E
+1049E;00;36;counted_copy_list;1047C;Count and source addresses for helper 16D28..16D3E
+1049F;00;E2;counted_copy_list;1047C;Count and source addresses for helper 16D28..16D3E
+104A0;00;37;counted_copy_list;1047C;Count and source addresses for helper 16D28..16D3E
+104A1;00;E2;counted_copy_list;1047C;Count and source addresses for helper 16D28..16D3E
+104A2;00;30;counted_copy_list;1047C;Count and source addresses for helper 16D28..16D3E
+104A3;00;E4;counted_copy_list;1047C;Count and source addresses for helper 16D28..16D3E
+104A4;00;31;counted_copy_list;1047C;Count and source addresses for helper 16D28..16D3E
+104A5;00;E4;counted_copy_list;1047C;Count and source addresses for helper 16D28..16D3E
+104A6;00;58;counted_copy_list;1047C;Count and source addresses for helper 16D28..16D3E
+104A7;00;E2;counted_copy_list;1047C;Count and source addresses for helper 16D28..16D3E
+104A8;00;16;counted_copy_list;1047C;Count and source addresses for helper 16D28..16D3E
+104A9;00;FD;counted_copy_list;1047C;Count and source addresses for helper 16D28..16D3E
+104AA;00;17;counted_copy_list;1047C;Count and source addresses for helper 16D28..16D3E
+104AB;00;FD;counted_copy_list;1047C;Count and source addresses for helper 16D28..16D3E
+104AC;00;06;counted_copy_list;1047C;Count and source addresses for helper 16D28..16D3E
+104AD;00;F6;counted_copy_list;1047C;Count and source addresses for helper 16D28..16D3E
+104AE;00;07;counted_copy_list;1047C;Count and source addresses for helper 16D28..16D3E
+104AF;00;F6;counted_copy_list;1047C;Count and source addresses for helper 16D28..16D3E
+104B0;00;F0;counted_copy_list;1047C;Count and source addresses for helper 16D28..16D3E
+104B1;00;FD;counted_copy_list;1047C;Count and source addresses for helper 16D28..16D3E
+104B2;00;F1;counted_copy_list;1047C;Count and source addresses for helper 16D28..16D3E
+104B3;00;FD;counted_copy_list;1047C;Count and source addresses for helper 16D28..16D3E
+104B4;00;04;counted_copy_list;1047C;Count and source addresses for helper 16D28..16D3E
+104B5;00;F6;counted_copy_list;1047C;Count and source addresses for helper 16D28..16D3E
+104B6;00;05;counted_copy_list;1047C;Count and source addresses for helper 16D28..16D3E
+104B7;00;F6;counted_copy_list;1047C;Count and source addresses for helper 16D28..16D3E
+104B8;00;18;counted_copy_list;1047C;Count and source addresses for helper 16D28..16D3E
+104B9;00;FD;counted_copy_list;1047C;Count and source addresses for helper 16D28..16D3E
+104BA;00;1A;counted_copy_list;1047C;Count and source addresses for helper 16D28..16D3E
+104BB;00;FD;counted_copy_list;1047C;Count and source addresses for helper 16D28..16D3E
+104BC;00;1B;counted_copy_list;1047C;Count and source addresses for helper 16D28..16D3E
+104BD;00;FD;counted_copy_list;1047C;Count and source addresses for helper 16D28..16D3E
+104BE;00;91;counted_copy_list;1047C;Count and source addresses for helper 16D28..16D3E
+104BF;00;F6;counted_copy_list;1047C;Count and source addresses for helper 16D28..16D3E
+104C0;00;0E;counted_copy_list;1047C;Count and source addresses for helper 16D28..16D3E
+104C1;00;FD;counted_copy_list;1047C;Count and source addresses for helper 16D28..16D3E
+104C2;00;0F;counted_copy_list;1047C;Count and source addresses for helper 16D28..16D3E
+104C3;00;FD;counted_copy_list;1047C;Count and source addresses for helper 16D28..16D3E
+104C4;00;26;counted_copy_list;1047C;Count and source addresses for helper 16D28..16D3E
+104C5;00;FD;counted_copy_list;1047C;Count and source addresses for helper 16D28..16D3E
+104C6;00;27;counted_copy_list;1047C;Count and source addresses for helper 16D28..16D3E
+104C7;00;FD;counted_copy_list;1047C;Count and source addresses for helper 16D28..16D3E
+104F4;00;23;counted_copy_list;104F4;Count and source addresses for helper 16D28..16D3E
+104F6;00;10;counted_copy_list;104F4;Count and source addresses for helper 16D28..16D3E
+104F7;00;E0;counted_copy_list;104F4;Count and source addresses for helper 16D28..16D3E
+104F8;00;11;counted_copy_list;104F4;Count and source addresses for helper 16D28..16D3E
+104F9;00;E0;counted_copy_list;104F4;Count and source addresses for helper 16D28..16D3E
+104FA;00;75;counted_copy_list;104F4;Count and source addresses for helper 16D28..16D3E
+104FB;00;E2;counted_copy_list;104F4;Count and source addresses for helper 16D28..16D3E
+104FC;00;22;counted_copy_list;104F4;Count and source addresses for helper 16D28..16D3E
+104FD;00;E0;counted_copy_list;104F4;Count and source addresses for helper 16D28..16D3E
+104FE;00;23;counted_copy_list;104F4;Count and source addresses for helper 16D28..16D3E
+104FF;00;E0;counted_copy_list;104F4;Count and source addresses for helper 16D28..16D3E
+10500;00;E8;counted_copy_list;104F4;Count and source addresses for helper 16D28..16D3E
+10501;00;E0;counted_copy_list;104F4;Count and source addresses for helper 16D28..16D3E
+10502;00;E9;counted_copy_list;104F4;Count and source addresses for helper 16D28..16D3E
+10503;00;E0;counted_copy_list;104F4;Count and source addresses for helper 16D28..16D3E
+10504;00;4F;counted_copy_list;104F4;Count and source addresses for helper 16D28..16D3E
+10505;00;E2;counted_copy_list;104F4;Count and source addresses for helper 16D28..16D3E
+10506;00;C5;counted_copy_list;104F4;Count and source addresses for helper 16D28..16D3E
+10507;00;E2;counted_copy_list;104F4;Count and source addresses for helper 16D28..16D3E
+10508;00;02;counted_copy_list;104F4;Count and source addresses for helper 16D28..16D3E
+10509;00;E0;counted_copy_list;104F4;Count and source addresses for helper 16D28..16D3E
+1050A;00;03;counted_copy_list;104F4;Count and source addresses for helper 16D28..16D3E
+1050B;00;E0;counted_copy_list;104F4;Count and source addresses for helper 16D28..16D3E
+1050C;00;34;counted_copy_list;104F4;Count and source addresses for helper 16D28..16D3E
+1050D;00;FD;counted_copy_list;104F4;Count and source addresses for helper 16D28..16D3E
+1050E;00;35;counted_copy_list;104F4;Count and source addresses for helper 16D28..16D3E
+1050F;00;FD;counted_copy_list;104F4;Count and source addresses for helper 16D28..16D3E
+10510;00;4E;counted_copy_list;104F4;Count and source addresses for helper 16D28..16D3E
+10511;00;E2;counted_copy_list;104F4;Count and source addresses for helper 16D28..16D3E
+10512;00;2E;counted_copy_list;104F4;Count and source addresses for helper 16D28..16D3E
+10513;00;FD;counted_copy_list;104F4;Count and source addresses for helper 16D28..16D3E
+10514;00;2F;counted_copy_list;104F4;Count and source addresses for helper 16D28..16D3E
+10515;00;FD;counted_copy_list;104F4;Count and source addresses for helper 16D28..16D3E
+10516;00;30;counted_copy_list;104F4;Count and source addresses for helper 16D28..16D3E
+10517;00;E4;counted_copy_list;104F4;Count and source addresses for helper 16D28..16D3E
+10518;00;31;counted_copy_list;104F4;Count and source addresses for helper 16D28..16D3E
+10519;00;E4;counted_copy_list;104F4;Count and source addresses for helper 16D28..16D3E
+1051A;00;58;counted_copy_list;104F4;Count and source addresses for helper 16D28..16D3E
+1051B;00;E2;counted_copy_list;104F4;Count and source addresses for helper 16D28..16D3E
+1051C;00;16;counted_copy_list;104F4;Count and source addresses for helper 16D28..16D3E
+1051D;00;FD;counted_copy_list;104F4;Count and source addresses for helper 16D28..16D3E
+1051E;00;17;counted_copy_list;104F4;Count and source addresses for helper 16D28..16D3E
+1051F;00;FD;counted_copy_list;104F4;Count and source addresses for helper 16D28..16D3E
+10520;00;06;counted_copy_list;104F4;Count and source addresses for helper 16D28..16D3E
+10521;00;F6;counted_copy_list;104F4;Count and source addresses for helper 16D28..16D3E
+10522;00;07;counted_copy_list;104F4;Count and source addresses for helper 16D28..16D3E
+10523;00;F6;counted_copy_list;104F4;Count and source addresses for helper 16D28..16D3E
+10524;00;F0;counted_copy_list;104F4;Count and source addresses for helper 16D28..16D3E
+10525;00;FD;counted_copy_list;104F4;Count and source addresses for helper 16D28..16D3E
+10526;00;F1;counted_copy_list;104F4;Count and source addresses for helper 16D28..16D3E
+10527;00;FD;counted_copy_list;104F4;Count and source addresses for helper 16D28..16D3E
+10528;00;04;counted_copy_list;104F4;Count and source addresses for helper 16D28..16D3E
+10529;00;F6;counted_copy_list;104F4;Count and source addresses for helper 16D28..16D3E
+1052A;00;05;counted_copy_list;104F4;Count and source addresses for helper 16D28..16D3E
+1052B;00;F6;counted_copy_list;104F4;Count and source addresses for helper 16D28..16D3E
+1052C;00;18;counted_copy_list;104F4;Count and source addresses for helper 16D28..16D3E
+1052D;00;FD;counted_copy_list;104F4;Count and source addresses for helper 16D28..16D3E
+1052E;00;1A;counted_copy_list;104F4;Count and source addresses for helper 16D28..16D3E
+1052F;00;FD;counted_copy_list;104F4;Count and source addresses for helper 16D28..16D3E
+10530;00;1B;counted_copy_list;104F4;Count and source addresses for helper 16D28..16D3E
+10531;00;FD;counted_copy_list;104F4;Count and source addresses for helper 16D28..16D3E
+10532;00;91;counted_copy_list;104F4;Count and source addresses for helper 16D28..16D3E
+10533;00;F6;counted_copy_list;104F4;Count and source addresses for helper 16D28..16D3E
+10534;00;0E;counted_copy_list;104F4;Count and source addresses for helper 16D28..16D3E
+10535;00;FD;counted_copy_list;104F4;Count and source addresses for helper 16D28..16D3E
+10536;00;0F;counted_copy_list;104F4;Count and source addresses for helper 16D28..16D3E
+10537;00;FD;counted_copy_list;104F4;Count and source addresses for helper 16D28..16D3E
+10538;00;26;counted_copy_list;104F4;Count and source addresses for helper 16D28..16D3E
+10539;00;FD;counted_copy_list;104F4;Count and source addresses for helper 16D28..16D3E
+1053A;00;27;counted_copy_list;104F4;Count and source addresses for helper 16D28..16D3E
+1053B;00;FD;counted_copy_list;104F4;Count and source addresses for helper 16D28..16D3E
+1056C;00;25;counted_copy_list;1056C;Count and source addresses for helper 16D28..16D3E
+1056E;00;10;counted_copy_list;1056C;Count and source addresses for helper 16D28..16D3E
+1056F;00;E0;counted_copy_list;1056C;Count and source addresses for helper 16D28..16D3E
+10570;00;11;counted_copy_list;1056C;Count and source addresses for helper 16D28..16D3E
+10571;00;E0;counted_copy_list;1056C;Count and source addresses for helper 16D28..16D3E
+10572;00;75;counted_copy_list;1056C;Count and source addresses for helper 16D28..16D3E
+10573;00;E2;counted_copy_list;1056C;Count and source addresses for helper 16D28..16D3E
+10574;00;22;counted_copy_list;1056C;Count and source addresses for helper 16D28..16D3E
+10575;00;E0;counted_copy_list;1056C;Count and source addresses for helper 16D28..16D3E
+10576;00;23;counted_copy_list;1056C;Count and source addresses for helper 16D28..16D3E
+10577;00;E0;counted_copy_list;1056C;Count and source addresses for helper 16D28..16D3E
+10578;00;E8;counted_copy_list;1056C;Count and source addresses for helper 16D28..16D3E
+10579;00;E0;counted_copy_list;1056C;Count and source addresses for helper 16D28..16D3E
+1057A;00;E9;counted_copy_list;1056C;Count and source addresses for helper 16D28..16D3E
+1057B;00;E0;counted_copy_list;1056C;Count and source addresses for helper 16D28..16D3E
+1057C;00;38;counted_copy_list;1056C;Count and source addresses for helper 16D28..16D3E
+1057D;00;E2;counted_copy_list;1056C;Count and source addresses for helper 16D28..16D3E
+1057E;00;39;counted_copy_list;1056C;Count and source addresses for helper 16D28..16D3E
+1057F;00;E2;counted_copy_list;1056C;Count and source addresses for helper 16D28..16D3E
+10580;00;4F;counted_copy_list;1056C;Count and source addresses for helper 16D28..16D3E
+10581;00;E2;counted_copy_list;1056C;Count and source addresses for helper 16D28..16D3E
+10582;00;C5;counted_copy_list;1056C;Count and source addresses for helper 16D28..16D3E
+10583;00;E2;counted_copy_list;1056C;Count and source addresses for helper 16D28..16D3E
+10584;00;02;counted_copy_list;1056C;Count and source addresses for helper 16D28..16D3E
+10585;00;E0;counted_copy_list;1056C;Count and source addresses for helper 16D28..16D3E
+10586;00;03;counted_copy_list;1056C;Count and source addresses for helper 16D28..16D3E
+10587;00;E0;counted_copy_list;1056C;Count and source addresses for helper 16D28..16D3E
+10588;00;34;counted_copy_list;1056C;Count and source addresses for helper 16D28..16D3E
+10589;00;FD;counted_copy_list;1056C;Count and source addresses for helper 16D28..16D3E
+1058A;00;35;counted_copy_list;1056C;Count and source addresses for helper 16D28..16D3E
+1058B;00;FD;counted_copy_list;1056C;Count and source addresses for helper 16D28..16D3E
+1058C;00;4E;counted_copy_list;1056C;Count and source addresses for helper 16D28..16D3E
+1058D;00;E2;counted_copy_list;1056C;Count and source addresses for helper 16D28..16D3E
+1058E;00;2E;counted_copy_list;1056C;Count and source addresses for helper 16D28..16D3E
+1058F;00;FD;counted_copy_list;1056C;Count and source addresses for helper 16D28..16D3E
+10590;00;2F;counted_copy_list;1056C;Count and source addresses for helper 16D28..16D3E
+10591;00;FD;counted_copy_list;1056C;Count and source addresses for helper 16D28..16D3E
+10592;00;30;counted_copy_list;1056C;Count and source addresses for helper 16D28..16D3E
+10593;00;E4;counted_copy_list;1056C;Count and source addresses for helper 16D28..16D3E
+10594;00;31;counted_copy_list;1056C;Count and source addresses for helper 16D28..16D3E
+10595;00;E4;counted_copy_list;1056C;Count and source addresses for helper 16D28..16D3E
+10596;00;58;counted_copy_list;1056C;Count and source addresses for helper 16D28..16D3E
+10597;00;E2;counted_copy_list;1056C;Count and source addresses for helper 16D28..16D3E
+10598;00;16;counted_copy_list;1056C;Count and source addresses for helper 16D28..16D3E
+10599;00;FD;counted_copy_list;1056C;Count and source addresses for helper 16D28..16D3E
+1059A;00;17;counted_copy_list;1056C;Count and source addresses for helper 16D28..16D3E
+1059B;00;FD;counted_copy_list;1056C;Count and source addresses for helper 16D28..16D3E
+1059C;00;06;counted_copy_list;1056C;Count and source addresses for helper 16D28..16D3E
+1059D;00;F6;counted_copy_list;1056C;Count and source addresses for helper 16D28..16D3E
+1059E;00;07;counted_copy_list;1056C;Count and source addresses for helper 16D28..16D3E
+1059F;00;F6;counted_copy_list;1056C;Count and source addresses for helper 16D28..16D3E
+105A0;00;F0;counted_copy_list;1056C;Count and source addresses for helper 16D28..16D3E
+105A1;00;FD;counted_copy_list;1056C;Count and source addresses for helper 16D28..16D3E
+105A2;00;F1;counted_copy_list;1056C;Count and source addresses for helper 16D28..16D3E
+105A3;00;FD;counted_copy_list;1056C;Count and source addresses for helper 16D28..16D3E
+105A4;00;04;counted_copy_list;1056C;Count and source addresses for helper 16D28..16D3E
+105A5;00;F6;counted_copy_list;1056C;Count and source addresses for helper 16D28..16D3E
+105A6;00;05;counted_copy_list;1056C;Count and source addresses for helper 16D28..16D3E
+105A7;00;F6;counted_copy_list;1056C;Count and source addresses for helper 16D28..16D3E
+105A8;00;18;counted_copy_list;1056C;Count and source addresses for helper 16D28..16D3E
+105A9;00;FD;counted_copy_list;1056C;Count and source addresses for helper 16D28..16D3E
+105AA;00;1A;counted_copy_list;1056C;Count and source addresses for helper 16D28..16D3E
+105AB;00;FD;counted_copy_list;1056C;Count and source addresses for helper 16D28..16D3E
+105AC;00;1B;counted_copy_list;1056C;Count and source addresses for helper 16D28..16D3E
+105AD;00;FD;counted_copy_list;1056C;Count and source addresses for helper 16D28..16D3E
+105AE;00;91;counted_copy_list;1056C;Count and source addresses for helper 16D28..16D3E
+105AF;00;F6;counted_copy_list;1056C;Count and source addresses for helper 16D28..16D3E
+105B0;00;0E;counted_copy_list;1056C;Count and source addresses for helper 16D28..16D3E
+105B1;00;FD;counted_copy_list;1056C;Count and source addresses for helper 16D28..16D3E
+105B2;00;0F;counted_copy_list;1056C;Count and source addresses for helper 16D28..16D3E
+105B3;00;FD;counted_copy_list;1056C;Count and source addresses for helper 16D28..16D3E
+105B4;00;26;counted_copy_list;1056C;Count and source addresses for helper 16D28..16D3E
+105B5;00;FD;counted_copy_list;1056C;Count and source addresses for helper 16D28..16D3E
+105B6;00;27;counted_copy_list;1056C;Count and source addresses for helper 16D28..16D3E
+105B7;00;FD;counted_copy_list;1056C;Count and source addresses for helper 16D28..16D3E
+10B90;0D;14;lookup_axis;10B7C;E0F4 counter axis of 12498
+10D31;80;58;lookup_cell;10D31;
+10D32;80;60;lookup_cell;10D31;
+10D33;A0;78;lookup_cell;10D31;
+10D34;B4;87;lookup_cell;10D31;
+10D38;C0;FF;lookup_cell;10D35;
+10D39;C0;FF;lookup_cell;10D35;
+10D3A;A0;FF;lookup_cell;10D35;
+10D3B;B3;E0;lookup_cell;10D35;
+10D40;C0;ED;lookup_cell;10D35;
+10D41;C0;DA;lookup_cell;10D35;
+10D42;6D;C0;lookup_cell;10D35;
+10D43;7A;8D;lookup_cell;10D35;
+10D48;6D;A0;lookup_cell;10D35;
+10D49;61;73;lookup_cell;10D35;
+10D4A;51;5A;lookup_cell;10D35;
+10D58;16;11;lookup_cell;10D55;
+10E66;40;36;lookup_cell;10E64;
+10E67;60;59;lookup_cell;10E64;
+1151C;31;30;lookup_cell;1151A;
+1151D;1B;19;lookup_cell;1151A;
+1151E;11;0E;lookup_cell;1151A;
+11571;80;7D;lookup_cell;11570;
+11572;7E;75;lookup_cell;11570;
+11573;6C;67;lookup_cell;11570;
+11574;6A;68;lookup_cell;11570;
+11575;6A;64;lookup_cell;11570;
+11576;66;5A;lookup_cell;11570;
+11577;55;49;lookup_cell;11570;
+1157A;55;4D;lookup_cell;11570;
+1157B;30;2E;lookup_cell;11570;
+12558;6A;00;lookup_cell;12498;
+12559;07;06;lookup_cell;12498;
+1255A;A3;0A;lookup_cell;12498;
+1255B;04;03;lookup_cell;12498;
+1255C;BA;66;lookup_cell;12498;
+1255E;BA;66;lookup_cell;12498;
+125EA;CB;06;crc16;125EA;Stored calibration CRC
+125EB;A3;60;crc16;125EA;Stored calibration CRC
+18006;36;39;identity_text;18000;5WP4326 to 5WP4329 identifier

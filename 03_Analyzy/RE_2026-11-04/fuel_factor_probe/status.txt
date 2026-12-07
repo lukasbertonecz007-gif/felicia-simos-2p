@@ -1,0 +1,5 @@
+program=OK4326.bin
+project_mode=readOnly
+analysis_mode=noanalysis; explicit transient seeds
+DPP_context=UNKNOWN_NOT_INJECTED
+ROM operands must distinguish memory and immediate. Bitoff<80 is RAM.

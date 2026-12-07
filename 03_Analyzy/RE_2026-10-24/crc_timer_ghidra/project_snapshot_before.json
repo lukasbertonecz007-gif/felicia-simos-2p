@@ -1,0 +1,64 @@
+{
+  "source": {
+    "path": "01_Originalni_dumpy\\AM27C010@PLCC32(1.3MPI 50kw)(klimatizace)(5WP4329 06)(047 906 030 N)(Benzin SIMONS2.3D.BIN",
+    "length": 131072,
+    "sha256": "5016ee83ee804a98d2bba5feab3d0c9e0c6f65e5fae411e61bfeb1291b278056"
+  },
+  "project_input": {
+    "path": "03_Analyzy\\RE_2026-10-22\\ghidra_final\\inputs\\AC4329.bin",
+    "length": 131072,
+    "sha256": "5016ee83ee804a98d2bba5feab3d0c9e0c6f65e5fae411e61bfeb1291b278056"
+  },
+  "gpr": {
+    "path": "03_Analyzy\\RE_2026-10-22\\ghidra_final\\projects\\AC4329.gpr",
+    "length": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "project_rep_files": [
+    {
+      "path": "idata\\00\\00000000.prp",
+      "length": 501,
+      "sha256": "12d829e626f5d71035f73b6e3d4babb3401827271c0556ea1f796a0505a2a2b5"
+    },
+    {
+      "path": "idata\\00\\~00000000.db\\db.1.gbf",
+      "length": 1441792,
+      "sha256": "3ead4f38042d114050d8f848dc01c578ac069ed2811c178589cbcd63609f6007"
+    },
+    {
+      "path": "idata\\~index.bak",
+      "length": 63,
+      "sha256": "afed071b228a87fbbb18d8bf39667792d6912c1d1ad2ea2f4f41dac320db8b2f"
+    },
+    {
+      "path": "idata\\~index.dat",
+      "length": 115,
+      "sha256": "95360dd823a0b69a2010705124ca943b44f109003075dbf67302db01770025f7"
+    },
+    {
+      "path": "idata\\~journal.bak",
+      "length": 75,
+      "sha256": "bcfc4279575a43f6ddb506158fea0991f0c9d6900a26518b6757c486d2c0f279"
+    },
+    {
+      "path": "project.prp",
+      "length": 171,
+      "sha256": "161ba06bdd9f89ad7fdcf733ccb0494c0a78560f31d30f7cac50fbb346e9d856"
+    },
+    {
+      "path": "user\\~index.dat",
+      "length": 63,
+      "sha256": "afed071b228a87fbbb18d8bf39667792d6912c1d1ad2ea2f4f41dac320db8b2f"
+    },
+    {
+      "path": "versioned\\~index.bak",
+      "length": 63,
+      "sha256": "afed071b228a87fbbb18d8bf39667792d6912c1d1ad2ea2f4f41dac320db8b2f"
+    },
+    {
+      "path": "versioned\\~index.dat",
+      "length": 63,
+      "sha256": "afed071b228a87fbbb18d8bf39667792d6912c1d1ad2ea2f4f41dac320db8b2f"
+    }
+  ]
+}

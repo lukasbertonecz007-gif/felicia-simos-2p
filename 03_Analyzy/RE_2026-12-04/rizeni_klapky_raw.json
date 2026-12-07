@@ -1,0 +1,1076 @@
+{
+  "source_sha256": {
+    "own_5WP4326": "67BAA02CFBE5416D2473581156769A3996FFBA78FBD8342ED33129A7C96A6D06",
+    "OK4326": "C852F0D413A6C8B5BDB2DDA33B7C1FD7010CE78A486FBEC67E8CA70BEC179FA7",
+    "AC4329": "5016EE83EE804A98D2BBA5FEAB3D0C9E0C6F65E5FAE411E61BFEB1291B278056",
+    "TUN_5WP4352": "268FF44E09C289ED3A6F39BA6A553B568F96AEF7EBBEE24053702D86D609B762"
+  },
+  "code_ranges": {
+    "fuel_path_and_conditioned_throttle_gain_flag": {
+      "range_exclusive": [
+        "0482C",
+        "0484A"
+      ],
+      "reference_sha256": "72d7584e878f7121e8ea17fff74fc37188abafae6b78fc4debc6569a08843417",
+      "own_missing_ranges_exclusive": [
+        [
+          "0482C",
+          "04840"
+        ]
+      ]
+    },
+    "fuel_history_flag_clear": {
+      "range_exclusive": [
+        "04C64",
+        "04C74"
+      ],
+      "reference_sha256": "b34243e0ce5b6a4168e4de212381e3f6d673127f20c11f5f79a915796c064544",
+      "own_missing_ranges_exclusive": []
+    },
+    "previous_filtered_MAP_axis_for_fuel": {
+      "range_exclusive": [
+        "041A6",
+        "041D8"
+      ],
+      "reference_sha256": "c14c289ef556463a616769c90f56e42d191583c746c8d3fe0d1f91d0d90bd6e2",
+      "own_missing_ranges_exclusive": []
+    },
+    "warmup_timer_expiry": {
+      "range_exclusive": [
+        "042F8",
+        "04306"
+      ],
+      "reference_sha256": "65408f53b3263eee6767d17347f47cd0f57fcb421efc99869f7a88e096eae2b2",
+      "own_missing_ranges_exclusive": [
+        [
+          "04300",
+          "04306"
+        ]
+      ]
+    },
+    "fuel_load_axis_producer": {
+      "range_exclusive": [
+        "04752",
+        "04766"
+      ],
+      "reference_sha256": "40de180d8bd2666d87bbd872a0fb93235eb5cf00da55f5276c7a4c19a4547bdf",
+      "own_missing_ranges_exclusive": []
+    },
+    "throttle_actuator_initial_mode": {
+      "range_exclusive": [
+        "05220",
+        "05246"
+      ],
+      "reference_sha256": "eb7b972e301733315d1053d3979f592b8b088f951f8531dd1dc380a34d78f625",
+      "own_missing_ranges_exclusive": []
+    },
+    "throttle_actuator_transition_to_measurement": {
+      "range_exclusive": [
+        "0527C",
+        "0528A"
+      ],
+      "reference_sha256": "dd0558e1ab1314b633c80ffd80220129669a816074a7c89bf9366d42982ad5de",
+      "own_missing_ranges_exclusive": []
+    },
+    "throttle_actuator_transition_to_control": {
+      "range_exclusive": [
+        "054A0",
+        "054AA"
+      ],
+      "reference_sha256": "f46aab5829915635284f3778eef9d11e0a106d7586b89730ac207c0a6072d921",
+      "own_missing_ranges_exclusive": []
+    },
+    "throttle_actuator_measurement_gate_clear": {
+      "range_exclusive": [
+        "05708",
+        "05718"
+      ],
+      "reference_sha256": "efe12fc133ce8e6e41a2c5db87b9999f008299a0bc3770634bce419a690b3926",
+      "own_missing_ranges_exclusive": []
+    },
+    "enter_warmup_and_seed_modes": {
+      "range_exclusive": [
+        "07A1A",
+        "07AA4"
+      ],
+      "reference_sha256": "b7669b03039e6d4eefa30f975d2ca8ca8d48b4c121c8fa1873c965580776699a",
+      "own_missing_ranges_exclusive": []
+    },
+    "sensor_classification_and_record_updates": {
+      "range_exclusive": [
+        "07F26",
+        "08238"
+      ],
+      "reference_sha256": "01379b333b66e91382d3c2b7680268473c26c0b8137ee9c1d28f54c31a57eb1a",
+      "own_missing_ranges_exclusive": []
+    },
+    "foreground_start_gate": {
+      "range_exclusive": [
+        "08CB6",
+        "08CCA"
+      ],
+      "reference_sha256": "890683435b3acb9ecab44a9b1d29ee9391388dea2e4249f22c26b4a9296ee591",
+      "own_missing_ranges_exclusive": []
+    },
+    "temperature_reserve_use": {
+      "range_exclusive": [
+        "0918A",
+        "091BE"
+      ],
+      "reference_sha256": "9d42275f3d67c0303bcbb8e2b25fd6a24444feec726d08159cb120166b9de88d",
+      "own_missing_ranges_exclusive": []
+    },
+    "pressure_offset_throttle_request_and_limits": {
+      "range_exclusive": [
+        "09348",
+        "09514"
+      ],
+      "reference_sha256": "fba4a9f1ec6085b2755a669805f7344caf723b39fe2b25ca6e1f0c52c449935e",
+      "own_missing_ranges_exclusive": []
+    },
+    "throttle_angle_target_and_fuel_axis_flag": {
+      "range_exclusive": [
+        "09514",
+        "09640"
+      ],
+      "reference_sha256": "6013aa586d431e322a950c4b1164d198de6b491872f5dc2d47e876c37795d270",
+      "own_missing_ranges_exclusive": []
+    },
+    "throttle_initial_values": {
+      "range_exclusive": [
+        "0965E",
+        "096AE"
+      ],
+      "reference_sha256": "4c611aab60200a8b576cb815d5f934c701d523a1838481f80d096f695b7cc3d2",
+      "own_missing_ranges_exclusive": []
+    },
+    "throttle_step_exponent_selection": {
+      "range_exclusive": [
+        "09748",
+        "0982E"
+      ],
+      "reference_sha256": "6d0817f83856383548e6637ea3b3c30ee9da26992a90d4ff104cdfd9bbaaa9df",
+      "own_missing_ranges_exclusive": []
+    },
+    "pressure_reference_range": {
+      "range_exclusive": [
+        "0C574",
+        "0C5FA"
+      ],
+      "reference_sha256": "58639c637faaa90a87555517593b42aa4376334fd4c80ec50c925b902d9908e7",
+      "own_missing_ranges_exclusive": []
+    },
+    "normal_or_backup_throttle_input": {
+      "range_exclusive": [
+        "0C840",
+        "0C8BE"
+      ],
+      "reference_sha256": "790c61109d0ffca1790f340add0b1eaf7066c203146e9a280572b05b157398c6",
+      "own_missing_ranges_exclusive": []
+    },
+    "alternate_throttle_measurement_caller": {
+      "range_exclusive": [
+        "0CA5E",
+        "0CAB8"
+      ],
+      "reference_sha256": "d651c2a98c5b4cdbc022d19426330569daf6a301c7b625505b957d4da66700b1",
+      "own_missing_ranges_exclusive": []
+    },
+    "backup_throttle_load_lookup": {
+      "range_exclusive": [
+        "0CC1E",
+        "0CD74"
+      ],
+      "reference_sha256": "daf2168616447f5bdb75b7a032e9c9cffeb4018113b90bd03ee248dd1b5b36e6",
+      "own_missing_ranges_exclusive": []
+    },
+    "angle_regulation_and_pwm_output": {
+      "range_exclusive": [
+        "0D102",
+        "0D356"
+      ],
+      "reference_sha256": "09403ef5fb681f00992b194fbfa6df87be94f3290fd9014663847f032636dd1a",
+      "own_missing_ranges_exclusive": []
+    },
+    "start_and_history_flag_transfer": {
+      "range_exclusive": [
+        "151A2",
+        "151B4"
+      ],
+      "reference_sha256": "44ce8d9a78f2cbffe3442f5bc9e79034127df6f4aab98bcc85c12bf7ff2c7edb",
+      "own_missing_ranges_exclusive": []
+    },
+    "warmup_flag_clear_on_diagnostic_state": {
+      "range_exclusive": [
+        "152C2",
+        "152DA"
+      ],
+      "reference_sha256": "c12b4882707c368e606807d6c4014b8f724cd9784591ddb2931fb200f6f660dd",
+      "own_missing_ranges_exclusive": []
+    },
+    "periodic_calibration_dispatch": {
+      "range_exclusive": [
+        "15584",
+        "1559C"
+      ],
+      "reference_sha256": "70c1c647a4a480fc3c56c190256b8319368761a7362fa027b72f9058a302af12",
+      "own_missing_ranges_exclusive": []
+    },
+    "temperature_selection_stock_variant": {
+      "range_exclusive": [
+        "156FC",
+        "157CE"
+      ],
+      "reference_sha256": "0efb92a64805c3057afafec098127c3edf62a055aaa9f98b55f7fb31a50ba2ab",
+      "own_missing_ranges_exclusive": []
+    },
+    "temperature_weight_e26e_refresh": {
+      "range_exclusive": [
+        "15962",
+        "1597A"
+      ],
+      "reference_sha256": "e284002cdbb3d9902e390c5123cbfaa4f0298f8fef110c0d8e380d236e8b6c2e",
+      "own_missing_ranges_exclusive": []
+    },
+    "pressure_reference_direct_copy": {
+      "range_exclusive": [
+        "16D80",
+        "16D98"
+      ],
+      "reference_sha256": "1563291dd27d5ff86ee5348c8c470898f6f958898d8ce2a5e34a9137227bf348",
+      "own_missing_ranges_exclusive": []
+    },
+    "capture_start_gate": {
+      "range_exclusive": [
+        "17018",
+        "1702C"
+      ],
+      "reference_sha256": "d09e8a02ca66bf3ed2078514c6fd0a162afa8e4385a07cd04cb618056d0da849",
+      "own_missing_ranges_exclusive": []
+    },
+    "alternate_mode_selector": {
+      "range_exclusive": [
+        "18222",
+        "1822C"
+      ],
+      "reference_sha256": "b71f5e8d8e7959d508aace61b65807b52c983c27f28633b9397411bd680f11aa",
+      "own_missing_ranges_exclusive": []
+    },
+    "warmup_duration_timer_callback": {
+      "range_exclusive": [
+        "1860E",
+        "18612"
+      ],
+      "reference_sha256": "dfff4bc27c2480e54cd54d39e6b709d959d51194c48e498c5f1919f4ca469e1a",
+      "own_missing_ranges_exclusive": []
+    },
+    "throttle_foreground_event_pointers": {
+      "range_exclusive": [
+        "18666",
+        "18682"
+      ],
+      "reference_sha256": "9b4300b03b1c46e329de545941cafa8aef59223619bf3119f01385c204aeb74d",
+      "own_missing_ranges_exclusive": []
+    },
+    "capture_start_gate_event_pointer": {
+      "range_exclusive": [
+        "18692",
+        "18696"
+      ],
+      "reference_sha256": "77923d3f099999fcc233c695a6c33e39355792bdc588b047b9ab2f07bc80178e",
+      "own_missing_ranges_exclusive": []
+    },
+    "throttle_input_and_actuation_events": {
+      "range_exclusive": [
+        "186CE",
+        "186D6"
+      ],
+      "reference_sha256": "aa99582d30e3cdbb0904fe420111f78960ee38ac106cdcb8048b2790bdba59f1",
+      "own_missing_ranges_exclusive": []
+    },
+    "unsigned_fractional_filter": {
+      "range_exclusive": [
+        "1C214",
+        "1C22E"
+      ],
+      "reference_sha256": "31716866faa798f1d88a14343f3fa8e441eab487cd419f8484156ec971897f0e",
+      "own_missing_ranges_exclusive": []
+    }
+  },
+  "instruction_and_pointer_anchors": {
+    "041B2": "8A1707B0",
+    "041C8": "C2FD1BE0",
+    "042F8": "6E11",
+    "0475E": "DA0160C1",
+    "04844": "1F1B",
+    "04C66": "1E1B",
+    "0523A": "9F01",
+    "05282": "9E01",
+    "054A4": "9F01",
+    "05714": "9E01",
+    "07A46": "3F0B",
+    "07A54": "43F85301",
+    "07A78": "F6F402F7",
+    "07A80": "6F11",
+    "07F2C": "F6F42AFD",
+    "07F6E": "6E15",
+    "07FF4": "6F15",
+    "081BA": "F6F42AFD",
+    "081C2": "B98C",
+    "081FE": "6F15",
+    "08224": "B98C",
+    "08CBA": "4F26",
+    "08CC4": "4E26",
+    "09192": "9A110560",
+    "0919A": "F6F59EE0",
+    "091B6": "F6F49EE0",
+    "09364": "DA01DEC3",
+    "0936C": "F6F4A4E0",
+    "0937A": "8A260240",
+    "093CE": "DA0146BF",
+    "0940C": "DA01DEC3",
+    "09420": "1C24",
+    "0942A": "F68F9CE0",
+    "09478": "DA01BCC0",
+    "09480": "1C14",
+    "0948A": "F68F94E0",
+    "09498": "DA0146BF",
+    "094A4": "9A090600",
+    "094CE": "DA01A8C3",
+    "094D6": "F6F496E0",
+    "094EA": "22F596E0",
+    "09500": "F6F598E0",
+    "09506": "F68E96E0",
+    "09524": "DA01C4C3",
+    "09528": "F6F428E0",
+    "0954A": "FD11",
+    "095AA": "F6F424E0",
+    "095C2": "F6F424E0",
+    "095D2": "DA0114C2",
+    "0962C": "BF17",
+    "0963E": "BE17",
+    "0968A": "F7F86EE2",
+    "0C886": "8A244A30",
+    "0C8B2": "F7F875E2",
+    "0CA8E": "F7F875E2",
+    "0CC7E": "9A090210",
+    "0CC9C": "E158",
+    "0CCAA": "E168",
+    "0CCD2": "DA00267F",
+    "0CCD6": "4A152463",
+    "0CCF0": "F6F42AFD",
+    "0CD18": "DA01DEC3",
+    "0CD1C": "F7F875E2",
+    "0D126": "F2FC24E0",
+    "0D134": "F6F44CE0",
+    "0D1F0": "F2FD0004",
+    "0D212": "F2FDFE03",
+    "0D304": "F68E44E0",
+    "0D32A": "F21A0CFE",
+    "0D34C": "F21A0CFE",
+    "151A6": "4A1B0B13",
+    "157C6": "DA01A8C3",
+    "157CE": "F6F4A0E0",
+    "15972": "DA01A8C3",
+    "15976": "F7F86EE2",
+    "16D92": "F7FA5AE2",
+    "1701C": "4E26",
+    "17024": "4F26",
+    "1860E": "F8420000",
+    "18676": "168F0000",
+    "1867E": "7A930000",
+    "18692": "18700100",
+    "186CE": "40C80000",
+    "186D2": "02D10000"
+  },
+  "rom_constants": {
+    "1004D": 128,
+    "100B6": 64,
+    "100BB": 5,
+    "100C0": 250,
+    "1014E": 20,
+    "1014F": 0,
+    "10177": 213,
+    "1019C": 2,
+    "101E0": 6,
+    "101E5": 4,
+    "1027A": 20,
+    "1027C": 1004,
+    "103A0": 4096,
+    "103C2": 200,
+    "103C4": 219,
+    "103C8": 20,
+    "103CA": 655,
+    "103CE": 4588,
+    "103FE": 63898,
+    "10400": 1638
+  },
+  "warmup_iat_threshold_by_image": {
+    "own_5WP4326": 84,
+    "OK4326": 84,
+    "AC4329": 84,
+    "TUN_5WP4352": 251
+  },
+  "tables_promoted": [
+    "10D35",
+    "10D65",
+    "10E70",
+    "115A8",
+    "115B8",
+    "11914",
+    "11E5C"
+  ],
+  "tables": {
+    "10D35": {
+      "cells_by_image": {
+        "own_5WP4326": [
+          255,
+          255,
+          255,
+          192,
+          192,
+          160,
+          179,
+          192,
+          255,
+          255,
+          255,
+          192,
+          192,
+          109,
+          122,
+          128,
+          255,
+          255,
+          255,
+          109,
+          97,
+          81,
+          77,
+          77
+        ],
+        "OK4326": [
+          255,
+          255,
+          255,
+          192,
+          192,
+          160,
+          179,
+          192,
+          255,
+          255,
+          255,
+          192,
+          192,
+          109,
+          122,
+          128,
+          255,
+          255,
+          255,
+          109,
+          97,
+          81,
+          77,
+          77
+        ],
+        "AC4329": [
+          255,
+          255,
+          255,
+          255,
+          255,
+          255,
+          224,
+          192,
+          255,
+          255,
+          255,
+          237,
+          218,
+          192,
+          141,
+          128,
+          255,
+          255,
+          255,
+          160,
+          115,
+          90,
+          77,
+          77
+        ],
+        "TUN_5WP4352": [
+          255,
+          255,
+          255,
+          192,
+          192,
+          160,
+          179,
+          192,
+          255,
+          255,
+          255,
+          192,
+          192,
+          109,
+          122,
+          128,
+          255,
+          255,
+          255,
+          109,
+          97,
+          81,
+          77,
+          77
+        ]
+      },
+      "axes": {
+        "109E0": {
+          "raw": "03 00 d0 00 a4 01 7a 03"
+        },
+        "10661": {
+          "raw": "08 18 2c 40 5b 75 90 b1 d3"
+        }
+      },
+      "changed_cells": {
+        "AC4329": [
+          3,
+          4,
+          5,
+          6,
+          11,
+          12,
+          13,
+          14,
+          19,
+          20,
+          21
+        ]
+      }
+    },
+    "10D65": {
+      "cells_by_image": {
+        "own_5WP4326": [
+          115,
+          119,
+          124,
+          128,
+          134,
+          141
+        ],
+        "OK4326": [
+          115,
+          119,
+          124,
+          128,
+          134,
+          141
+        ],
+        "AC4329": [
+          115,
+          119,
+          124,
+          128,
+          134,
+          141
+        ],
+        "TUN_5WP4352": [
+          115,
+          119,
+          124,
+          128,
+          134,
+          141
+        ]
+      },
+      "axes": {
+        "10683": {
+          "raw": "06 18 33 4d 68 90 b8"
+        }
+      },
+      "changed_cells": {}
+    },
+    "10E70": {
+      "cells_by_image": {
+        "own_5WP4326": [
+          0,
+          0,
+          0,
+          21,
+          16,
+          0
+        ],
+        "OK4326": [
+          0,
+          0,
+          0,
+          21,
+          16,
+          0
+        ],
+        "AC4329": [
+          0,
+          0,
+          0,
+          21,
+          16,
+          0
+        ],
+        "TUN_5WP4352": [
+          0,
+          0,
+          0,
+          21,
+          16,
+          0
+        ]
+      },
+      "axes": {
+        "10673": {
+          "raw": "06 18 2c 40 5b 75 ab"
+        }
+      },
+      "changed_cells": {}
+    },
+    "115A8": {
+      "cells_by_image": {
+        "own_5WP4326": [
+          102,
+          81,
+          61,
+          0,
+          163,
+          142,
+          71,
+          0,
+          234,
+          214,
+          168,
+          0,
+          255,
+          255,
+          255,
+          0
+        ],
+        "OK4326": [
+          102,
+          81,
+          61,
+          0,
+          163,
+          142,
+          71,
+          0,
+          234,
+          214,
+          168,
+          0,
+          255,
+          255,
+          255,
+          0
+        ],
+        "AC4329": [
+          102,
+          81,
+          61,
+          0,
+          163,
+          142,
+          71,
+          0,
+          234,
+          214,
+          168,
+          0,
+          255,
+          255,
+          255,
+          0
+        ],
+        "TUN_5WP4352": [
+          102,
+          81,
+          61,
+          0,
+          163,
+          142,
+          71,
+          0,
+          234,
+          214,
+          168,
+          0,
+          255,
+          255,
+          255,
+          0
+        ]
+      },
+      "axes": {
+        "108F9": {
+          "raw": "04 19 26 4b 7d"
+        },
+        "108FE": {
+          "raw": "04 82 8c a0 be"
+        }
+      },
+      "changed_cells": {}
+    },
+    "115B8": {
+      "cells_by_image": {
+        "own_5WP4326": [
+          9,
+          44,
+          192,
+          192,
+          192,
+          192,
+          255,
+          255,
+          9,
+          28,
+          192,
+          192,
+          192,
+          192,
+          255,
+          255,
+          9,
+          21,
+          53,
+          177,
+          192,
+          192,
+          255,
+          255,
+          9,
+          20,
+          49,
+          62,
+          71,
+          91,
+          192,
+          255,
+          9,
+          19,
+          50,
+          60,
+          67,
+          73,
+          81,
+          92,
+          9,
+          15,
+          43,
+          58,
+          66,
+          71,
+          78,
+          83
+        ],
+        "OK4326": [
+          9,
+          44,
+          192,
+          192,
+          192,
+          192,
+          255,
+          255,
+          9,
+          28,
+          192,
+          192,
+          192,
+          192,
+          255,
+          255,
+          9,
+          21,
+          53,
+          177,
+          192,
+          192,
+          255,
+          255,
+          9,
+          20,
+          49,
+          62,
+          71,
+          91,
+          192,
+          255,
+          9,
+          19,
+          50,
+          60,
+          67,
+          73,
+          81,
+          92,
+          9,
+          15,
+          43,
+          58,
+          66,
+          71,
+          78,
+          83
+        ],
+        "AC4329": [
+          9,
+          44,
+          192,
+          192,
+          192,
+          192,
+          255,
+          255,
+          9,
+          28,
+          192,
+          192,
+          192,
+          192,
+          255,
+          255,
+          9,
+          21,
+          53,
+          177,
+          192,
+          192,
+          255,
+          255,
+          9,
+          20,
+          49,
+          62,
+          71,
+          91,
+          192,
+          255,
+          9,
+          19,
+          50,
+          60,
+          67,
+          73,
+          81,
+          92,
+          9,
+          15,
+          43,
+          58,
+          66,
+          71,
+          78,
+          83
+        ],
+        "TUN_5WP4352": [
+          9,
+          44,
+          192,
+          192,
+          192,
+          192,
+          255,
+          255,
+          9,
+          28,
+          192,
+          192,
+          192,
+          192,
+          255,
+          255,
+          9,
+          21,
+          53,
+          177,
+          192,
+          192,
+          255,
+          255,
+          9,
+          20,
+          49,
+          62,
+          71,
+          91,
+          192,
+          255,
+          9,
+          19,
+          50,
+          60,
+          67,
+          73,
+          81,
+          92,
+          9,
+          15,
+          43,
+          58,
+          66,
+          71,
+          78,
+          83
+        ]
+      },
+      "axes": {
+        "10903": {
+          "raw": "06 15 1c 35 5b 7d aa"
+        },
+        "10B92": {
+          "raw": "08 00 53 00 f0 00 e1 01 d1 02 bd 03 b1 04 a2 05 8e 06"
+        }
+      },
+      "changed_cells": {}
+    },
+    "11914": {
+      "cells_by_image": {
+        "own_5WP4326": [
+          1,
+          1,
+          1,
+          3,
+          5,
+          10,
+          15,
+          15
+        ],
+        "OK4326": [
+          1,
+          1,
+          1,
+          3,
+          5,
+          10,
+          15,
+          15
+        ],
+        "AC4329": [
+          1,
+          1,
+          1,
+          3,
+          5,
+          10,
+          15,
+          15
+        ],
+        "TUN_5WP4352": [
+          1,
+          1,
+          1,
+          3,
+          5,
+          10,
+          15,
+          15
+        ]
+      },
+      "axes": {
+        "10661": {
+          "raw": "08 18 2c 40 5b 75 90 b1 d3"
+        }
+      },
+      "changed_cells": {}
+    },
+    "11E5C": {
+      "cells_by_image": {
+        "own_5WP4326": [
+          0,
+          1205,
+          2411,
+          3616,
+          4821,
+          6215,
+          9862,
+          13149
+        ],
+        "OK4326": [
+          0,
+          1205,
+          2411,
+          3616,
+          4821,
+          6215,
+          9862,
+          13149
+        ],
+        "AC4329": [
+          0,
+          1205,
+          2411,
+          3616,
+          4821,
+          6215,
+          9862,
+          13149
+        ],
+        "TUN_5WP4352": [
+          0,
+          1205,
+          2411,
+          3616,
+          4821,
+          6215,
+          9862,
+          13149
+        ]
+      },
+      "axes": {
+        "10A86": {
+          "raw": "08 00 00 00 9a 19 33 33 cd 4c 66 66 00 80 00 c0 ff ff",
+          "nodes": [
+            0,
+            6554,
+            13107,
+            19661,
+            26214,
+            32768,
+            49152,
+            65535
+          ]
+        }
+      },
+      "changed_cells": {}
+    }
+  },
+  "model_cases": {
+    "angle_inputs_checked": 65536,
+    "throttle_gain_examples": [
+      12288,
+      16320,
+      65535,
+      10000
+    ],
+    "release_examples": [
+      9232,
+      9000,
+      65297
+    ],
+    "uninterrupted_classification_calls": [
+      50,
+      250
+    ],
+    "angle_test_word_values": [
+      0,
+      1205,
+      2411,
+      3616,
+      4821,
+      6215,
+      9862,
+      13149
+    ]
+  }
+}

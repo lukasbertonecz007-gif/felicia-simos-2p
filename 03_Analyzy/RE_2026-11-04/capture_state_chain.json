@@ -1,0 +1,161 @@
+{
+  "date": "2026-11-04",
+  "image_manifest": {
+    "own_5WP4326": {
+      "path": "01_Originalni_dumpy/AM27C010@PLCC32(0).BIN",
+      "length_bytes": 131072,
+      "sha256": "67BAA02CFBE5416D2473581156769A3996FFBA78FBD8342ED33129A7C96A6D06"
+    },
+    "OK4326": {
+      "path": "02_Stazene_podklady/OKSkodn___S.4326",
+      "length_bytes": 131072,
+      "sha256": "C852F0D413A6C8B5BDB2DDA33B7C1FD7010CE78A486FBEC67E8CA70BEC179FA7"
+    },
+    "AC4329": {
+      "path": "01_Originalni_dumpy/AM27C010@PLCC32(1.3MPI 50kw)(klimatizace)(5WP4329 06)(047 906 030 N)(Benzin SIMONS2.3D.BIN",
+      "length_bytes": 131072,
+      "sha256": "5016EE83EE804A98D2BBA5FEAB3D0C9E0C6F65E5FAE411E61BFEB1291B278056"
+    }
+  },
+  "common_raw_anchor_checks": 72,
+  "reference_only_dispatcher_checks": 4,
+  "capture_window": {
+    "range": "0x00200..0x00C59",
+    "sha256_all_three": "8ED4D1243D000979180E1D9C2189CB179CA9C47E59125D4F3C5F3B41D07447F8"
+  },
+  "startup_chain": [
+    "17D7E CALLS01:705E",
+    "1705E TRAP#0x60, vector0180",
+    "0180 JMPS00:0C4A",
+    "0C4A SCXT CP,F87E; R0=0208; RETI",
+    "return17060; configureCC15 capture both edges, timerT1, enableIE"
+  ],
+  "conditional_CC25_enable": "Capture acquisition at0440..06D2 can setFD6E.2; 06BA testsit and06C6EXTR#1/06C8BFLDL ESFRF172 maskC0,dataC0 setsCC25IE/IR.",
+  "capture_ring": [
+    {
+      "state": "0x06D6",
+      "next_state_write": "0x07D4",
+      "next_state": "0x07E2"
+    },
+    {
+      "state": "0x07E2",
+      "next_state_write": "0x0866",
+      "next_state": "0x0874"
+    },
+    {
+      "state": "0x0874",
+      "next_state_write": "0x0972",
+      "next_state": "0x0980"
+    },
+    {
+      "state": "0x0980",
+      "next_state_write": "0x09F4",
+      "next_state": "0x09FC"
+    },
+    {
+      "state": "0x09FC",
+      "next_state_write": "0x0A70",
+      "next_state": "0x0A78"
+    },
+    {
+      "state": "0x0A78",
+      "next_state_write": "0x0BFC",
+      "next_state": "0x06D6"
+    }
+  ],
+  "ring_limits": "Advancement is conditional on valid capture/sync state. Error and reacquisition branches remain present.",
+  "period_sources": {
+    "state06D6": "F7F4=currenttimestamp; D=F7F4-F7F8(previousstate0874)",
+    "state0874": "F7F8=currenttimestamp; D=F7F8-F7F4(previousstate06D6)",
+    "startup": "D=45*(preexistingR12+R10) afteracquisition, distinct fromsteady directtimestampdifference"
+  },
+  "timestamp_subtraction_cases": 48,
+  "compare_tables": [
+    {
+      "channel": 5,
+      "vector": "0x0054",
+      "dispatcher": "0x0356C",
+      "logical_table": "0x80BC",
+      "file_offset_if_DPP2_6": "0x180BC",
+      "defined_selector_values": [
+        0,
+        2,
+        4
+      ],
+      "selector": "F876",
+      "targets": [
+        "0x3580",
+        "0x35C4",
+        "0x3616"
+      ],
+      "limits": "Normal decoded state values, not a claim that corrupted or indirect writes can never alter selector."
+    },
+    {
+      "channel": 4,
+      "vector": "0x0050",
+      "dispatcher": "0x036BC",
+      "logical_table": "0x80C2",
+      "file_offset_if_DPP2_6": "0x180C2",
+      "defined_selector_values": [
+        0,
+        2,
+        4
+      ],
+      "selector": "F877",
+      "targets": [
+        "0x36D0",
+        "0x3714",
+        "0x3766"
+      ],
+      "limits": "Normal decoded state values, not a claim that corrupted or indirect writes can never alter selector."
+    }
+  ],
+  "clock_hypotheses": [
+    {
+      "CPU_MHz_hypothesis": 4,
+      "T1_tick_us": 16.0,
+      "E0E8_highbyte_ms_if_raw_counts_are_T1": 4.096,
+      "effective_intervals_per_crank_rev_if_D_is_unscaled_T1": 0.5
+    },
+    {
+      "CPU_MHz_hypothesis": 8,
+      "T1_tick_us": 8.0,
+      "E0E8_highbyte_ms_if_raw_counts_are_T1": 2.048,
+      "effective_intervals_per_crank_rev_if_D_is_unscaled_T1": 1.0
+    },
+    {
+      "CPU_MHz_hypothesis": 12,
+      "T1_tick_us": 5.333333333333333,
+      "E0E8_highbyte_ms_if_raw_counts_are_T1": 1.3653333333333333,
+      "effective_intervals_per_crank_rev_if_D_is_unscaled_T1": 1.5
+    },
+    {
+      "CPU_MHz_hypothesis": 16,
+      "T1_tick_us": 4.0,
+      "E0E8_highbyte_ms_if_raw_counts_are_T1": 1.024,
+      "effective_intervals_per_crank_rev_if_D_is_unscaled_T1": 2.0
+    },
+    {
+      "CPU_MHz_hypothesis": 20,
+      "T1_tick_us": 3.2,
+      "E0E8_highbyte_ms_if_raw_counts_are_T1": 0.8192,
+      "effective_intervals_per_crank_rev_if_D_is_unscaled_T1": 2.5
+    },
+    {
+      "CPU_MHz_hypothesis": 24,
+      "T1_tick_us": 2.6666666666666665,
+      "E0E8_highbyte_ms_if_raw_counts_are_T1": 0.6826666666666666,
+      "effective_intervals_per_crank_rev_if_D_is_unscaled_T1": 3.0
+    }
+  ],
+  "nominal_interpretation": "16MHz/4us agrees with the approximate1.02ms perhighbyte diagnosticconvention; not an electrical clockmeasurement.",
+  "angle_limits": [
+    "Six capture states are not proof of six equal-angle teeth.",
+    "Under nominal4us and the intendedRPM reciprocal, D is an intended180deg interval; absoluteedge-to-TDC offset is still absent.",
+    "The1/512 fraction applies to the2CB8 branch; other phase branches use different sourceperiods/factors.",
+    "Two adjacent3word compare dispatch tables replace the erroneous fourwordCC5 grouping."
+  ],
+  "inputs_unchanged": true,
+  "modified_bin_written": false,
+  "hardware_access": false
+}

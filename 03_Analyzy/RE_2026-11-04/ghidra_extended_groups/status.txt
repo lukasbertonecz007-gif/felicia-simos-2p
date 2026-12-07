@@ -1,0 +1,15 @@
+program=AC4329.bin
+project_mode=read_only
+analysis_mode=noanalysis; targeted group payloads only
+DPP_context=UNKNOWN_NOT_INJECTED
+BFLDL operand order is not interpreted from Ghidra labels.
+seed=01909E already_instruction=false disassemble=true
+seed=019856 already_instruction=true disassemble=true
+seed=019A2C already_instruction=true disassemble=true
+seed=019A9C already_instruction=true disassemble=true
+seed=019AC0 already_instruction=true disassemble=true
+seed=019B56 already_instruction=true disassemble=true
+seed=019BC8 already_instruction=true disassemble=true
+seed=019BF2 already_instruction=true disassemble=true
+seed=019C50 already_instruction=true disassemble=true
+seed=019CBE already_instruction=true disassemble=true

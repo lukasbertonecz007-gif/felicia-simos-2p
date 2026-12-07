@@ -1,0 +1,264 @@
+{
+  "report_type": "C166 lookup-helper callsite candidate index",
+  "date": "2026-11-04",
+  "inputs": {
+    "byte_faithful_validation_report": {
+      "path": "C:\\Users\\Lukasbertone\\Desktop\\\u0160koda felicia ECU DUMP\\03_Analyzy\\RE_2026-10-22\\disassembly\\disassembly_validation.json",
+      "sha256": "80c28801930b8c25f162973945137174e04c18ed5b96a6041ee5d1ba6e84b987",
+      "all_images_pass": true
+    },
+    "CALLS_opcode_definition": {
+      "path": "C:\\Users\\Lukasbertone\\Desktop\\\u0160koda felicia ECU DUMP\\08_Nastroje\\RE_2026-10-22\\c166-dis-binary\\c166_is.txt",
+      "sha256": "552b125f121fac08439d6b76ba00ffdd6f7a020edf7f964be29fd12b82d2b9af",
+      "source_line": "DA\t4\t([01]{8})([01]{16})\t\t\t\"CALLS    \".cseg($A).\",\".ccaddr($B)",
+      "raw_encoding_interpretation": "DA, followed by one segment byte and a little-endian 16-bit code offset"
+    },
+    "fixed_perl_listings": {
+      "own_0": {
+        "path": "C:\\Users\\Lukasbertone\\Desktop\\\u0160koda felicia ECU DUMP\\03_Analyzy\\RE_2026-10-22\\disassembly\\own_0.disassembly.txt",
+        "sha256": "97f4a5aee70904c797fd0302712208e8d7ae878a8a098f8d2acf902e8f7bec97",
+        "input_path": "C:\\Users\\Lukasbertone\\Desktop\\\u0160koda felicia ECU DUMP\\01_Originalni_dumpy\\AM27C010@PLCC32(0).BIN",
+        "input_sha256": "67baa02cfbe5416d2473581156769a3996ffba78fbd8342ed33129a7c96a6d06",
+        "record_count": 48828,
+        "raw_CALLS_opcode_count": 1529
+      },
+      "OK4326": {
+        "path": "C:\\Users\\Lukasbertone\\Desktop\\\u0160koda felicia ECU DUMP\\03_Analyzy\\RE_2026-10-22\\disassembly\\OK4326.disassembly.txt",
+        "sha256": "236e373352986ac63dfd93b5508ae022d7ce9ee8229144b440627b7b9c1fb2c0",
+        "input_path": "C:\\Users\\Lukasbertone\\Desktop\\\u0160koda felicia ECU DUMP\\02_Stazene_podklady\\OKSkodn___S.4326",
+        "input_sha256": "c852f0d413a6c8b5bdb2dda33b7c1fd7010ce78a486fbec67e8ca70bec179fa7",
+        "record_count": 48451,
+        "raw_CALLS_opcode_count": 1577
+      },
+      "AC4329": {
+        "path": "C:\\Users\\Lukasbertone\\Desktop\\\u0160koda felicia ECU DUMP\\03_Analyzy\\RE_2026-10-22\\disassembly\\AC4329.disassembly.txt",
+        "sha256": "ce5b067938e3468d5d8094146c493dc9739fdac6e41cf7caf5482544ee9fbc6e",
+        "input_path": "C:\\Users\\Lukasbertone\\Desktop\\\u0160koda felicia ECU DUMP\\01_Originalni_dumpy\\AM27C010@PLCC32(1.3MPI 50kw)(klimatizace)(5WP4329 06)(047 906 030 N)(Benzin SIMONS2.3D.BIN",
+        "input_sha256": "5016ee83ee804a98d2bba5feab3d0c9e0c6f65e5fae411e61bfeb1291b278056",
+        "record_count": 48400,
+        "raw_CALLS_opcode_count": 1577
+      }
+    },
+    "ghidra_listing_selection": {
+      "selected": "C:\\Users\\Lukasbertone\\Desktop\\\u0160koda felicia ECU DUMP\\03_Analyzy\\RE_2026-10-22\\ghidra_final",
+      "attempts": [
+        {
+          "path": "C:\\Users\\Lukasbertone\\Desktop\\\u0160koda felicia ECU DUMP\\03_Analyzy\\RE_2026-10-22\\ghidra_final",
+          "ready": true,
+          "statuses": {
+            "own_0": "program=own_0.bin\nlanguage=C166:LE:16:default\ncompiler=tasking\nanalysis_timed_out=false\ninstruction_count=2934\nDPP_context=UNKNOWN_NOT_INJECTED\ndevice_model=C167CR_core_variant_not_confirmed_for_this_hardware\n",
+            "OK4326": "program=OK4326.bin\nlanguage=C166:LE:16:default\ncompiler=tasking\nanalysis_timed_out=false\ninstruction_count=3060\nDPP_context=UNKNOWN_NOT_INJECTED\ndevice_model=C167CR_core_variant_not_confirmed_for_this_hardware\n",
+            "AC4329": "program=AC4329.bin\nlanguage=C166:LE:16:default\ncompiler=tasking\nanalysis_timed_out=false\ninstruction_count=3060\nDPP_context=UNKNOWN_NOT_INJECTED\ndevice_model=C167CR_core_variant_not_confirmed_for_this_hardware\n"
+          }
+        }
+      ]
+    },
+    "ghidra_listings": {
+      "own_0": {
+        "available": true,
+        "path": "C:\\Users\\Lukasbertone\\Desktop\\\u0160koda felicia ECU DUMP\\03_Analyzy\\RE_2026-10-22\\ghidra_final\\own_0\\listing.tsv",
+        "sha256": "ea8d8728848f71715766416b75cb21cf8466dd75120fa63bb03147ab42497dc9",
+        "row_count": 124994
+      },
+      "OK4326": {
+        "available": true,
+        "path": "C:\\Users\\Lukasbertone\\Desktop\\\u0160koda felicia ECU DUMP\\03_Analyzy\\RE_2026-10-22\\ghidra_final\\OK4326\\listing.tsv",
+        "sha256": "8cdeaa5ac1361dcb764a238ca6e3c73fdab503f296c959e650b8b82a02e21466",
+        "row_count": 124704
+      },
+      "AC4329": {
+        "available": true,
+        "path": "C:\\Users\\Lukasbertone\\Desktop\\\u0160koda felicia ECU DUMP\\03_Analyzy\\RE_2026-10-22\\ghidra_final\\AC4329\\listing.tsv",
+        "sha256": "60d9009fdc50ae122ee424d5201bf6f8ee0651be4295268fcbb78f0eb22f447d",
+        "row_count": 124704
+      }
+    },
+    "ghidra_export_verification": {
+      "available": true,
+      "path": "C:\\Users\\Lukasbertone\\Desktop\\\u0160koda felicia ECU DUMP\\03_Analyzy\\RE_2026-10-22\\ghidra_final\\verification.json",
+      "sha256": "a83eadbd6037224b4107f272e0a21ab6fb238c3c5846d9f16e12688ce3aab755",
+      "all_three_exports_match_128KiB": true,
+      "input_sha256_by_dump": {
+        "own_0": "67baa02cfbe5416d2473581156769a3996ffba78fbd8342ed33129a7c96a6d06",
+        "OK4326": "c852f0d413a6c8b5bdb2dda33b7c1fd7010ce78a486fbec67e8ca70bec179fa7",
+        "AC4329": "5016ee83ee804a98d2bba5feab3d0c9e0c6f65e5fae411e61bfeb1291b278056"
+      },
+      "probe_counts_by_dump": {
+        "own_0": 9,
+        "OK4326": 9,
+        "AC4329": 9
+      },
+      "all_three_input_hashes_match_current_files": true
+    }
+  },
+  "method": {
+    "CALLS_identification": "Instruction-boundary records whose raw first opcode byte is 0xDA and whose raw bytes encode the segment plus little-endian 16-bit target; the fixedPerl CALLS text is retained as a decode comparison.",
+    "argument_candidate": "Nearest preceding instruction record with raw bytes E6 FC imm16, beginning within 16 bytes before the call. Candidate is accepted only when no intervening decoded call/branch/return or visible R12 destination write is present.",
+    "conditional_physical_address": "For an accepted 16-bit literal below 0x4000 only: (DPP0 << 14) + literal, shown as conditional on DPP0=4. This does not assert actual DPP state or object type.",
+    "candidate_label": "Every row is HEURISTIC_CANDIDATE. Helper group labels reproduce the requested target grouping; they do not assert helper semantics."
+  },
+  "limits": [
+    "Linear disassembly may decode table bytes as instructions; candidates may therefore be code/data false positives.",
+    "Calls may be missing if a real call is not represented as a CALLS instruction at the byte-faithful listing boundary or uses a different call opcode.",
+    "The nearby MOV R12 literal is only a heuristic association; other implicit state and calling conventions are not modeled.",
+    "The known cRw two-bit register-operand padding bug remains unpatched; indirect-register operand text in the disassembly may be wrong. The catalog uses raw E6 FC bytes for its literal candidates, while control-transfer and visible R12-write barriers use listing mnemonics.",
+    "No function semantics, units, map dimensions, axis meanings, or calibration identities are inferred here.",
+    "The selected Ghidra analysis was run without injected DPP context and is an independent static decode, not runtime proof.",
+    "Ghidra-only calls are emitted as additional candidates; disagreement may reflect code/data classification or different instruction boundaries."
+  ],
+  "requested_helpers": [
+    {
+      "target": "0x01C4BA",
+      "group": "discrete-first-axis-u8-candidate"
+    },
+    {
+      "target": "0x01C4E0",
+      "group": "discrete-second-axis-u8-candidate"
+    },
+    {
+      "target": "0x01C50A",
+      "group": "discrete-first-axis-u16-candidate"
+    },
+    {
+      "target": "0x01C532",
+      "group": "discrete-1D-u8-candidate"
+    },
+    {
+      "target": "0x01C53E",
+      "group": "discrete-1D-u16-candidate"
+    },
+    {
+      "target": "0x01C54A",
+      "group": "discrete-2D-u8-candidate"
+    }
+  ],
+  "call_candidate_count": 377,
+  "unique_candidate_callsite_count": 130,
+  "per_dump": {
+    "own_0": {
+      "raw_CALLS_opcode_count": 1529,
+      "targeted_call_count": 117,
+      "targeted_counts_by_helper": {
+        "0x01C4BA": 38,
+        "0x01C53E": 10,
+        "0x01C4E0": 11,
+        "0x01C54A": 26,
+        "0x01C532": 30,
+        "0x01C50A": 2
+      },
+      "argument_candidate_status_counts": {
+        "HEURISTIC_CANDIDATE": 116,
+        "NO_RECENT_MOV_R12_IMMEDIATE": 1
+      },
+      "ghidra_status_counts": {
+        "DATA_BYTE_OR_NO_CALL_DECODE": 59,
+        "CONFIRMS_TARGET": 58
+      },
+      "ghidra_confirmed_targeted_call_count": 58,
+      "ghidra_confirmed_by_helper": {
+        "0x01C4BA": 16,
+        "0x01C4E0": 7,
+        "0x01C54A": 22,
+        "0x01C53E": 3,
+        "0x01C532": 10
+      },
+      "ghidra_targeted_call_count": 58,
+      "ghidra_targeted_counts_by_helper": {
+        "0x01C4BA": 16,
+        "0x01C4E0": 7,
+        "0x01C54A": 22,
+        "0x01C53E": 3,
+        "0x01C532": 10
+      },
+      "ghidra_only_call_candidate_count": 0
+    },
+    "OK4326": {
+      "raw_CALLS_opcode_count": 1577,
+      "targeted_call_count": 130,
+      "targeted_counts_by_helper": {
+        "0x01C4BA": 42,
+        "0x01C53E": 14,
+        "0x01C532": 35,
+        "0x01C4E0": 11,
+        "0x01C54A": 26,
+        "0x01C50A": 2
+      },
+      "argument_candidate_status_counts": {
+        "HEURISTIC_CANDIDATE": 130
+      },
+      "ghidra_status_counts": {
+        "DATA_BYTE_OR_NO_CALL_DECODE": 72,
+        "CONFIRMS_TARGET": 58
+      },
+      "ghidra_confirmed_targeted_call_count": 58,
+      "ghidra_confirmed_by_helper": {
+        "0x01C4BA": 16,
+        "0x01C4E0": 7,
+        "0x01C54A": 22,
+        "0x01C53E": 3,
+        "0x01C532": 10
+      },
+      "ghidra_targeted_call_count": 58,
+      "ghidra_targeted_counts_by_helper": {
+        "0x01C4BA": 16,
+        "0x01C4E0": 7,
+        "0x01C54A": 22,
+        "0x01C53E": 3,
+        "0x01C532": 10
+      },
+      "ghidra_only_call_candidate_count": 0
+    },
+    "AC4329": {
+      "raw_CALLS_opcode_count": 1577,
+      "targeted_call_count": 130,
+      "targeted_counts_by_helper": {
+        "0x01C4BA": 42,
+        "0x01C53E": 14,
+        "0x01C532": 35,
+        "0x01C4E0": 11,
+        "0x01C54A": 26,
+        "0x01C50A": 2
+      },
+      "argument_candidate_status_counts": {
+        "HEURISTIC_CANDIDATE": 130
+      },
+      "ghidra_status_counts": {
+        "DATA_BYTE_OR_NO_CALL_DECODE": 72,
+        "CONFIRMS_TARGET": 58
+      },
+      "ghidra_confirmed_targeted_call_count": 58,
+      "ghidra_confirmed_by_helper": {
+        "0x01C4BA": 16,
+        "0x01C4E0": 7,
+        "0x01C54A": 22,
+        "0x01C53E": 3,
+        "0x01C532": 10
+      },
+      "ghidra_targeted_call_count": 58,
+      "ghidra_targeted_counts_by_helper": {
+        "0x01C4BA": 16,
+        "0x01C4E0": 7,
+        "0x01C54A": 22,
+        "0x01C53E": 3,
+        "0x01C532": 10
+      },
+      "ghidra_only_call_candidate_count": 0
+    }
+  },
+  "cross_dump_callsite_status_counts": {
+    "SAME_CALL_TARGET_IN_ALL_THREE": 117,
+    "CALL_PRESENT_IN_SUBSET": 13
+  },
+  "cross_dump_callsite_presence_patterns": {
+    "own_0+OK4326+AC4329": 117,
+    "OK4326+AC4329": 13
+  },
+  "ghidra_only_call_candidate_count": 0,
+  "files": {
+    "lookup_call_candidates_csv": "C:\\Users\\Lukasbertone\\Desktop\\\u0160koda felicia ECU DUMP\\03_Analyzy\\RE_2026-11-04\\discrete_catalog\\lookup_call_candidates.csv",
+    "callsite_cross_dump_csv": "C:\\Users\\Lukasbertone\\Desktop\\\u0160koda felicia ECU DUMP\\03_Analyzy\\RE_2026-11-04\\discrete_catalog\\callsite_cross_dump.csv",
+    "ghidra_only_call_candidates_csv": "C:\\Users\\Lukasbertone\\Desktop\\\u0160koda felicia ECU DUMP\\03_Analyzy\\RE_2026-11-04\\discrete_catalog\\ghidra_only_call_candidates.csv",
+    "human_summary_markdown": "C:\\Users\\Lukasbertone\\Desktop\\\u0160koda felicia ECU DUMP\\03_Analyzy\\RE_2026-11-04\\discrete_catalog\\report.md"
+  },
+  "scope_note": "New targets using existing validated index logic; calls and argument associations remain candidates, not automatic map definitions."
+}

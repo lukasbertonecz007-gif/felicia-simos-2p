@@ -1,0 +1,1803 @@
+{
+  "title": "Provenance vlastního 5WP4326 ROM a společného referenčního kódu",
+  "created_local_date": "2026-11-03",
+  "scope": "Read-only comparison of the three own 5WP4326 reads, own 5WP4329 AC, and OK4326 reference. No repaired BIN created.",
+  "inputs": [
+    {
+      "role": "own_5WP4326_read",
+      "path": "01_Originalni_dumpy/AM27C010@PLCC32(0).BIN",
+      "length_bytes": 131072,
+      "sha256": "67BAA02CFBE5416D2473581156769A3996FFBA78FBD8342ED33129A7C96A6D06"
+    },
+    {
+      "role": "own_5WP4326_read",
+      "path": "01_Originalni_dumpy/AM27C010@PLCC32(1).BIN",
+      "length_bytes": 131072,
+      "sha256": "67BAA02CFBE5416D2473581156769A3996FFBA78FBD8342ED33129A7C96A6D06"
+    },
+    {
+      "role": "own_5WP4326_read",
+      "path": "01_Originalni_dumpy/AM27C010@PLCC32(3).BIN",
+      "length_bytes": 131072,
+      "sha256": "67BAA02CFBE5416D2473581156769A3996FFBA78FBD8342ED33129A7C96A6D06"
+    },
+    {
+      "role": "own_AC4329",
+      "path": "01_Originalni_dumpy/AM27C010@PLCC32(1.3MPI 50kw)(klimatizace)(5WP4329 06)(047 906 030 N)(Benzin SIMONS2.3D.BIN",
+      "length_bytes": 131072,
+      "sha256": "5016EE83EE804A98D2BBA5FEAB3D0C9E0C6F65E5FAE411E61BFEB1291B278056"
+    },
+    {
+      "role": "reference_OK4326",
+      "path": "02_Stazene_podklady/OKSkodn___S.4326",
+      "length_bytes": 131072,
+      "sha256": "C852F0D413A6C8B5BDB2DDA33B7C1FD7010CE78A486FBEC67E8CA70BEC179FA7"
+    }
+  ],
+  "own_read_identity": {
+    "three_reads_byte_identical": true,
+    "pairwise_diff_bytes_vs_read_0": {
+      "01_Originalni_dumpy/AM27C010@PLCC32(1).BIN": 0,
+      "01_Originalni_dumpy/AM27C010@PLCC32(3).BIN": 0
+    }
+  },
+  "own_5WP4326_vs_OK4326": {
+    "different_byte_count": 2037,
+    "different_runs": [
+      {
+        "start": 12480,
+        "end_inclusive": 12543,
+        "length": 64,
+        "start_hex": "0x030C0",
+        "end_hex": "0x030FF"
+      },
+      {
+        "start": 12736,
+        "end_inclusive": 12779,
+        "length": 44,
+        "start_hex": "0x031C0",
+        "end_hex": "0x031EB"
+      },
+      {
+        "start": 12782,
+        "end_inclusive": 12799,
+        "length": 18,
+        "start_hex": "0x031EE",
+        "end_hex": "0x031FF"
+      },
+      {
+        "start": 12992,
+        "end_inclusive": 13055,
+        "length": 64,
+        "start_hex": "0x032C0",
+        "end_hex": "0x032FF"
+      },
+      {
+        "start": 13248,
+        "end_inclusive": 13311,
+        "length": 64,
+        "start_hex": "0x033C0",
+        "end_hex": "0x033FF"
+      },
+      {
+        "start": 13504,
+        "end_inclusive": 13509,
+        "length": 6,
+        "start_hex": "0x034C0",
+        "end_hex": "0x034C5"
+      },
+      {
+        "start": 13511,
+        "end_inclusive": 13567,
+        "length": 57,
+        "start_hex": "0x034C7",
+        "end_hex": "0x034FF"
+      },
+      {
+        "start": 13760,
+        "end_inclusive": 13823,
+        "length": 64,
+        "start_hex": "0x035C0",
+        "end_hex": "0x035FF"
+      },
+      {
+        "start": 14016,
+        "end_inclusive": 14079,
+        "length": 64,
+        "start_hex": "0x036C0",
+        "end_hex": "0x036FF"
+      },
+      {
+        "start": 14272,
+        "end_inclusive": 14335,
+        "length": 64,
+        "start_hex": "0x037C0",
+        "end_hex": "0x037FF"
+      },
+      {
+        "start": 14528,
+        "end_inclusive": 14569,
+        "length": 42,
+        "start_hex": "0x038C0",
+        "end_hex": "0x038E9"
+      },
+      {
+        "start": 14571,
+        "end_inclusive": 14591,
+        "length": 21,
+        "start_hex": "0x038EB",
+        "end_hex": "0x038FF"
+      },
+      {
+        "start": 14784,
+        "end_inclusive": 14847,
+        "length": 64,
+        "start_hex": "0x039C0",
+        "end_hex": "0x039FF"
+      },
+      {
+        "start": 15040,
+        "end_inclusive": 15103,
+        "length": 64,
+        "start_hex": "0x03AC0",
+        "end_hex": "0x03AFF"
+      },
+      {
+        "start": 15296,
+        "end_inclusive": 15297,
+        "length": 2,
+        "start_hex": "0x03BC0",
+        "end_hex": "0x03BC1"
+      },
+      {
+        "start": 15299,
+        "end_inclusive": 15359,
+        "length": 61,
+        "start_hex": "0x03BC3",
+        "end_hex": "0x03BFF"
+      },
+      {
+        "start": 15552,
+        "end_inclusive": 15615,
+        "length": 64,
+        "start_hex": "0x03CC0",
+        "end_hex": "0x03CFF"
+      },
+      {
+        "start": 15808,
+        "end_inclusive": 15867,
+        "length": 60,
+        "start_hex": "0x03DC0",
+        "end_hex": "0x03DFB"
+      },
+      {
+        "start": 15869,
+        "end_inclusive": 15871,
+        "length": 3,
+        "start_hex": "0x03DFD",
+        "end_hex": "0x03DFF"
+      },
+      {
+        "start": 16064,
+        "end_inclusive": 16091,
+        "length": 28,
+        "start_hex": "0x03EC0",
+        "end_hex": "0x03EDB"
+      },
+      {
+        "start": 16093,
+        "end_inclusive": 16127,
+        "length": 35,
+        "start_hex": "0x03EDD",
+        "end_hex": "0x03EFF"
+      },
+      {
+        "start": 16320,
+        "end_inclusive": 16447,
+        "length": 128,
+        "start_hex": "0x03FC0",
+        "end_hex": "0x0403F"
+      },
+      {
+        "start": 16641,
+        "end_inclusive": 16644,
+        "length": 4,
+        "start_hex": "0x04101",
+        "end_hex": "0x04104"
+      },
+      {
+        "start": 16646,
+        "end_inclusive": 16703,
+        "length": 58,
+        "start_hex": "0x04106",
+        "end_hex": "0x0413F"
+      },
+      {
+        "start": 16896,
+        "end_inclusive": 16959,
+        "length": 64,
+        "start_hex": "0x04200",
+        "end_hex": "0x0423F"
+      },
+      {
+        "start": 17152,
+        "end_inclusive": 17215,
+        "length": 64,
+        "start_hex": "0x04300",
+        "end_hex": "0x0433F"
+      },
+      {
+        "start": 17408,
+        "end_inclusive": 17471,
+        "length": 64,
+        "start_hex": "0x04400",
+        "end_hex": "0x0443F"
+      },
+      {
+        "start": 17664,
+        "end_inclusive": 17727,
+        "length": 64,
+        "start_hex": "0x04500",
+        "end_hex": "0x0453F"
+      },
+      {
+        "start": 17920,
+        "end_inclusive": 17979,
+        "length": 60,
+        "start_hex": "0x04600",
+        "end_hex": "0x0463B"
+      },
+      {
+        "start": 17982,
+        "end_inclusive": 17983,
+        "length": 2,
+        "start_hex": "0x0463E",
+        "end_hex": "0x0463F"
+      },
+      {
+        "start": 18176,
+        "end_inclusive": 18239,
+        "length": 64,
+        "start_hex": "0x04700",
+        "end_hex": "0x0473F"
+      },
+      {
+        "start": 18432,
+        "end_inclusive": 18495,
+        "length": 64,
+        "start_hex": "0x04800",
+        "end_hex": "0x0483F"
+      },
+      {
+        "start": 18688,
+        "end_inclusive": 18751,
+        "length": 64,
+        "start_hex": "0x04900",
+        "end_hex": "0x0493F"
+      },
+      {
+        "start": 18944,
+        "end_inclusive": 19007,
+        "length": 64,
+        "start_hex": "0x04A00",
+        "end_hex": "0x04A3F"
+      },
+      {
+        "start": 19200,
+        "end_inclusive": 19263,
+        "length": 64,
+        "start_hex": "0x04B00",
+        "end_hex": "0x04B3F"
+      },
+      {
+        "start": 19456,
+        "end_inclusive": 19519,
+        "length": 64,
+        "start_hex": "0x04C00",
+        "end_hex": "0x04C3F"
+      },
+      {
+        "start": 19712,
+        "end_inclusive": 19775,
+        "length": 64,
+        "start_hex": "0x04D00",
+        "end_hex": "0x04D3F"
+      },
+      {
+        "start": 19968,
+        "end_inclusive": 20031,
+        "length": 64,
+        "start_hex": "0x04E00",
+        "end_hex": "0x04E3F"
+      },
+      {
+        "start": 20224,
+        "end_inclusive": 20287,
+        "length": 64,
+        "start_hex": "0x04F00",
+        "end_hex": "0x04F3F"
+      }
+    ],
+    "every_changed_own_byte_is_FF": true,
+    "all_differences_inside_32_FF_blocks": true,
+    "outside_blocks_byte_identical": true,
+    "all_32_blocks_FF_in_own": true,
+    "blocks_total_bytes": 2048,
+    "shared_FF_bytes_in_reference": 11,
+    "blocks": [
+      {
+        "start": 12480,
+        "start_hex": "0x030C0",
+        "end_exclusive": 12544,
+        "end_exclusive_hex": "0x03100",
+        "length_bytes": 64,
+        "own_block_all_FF": true,
+        "OK_block_all_FF": false,
+        "different_bytes_own_vs_OK": 64,
+        "shared_FF_bytes_own_and_OK": 0
+      },
+      {
+        "start": 12736,
+        "start_hex": "0x031C0",
+        "end_exclusive": 12800,
+        "end_exclusive_hex": "0x03200",
+        "length_bytes": 64,
+        "own_block_all_FF": true,
+        "OK_block_all_FF": false,
+        "different_bytes_own_vs_OK": 62,
+        "shared_FF_bytes_own_and_OK": 2
+      },
+      {
+        "start": 12992,
+        "start_hex": "0x032C0",
+        "end_exclusive": 13056,
+        "end_exclusive_hex": "0x03300",
+        "length_bytes": 64,
+        "own_block_all_FF": true,
+        "OK_block_all_FF": false,
+        "different_bytes_own_vs_OK": 64,
+        "shared_FF_bytes_own_and_OK": 0
+      },
+      {
+        "start": 13248,
+        "start_hex": "0x033C0",
+        "end_exclusive": 13312,
+        "end_exclusive_hex": "0x03400",
+        "length_bytes": 64,
+        "own_block_all_FF": true,
+        "OK_block_all_FF": false,
+        "different_bytes_own_vs_OK": 64,
+        "shared_FF_bytes_own_and_OK": 0
+      },
+      {
+        "start": 13504,
+        "start_hex": "0x034C0",
+        "end_exclusive": 13568,
+        "end_exclusive_hex": "0x03500",
+        "length_bytes": 64,
+        "own_block_all_FF": true,
+        "OK_block_all_FF": false,
+        "different_bytes_own_vs_OK": 63,
+        "shared_FF_bytes_own_and_OK": 1
+      },
+      {
+        "start": 13760,
+        "start_hex": "0x035C0",
+        "end_exclusive": 13824,
+        "end_exclusive_hex": "0x03600",
+        "length_bytes": 64,
+        "own_block_all_FF": true,
+        "OK_block_all_FF": false,
+        "different_bytes_own_vs_OK": 64,
+        "shared_FF_bytes_own_and_OK": 0
+      },
+      {
+        "start": 14016,
+        "start_hex": "0x036C0",
+        "end_exclusive": 14080,
+        "end_exclusive_hex": "0x03700",
+        "length_bytes": 64,
+        "own_block_all_FF": true,
+        "OK_block_all_FF": false,
+        "different_bytes_own_vs_OK": 64,
+        "shared_FF_bytes_own_and_OK": 0
+      },
+      {
+        "start": 14272,
+        "start_hex": "0x037C0",
+        "end_exclusive": 14336,
+        "end_exclusive_hex": "0x03800",
+        "length_bytes": 64,
+        "own_block_all_FF": true,
+        "OK_block_all_FF": false,
+        "different_bytes_own_vs_OK": 64,
+        "shared_FF_bytes_own_and_OK": 0
+      },
+      {
+        "start": 14528,
+        "start_hex": "0x038C0",
+        "end_exclusive": 14592,
+        "end_exclusive_hex": "0x03900",
+        "length_bytes": 64,
+        "own_block_all_FF": true,
+        "OK_block_all_FF": false,
+        "different_bytes_own_vs_OK": 63,
+        "shared_FF_bytes_own_and_OK": 1
+      },
+      {
+        "start": 14784,
+        "start_hex": "0x039C0",
+        "end_exclusive": 14848,
+        "end_exclusive_hex": "0x03A00",
+        "length_bytes": 64,
+        "own_block_all_FF": true,
+        "OK_block_all_FF": false,
+        "different_bytes_own_vs_OK": 64,
+        "shared_FF_bytes_own_and_OK": 0
+      },
+      {
+        "start": 15040,
+        "start_hex": "0x03AC0",
+        "end_exclusive": 15104,
+        "end_exclusive_hex": "0x03B00",
+        "length_bytes": 64,
+        "own_block_all_FF": true,
+        "OK_block_all_FF": false,
+        "different_bytes_own_vs_OK": 64,
+        "shared_FF_bytes_own_and_OK": 0
+      },
+      {
+        "start": 15296,
+        "start_hex": "0x03BC0",
+        "end_exclusive": 15360,
+        "end_exclusive_hex": "0x03C00",
+        "length_bytes": 64,
+        "own_block_all_FF": true,
+        "OK_block_all_FF": false,
+        "different_bytes_own_vs_OK": 63,
+        "shared_FF_bytes_own_and_OK": 1
+      },
+      {
+        "start": 15552,
+        "start_hex": "0x03CC0",
+        "end_exclusive": 15616,
+        "end_exclusive_hex": "0x03D00",
+        "length_bytes": 64,
+        "own_block_all_FF": true,
+        "OK_block_all_FF": false,
+        "different_bytes_own_vs_OK": 64,
+        "shared_FF_bytes_own_and_OK": 0
+      },
+      {
+        "start": 15808,
+        "start_hex": "0x03DC0",
+        "end_exclusive": 15872,
+        "end_exclusive_hex": "0x03E00",
+        "length_bytes": 64,
+        "own_block_all_FF": true,
+        "OK_block_all_FF": false,
+        "different_bytes_own_vs_OK": 63,
+        "shared_FF_bytes_own_and_OK": 1
+      },
+      {
+        "start": 16064,
+        "start_hex": "0x03EC0",
+        "end_exclusive": 16128,
+        "end_exclusive_hex": "0x03F00",
+        "length_bytes": 64,
+        "own_block_all_FF": true,
+        "OK_block_all_FF": false,
+        "different_bytes_own_vs_OK": 63,
+        "shared_FF_bytes_own_and_OK": 1
+      },
+      {
+        "start": 16320,
+        "start_hex": "0x03FC0",
+        "end_exclusive": 16384,
+        "end_exclusive_hex": "0x04000",
+        "length_bytes": 64,
+        "own_block_all_FF": true,
+        "OK_block_all_FF": false,
+        "different_bytes_own_vs_OK": 64,
+        "shared_FF_bytes_own_and_OK": 0
+      },
+      {
+        "start": 16384,
+        "start_hex": "0x04000",
+        "end_exclusive": 16448,
+        "end_exclusive_hex": "0x04040",
+        "length_bytes": 64,
+        "own_block_all_FF": true,
+        "OK_block_all_FF": false,
+        "different_bytes_own_vs_OK": 64,
+        "shared_FF_bytes_own_and_OK": 0
+      },
+      {
+        "start": 16640,
+        "start_hex": "0x04100",
+        "end_exclusive": 16704,
+        "end_exclusive_hex": "0x04140",
+        "length_bytes": 64,
+        "own_block_all_FF": true,
+        "OK_block_all_FF": false,
+        "different_bytes_own_vs_OK": 62,
+        "shared_FF_bytes_own_and_OK": 2
+      },
+      {
+        "start": 16896,
+        "start_hex": "0x04200",
+        "end_exclusive": 16960,
+        "end_exclusive_hex": "0x04240",
+        "length_bytes": 64,
+        "own_block_all_FF": true,
+        "OK_block_all_FF": false,
+        "different_bytes_own_vs_OK": 64,
+        "shared_FF_bytes_own_and_OK": 0
+      },
+      {
+        "start": 17152,
+        "start_hex": "0x04300",
+        "end_exclusive": 17216,
+        "end_exclusive_hex": "0x04340",
+        "length_bytes": 64,
+        "own_block_all_FF": true,
+        "OK_block_all_FF": false,
+        "different_bytes_own_vs_OK": 64,
+        "shared_FF_bytes_own_and_OK": 0
+      },
+      {
+        "start": 17408,
+        "start_hex": "0x04400",
+        "end_exclusive": 17472,
+        "end_exclusive_hex": "0x04440",
+        "length_bytes": 64,
+        "own_block_all_FF": true,
+        "OK_block_all_FF": false,
+        "different_bytes_own_vs_OK": 64,
+        "shared_FF_bytes_own_and_OK": 0
+      },
+      {
+        "start": 17664,
+        "start_hex": "0x04500",
+        "end_exclusive": 17728,
+        "end_exclusive_hex": "0x04540",
+        "length_bytes": 64,
+        "own_block_all_FF": true,
+        "OK_block_all_FF": false,
+        "different_bytes_own_vs_OK": 64,
+        "shared_FF_bytes_own_and_OK": 0
+      },
+      {
+        "start": 17920,
+        "start_hex": "0x04600",
+        "end_exclusive": 17984,
+        "end_exclusive_hex": "0x04640",
+        "length_bytes": 64,
+        "own_block_all_FF": true,
+        "OK_block_all_FF": false,
+        "different_bytes_own_vs_OK": 62,
+        "shared_FF_bytes_own_and_OK": 2
+      },
+      {
+        "start": 18176,
+        "start_hex": "0x04700",
+        "end_exclusive": 18240,
+        "end_exclusive_hex": "0x04740",
+        "length_bytes": 64,
+        "own_block_all_FF": true,
+        "OK_block_all_FF": false,
+        "different_bytes_own_vs_OK": 64,
+        "shared_FF_bytes_own_and_OK": 0
+      },
+      {
+        "start": 18432,
+        "start_hex": "0x04800",
+        "end_exclusive": 18496,
+        "end_exclusive_hex": "0x04840",
+        "length_bytes": 64,
+        "own_block_all_FF": true,
+        "OK_block_all_FF": false,
+        "different_bytes_own_vs_OK": 64,
+        "shared_FF_bytes_own_and_OK": 0
+      },
+      {
+        "start": 18688,
+        "start_hex": "0x04900",
+        "end_exclusive": 18752,
+        "end_exclusive_hex": "0x04940",
+        "length_bytes": 64,
+        "own_block_all_FF": true,
+        "OK_block_all_FF": false,
+        "different_bytes_own_vs_OK": 64,
+        "shared_FF_bytes_own_and_OK": 0
+      },
+      {
+        "start": 18944,
+        "start_hex": "0x04A00",
+        "end_exclusive": 19008,
+        "end_exclusive_hex": "0x04A40",
+        "length_bytes": 64,
+        "own_block_all_FF": true,
+        "OK_block_all_FF": false,
+        "different_bytes_own_vs_OK": 64,
+        "shared_FF_bytes_own_and_OK": 0
+      },
+      {
+        "start": 19200,
+        "start_hex": "0x04B00",
+        "end_exclusive": 19264,
+        "end_exclusive_hex": "0x04B40",
+        "length_bytes": 64,
+        "own_block_all_FF": true,
+        "OK_block_all_FF": false,
+        "different_bytes_own_vs_OK": 64,
+        "shared_FF_bytes_own_and_OK": 0
+      },
+      {
+        "start": 19456,
+        "start_hex": "0x04C00",
+        "end_exclusive": 19520,
+        "end_exclusive_hex": "0x04C40",
+        "length_bytes": 64,
+        "own_block_all_FF": true,
+        "OK_block_all_FF": false,
+        "different_bytes_own_vs_OK": 64,
+        "shared_FF_bytes_own_and_OK": 0
+      },
+      {
+        "start": 19712,
+        "start_hex": "0x04D00",
+        "end_exclusive": 19776,
+        "end_exclusive_hex": "0x04D40",
+        "length_bytes": 64,
+        "own_block_all_FF": true,
+        "OK_block_all_FF": false,
+        "different_bytes_own_vs_OK": 64,
+        "shared_FF_bytes_own_and_OK": 0
+      },
+      {
+        "start": 19968,
+        "start_hex": "0x04E00",
+        "end_exclusive": 20032,
+        "end_exclusive_hex": "0x04E40",
+        "length_bytes": 64,
+        "own_block_all_FF": true,
+        "OK_block_all_FF": false,
+        "different_bytes_own_vs_OK": 64,
+        "shared_FF_bytes_own_and_OK": 0
+      },
+      {
+        "start": 20224,
+        "start_hex": "0x04F00",
+        "end_exclusive": 20288,
+        "end_exclusive_hex": "0x04F40",
+        "length_bytes": 64,
+        "own_block_all_FF": true,
+        "OK_block_all_FF": false,
+        "different_bytes_own_vs_OK": 64,
+        "shared_FF_bytes_own_and_OK": 0
+      }
+    ]
+  },
+  "OK4326_vs_AC4329": {
+    "different_byte_count_total": 383,
+    "difference_runs": [
+      {
+        "start": 65543,
+        "end_inclusive": 65543,
+        "length": 1,
+        "start_hex": "0x10007",
+        "end_hex": "0x10007"
+      },
+      {
+        "start": 65666,
+        "end_inclusive": 65666,
+        "length": 1,
+        "start_hex": "0x10082",
+        "end_hex": "0x10082"
+      },
+      {
+        "start": 65767,
+        "end_inclusive": 65767,
+        "length": 1,
+        "start_hex": "0x100E7",
+        "end_hex": "0x100E7"
+      },
+      {
+        "start": 65841,
+        "end_inclusive": 65841,
+        "length": 1,
+        "start_hex": "0x10131",
+        "end_hex": "0x10131"
+      },
+      {
+        "start": 66062,
+        "end_inclusive": 66062,
+        "length": 1,
+        "start_hex": "0x1020E",
+        "end_hex": "0x1020E"
+      },
+      {
+        "start": 66070,
+        "end_inclusive": 66071,
+        "length": 2,
+        "start_hex": "0x10216",
+        "end_hex": "0x10217"
+      },
+      {
+        "start": 66198,
+        "end_inclusive": 66198,
+        "length": 1,
+        "start_hex": "0x10296",
+        "end_hex": "0x10296"
+      },
+      {
+        "start": 66200,
+        "end_inclusive": 66200,
+        "length": 1,
+        "start_hex": "0x10298",
+        "end_hex": "0x10298"
+      },
+      {
+        "start": 66202,
+        "end_inclusive": 66202,
+        "length": 1,
+        "start_hex": "0x1029A",
+        "end_hex": "0x1029A"
+      },
+      {
+        "start": 66204,
+        "end_inclusive": 66204,
+        "length": 1,
+        "start_hex": "0x1029C",
+        "end_hex": "0x1029C"
+      },
+      {
+        "start": 66206,
+        "end_inclusive": 66206,
+        "length": 1,
+        "start_hex": "0x1029E",
+        "end_hex": "0x1029E"
+      },
+      {
+        "start": 66208,
+        "end_inclusive": 66208,
+        "length": 1,
+        "start_hex": "0x102A0",
+        "end_hex": "0x102A0"
+      },
+      {
+        "start": 66210,
+        "end_inclusive": 66210,
+        "length": 1,
+        "start_hex": "0x102A2",
+        "end_hex": "0x102A2"
+      },
+      {
+        "start": 66212,
+        "end_inclusive": 66214,
+        "length": 3,
+        "start_hex": "0x102A4",
+        "end_hex": "0x102A6"
+      },
+      {
+        "start": 66216,
+        "end_inclusive": 66216,
+        "length": 1,
+        "start_hex": "0x102A8",
+        "end_hex": "0x102A8"
+      },
+      {
+        "start": 66226,
+        "end_inclusive": 66243,
+        "length": 18,
+        "start_hex": "0x102B2",
+        "end_hex": "0x102C3"
+      },
+      {
+        "start": 66508,
+        "end_inclusive": 66508,
+        "length": 1,
+        "start_hex": "0x103CC",
+        "end_hex": "0x103CC"
+      },
+      {
+        "start": 66525,
+        "end_inclusive": 66525,
+        "length": 1,
+        "start_hex": "0x103DD",
+        "end_hex": "0x103DD"
+      },
+      {
+        "start": 66527,
+        "end_inclusive": 66527,
+        "length": 1,
+        "start_hex": "0x103DF",
+        "end_hex": "0x103DF"
+      },
+      {
+        "start": 66534,
+        "end_inclusive": 66539,
+        "length": 6,
+        "start_hex": "0x103E6",
+        "end_hex": "0x103EB"
+      },
+      {
+        "start": 66564,
+        "end_inclusive": 66564,
+        "length": 1,
+        "start_hex": "0x10404",
+        "end_hex": "0x10404"
+      },
+      {
+        "start": 66566,
+        "end_inclusive": 66641,
+        "length": 76,
+        "start_hex": "0x10406",
+        "end_hex": "0x10451"
+      },
+      {
+        "start": 66684,
+        "end_inclusive": 66684,
+        "length": 1,
+        "start_hex": "0x1047C",
+        "end_hex": "0x1047C"
+      },
+      {
+        "start": 66686,
+        "end_inclusive": 66759,
+        "length": 74,
+        "start_hex": "0x1047E",
+        "end_hex": "0x104C7"
+      },
+      {
+        "start": 66804,
+        "end_inclusive": 66804,
+        "length": 1,
+        "start_hex": "0x104F4",
+        "end_hex": "0x104F4"
+      },
+      {
+        "start": 66806,
+        "end_inclusive": 66875,
+        "length": 70,
+        "start_hex": "0x104F6",
+        "end_hex": "0x1053B"
+      },
+      {
+        "start": 66924,
+        "end_inclusive": 66924,
+        "length": 1,
+        "start_hex": "0x1056C",
+        "end_hex": "0x1056C"
+      },
+      {
+        "start": 66926,
+        "end_inclusive": 66999,
+        "length": 74,
+        "start_hex": "0x1056E",
+        "end_hex": "0x105B7"
+      },
+      {
+        "start": 68496,
+        "end_inclusive": 68496,
+        "length": 1,
+        "start_hex": "0x10B90",
+        "end_hex": "0x10B90"
+      },
+      {
+        "start": 68913,
+        "end_inclusive": 68916,
+        "length": 4,
+        "start_hex": "0x10D31",
+        "end_hex": "0x10D34"
+      },
+      {
+        "start": 68920,
+        "end_inclusive": 68923,
+        "length": 4,
+        "start_hex": "0x10D38",
+        "end_hex": "0x10D3B"
+      },
+      {
+        "start": 68928,
+        "end_inclusive": 68931,
+        "length": 4,
+        "start_hex": "0x10D40",
+        "end_hex": "0x10D43"
+      },
+      {
+        "start": 68936,
+        "end_inclusive": 68938,
+        "length": 3,
+        "start_hex": "0x10D48",
+        "end_hex": "0x10D4A"
+      },
+      {
+        "start": 68952,
+        "end_inclusive": 68952,
+        "length": 1,
+        "start_hex": "0x10D58",
+        "end_hex": "0x10D58"
+      },
+      {
+        "start": 69222,
+        "end_inclusive": 69223,
+        "length": 2,
+        "start_hex": "0x10E66",
+        "end_hex": "0x10E67"
+      },
+      {
+        "start": 70940,
+        "end_inclusive": 70942,
+        "length": 3,
+        "start_hex": "0x1151C",
+        "end_hex": "0x1151E"
+      },
+      {
+        "start": 71025,
+        "end_inclusive": 71031,
+        "length": 7,
+        "start_hex": "0x11571",
+        "end_hex": "0x11577"
+      },
+      {
+        "start": 71034,
+        "end_inclusive": 71035,
+        "length": 2,
+        "start_hex": "0x1157A",
+        "end_hex": "0x1157B"
+      },
+      {
+        "start": 75096,
+        "end_inclusive": 75100,
+        "length": 5,
+        "start_hex": "0x12558",
+        "end_hex": "0x1255C"
+      },
+      {
+        "start": 75102,
+        "end_inclusive": 75102,
+        "length": 1,
+        "start_hex": "0x1255E",
+        "end_hex": "0x1255E"
+      },
+      {
+        "start": 75242,
+        "end_inclusive": 75243,
+        "length": 2,
+        "start_hex": "0x125EA",
+        "end_hex": "0x125EB"
+      },
+      {
+        "start": 98310,
+        "end_inclusive": 98310,
+        "length": 1,
+        "start_hex": "0x18006",
+        "end_hex": "0x18006"
+      }
+    ],
+    "partition_counts": {
+      "CRC_input_[0x10000,0x125EA)": 380,
+      "stored_CRC_word_[0x125EA,0x125EC)": 2,
+      "ASCII_identity_byte_0x18006": 1,
+      "unclassified": 0
+    },
+    "ASCII_difference": {
+      "identity_field_start": "0x18000",
+      "differing_offset": "0x18006",
+      "own_and_OK_byte": "0x36",
+      "AC_byte": "0x39",
+      "own_and_OK_character": "6",
+      "AC_character": "9",
+      "own_and_OK_prefix": "5WP4326 ",
+      "AC_prefix": "5WP4329 "
+    }
+  },
+  "CRC16": {
+    "algorithm": "reflected CRC-16, polynomial 0xA001; initial little-endian word at 0x10044",
+    "per_image": {
+      "own_5WP4326": {
+        "initial_word_address": "0x10044",
+        "initial_word_u16le": "0x3038",
+        "polynomial_reflected": "0xA001",
+        "input_start_inclusive": "0x10000",
+        "input_end_inclusive": "0x125E9",
+        "input_length_bytes": 9706,
+        "computed_crc16": "0xA3CB",
+        "stored_word_address": "0x125EA",
+        "stored_bytes_hex": "CB A3",
+        "stored_u16le": "0xA3CB",
+        "matches": true
+      },
+      "OK4326": {
+        "initial_word_address": "0x10044",
+        "initial_word_u16le": "0x3038",
+        "polynomial_reflected": "0xA001",
+        "input_start_inclusive": "0x10000",
+        "input_end_inclusive": "0x125E9",
+        "input_length_bytes": 9706,
+        "computed_crc16": "0xA3CB",
+        "stored_word_address": "0x125EA",
+        "stored_bytes_hex": "CB A3",
+        "stored_u16le": "0xA3CB",
+        "matches": true
+      },
+      "AC4329": {
+        "initial_word_address": "0x10044",
+        "initial_word_u16le": "0x3038",
+        "polynomial_reflected": "0xA001",
+        "input_start_inclusive": "0x10000",
+        "input_end_inclusive": "0x125E9",
+        "input_length_bytes": 9706,
+        "computed_crc16": "0x6006",
+        "stored_word_address": "0x125EA",
+        "stored_bytes_hex": "06 60",
+        "stored_u16le": "0x6006",
+        "matches": true
+      }
+    }
+  },
+  "targeted_ranges": {
+    "code_04110_05000": {
+      "start_inclusive": 16656,
+      "start_hex": "0x04110",
+      "end_exclusive": 20480,
+      "end_exclusive_hex": "0x05000",
+      "length_bytes": 3824,
+      "sha256": {
+        "own_5WP4326": "95BB3E6CAE51E1985EFA6028DAE1CAF6AFB8964742A5009FC05278A06284539A",
+        "OK4326": "08CAFD60D23F6B07D8803FDC396513E532CA8D01D7A3FB4E79FFA78C2114C24E",
+        "AC4329": "08CAFD60D23F6B07D8803FDC396513E532CA8D01D7A3FB4E79FFA78C2114C24E"
+      },
+      "different_bytes": {
+        "own_vs_OK4326": 942,
+        "own_vs_AC4329": 942,
+        "OK4326_vs_AC4329": 0
+      },
+      "own_equals_OK4326": false,
+      "own_equals_AC4329": false,
+      "OK4326_equals_AC4329": true,
+      "OK4326_vs_AC4329_diff_runs": []
+    },
+    "helper_1C0CA_1C4BA": {
+      "start_inclusive": 114890,
+      "start_hex": "0x1C0CA",
+      "end_exclusive": 115898,
+      "end_exclusive_hex": "0x1C4BA",
+      "length_bytes": 1008,
+      "sha256": {
+        "own_5WP4326": "DDEA8B72ED23690F1C7A43855474CCA426F6499E20610BAD31D2352AF3DD0E24",
+        "OK4326": "DDEA8B72ED23690F1C7A43855474CCA426F6499E20610BAD31D2352AF3DD0E24",
+        "AC4329": "DDEA8B72ED23690F1C7A43855474CCA426F6499E20610BAD31D2352AF3DD0E24"
+      },
+      "different_bytes": {
+        "own_vs_OK4326": 0,
+        "own_vs_AC4329": 0,
+        "OK4326_vs_AC4329": 0
+      },
+      "own_equals_OK4326": true,
+      "own_equals_AC4329": true,
+      "OK4326_equals_AC4329": true,
+      "OK4326_vs_AC4329_diff_runs": []
+    },
+    "code_1808C_180B0": {
+      "start_inclusive": 98444,
+      "start_hex": "0x1808C",
+      "end_exclusive": 98480,
+      "end_exclusive_hex": "0x180B0",
+      "length_bytes": 36,
+      "sha256": {
+        "own_5WP4326": "5C2330F231C7512E7CC37AE712207B402B15FD8889C874F90C3B3259E59C0DA4",
+        "OK4326": "5C2330F231C7512E7CC37AE712207B402B15FD8889C874F90C3B3259E59C0DA4",
+        "AC4329": "5C2330F231C7512E7CC37AE712207B402B15FD8889C874F90C3B3259E59C0DA4"
+      },
+      "different_bytes": {
+        "own_vs_OK4326": 0,
+        "own_vs_AC4329": 0,
+        "OK4326_vs_AC4329": 0
+      },
+      "own_equals_OK4326": true,
+      "own_equals_AC4329": true,
+      "OK4326_equals_AC4329": true,
+      "OK4326_vs_AC4329_diff_runs": []
+    },
+    "crc_plus_word_10000_125EC": {
+      "start_inclusive": 65536,
+      "start_hex": "0x10000",
+      "end_exclusive": 75244,
+      "end_exclusive_hex": "0x125EC",
+      "length_bytes": 9708,
+      "sha256": {
+        "own_5WP4326": "3B69B55FF52D5D2616DBF13053E31E1A94488E67864E2AFD429BEB8AE55AAAE3",
+        "OK4326": "3B69B55FF52D5D2616DBF13053E31E1A94488E67864E2AFD429BEB8AE55AAAE3",
+        "AC4329": "3979B95B4EA108F7FDD9B6F7C36011839268B593B94149D0DF5E8969562BCEAF"
+      },
+      "different_bytes": {
+        "own_vs_OK4326": 0,
+        "own_vs_AC4329": 382,
+        "OK4326_vs_AC4329": 382
+      },
+      "own_equals_OK4326": true,
+      "own_equals_AC4329": false,
+      "OK4326_equals_AC4329": false,
+      "OK4326_vs_AC4329_diff_runs": [
+        {
+          "start": 65543,
+          "end_inclusive": 65543,
+          "length": 1,
+          "start_hex": "0x10007",
+          "end_hex": "0x10007"
+        },
+        {
+          "start": 65666,
+          "end_inclusive": 65666,
+          "length": 1,
+          "start_hex": "0x10082",
+          "end_hex": "0x10082"
+        },
+        {
+          "start": 65767,
+          "end_inclusive": 65767,
+          "length": 1,
+          "start_hex": "0x100E7",
+          "end_hex": "0x100E7"
+        },
+        {
+          "start": 65841,
+          "end_inclusive": 65841,
+          "length": 1,
+          "start_hex": "0x10131",
+          "end_hex": "0x10131"
+        },
+        {
+          "start": 66062,
+          "end_inclusive": 66062,
+          "length": 1,
+          "start_hex": "0x1020E",
+          "end_hex": "0x1020E"
+        },
+        {
+          "start": 66070,
+          "end_inclusive": 66071,
+          "length": 2,
+          "start_hex": "0x10216",
+          "end_hex": "0x10217"
+        },
+        {
+          "start": 66198,
+          "end_inclusive": 66198,
+          "length": 1,
+          "start_hex": "0x10296",
+          "end_hex": "0x10296"
+        },
+        {
+          "start": 66200,
+          "end_inclusive": 66200,
+          "length": 1,
+          "start_hex": "0x10298",
+          "end_hex": "0x10298"
+        },
+        {
+          "start": 66202,
+          "end_inclusive": 66202,
+          "length": 1,
+          "start_hex": "0x1029A",
+          "end_hex": "0x1029A"
+        },
+        {
+          "start": 66204,
+          "end_inclusive": 66204,
+          "length": 1,
+          "start_hex": "0x1029C",
+          "end_hex": "0x1029C"
+        },
+        {
+          "start": 66206,
+          "end_inclusive": 66206,
+          "length": 1,
+          "start_hex": "0x1029E",
+          "end_hex": "0x1029E"
+        },
+        {
+          "start": 66208,
+          "end_inclusive": 66208,
+          "length": 1,
+          "start_hex": "0x102A0",
+          "end_hex": "0x102A0"
+        },
+        {
+          "start": 66210,
+          "end_inclusive": 66210,
+          "length": 1,
+          "start_hex": "0x102A2",
+          "end_hex": "0x102A2"
+        },
+        {
+          "start": 66212,
+          "end_inclusive": 66214,
+          "length": 3,
+          "start_hex": "0x102A4",
+          "end_hex": "0x102A6"
+        },
+        {
+          "start": 66216,
+          "end_inclusive": 66216,
+          "length": 1,
+          "start_hex": "0x102A8",
+          "end_hex": "0x102A8"
+        },
+        {
+          "start": 66226,
+          "end_inclusive": 66243,
+          "length": 18,
+          "start_hex": "0x102B2",
+          "end_hex": "0x102C3"
+        },
+        {
+          "start": 66508,
+          "end_inclusive": 66508,
+          "length": 1,
+          "start_hex": "0x103CC",
+          "end_hex": "0x103CC"
+        },
+        {
+          "start": 66525,
+          "end_inclusive": 66525,
+          "length": 1,
+          "start_hex": "0x103DD",
+          "end_hex": "0x103DD"
+        },
+        {
+          "start": 66527,
+          "end_inclusive": 66527,
+          "length": 1,
+          "start_hex": "0x103DF",
+          "end_hex": "0x103DF"
+        },
+        {
+          "start": 66534,
+          "end_inclusive": 66539,
+          "length": 6,
+          "start_hex": "0x103E6",
+          "end_hex": "0x103EB"
+        },
+        {
+          "start": 66564,
+          "end_inclusive": 66564,
+          "length": 1,
+          "start_hex": "0x10404",
+          "end_hex": "0x10404"
+        },
+        {
+          "start": 66566,
+          "end_inclusive": 66641,
+          "length": 76,
+          "start_hex": "0x10406",
+          "end_hex": "0x10451"
+        },
+        {
+          "start": 66684,
+          "end_inclusive": 66684,
+          "length": 1,
+          "start_hex": "0x1047C",
+          "end_hex": "0x1047C"
+        },
+        {
+          "start": 66686,
+          "end_inclusive": 66759,
+          "length": 74,
+          "start_hex": "0x1047E",
+          "end_hex": "0x104C7"
+        },
+        {
+          "start": 66804,
+          "end_inclusive": 66804,
+          "length": 1,
+          "start_hex": "0x104F4",
+          "end_hex": "0x104F4"
+        },
+        {
+          "start": 66806,
+          "end_inclusive": 66875,
+          "length": 70,
+          "start_hex": "0x104F6",
+          "end_hex": "0x1053B"
+        },
+        {
+          "start": 66924,
+          "end_inclusive": 66924,
+          "length": 1,
+          "start_hex": "0x1056C",
+          "end_hex": "0x1056C"
+        },
+        {
+          "start": 66926,
+          "end_inclusive": 66999,
+          "length": 74,
+          "start_hex": "0x1056E",
+          "end_hex": "0x105B7"
+        },
+        {
+          "start": 68496,
+          "end_inclusive": 68496,
+          "length": 1,
+          "start_hex": "0x10B90",
+          "end_hex": "0x10B90"
+        },
+        {
+          "start": 68913,
+          "end_inclusive": 68916,
+          "length": 4,
+          "start_hex": "0x10D31",
+          "end_hex": "0x10D34"
+        },
+        {
+          "start": 68920,
+          "end_inclusive": 68923,
+          "length": 4,
+          "start_hex": "0x10D38",
+          "end_hex": "0x10D3B"
+        },
+        {
+          "start": 68928,
+          "end_inclusive": 68931,
+          "length": 4,
+          "start_hex": "0x10D40",
+          "end_hex": "0x10D43"
+        },
+        {
+          "start": 68936,
+          "end_inclusive": 68938,
+          "length": 3,
+          "start_hex": "0x10D48",
+          "end_hex": "0x10D4A"
+        },
+        {
+          "start": 68952,
+          "end_inclusive": 68952,
+          "length": 1,
+          "start_hex": "0x10D58",
+          "end_hex": "0x10D58"
+        },
+        {
+          "start": 69222,
+          "end_inclusive": 69223,
+          "length": 2,
+          "start_hex": "0x10E66",
+          "end_hex": "0x10E67"
+        },
+        {
+          "start": 70940,
+          "end_inclusive": 70942,
+          "length": 3,
+          "start_hex": "0x1151C",
+          "end_hex": "0x1151E"
+        },
+        {
+          "start": 71025,
+          "end_inclusive": 71031,
+          "length": 7,
+          "start_hex": "0x11571",
+          "end_hex": "0x11577"
+        },
+        {
+          "start": 71034,
+          "end_inclusive": 71035,
+          "length": 2,
+          "start_hex": "0x1157A",
+          "end_hex": "0x1157B"
+        },
+        {
+          "start": 75096,
+          "end_inclusive": 75100,
+          "length": 5,
+          "start_hex": "0x12558",
+          "end_hex": "0x1255C"
+        },
+        {
+          "start": 75102,
+          "end_inclusive": 75102,
+          "length": 1,
+          "start_hex": "0x1255E",
+          "end_hex": "0x1255E"
+        },
+        {
+          "start": 75242,
+          "end_inclusive": 75243,
+          "length": 2,
+          "start_hex": "0x125EA",
+          "end_hex": "0x125EB"
+        }
+      ]
+    },
+    "upper_half_10000_20000": {
+      "start_inclusive": 65536,
+      "start_hex": "0x10000",
+      "end_exclusive": 131072,
+      "end_exclusive_hex": "0x20000",
+      "length_bytes": 65536,
+      "sha256": {
+        "own_5WP4326": "04E9E6099BC0900C8963FEA5F955D2B86CC019E7E528B6CE6235CAEE5615FF0B",
+        "OK4326": "04E9E6099BC0900C8963FEA5F955D2B86CC019E7E528B6CE6235CAEE5615FF0B",
+        "AC4329": "C4BFFE5B2146E9E33CE2FF231281103BCEF009C5C4573F7BD285F60BEADB6BA2"
+      },
+      "different_bytes": {
+        "own_vs_OK4326": 0,
+        "own_vs_AC4329": 383,
+        "OK4326_vs_AC4329": 383
+      },
+      "own_equals_OK4326": true,
+      "own_equals_AC4329": false,
+      "OK4326_equals_AC4329": false,
+      "OK4326_vs_AC4329_diff_runs": [
+        {
+          "start": 65543,
+          "end_inclusive": 65543,
+          "length": 1,
+          "start_hex": "0x10007",
+          "end_hex": "0x10007"
+        },
+        {
+          "start": 65666,
+          "end_inclusive": 65666,
+          "length": 1,
+          "start_hex": "0x10082",
+          "end_hex": "0x10082"
+        },
+        {
+          "start": 65767,
+          "end_inclusive": 65767,
+          "length": 1,
+          "start_hex": "0x100E7",
+          "end_hex": "0x100E7"
+        },
+        {
+          "start": 65841,
+          "end_inclusive": 65841,
+          "length": 1,
+          "start_hex": "0x10131",
+          "end_hex": "0x10131"
+        },
+        {
+          "start": 66062,
+          "end_inclusive": 66062,
+          "length": 1,
+          "start_hex": "0x1020E",
+          "end_hex": "0x1020E"
+        },
+        {
+          "start": 66070,
+          "end_inclusive": 66071,
+          "length": 2,
+          "start_hex": "0x10216",
+          "end_hex": "0x10217"
+        },
+        {
+          "start": 66198,
+          "end_inclusive": 66198,
+          "length": 1,
+          "start_hex": "0x10296",
+          "end_hex": "0x10296"
+        },
+        {
+          "start": 66200,
+          "end_inclusive": 66200,
+          "length": 1,
+          "start_hex": "0x10298",
+          "end_hex": "0x10298"
+        },
+        {
+          "start": 66202,
+          "end_inclusive": 66202,
+          "length": 1,
+          "start_hex": "0x1029A",
+          "end_hex": "0x1029A"
+        },
+        {
+          "start": 66204,
+          "end_inclusive": 66204,
+          "length": 1,
+          "start_hex": "0x1029C",
+          "end_hex": "0x1029C"
+        },
+        {
+          "start": 66206,
+          "end_inclusive": 66206,
+          "length": 1,
+          "start_hex": "0x1029E",
+          "end_hex": "0x1029E"
+        },
+        {
+          "start": 66208,
+          "end_inclusive": 66208,
+          "length": 1,
+          "start_hex": "0x102A0",
+          "end_hex": "0x102A0"
+        },
+        {
+          "start": 66210,
+          "end_inclusive": 66210,
+          "length": 1,
+          "start_hex": "0x102A2",
+          "end_hex": "0x102A2"
+        },
+        {
+          "start": 66212,
+          "end_inclusive": 66214,
+          "length": 3,
+          "start_hex": "0x102A4",
+          "end_hex": "0x102A6"
+        },
+        {
+          "start": 66216,
+          "end_inclusive": 66216,
+          "length": 1,
+          "start_hex": "0x102A8",
+          "end_hex": "0x102A8"
+        },
+        {
+          "start": 66226,
+          "end_inclusive": 66243,
+          "length": 18,
+          "start_hex": "0x102B2",
+          "end_hex": "0x102C3"
+        },
+        {
+          "start": 66508,
+          "end_inclusive": 66508,
+          "length": 1,
+          "start_hex": "0x103CC",
+          "end_hex": "0x103CC"
+        },
+        {
+          "start": 66525,
+          "end_inclusive": 66525,
+          "length": 1,
+          "start_hex": "0x103DD",
+          "end_hex": "0x103DD"
+        },
+        {
+          "start": 66527,
+          "end_inclusive": 66527,
+          "length": 1,
+          "start_hex": "0x103DF",
+          "end_hex": "0x103DF"
+        },
+        {
+          "start": 66534,
+          "end_inclusive": 66539,
+          "length": 6,
+          "start_hex": "0x103E6",
+          "end_hex": "0x103EB"
+        },
+        {
+          "start": 66564,
+          "end_inclusive": 66564,
+          "length": 1,
+          "start_hex": "0x10404",
+          "end_hex": "0x10404"
+        },
+        {
+          "start": 66566,
+          "end_inclusive": 66641,
+          "length": 76,
+          "start_hex": "0x10406",
+          "end_hex": "0x10451"
+        },
+        {
+          "start": 66684,
+          "end_inclusive": 66684,
+          "length": 1,
+          "start_hex": "0x1047C",
+          "end_hex": "0x1047C"
+        },
+        {
+          "start": 66686,
+          "end_inclusive": 66759,
+          "length": 74,
+          "start_hex": "0x1047E",
+          "end_hex": "0x104C7"
+        },
+        {
+          "start": 66804,
+          "end_inclusive": 66804,
+          "length": 1,
+          "start_hex": "0x104F4",
+          "end_hex": "0x104F4"
+        },
+        {
+          "start": 66806,
+          "end_inclusive": 66875,
+          "length": 70,
+          "start_hex": "0x104F6",
+          "end_hex": "0x1053B"
+        },
+        {
+          "start": 66924,
+          "end_inclusive": 66924,
+          "length": 1,
+          "start_hex": "0x1056C",
+          "end_hex": "0x1056C"
+        },
+        {
+          "start": 66926,
+          "end_inclusive": 66999,
+          "length": 74,
+          "start_hex": "0x1056E",
+          "end_hex": "0x105B7"
+        },
+        {
+          "start": 68496,
+          "end_inclusive": 68496,
+          "length": 1,
+          "start_hex": "0x10B90",
+          "end_hex": "0x10B90"
+        },
+        {
+          "start": 68913,
+          "end_inclusive": 68916,
+          "length": 4,
+          "start_hex": "0x10D31",
+          "end_hex": "0x10D34"
+        },
+        {
+          "start": 68920,
+          "end_inclusive": 68923,
+          "length": 4,
+          "start_hex": "0x10D38",
+          "end_hex": "0x10D3B"
+        },
+        {
+          "start": 68928,
+          "end_inclusive": 68931,
+          "length": 4,
+          "start_hex": "0x10D40",
+          "end_hex": "0x10D43"
+        },
+        {
+          "start": 68936,
+          "end_inclusive": 68938,
+          "length": 3,
+          "start_hex": "0x10D48",
+          "end_hex": "0x10D4A"
+        },
+        {
+          "start": 68952,
+          "end_inclusive": 68952,
+          "length": 1,
+          "start_hex": "0x10D58",
+          "end_hex": "0x10D58"
+        },
+        {
+          "start": 69222,
+          "end_inclusive": 69223,
+          "length": 2,
+          "start_hex": "0x10E66",
+          "end_hex": "0x10E67"
+        },
+        {
+          "start": 70940,
+          "end_inclusive": 70942,
+          "length": 3,
+          "start_hex": "0x1151C",
+          "end_hex": "0x1151E"
+        },
+        {
+          "start": 71025,
+          "end_inclusive": 71031,
+          "length": 7,
+          "start_hex": "0x11571",
+          "end_hex": "0x11577"
+        },
+        {
+          "start": 71034,
+          "end_inclusive": 71035,
+          "length": 2,
+          "start_hex": "0x1157A",
+          "end_hex": "0x1157B"
+        },
+        {
+          "start": 75096,
+          "end_inclusive": 75100,
+          "length": 5,
+          "start_hex": "0x12558",
+          "end_hex": "0x1255C"
+        },
+        {
+          "start": 75102,
+          "end_inclusive": 75102,
+          "length": 1,
+          "start_hex": "0x1255E",
+          "end_hex": "0x1255E"
+        },
+        {
+          "start": 75242,
+          "end_inclusive": 75243,
+          "length": 2,
+          "start_hex": "0x125EA",
+          "end_hex": "0x125EB"
+        },
+        {
+          "start": 98310,
+          "end_inclusive": 98310,
+          "length": 1,
+          "start_hex": "0x18006",
+          "end_hex": "0x18006"
+        }
+      ]
+    }
+  },
+  "instruction_evidence_rule": {
+    "OWN_PRESENT": "Attribute an instruction to own 5WP4326 only when its raw bytes exist at that own offset and the incoming path is present in own bytes under an explicitly stated address mapping. Byte presence alone does not prove reachability or physical CPU-to-file mapping.",
+    "COMMON_REFERENCE_ONLY": "If a complete path exists in OK4326/AC4329 but own bytes at its entry or edge lie in an FF block, classify execution evidence for own as COMMON_REFERENCE_ONLY until independent read or board mapping resolves it.",
+    "example_0x4110": "OK4326/AC4329 have a function at 0x4110 that contains the map branch; own byte at 0x4110 is FF. The CALLS-like sequence at 0x151EA alone does not prove own executes this reference function.",
+    "repaired_binary_created": false
+  },
+  "source_integrity_before_after": {
+    "all_inputs_unchanged": true,
+    "files": {
+      "01_Originalni_dumpy/AM27C010@PLCC32(0).BIN": {
+        "before": {
+          "length_bytes": 131072,
+          "sha256": "67BAA02CFBE5416D2473581156769A3996FFBA78FBD8342ED33129A7C96A6D06"
+        },
+        "after": {
+          "length_bytes": 131072,
+          "sha256": "67BAA02CFBE5416D2473581156769A3996FFBA78FBD8342ED33129A7C96A6D06"
+        },
+        "unchanged": true
+      },
+      "01_Originalni_dumpy/AM27C010@PLCC32(1).BIN": {
+        "before": {
+          "length_bytes": 131072,
+          "sha256": "67BAA02CFBE5416D2473581156769A3996FFBA78FBD8342ED33129A7C96A6D06"
+        },
+        "after": {
+          "length_bytes": 131072,
+          "sha256": "67BAA02CFBE5416D2473581156769A3996FFBA78FBD8342ED33129A7C96A6D06"
+        },
+        "unchanged": true
+      },
+      "01_Originalni_dumpy/AM27C010@PLCC32(3).BIN": {
+        "before": {
+          "length_bytes": 131072,
+          "sha256": "67BAA02CFBE5416D2473581156769A3996FFBA78FBD8342ED33129A7C96A6D06"
+        },
+        "after": {
+          "length_bytes": 131072,
+          "sha256": "67BAA02CFBE5416D2473581156769A3996FFBA78FBD8342ED33129A7C96A6D06"
+        },
+        "unchanged": true
+      },
+      "01_Originalni_dumpy/AM27C010@PLCC32(1.3MPI 50kw)(klimatizace)(5WP4329 06)(047 906 030 N)(Benzin SIMONS2.3D.BIN": {
+        "before": {
+          "length_bytes": 131072,
+          "sha256": "5016EE83EE804A98D2BBA5FEAB3D0C9E0C6F65E5FAE411E61BFEB1291B278056"
+        },
+        "after": {
+          "length_bytes": 131072,
+          "sha256": "5016EE83EE804A98D2BBA5FEAB3D0C9E0C6F65E5FAE411E61BFEB1291B278056"
+        },
+        "unchanged": true
+      },
+      "02_Stazene_podklady/OKSkodn___S.4326": {
+        "before": {
+          "length_bytes": 131072,
+          "sha256": "C852F0D413A6C8B5BDB2DDA33B7C1FD7010CE78A486FBEC67E8CA70BEC179FA7"
+        },
+        "after": {
+          "length_bytes": 131072,
+          "sha256": "C852F0D413A6C8B5BDB2DDA33B7C1FD7010CE78A486FBEC67E8CA70BEC179FA7"
+        },
+        "unchanged": true
+      }
+    }
+  },
+  "limits": [
+    "Repeated reads on the same T48 establish repeatability, not independent correctness.",
+    "Stable FF bytes and user-reported normal vehicle operation do not establish whether the FF blocks are intentional, a T48 read issue, or an external CPU/ROM mapping effect.",
+    "CRC covers only the specified range and stored fields; it does not check the lower FF blocks.",
+    "No claim of 100% read correctness, verified physical memory mapping, or a safe image for flashing is made."
+  ]
+}

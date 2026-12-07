@@ -1,0 +1,197 @@
+{
+  "title": "Corrected E142/E146 source and operand audit for fuel base scale",
+  "date": "2026-11-04",
+  "scope": "Read-only static analysis; no BIN writes, no hardware access, no Ghidra DB writes",
+  "isa_operand_modes": {
+    "cmp_opcode_42": "direct memory operand (cmem)",
+    "cmp_opcode_46": "16-bit immediate (cdata16)",
+    "mov_opcode_F2": "direct memory operand (cmem)",
+    "mov_opcode_E6": "16-bit immediate (cdata16)",
+    "isa_table_sha256": "552b125f121fac08439d6b76ba00ffdd6f7a020edf7f964be29fd12b82d2b9af"
+  },
+  "address_context": {
+    "normal_dpp0": 4,
+    "mapping": "file_offset = 0x10000 + logical_address",
+    "condition": "normal startup sets DPP0=4; global preservation through every alternate path is not asserted",
+    "audit_sha256": "a2a4080b4ca418e7bb40d259ffb91aa40b2acbabca705ff62e30f4f7e042a30f"
+  },
+  "rom_operands": [
+    {
+      "logical": "0x0116",
+      "file_offset": "0x10116",
+      "raw": "9d 0f",
+      "byte_used": "0x9d",
+      "decimal": 157,
+      "code_anchor": "BE06 CMPB RL4,mem[0116]"
+    },
+    {
+      "logical": "0x01fe",
+      "file_offset": "0x101fe",
+      "raw": "00 c0",
+      "u16le": "0xc000",
+      "decimal": 49152,
+      "code_anchor": "BE40/BE50/BE74/BE84 MOV R4,mem[01fe]; ADD #0x8000 gives 0x4000 modulo 16 bits"
+    },
+    {
+      "logical": "0x0210",
+      "file_offset": "0x10210",
+      "raw": "78 05",
+      "u16le": "0x0578",
+      "decimal": 1400,
+      "code_anchor": "BE32/BE66 MOV R13,mem[0210]; BE9E CMP R7,mem[0210]"
+    },
+    {
+      "logical": "0x021e",
+      "file_offset": "0x1021e",
+      "raw": "5e 80",
+      "u16le": "0x805e",
+      "decimal": 32862,
+      "code_anchor": "DAA6, BEB0"
+    },
+    {
+      "logical": "0x0220",
+      "file_offset": "0x10220",
+      "raw": "a2 7f",
+      "u16le": "0x7fa2",
+      "decimal": 32674,
+      "code_anchor": "DA9C, BEA8"
+    },
+    {
+      "logical": "0x0222",
+      "file_offset": "0x10222",
+      "raw": "66 a6",
+      "u16le": "0xa666",
+      "decimal": 42598,
+      "code_anchor": "DACC"
+    },
+    {
+      "logical": "0x0224",
+      "file_offset": "0x10224",
+      "raw": "66 66",
+      "u16le": "0x6666",
+      "decimal": 26214,
+      "code_anchor": "DAC2"
+    }
+  ],
+  "da80_validation": {
+    "checksum_helper": "DF6A reads u8(E604..E607), returns 1 + sum(bytes); compare with word E608",
+    "checksum_failure_or_0149_eq_1": "DAE6 writes E13A=E142=0x8000",
+    "e604_acceptance": {
+      "comparisons": [
+        "E604 >= ROM[0x0220] = 0x7fa2",
+        "E604 <= ROM[0x021e] = 0x805e"
+      ],
+      "inclusive_range": [
+        "0x7fa2",
+        "0x805e"
+      ],
+      "outside_action": "E13A=0x8000"
+    },
+    "e606_to_e142_acceptance": {
+      "comparisons": [
+        "E606 >= ROM[0x0224] = 0x6666",
+        "E606 <= ROM[0x0222] = 0xa666"
+      ],
+      "inclusive_range": [
+        "0x6666",
+        "0xa666"
+      ],
+      "inside_action": "E142=E606",
+      "outside_action": "E142=0x8000"
+    },
+    "old_immediate_interpretation": "rejected: opcode 0x42 is cmem, not cdata16"
+  },
+  "e142_e146_initialization_and_writer": {
+    "initializer": "B006",
+    "initializer_callers": [
+      "0x7300",
+      "0x7466",
+      "0x8dae"
+    ],
+    "E146_init": {
+      "value": "0x8000",
+      "condition": "unconditional store at B05C"
+    },
+    "E142_init": {
+      "value": "0x8000",
+      "condition": "only when low-bitoff operand 0x14.15 is clear; maps to IRAM FD28.15"
+    },
+    "E142_runtime_source": "DA80 copies validated E606, otherwise restores 0x8000",
+    "E146_runtime_source": "B1C4-B1D0 derives B92C(E130,E1B2) and stores through R9+0x1c when R9=E12A",
+    "E144_warm": "(u16(E142) >> 4) + (u16(E146) >> 4)",
+    "neutral_inputs": {
+      "E142": "0x8000",
+      "E146": "0x8000",
+      "E144": "0x1000",
+      "E144_over_4096": 1.0
+    },
+    "neutral_cold_case": {
+      "E142": "0x8000",
+      "E146": "0x8000",
+      "E15F": "any u8",
+      "E144": "0x1000"
+    },
+    "pointer_condition": "B0CA sets R9=E12A only when FD3C.A is clear"
+  },
+  "e13a_to_e13e_side_chain": {
+    "E13A_validated_range": [
+      "0x7fa2",
+      "0x805e"
+    ],
+    "center": "0x8000",
+    "max_abs_deviation": 94,
+    "group000_field6_formula": "E67F = floor(abs(E13A - 0x8000) / 2)",
+    "E67F_max_for_this_range": 47,
+    "manual_group000_field6": "display range 0..63 corresponds to +0.5 ms; no exact linear code-to-ms mapping established here",
+    "warm_BDF4_before_clamp": "sign(dev) * floor(abs(dev) * ROM[0x0210] / E002)",
+    "warm_factor_rom_value": 1400,
+    "optional_C1D0_clamp_condition": "FD28.15 set and E002 < ROM[0x0210]",
+    "optional_C1D0_bounds": [
+      "-94",
+      "+94"
+    ],
+    "illustrative_only_E002": [
+      760,
+      820
+    ],
+    "max_abs_E13E_before_optional_clamp": [
+      160,
+      173
+    ],
+    "max_abs_E13E_after_optional_clamp": 94,
+    "unit_conclusion": "not an independent physical calibration; manual display range, runtime branch, later gain, and clamp conditions do not form a unique time anchor",
+    "if_effective_G_at45E0_4096_before_later_modifiers": {
+      "without_C1D0": [
+        320,
+        346
+      ],
+      "with_C1D0_max": 188
+    }
+  },
+  "guard_decode": {
+    "address": "0x8e38",
+    "raw": "9a 03 31 80",
+    "old_perl_label": "DPP3.8",
+    "correct_low_bitoff": "IRAM FD06.8",
+    "callsite": "DA80 at 0x8e64 executes when FD06.8 is set"
+  },
+  "source_sha256": {
+    "own_5wp4326_bin": "67baa02cfbe5416d2473581156769a3996ffba78fbd8342ed33129a7c96a6d06",
+    "ok4326_reference_bin": "c852f0d413a6c8b5bdb2dda33b7c1fd7010ce78a486fbec67e8ca70bec179fa7",
+    "ac4329_reference_bin": "5016ee83ee804a98d2bba5feab3d0c9e0c6f65e5fae411e61bfeb1291b278056",
+    "ok4326_raw_disassembly": "236e373352986ac63dfd93b5508ae022d7ce9ee8229144b440627b7b9c1fb2c0",
+    "fuel_unit_chain_context": "dfd51c9883bf3caea6b2a8902962b780e1223940a0cfd62a03fbf64ec87edb71",
+    "bit_address_errata": "1174bcd476e73d496ba5a607155b78e6b3bc253fc21c8021944a0eab8cf43853",
+    "rpm_chain": "6a04ec4595ed5e2bbf883a8d94e1762774ee05cc0be2c5178ad06696a74b780c",
+    "diagnostic_value_chain": "4cdfaaf358ddb229cf9bde147a66082b6adc5f11b5e5e6868a976b3e3e8d3648",
+    "manual_group000_image": "6b59df28243213f9821ad485a73565f9c8def4e21bd9717fb6c9bbc61163bbb3"
+  },
+  "normal_path_update_2026_11_05": {
+    "initial_E0EC": 4096,
+    "right_shift_at4552": 1,
+    "neutral_effective_G_at45E0": 2048,
+    "neutral_multiplier": 1,
+    "reference": "fuel_factor_paths.json",
+    "note": "Do not attribute effectiveG=4096 factor2 examples to the initial4096 setup."
+  }
+}

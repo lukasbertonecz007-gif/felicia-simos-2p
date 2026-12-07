@@ -1,0 +1,4 @@
+address	was_instruction	disassemble_result
+00AEF2	false	true
+00AEFC	true	true
+00AFB6	true	true

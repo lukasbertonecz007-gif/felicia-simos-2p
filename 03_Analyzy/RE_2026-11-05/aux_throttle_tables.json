@@ -1,0 +1,1254 @@
+{
+  "date": "2026-11-05",
+  "image_manifest": {
+    "own_5WP4326": {
+      "path": "01_Originalni_dumpy/AM27C010@PLCC32(0).BIN",
+      "length_bytes": 131072,
+      "sha256": "67BAA02CFBE5416D2473581156769A3996FFBA78FBD8342ED33129A7C96A6D06"
+    },
+    "OK4326": {
+      "path": "02_Stazene_podklady/OKSkodn___S.4326",
+      "length_bytes": 131072,
+      "sha256": "C852F0D413A6C8B5BDB2DDA33B7C1FD7010CE78A486FBEC67E8CA70BEC179FA7"
+    },
+    "AC4329": {
+      "path": "01_Originalni_dumpy/AM27C010@PLCC32(1.3MPI 50kw)(klimatizace)(5WP4329 06)(047 906 030 N)(Benzin SIMONS2.3D.BIN",
+      "length_bytes": 131072,
+      "sha256": "5016EE83EE804A98D2BBA5FEAB3D0C9E0C6F65E5FAE411E61BFEB1291B278056"
+    }
+  },
+  "raw_anchor_checks": 48,
+  "tables": [
+    {
+      "table_offset": 70932,
+      "table_offset_hex": "0x11514",
+      "value_encoding": "u8",
+      "dimensions": [
+        6
+      ],
+      "cell_count": 6,
+      "lookup_mode": "interpolating",
+      "per_image": {
+        "own_5WP4326": {
+          "raw_hex": "000000000000",
+          "sha256": "B0F66ADC83641586656866813FD9DD0B8EBB63796075661BA45D1AA8089E1D44",
+          "values_raw": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "axes": [
+            {
+              "offset": 67187,
+              "encoding": "u8",
+              "count": 6,
+              "nodes_raw": [
+                24,
+                44,
+                64,
+                91,
+                117,
+                171
+              ],
+              "raw_hex": "06182C405B75AB"
+            }
+          ]
+        },
+        "OK4326": {
+          "raw_hex": "000000000000",
+          "sha256": "B0F66ADC83641586656866813FD9DD0B8EBB63796075661BA45D1AA8089E1D44",
+          "values_raw": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "axes": [
+            {
+              "offset": 67187,
+              "encoding": "u8",
+              "count": 6,
+              "nodes_raw": [
+                24,
+                44,
+                64,
+                91,
+                117,
+                171
+              ],
+              "raw_hex": "06182C405B75AB"
+            }
+          ]
+        },
+        "AC4329": {
+          "raw_hex": "000000000000",
+          "sha256": "B0F66ADC83641586656866813FD9DD0B8EBB63796075661BA45D1AA8089E1D44",
+          "values_raw": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "axes": [
+            {
+              "offset": 67187,
+              "encoding": "u8",
+              "count": 6,
+              "nodes_raw": [
+                24,
+                44,
+                64,
+                91,
+                117,
+                171
+              ],
+              "raw_hex": "06182C405B75AB"
+            }
+          ]
+        }
+      },
+      "destination": "E08C",
+      "stored_scale": 256,
+      "variant": "FD18.15=1",
+      "selector": "FD18&0x50==0",
+      "callsite": "0x1570C",
+      "role": "Temperature-dependent internal opening request component",
+      "output_unit": "Internal component counts = interpolated byte*256"
+    },
+    {
+      "table_offset": 71926,
+      "table_offset_hex": "0x118F6",
+      "value_encoding": "u8",
+      "dimensions": [
+        6
+      ],
+      "cell_count": 6,
+      "lookup_mode": "interpolating",
+      "per_image": {
+        "own_5WP4326": {
+          "raw_hex": "4F483C2D240A",
+          "sha256": "7316B45D01E9FC9B4CD10DB21770C65B7E4CD43FC65085B553E5E1D681D7CB40",
+          "values_raw": [
+            79,
+            72,
+            60,
+            45,
+            36,
+            10
+          ],
+          "axes": [
+            {
+              "offset": 67187,
+              "encoding": "u8",
+              "count": 6,
+              "nodes_raw": [
+                24,
+                44,
+                64,
+                91,
+                117,
+                171
+              ],
+              "raw_hex": "06182C405B75AB"
+            }
+          ]
+        },
+        "OK4326": {
+          "raw_hex": "4F483C2D240A",
+          "sha256": "7316B45D01E9FC9B4CD10DB21770C65B7E4CD43FC65085B553E5E1D681D7CB40",
+          "values_raw": [
+            79,
+            72,
+            60,
+            45,
+            36,
+            10
+          ],
+          "axes": [
+            {
+              "offset": 67187,
+              "encoding": "u8",
+              "count": 6,
+              "nodes_raw": [
+                24,
+                44,
+                64,
+                91,
+                117,
+                171
+              ],
+              "raw_hex": "06182C405B75AB"
+            }
+          ]
+        },
+        "AC4329": {
+          "raw_hex": "4F483C2D240A",
+          "sha256": "7316B45D01E9FC9B4CD10DB21770C65B7E4CD43FC65085B553E5E1D681D7CB40",
+          "values_raw": [
+            79,
+            72,
+            60,
+            45,
+            36,
+            10
+          ],
+          "axes": [
+            {
+              "offset": 67187,
+              "encoding": "u8",
+              "count": 6,
+              "nodes_raw": [
+                24,
+                44,
+                64,
+                91,
+                117,
+                171
+              ],
+              "raw_hex": "06182C405B75AB"
+            }
+          ]
+        }
+      },
+      "destination": "E090",
+      "stored_scale": 256,
+      "variant": "FD18.15=1",
+      "selector": "FD18&0x50==0x10",
+      "callsite": "0x1571C",
+      "role": "Temperature-dependent internal opening request component",
+      "output_unit": "Internal component counts = interpolated byte*256"
+    },
+    {
+      "table_offset": 70792,
+      "table_offset_hex": "0x11488",
+      "value_encoding": "u8",
+      "dimensions": [
+        6
+      ],
+      "cell_count": 6,
+      "lookup_mode": "interpolating",
+      "per_image": {
+        "own_5WP4326": {
+          "raw_hex": "000000000000",
+          "sha256": "B0F66ADC83641586656866813FD9DD0B8EBB63796075661BA45D1AA8089E1D44",
+          "values_raw": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "axes": [
+            {
+              "offset": 67187,
+              "encoding": "u8",
+              "count": 6,
+              "nodes_raw": [
+                24,
+                44,
+                64,
+                91,
+                117,
+                171
+              ],
+              "raw_hex": "06182C405B75AB"
+            }
+          ]
+        },
+        "OK4326": {
+          "raw_hex": "000000000000",
+          "sha256": "B0F66ADC83641586656866813FD9DD0B8EBB63796075661BA45D1AA8089E1D44",
+          "values_raw": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "axes": [
+            {
+              "offset": 67187,
+              "encoding": "u8",
+              "count": 6,
+              "nodes_raw": [
+                24,
+                44,
+                64,
+                91,
+                117,
+                171
+              ],
+              "raw_hex": "06182C405B75AB"
+            }
+          ]
+        },
+        "AC4329": {
+          "raw_hex": "000000000000",
+          "sha256": "B0F66ADC83641586656866813FD9DD0B8EBB63796075661BA45D1AA8089E1D44",
+          "values_raw": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "axes": [
+            {
+              "offset": 67187,
+              "encoding": "u8",
+              "count": 6,
+              "nodes_raw": [
+                24,
+                44,
+                64,
+                91,
+                117,
+                171
+              ],
+              "raw_hex": "06182C405B75AB"
+            }
+          ]
+        }
+      },
+      "destination": "E08E",
+      "stored_scale": 256,
+      "variant": "FD18.15=1",
+      "selector": "FD18&0x50==0x40",
+      "callsite": "0x1572C",
+      "role": "Temperature-dependent internal opening request component",
+      "output_unit": "Internal component counts = interpolated byte*256"
+    },
+    {
+      "table_offset": 71920,
+      "table_offset_hex": "0x118F0",
+      "value_encoding": "u8",
+      "dimensions": [
+        6
+      ],
+      "cell_count": 6,
+      "lookup_mode": "interpolating",
+      "per_image": {
+        "own_5WP4326": {
+          "raw_hex": "000000000000",
+          "sha256": "B0F66ADC83641586656866813FD9DD0B8EBB63796075661BA45D1AA8089E1D44",
+          "values_raw": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "axes": [
+            {
+              "offset": 67187,
+              "encoding": "u8",
+              "count": 6,
+              "nodes_raw": [
+                24,
+                44,
+                64,
+                91,
+                117,
+                171
+              ],
+              "raw_hex": "06182C405B75AB"
+            }
+          ]
+        },
+        "OK4326": {
+          "raw_hex": "000000000000",
+          "sha256": "B0F66ADC83641586656866813FD9DD0B8EBB63796075661BA45D1AA8089E1D44",
+          "values_raw": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "axes": [
+            {
+              "offset": 67187,
+              "encoding": "u8",
+              "count": 6,
+              "nodes_raw": [
+                24,
+                44,
+                64,
+                91,
+                117,
+                171
+              ],
+              "raw_hex": "06182C405B75AB"
+            }
+          ]
+        },
+        "AC4329": {
+          "raw_hex": "000000000000",
+          "sha256": "B0F66ADC83641586656866813FD9DD0B8EBB63796075661BA45D1AA8089E1D44",
+          "values_raw": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "axes": [
+            {
+              "offset": 67187,
+              "encoding": "u8",
+              "count": 6,
+              "nodes_raw": [
+                24,
+                44,
+                64,
+                91,
+                117,
+                171
+              ],
+              "raw_hex": "06182C405B75AB"
+            }
+          ]
+        }
+      },
+      "destination": "E092",
+      "stored_scale": 256,
+      "variant": "FD18.15=1",
+      "selector": "FD18&0x50==0x50",
+      "callsite": "0x1573C",
+      "role": "Temperature-dependent internal opening request component",
+      "output_unit": "Internal component counts = interpolated byte*256"
+    },
+    {
+      "table_offset": 69238,
+      "table_offset_hex": "0x10E76",
+      "value_encoding": "u8",
+      "dimensions": [
+        6
+      ],
+      "cell_count": 6,
+      "lookup_mode": "interpolating",
+      "per_image": {
+        "own_5WP4326": {
+          "raw_hex": "000000000000",
+          "sha256": "B0F66ADC83641586656866813FD9DD0B8EBB63796075661BA45D1AA8089E1D44",
+          "values_raw": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "axes": [
+            {
+              "offset": 67187,
+              "encoding": "u8",
+              "count": 6,
+              "nodes_raw": [
+                24,
+                44,
+                64,
+                91,
+                117,
+                171
+              ],
+              "raw_hex": "06182C405B75AB"
+            }
+          ]
+        },
+        "OK4326": {
+          "raw_hex": "000000000000",
+          "sha256": "B0F66ADC83641586656866813FD9DD0B8EBB63796075661BA45D1AA8089E1D44",
+          "values_raw": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "axes": [
+            {
+              "offset": 67187,
+              "encoding": "u8",
+              "count": 6,
+              "nodes_raw": [
+                24,
+                44,
+                64,
+                91,
+                117,
+                171
+              ],
+              "raw_hex": "06182C405B75AB"
+            }
+          ]
+        },
+        "AC4329": {
+          "raw_hex": "000000000000",
+          "sha256": "B0F66ADC83641586656866813FD9DD0B8EBB63796075661BA45D1AA8089E1D44",
+          "values_raw": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "axes": [
+            {
+              "offset": 67187,
+              "encoding": "u8",
+              "count": 6,
+              "nodes_raw": [
+                24,
+                44,
+                64,
+                91,
+                117,
+                171
+              ],
+              "raw_hex": "06182C405B75AB"
+            }
+          ]
+        }
+      },
+      "destination": "E0A0",
+      "stored_scale": 256,
+      "variant": "FD18.15=1",
+      "selector": "reserve value for E09E path",
+      "callsite": "0x1574C",
+      "role": "Temperature-dependent internal opening request component",
+      "output_unit": "Internal component counts = interpolated byte*256"
+    },
+    {
+      "table_offset": 70938,
+      "table_offset_hex": "0x1151A",
+      "value_encoding": "u8",
+      "dimensions": [
+        6
+      ],
+      "cell_count": 6,
+      "lookup_mode": "interpolating",
+      "per_image": {
+        "own_5WP4326": {
+          "raw_hex": "6640311B1100",
+          "sha256": "CA855010E4E15A5DB0342355FEDA74D449C18A9132CFDC46924FBF8F3F4CFEDA",
+          "values_raw": [
+            102,
+            64,
+            49,
+            27,
+            17,
+            0
+          ],
+          "axes": [
+            {
+              "offset": 67187,
+              "encoding": "u8",
+              "count": 6,
+              "nodes_raw": [
+                24,
+                44,
+                64,
+                91,
+                117,
+                171
+              ],
+              "raw_hex": "06182C405B75AB"
+            }
+          ]
+        },
+        "OK4326": {
+          "raw_hex": "6640311B1100",
+          "sha256": "CA855010E4E15A5DB0342355FEDA74D449C18A9132CFDC46924FBF8F3F4CFEDA",
+          "values_raw": [
+            102,
+            64,
+            49,
+            27,
+            17,
+            0
+          ],
+          "axes": [
+            {
+              "offset": 67187,
+              "encoding": "u8",
+              "count": 6,
+              "nodes_raw": [
+                24,
+                44,
+                64,
+                91,
+                117,
+                171
+              ],
+              "raw_hex": "06182C405B75AB"
+            }
+          ]
+        },
+        "AC4329": {
+          "raw_hex": "664030190E00",
+          "sha256": "7734843DA8B4183E53A4737D55FD491C809E2836BF0A954DACF2371C6841F059",
+          "values_raw": [
+            102,
+            64,
+            48,
+            25,
+            14,
+            0
+          ],
+          "axes": [
+            {
+              "offset": 67187,
+              "encoding": "u8",
+              "count": 6,
+              "nodes_raw": [
+                24,
+                44,
+                64,
+                91,
+                117,
+                171
+              ],
+              "raw_hex": "06182C405B75AB"
+            }
+          ]
+        }
+      },
+      "destination": "E08C",
+      "stored_scale": 256,
+      "variant": "FD18.15=0",
+      "selector": "FD18&0x50==0",
+      "callsite": "0x1579A",
+      "role": "Temperature-dependent internal opening request component",
+      "output_unit": "Internal component counts = interpolated byte*256"
+    },
+    {
+      "table_offset": 70798,
+      "table_offset_hex": "0x1148E",
+      "value_encoding": "u8",
+      "dimensions": [
+        6
+      ],
+      "cell_count": 6,
+      "lookup_mode": "interpolating",
+      "per_image": {
+        "own_5WP4326": {
+          "raw_hex": "8C6B4631230B",
+          "sha256": "D562881A2D1F15B25B9440D7A04354A3598B11696A5FB5F706423AFB1A26374A",
+          "values_raw": [
+            140,
+            107,
+            70,
+            49,
+            35,
+            11
+          ],
+          "axes": [
+            {
+              "offset": 67187,
+              "encoding": "u8",
+              "count": 6,
+              "nodes_raw": [
+                24,
+                44,
+                64,
+                91,
+                117,
+                171
+              ],
+              "raw_hex": "06182C405B75AB"
+            }
+          ]
+        },
+        "OK4326": {
+          "raw_hex": "8C6B4631230B",
+          "sha256": "D562881A2D1F15B25B9440D7A04354A3598B11696A5FB5F706423AFB1A26374A",
+          "values_raw": [
+            140,
+            107,
+            70,
+            49,
+            35,
+            11
+          ],
+          "axes": [
+            {
+              "offset": 67187,
+              "encoding": "u8",
+              "count": 6,
+              "nodes_raw": [
+                24,
+                44,
+                64,
+                91,
+                117,
+                171
+              ],
+              "raw_hex": "06182C405B75AB"
+            }
+          ]
+        },
+        "AC4329": {
+          "raw_hex": "8C6B4631230B",
+          "sha256": "D562881A2D1F15B25B9440D7A04354A3598B11696A5FB5F706423AFB1A26374A",
+          "values_raw": [
+            140,
+            107,
+            70,
+            49,
+            35,
+            11
+          ],
+          "axes": [
+            {
+              "offset": 67187,
+              "encoding": "u8",
+              "count": 6,
+              "nodes_raw": [
+                24,
+                44,
+                64,
+                91,
+                117,
+                171
+              ],
+              "raw_hex": "06182C405B75AB"
+            }
+          ]
+        }
+      },
+      "destination": "E090",
+      "stored_scale": 256,
+      "variant": "FD18.15=0",
+      "selector": "FD18&0x50==0x10",
+      "callsite": "0x157AA",
+      "role": "Temperature-dependent internal opening request component",
+      "output_unit": "Internal component counts = interpolated byte*256"
+    },
+    {
+      "table_offset": 69232,
+      "table_offset_hex": "0x10E70",
+      "value_encoding": "u8",
+      "dimensions": [
+        6
+      ],
+      "cell_count": 6,
+      "lookup_mode": "interpolating",
+      "per_image": {
+        "own_5WP4326": {
+          "raw_hex": "000000151000",
+          "sha256": "7DE46F50B9C88270F05CC2C77EA421E0DE57AE53D3C9E22F0C6DB5F7DF99F76F",
+          "values_raw": [
+            0,
+            0,
+            0,
+            21,
+            16,
+            0
+          ],
+          "axes": [
+            {
+              "offset": 67187,
+              "encoding": "u8",
+              "count": 6,
+              "nodes_raw": [
+                24,
+                44,
+                64,
+                91,
+                117,
+                171
+              ],
+              "raw_hex": "06182C405B75AB"
+            }
+          ]
+        },
+        "OK4326": {
+          "raw_hex": "000000151000",
+          "sha256": "7DE46F50B9C88270F05CC2C77EA421E0DE57AE53D3C9E22F0C6DB5F7DF99F76F",
+          "values_raw": [
+            0,
+            0,
+            0,
+            21,
+            16,
+            0
+          ],
+          "axes": [
+            {
+              "offset": 67187,
+              "encoding": "u8",
+              "count": 6,
+              "nodes_raw": [
+                24,
+                44,
+                64,
+                91,
+                117,
+                171
+              ],
+              "raw_hex": "06182C405B75AB"
+            }
+          ]
+        },
+        "AC4329": {
+          "raw_hex": "000000151000",
+          "sha256": "7DE46F50B9C88270F05CC2C77EA421E0DE57AE53D3C9E22F0C6DB5F7DF99F76F",
+          "values_raw": [
+            0,
+            0,
+            0,
+            21,
+            16,
+            0
+          ],
+          "axes": [
+            {
+              "offset": 67187,
+              "encoding": "u8",
+              "count": 6,
+              "nodes_raw": [
+                24,
+                44,
+                64,
+                91,
+                117,
+                171
+              ],
+              "raw_hex": "06182C405B75AB"
+            }
+          ]
+        }
+      },
+      "destination": "E0A0",
+      "stored_scale": 256,
+      "variant": "FD18.15=0",
+      "selector": "reserve value for E09E path",
+      "callsite": "0x157C2",
+      "role": "Temperature-dependent internal opening request component",
+      "output_unit": "Internal component counts = interpolated byte*256"
+    },
+    {
+      "table_offset": 71932,
+      "table_offset_hex": "0x118FC",
+      "value_encoding": "u8",
+      "dimensions": [
+        6
+      ],
+      "cell_count": 6,
+      "lookup_mode": "interpolating",
+      "per_image": {
+        "own_5WP4326": {
+          "raw_hex": "1F1A1714140C",
+          "sha256": "40403BCA24104762A2009C76C5DFC9462B71B0E736AF708F29F6AD32F9D98C0B",
+          "values_raw": [
+            31,
+            26,
+            23,
+            20,
+            20,
+            12
+          ],
+          "axes": [
+            {
+              "offset": 67187,
+              "encoding": "u8",
+              "count": 6,
+              "nodes_raw": [
+                24,
+                44,
+                64,
+                91,
+                117,
+                171
+              ],
+              "raw_hex": "06182C405B75AB"
+            }
+          ]
+        },
+        "OK4326": {
+          "raw_hex": "1F1A1714140C",
+          "sha256": "40403BCA24104762A2009C76C5DFC9462B71B0E736AF708F29F6AD32F9D98C0B",
+          "values_raw": [
+            31,
+            26,
+            23,
+            20,
+            20,
+            12
+          ],
+          "axes": [
+            {
+              "offset": 67187,
+              "encoding": "u8",
+              "count": 6,
+              "nodes_raw": [
+                24,
+                44,
+                64,
+                91,
+                117,
+                171
+              ],
+              "raw_hex": "06182C405B75AB"
+            }
+          ]
+        },
+        "AC4329": {
+          "raw_hex": "1F1A1714140C",
+          "sha256": "40403BCA24104762A2009C76C5DFC9462B71B0E736AF708F29F6AD32F9D98C0B",
+          "values_raw": [
+            31,
+            26,
+            23,
+            20,
+            20,
+            12
+          ],
+          "axes": [
+            {
+              "offset": 67187,
+              "encoding": "u8",
+              "count": 6,
+              "nodes_raw": [
+                24,
+                44,
+                64,
+                91,
+                117,
+                171
+              ],
+              "raw_hex": "06182C405B75AB"
+            }
+          ]
+        }
+      },
+      "destination": "E0C6",
+      "stored_scale": 1,
+      "variant": "both variants",
+      "selector": "negative/ramp step component",
+      "callsite": "0x157F2",
+      "role": "Temperature-dependent internal ramp-step component",
+      "output_unit": "Internal ramp component counts = interpolated byte"
+    },
+    {
+      "table_offset": 71938,
+      "table_offset_hex": "0x11902",
+      "value_encoding": "u8",
+      "dimensions": [
+        6
+      ],
+      "cell_count": 6,
+      "lookup_mode": "interpolating",
+      "per_image": {
+        "own_5WP4326": {
+          "raw_hex": "1F1A1714140C",
+          "sha256": "40403BCA24104762A2009C76C5DFC9462B71B0E736AF708F29F6AD32F9D98C0B",
+          "values_raw": [
+            31,
+            26,
+            23,
+            20,
+            20,
+            12
+          ],
+          "axes": [
+            {
+              "offset": 67187,
+              "encoding": "u8",
+              "count": 6,
+              "nodes_raw": [
+                24,
+                44,
+                64,
+                91,
+                117,
+                171
+              ],
+              "raw_hex": "06182C405B75AB"
+            }
+          ]
+        },
+        "OK4326": {
+          "raw_hex": "1F1A1714140C",
+          "sha256": "40403BCA24104762A2009C76C5DFC9462B71B0E736AF708F29F6AD32F9D98C0B",
+          "values_raw": [
+            31,
+            26,
+            23,
+            20,
+            20,
+            12
+          ],
+          "axes": [
+            {
+              "offset": 67187,
+              "encoding": "u8",
+              "count": 6,
+              "nodes_raw": [
+                24,
+                44,
+                64,
+                91,
+                117,
+                171
+              ],
+              "raw_hex": "06182C405B75AB"
+            }
+          ]
+        },
+        "AC4329": {
+          "raw_hex": "1F1A1714140C",
+          "sha256": "40403BCA24104762A2009C76C5DFC9462B71B0E736AF708F29F6AD32F9D98C0B",
+          "values_raw": [
+            31,
+            26,
+            23,
+            20,
+            20,
+            12
+          ],
+          "axes": [
+            {
+              "offset": 67187,
+              "encoding": "u8",
+              "count": 6,
+              "nodes_raw": [
+                24,
+                44,
+                64,
+                91,
+                117,
+                171
+              ],
+              "raw_hex": "06182C405B75AB"
+            }
+          ]
+        }
+      },
+      "destination": "E0C8",
+      "stored_scale": 1,
+      "variant": "both variants",
+      "selector": "positive/ramp step component",
+      "callsite": "0x15800",
+      "role": "Temperature-dependent internal ramp-step component",
+      "output_unit": "Internal ramp component counts = interpolated byte"
+    },
+    {
+      "table_offset": 71080,
+      "table_offset_hex": "0x115A8",
+      "value_encoding": "u8",
+      "dimensions": [
+        4,
+        4
+      ],
+      "cell_count": 16,
+      "lookup_mode": "interpolating",
+      "per_image": {
+        "own_5WP4326": {
+          "raw_hex": "66513D00A38E4700EAD6A800FFFFFF00",
+          "sha256": "5E4A93A1442300895AB1701F8EBC8D316A6DED436160DFE92F64C518EB53ABDC",
+          "values_raw": [
+            102,
+            81,
+            61,
+            0,
+            163,
+            142,
+            71,
+            0,
+            234,
+            214,
+            168,
+            0,
+            255,
+            255,
+            255,
+            0
+          ],
+          "axes": [
+            {
+              "offset": 67833,
+              "encoding": "u8",
+              "count": 4,
+              "nodes_raw": [
+                25,
+                38,
+                75,
+                125
+              ],
+              "raw_hex": "0419264B7D"
+            },
+            {
+              "offset": 67838,
+              "encoding": "u8",
+              "count": 4,
+              "nodes_raw": [
+                130,
+                140,
+                160,
+                190
+              ],
+              "raw_hex": "04828CA0BE"
+            }
+          ]
+        },
+        "OK4326": {
+          "raw_hex": "66513D00A38E4700EAD6A800FFFFFF00",
+          "sha256": "5E4A93A1442300895AB1701F8EBC8D316A6DED436160DFE92F64C518EB53ABDC",
+          "values_raw": [
+            102,
+            81,
+            61,
+            0,
+            163,
+            142,
+            71,
+            0,
+            234,
+            214,
+            168,
+            0,
+            255,
+            255,
+            255,
+            0
+          ],
+          "axes": [
+            {
+              "offset": 67833,
+              "encoding": "u8",
+              "count": 4,
+              "nodes_raw": [
+                25,
+                38,
+                75,
+                125
+              ],
+              "raw_hex": "0419264B7D"
+            },
+            {
+              "offset": 67838,
+              "encoding": "u8",
+              "count": 4,
+              "nodes_raw": [
+                130,
+                140,
+                160,
+                190
+              ],
+              "raw_hex": "04828CA0BE"
+            }
+          ]
+        },
+        "AC4329": {
+          "raw_hex": "66513D00A38E4700EAD6A800FFFFFF00",
+          "sha256": "5E4A93A1442300895AB1701F8EBC8D316A6DED436160DFE92F64C518EB53ABDC",
+          "values_raw": [
+            102,
+            81,
+            61,
+            0,
+            163,
+            142,
+            71,
+            0,
+            234,
+            214,
+            168,
+            0,
+            255,
+            255,
+            255,
+            0
+          ],
+          "axes": [
+            {
+              "offset": 67833,
+              "encoding": "u8",
+              "count": 4,
+              "nodes_raw": [
+                25,
+                38,
+                75,
+                125
+              ],
+              "raw_hex": "0419264B7D"
+            },
+            {
+              "offset": 67838,
+              "encoding": "u8",
+              "count": 4,
+              "nodes_raw": [
+                130,
+                140,
+                160,
+                190
+              ],
+              "raw_hex": "04828CA0BE"
+            }
+          ]
+        }
+      },
+      "destination": "E0A4",
+      "stored_scale": 32,
+      "variant": "producer path at9348",
+      "selector": "Final use also depends on the previously documented E09A/E094 state gates",
+      "callsite": "0x09360",
+      "role": "RPM/altitude-signal additive internal opening-request component",
+      "output_unit": "Internal opening-request counts = interpolated byte*32"
+    }
+  ],
+  "new_objects": 11,
+  "new_cells": 76,
+  "coolant_nodes_degC": [
+    -30.0,
+    -15.0,
+    0.0,
+    20.25,
+    39.75,
+    80.25
+  ],
+  "all_zero_curves": [
+    "0x11514",
+    "0x11488",
+    "0x118F0",
+    "0x10E76"
+  ],
+  "selector_mapping": {
+    "FD18&50==0": "E08C",
+    "FD18&50==40": "E08E",
+    "FD18&50==10": "E090",
+    "FD18&50==50": "E092"
+  },
+  "selector_role": "FD18.4 is diagnosed A/C state, FD18.6 remains unnamed; the chosen component is added to E0A2 and used by E082 ramp",
+  "115A8_axes": [
+    "E24E, intended RPM/32",
+    "E25A, diagnosed altitude correction signal; physical numerical scale unassigned"
+  ],
+  "corrected_pointer": "9360 E6FCA815 is immediate0x15A8 -> file115A8 underDPP0=4, not0x1598",
+  "limits": [
+    "These outputs are internal request/ramp components before nonlinear11E5C and mode overrides, not direct angles or durations.",
+    "Variant tables are not all active simultaneously; normal stored loader selects FD18.15=0 if that path executes.",
+    "Zero curves have neutral contents for their own lookup, not proof of no actuator request in the complete system.",
+    "The final motor/ECU state was not measured; raw code/state relationships are static."
+  ],
+  "inputs_unchanged": true,
+  "modified_bin_written": false,
+  "hardware_access": false
+}

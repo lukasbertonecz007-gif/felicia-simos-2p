@@ -1,0 +1,18 @@
+{
+  "reference_sha256": "c852f0d413a6c8b5bdb2dda33b7c1fd7010ce78a486fbec67e8ca70bec179fa7",
+  "export_rows_checked": 4122,
+  "all_export_rows_byte_equal": true,
+  "bit_samples_confirmed": [
+    {
+      "offset": "00887C",
+      "hex": "8A212790",
+      "decode": "jb 0xfd42.0x9,0x0088ce"
+    },
+    {
+      "offset": "0088B2",
+      "hex": "AF21",
+      "decode": "bset 0xfd42.0xa"
+    }
+  ],
+  "read_only_project": true
+}

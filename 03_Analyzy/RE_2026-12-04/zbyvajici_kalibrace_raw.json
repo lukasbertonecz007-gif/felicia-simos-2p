@@ -1,0 +1,415 @@
+{
+  "source_sha256": {
+    "own_5WP4326": "67BAA02CFBE5416D2473581156769A3996FFBA78FBD8342ED33129A7C96A6D06",
+    "OK4326": "C852F0D413A6C8B5BDB2DDA33B7C1FD7010CE78A486FBEC67E8CA70BEC179FA7",
+    "AC4329": "5016EE83EE804A98D2BBA5FEAB3D0C9E0C6F65E5FAE411E61BFEB1291B278056",
+    "TUN_5WP4352": "268FF44E09C289ED3A6F39BA6A553B568F96AEF7EBBEE24053702D86D609B762"
+  },
+  "code_ranges": {
+    "phase_base_entry": {
+      "range_exclusive": [
+        "04110",
+        "04140"
+      ],
+      "reference_sha256": "9768f792f862e239e7eaa965690fafbddb3ed666994daa6d18ddb6c26ad490fe",
+      "own_missing_ranges_exclusive": [
+        [
+          "04110",
+          "04140"
+        ]
+      ]
+    },
+    "alternate_table_selector": {
+      "range_exclusive": [
+        "041EC",
+        "04200"
+      ],
+      "reference_sha256": "9c082682d14978ac9b52dda11ddf65d339640811c2f34837c83332156148657c",
+      "own_missing_ranges_exclusive": []
+    },
+    "alternate_lookup_calls": {
+      "range_exclusive": [
+        "04200",
+        "04240"
+      ],
+      "reference_sha256": "a8435b3cba074b7dc8a2c7ee97641855ffc6b37dc34095e5baebfa9d8384f666",
+      "own_missing_ranges_exclusive": [
+        [
+          "04200",
+          "04240"
+        ]
+      ]
+    },
+    "mode_2_copy_and_common_ff_limit": {
+      "range_exclusive": [
+        "04240",
+        "04244"
+      ],
+      "reference_sha256": "87b3e1b30633a02b74728722c8f872e2d29fee37c4617b99f0bdb5faab6f26b2",
+      "own_missing_ranges_exclusive": []
+    },
+    "normal_map_selection": {
+      "range_exclusive": [
+        "04244",
+        "04266"
+      ],
+      "reference_sha256": "ab828691dbaf1342f6e751a3894cd782b1c9fef826660c0b16764e0d07231e3d",
+      "own_missing_ranges_exclusive": []
+    },
+    "clamp_and_store_e2c4": {
+      "range_exclusive": [
+        "042D2",
+        "042F8"
+      ],
+      "reference_sha256": "564edfa241b03282d2cb77f7dfe9264f67679b6dccb8920af302aeb06a2bf8b5",
+      "own_missing_ranges_exclusive": []
+    },
+    "cranking_mode_1_setup": {
+      "range_exclusive": [
+        "0737C",
+        "0738C"
+      ],
+      "reference_sha256": "08bacf89b65414ae31a757b8366788bdc4c152e6081fdce99ea34c10a52b2c35",
+      "own_missing_ranges_exclusive": []
+    },
+    "mode_1_reselection_low_speed": {
+      "range_exclusive": [
+        "0754A",
+        "07562"
+      ],
+      "reference_sha256": "2ba765a10a481f0a511eb47848929ea3f317c6321b91ef66b93f339086271bea",
+      "own_missing_ranges_exclusive": []
+    },
+    "mode_2_for_closed_throttle": {
+      "range_exclusive": [
+        "075CA",
+        "075F0"
+      ],
+      "reference_sha256": "adc473be003954a5024b63964a9de71f1d4afcbc10c7b5dc8ddf24ab56501cb9",
+      "own_missing_ranges_exclusive": []
+    },
+    "mode_2_on_release": {
+      "range_exclusive": [
+        "078A8",
+        "078B8"
+      ],
+      "reference_sha256": "bba488e2521ef016497f93389d85337f9f5f76872551967eb2a997d1e91bfde8",
+      "own_missing_ranges_exclusive": []
+    },
+    "mode_2_after_cranking": {
+      "range_exclusive": [
+        "07A1A",
+        "07A42"
+      ],
+      "reference_sha256": "ac57e23f3557a13dcbbaa40091eb9c6c0644707349a0342eac42981f5a29fcb4",
+      "own_missing_ranges_exclusive": []
+    },
+    "phase_event_consumer_and_mode_2": {
+      "range_exclusive": [
+        "08390",
+        "084A8"
+      ],
+      "reference_sha256": "bb791252ccd4bf719800f7ff8628e72214c313a2d85817caaaab096d7e618a16",
+      "own_missing_ranges_exclusive": []
+    },
+    "phase_command_clamp_and_handlers": {
+      "range_exclusive": [
+        "08742",
+        "087E6"
+      ],
+      "reference_sha256": "1b113020735b3a815c5d5b9a8e6e7c51437de6c28636797969d51e0c88300d6d",
+      "own_missing_ranges_exclusive": []
+    },
+    "unconfirmed_compare_table_lookups": {
+      "range_exclusive": [
+        "087F2",
+        "08836"
+      ],
+      "reference_sha256": "00d603eb2fdb15e16eb84f603b358773b7a94bd0883a7ac6e6dd7081a10dd0c2",
+      "own_missing_ranges_exclusive": []
+    },
+    "mode_1_phase_shortcut_checks": {
+      "range_exclusive": [
+        "08836",
+        "08872"
+      ],
+      "reference_sha256": "b97528529f6f4b56bffdc01186f2fe3b81dc6e0a06f914886edd57e4449d766b",
+      "own_missing_ranges_exclusive": []
+    },
+    "alternate_compare_period_cc25": {
+      "range_exclusive": [
+        "02632",
+        "02644"
+      ],
+      "reference_sha256": "c46241ca978db041f7de32bc63e5e29a0e9587461fda00ca1537f4d5f6f60030",
+      "own_missing_ranges_exclusive": []
+    },
+    "alternate_compare_period_cc25_second_pair": {
+      "range_exclusive": [
+        "0267A",
+        "0268A"
+      ],
+      "reference_sha256": "ffb580904b842340c488f4480ba1a98ef23aaa22365a1cce3f4de724e96ed688",
+      "own_missing_ranges_exclusive": []
+    },
+    "cc5_repeat_pulse_compare": {
+      "range_exclusive": [
+        "0364A",
+        "0368A"
+      ],
+      "reference_sha256": "f61bdec63ea8cb50b4ef00eaa80cc0d5c755ed608867daf9d2004c4855919bfa",
+      "own_missing_ranges_exclusive": []
+    },
+    "cc4_repeat_pulse_compare": {
+      "range_exclusive": [
+        "0379A",
+        "037DA"
+      ],
+      "reference_sha256": "dda6621c01c7d8c7d68a04ac1c12e6205d52217c39302220246fcc09573bfd61",
+      "own_missing_ranges_exclusive": [
+        [
+          "037C0",
+          "037DA"
+        ]
+      ]
+    },
+    "phase_callback_dispatch_callsite": {
+      "range_exclusive": [
+        "151EA",
+        "151EE"
+      ],
+      "reference_sha256": "a42b0daa90aec068ad11cbe249fb99f33ee6d33822490e8d06965e4d2875e53d",
+      "own_missing_ranges_exclusive": []
+    },
+    "priority_queue_table_base_and_gate": {
+      "range_exclusive": [
+        "179D0",
+        "17A00"
+      ],
+      "reference_sha256": "105543027a8be9764f85dceb2e61a44059db15d64c8d531fc5230c5dadfcca9d",
+      "own_missing_ranges_exclusive": []
+    },
+    "default_data_page_mapping": {
+      "range_exclusive": [
+        "17AA6",
+        "17AAA"
+      ],
+      "reference_sha256": "d4fef90135f66b07586b6b40ece74599993acc041e32e6477966d94008725da0",
+      "own_missing_ranges_exclusive": []
+    },
+    "priority_slot_1_callback": {
+      "range_exclusive": [
+        "18576",
+        "1857A"
+      ],
+      "reference_sha256": "887a2779e653817d1d51722bd65b480cb1043d4b4c72b2152650f3ead893410c",
+      "own_missing_ranges_exclusive": []
+    },
+    "priority_slot_1_clear_mask": {
+      "range_exclusive": [
+        "1870C",
+        "1870E"
+      ],
+      "reference_sha256": "863bf45ccdbf1722607bf9b2bbe2eb50edaad8652b8872b9e89a6bff5f7d1d95",
+      "own_missing_ranges_exclusive": []
+    },
+    "one_word_and_byte_axis_helpers": {
+      "range_exclusive": [
+        "1C2B4",
+        "1C302"
+      ],
+      "reference_sha256": "72c0a952264014491cd760c740a7f99e7d853f80727aaf97b9e93f72a4163766",
+      "own_missing_ranges_exclusive": []
+    },
+    "second_byte_axis": {
+      "range_exclusive": [
+        "1C354",
+        "1C3A8"
+      ],
+      "reference_sha256": "754a572203faf74cc7f0b18cb2d922f9ee17ff45ebd6cf0f3582580d9e88366a",
+      "own_missing_ranges_exclusive": []
+    },
+    "bilinear_u8_helper": {
+      "range_exclusive": [
+        "1C3DE",
+        "1C42C"
+      ],
+      "reference_sha256": "6f6b9626937ff447593893b7fefc1299a5c9a4875a387ec1464d599fcada3156",
+      "own_missing_ranges_exclusive": []
+    },
+    "signed_difference_interpolation_helpers": {
+      "range_exclusive": [
+        "1C476",
+        "1C4BA"
+      ],
+      "reference_sha256": "700f5afa18f1f71c1c29959eab158d2c7ef157b571cd3397906647ab22746a8c",
+      "own_missing_ranges_exclusive": []
+    }
+  },
+  "instruction_and_pointer_anchors": {
+    "0263E": "F6F466F7",
+    "02686": "F6F466F7",
+    "03662": "C2F371F8",
+    "037B2": "C2F371F8",
+    "041EC": "F2F416FD",
+    "041F4": "2D03",
+    "041F8": "2D13",
+    "04218": "DA01DEC3",
+    "0423C": "DA01DEC3",
+    "04240": "C086",
+    "04260": "DA01DEC3",
+    "042EA": "F7FCC4E2",
+    "0737C": "0A093F02",
+    "07380": "0A0B0701",
+    "07558": "0A0B0701",
+    "075E0": "0A0B0702",
+    "078AC": "0A0B0702",
+    "07A36": "0A0B0702",
+    "0839A": "C2F6C4E2",
+    "083A8": "EA204287",
+    "083AE": "EA30A884",
+    "08448": "F3F8DBE2",
+    "087DA": "F6F4E4E1",
+    "0882C": "DA014AC5",
+    "08842": "8A090B10",
+    "0885C": "F2F9E4E1",
+    "151EA": "DA001041",
+    "179D0": "2B49",
+    "179EA": "D44A7285",
+    "179F6": "F2F454FD",
+    "17AA6": "E6020600",
+    "18576": "F2870000",
+    "1870C": "FFBF",
+    "1C3E6": "1BA1",
+    "1C426": "DA0176C4",
+    "1C486": "7BBB",
+    "1C4A8": "7BBB"
+  },
+  "tables_promoted": [
+    "10FB6",
+    "10FBE"
+  ],
+  "tables": {
+    "10FB6": {
+      "axes_identical_all_four": {
+        "10A98": {
+          "width_bytes": 2,
+          "nodes": [
+            512,
+            704,
+            850,
+            1216
+          ]
+        },
+        "10772": {
+          "width_bytes": 1,
+          "nodes": [
+            144,
+            171
+          ]
+        }
+      },
+      "cells_identical_all_four": [
+        124,
+        118,
+        124,
+        118,
+        124,
+        118,
+        124,
+        118
+      ]
+    },
+    "10FBE": {
+      "axes_identical_all_four": {
+        "10AA2": {
+          "width_bytes": 2,
+          "nodes": [
+            416,
+            736
+          ]
+        },
+        "10775": {
+          "width_bytes": 1,
+          "nodes": [
+            24,
+            44,
+            64,
+            91,
+            117,
+            144,
+            177,
+            211
+          ]
+        }
+      },
+      "cells_identical_all_four": [
+        123,
+        123,
+        120,
+        118,
+        118,
+        118,
+        118,
+        118,
+        133,
+        130,
+        124,
+        112,
+        105,
+        104,
+        104,
+        104
+      ]
+    }
+  },
+  "fd54_pattern_checks": {
+    "own_5WP4326": {
+      "word_address_bytes": [
+        "0A79F",
+        "0A9FD",
+        "0BF13",
+        "179E0",
+        "179F8"
+      ],
+      "direct_bset_2a_bit_14": []
+    },
+    "OK4326": {
+      "word_address_bytes": [
+        "0A79F",
+        "0A9FD",
+        "0BF13",
+        "179E0",
+        "179F8"
+      ],
+      "direct_bset_2a_bit_14": []
+    },
+    "AC4329": {
+      "word_address_bytes": [
+        "0A79F",
+        "0A9FD",
+        "0BF13",
+        "179E0",
+        "179F8"
+      ],
+      "direct_bset_2a_bit_14": []
+    },
+    "TUN_5WP4352": {
+      "word_address_bytes": [
+        "0A79F",
+        "0A9FD",
+        "0BF13",
+        "179E0",
+        "179F8"
+      ],
+      "direct_bset_2a_bit_14": []
+    }
+  },
+  "model_cases": {
+    "node_and_range_cases": 2584,
+    "example_e2c4": {
+      "10FBE_rpm560_temp77": 120,
+      "10FB6_rpm850_temp157": 122
+    }
+  }
+}

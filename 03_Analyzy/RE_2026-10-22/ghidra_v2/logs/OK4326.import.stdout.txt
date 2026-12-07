@@ -1,0 +1,30 @@
+[Warning] generic.log4j.xml:12:50: Include operation failed, reverting to fallback. Resource error reading file as XML (href='log4j-appender-console.xml'). Reason: Opaque part contains invalid character: Š
+[Fatal Error] generic.log4j.xml:12:50: An include with href 'log4j-appender-console.xml'failed, and no fallback element was found.
+2026-10-22T04:34:11.929764700Z main ERROR Error parsing jar:file:/C:/Users/Lukasbertone/Desktop/Škoda%20felicia%20ECU%20DUMP/08_Nastroje/RE_2026-10-22/ghidra_12.1.2_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml
+org.xml.sax.SAXParseException; systemId: jar:file:/C:/Users/Lukasbertone/Desktop/Škoda%20felicia%20ECU%20DUMP/08_Nastroje/RE_2026-10-22/ghidra_12.1.2_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml; lineNumber: 12; columnNumber: 50; An include with href 'log4j-appender-console.xml'failed, and no fallback element was found.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at org.apache.logging.log4j.core.config.xml.XmlConfiguration.<init>(XmlConfiguration.java:90)
+	at org.apache.logging.log4j.core.config.xml.XmlConfigurationFactory.getConfiguration(XmlConfigurationFactory.java:46)
+	at org.apache.logging.log4j.core.config.ConfigurationFactory$Factory.getConfiguration(ConfigurationFactory.java:506)
+	at org.apache.logging.log4j.core.config.ConfigurationFactory$Factory.getConfiguration(ConfigurationFactory.java:481)
+	at org.apache.logging.log4j.core.config.ConfigurationFactory$Factory.getConfiguration(ConfigurationFactory.java:402)
+	at org.apache.logging.log4j.core.config.ConfigurationFactory.getConfiguration(ConfigurationFactory.java:321)
+	at org.apache.logging.log4j.core.LoggerContext.reconfigure(LoggerContext.java:778)
+	at org.apache.logging.log4j.core.LoggerContext.reconfigure(LoggerContext.java:808)
+	at org.apache.logging.log4j.core.LoggerContext.start(LoggerContext.java:311)
+	at org.apache.logging.log4j.core.impl.Log4jContextFactory.getContext(Log4jContextFactory.java:264)
+	at org.apache.logging.log4j.core.impl.Log4jContextFactory.getContext(Log4jContextFactory.java:48)
+	at org.apache.logging.log4j.LogManager.getContext(LogManager.java:119)
+	at ghidra.framework.LoggingInitialization.installConfigFile(LoggingInitialization.java:67)
+	at ghidra.framework.LoggingInitialization.initializeLoggingSystem(LoggingInitialization.java:45)
+	at ghidra.framework.Application.initializeLogging(Application.java:174)
+	at ghidra.framework.Application.initializeLogging(Application.java:142)
+	at ghidra.framework.Application.initialize(Application.java:90)
+	at ghidra.framework.Application.initializeApplication(Application.java:110)
+	at ghidra.app.util.headless.HeadlessAnalyzer.getLoggableInstance(HeadlessAnalyzer.java:136)
+	at ghidra.app.util.headless.AnalyzeHeadless.launch(AnalyzeHeadless.java:184)
+	at ghidra.GhidraLauncher.launch(GhidraLauncher.java:81)
+	at ghidra.Ghidra.main(Ghidra.java:54)
+
+2026-10-22T04:34:11.958763200Z main ERROR No logging configuration

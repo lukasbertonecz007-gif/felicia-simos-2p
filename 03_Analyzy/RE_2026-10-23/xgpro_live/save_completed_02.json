@@ -1,0 +1,1451 @@
+{
+  "expected_exe": "D:\\Xgpro\\Xgpro.exe",
+  "actual_exe": "D:\\Xgpro\\Xgpro.exe",
+  "pid": 74004,
+  "exe_sha256": "4eb0a063151ffcaee1f7acd19b1548cadfafcad22162ed311dc78d2d799c35ba",
+  "main_hwnd": 6954748,
+  "foreground_hwnd": 271122,
+  "windows": [
+    {
+      "hwnd": 14621914,
+      "pid": 74004,
+      "class": "#32770",
+      "id": 0,
+      "text": "Xgpro_Programmer",
+      "visible": true,
+      "enabled": true,
+      "owner": 6954748,
+      "children": [
+        {
+          "hwnd": 8657994,
+          "pid": 74004,
+          "class": "Button",
+          "id": 2,
+          "text": "OK",
+          "visible": true,
+          "enabled": true,
+          "owner": 0,
+          "check_state": 0
+        },
+        {
+          "hwnd": 11737990,
+          "pid": 74004,
+          "class": "Static",
+          "id": 20,
+          "text": "",
+          "visible": true,
+          "enabled": true,
+          "owner": 0
+        },
+        {
+          "hwnd": 1050776,
+          "pid": 74004,
+          "class": "Static",
+          "id": 65535,
+          "text": "File has been saved to:C:\\Users\\LUKASB~1\\Desktop\\KODAFE~1\\03_ANA~1\\RE_202~2\\XGPRO_~1\\4326_live_20261023_214541_395cda37.BIN",
+          "visible": true,
+          "enabled": true,
+          "owner": 0
+        }
+      ]
+    },
+    {
+      "hwnd": 6954748,
+      "pid": 74004,
+      "class": "Afx:00D50000:b:00010005:00000006:08B303FF",
+      "id": 469792,
+      "text": "Xgpro v13.16",
+      "visible": true,
+      "enabled": false,
+      "owner": 0,
+      "children": [
+        {
+          "hwnd": 18876288,
+          "pid": 74004,
+          "class": "#32770",
+          "id": 59648,
+          "text": "",
+          "visible": true,
+          "enabled": true,
+          "owner": 0
+        },
+        {
+          "hwnd": 18618632,
+          "pid": 74004,
+          "class": "Edit",
+          "id": 1548,
+          "text": "0",
+          "visible": false,
+          "enabled": true,
+          "owner": 0
+        },
+        {
+          "hwnd": 5120102,
+          "pid": 74004,
+          "class": "msctls_updown32",
+          "id": 1552,
+          "text": "",
+          "visible": false,
+          "enabled": true,
+          "owner": 0
+        },
+        {
+          "hwnd": 24845138,
+          "pid": 74004,
+          "class": "SysListView32",
+          "id": 1000,
+          "text": "List1",
+          "visible": true,
+          "enabled": true,
+          "owner": 0
+        },
+        {
+          "hwnd": 6822570,
+          "pid": 74004,
+          "class": "SysHeader32",
+          "id": 0,
+          "text": "",
+          "visible": true,
+          "enabled": true,
+          "owner": 0
+        },
+        {
+          "hwnd": 13380222,
+          "pid": 74004,
+          "class": "Button",
+          "id": 1030,
+          "text": "AM27C010   @PLCC32",
+          "visible": true,
+          "enabled": true,
+          "owner": 0,
+          "check_state": 0
+        },
+        {
+          "hwnd": 9508804,
+          "pid": 74004,
+          "class": "Button",
+          "id": 1290,
+          "text": "ZIF/SP.ADP",
+          "visible": true,
+          "enabled": true,
+          "owner": 0,
+          "check_state": 1
+        },
+        {
+          "hwnd": 11803848,
+          "pid": 74004,
+          "class": "Button",
+          "id": 1291,
+          "text": "ICSP port",
+          "visible": true,
+          "enabled": false,
+          "owner": 0,
+          "check_state": 0
+        },
+        {
+          "hwnd": 8653104,
+          "pid": 74004,
+          "class": "Button",
+          "id": 1258,
+          "text": "8 Bits",
+          "visible": true,
+          "enabled": true,
+          "owner": 0,
+          "check_state": 1
+        },
+        {
+          "hwnd": 19208102,
+          "pid": 74004,
+          "class": "Button",
+          "id": 1259,
+          "text": "16 Bits",
+          "visible": true,
+          "enabled": true,
+          "owner": 0,
+          "check_state": 0
+        },
+        {
+          "hwnd": 20912040,
+          "pid": 74004,
+          "class": "Static",
+          "id": 1136,
+          "text": "The current project is protected!",
+          "visible": false,
+          "enabled": true,
+          "owner": 0
+        },
+        {
+          "hwnd": 6293364,
+          "pid": 74004,
+          "class": "Button",
+          "id": 1024,
+          "text": "ALL",
+          "visible": true,
+          "enabled": true,
+          "owner": 0,
+          "check_state": 1
+        },
+        {
+          "hwnd": 4196052,
+          "pid": 74004,
+          "class": "Button",
+          "id": 1023,
+          "text": "Sect",
+          "visible": true,
+          "enabled": true,
+          "owner": 0,
+          "check_state": 0
+        },
+        {
+          "hwnd": 9772044,
+          "pid": 74004,
+          "class": "Button",
+          "id": 1274,
+          "text": "Select IC",
+          "visible": true,
+          "enabled": true,
+          "owner": 0,
+          "check_state": 0
+        },
+        {
+          "hwnd": 12987880,
+          "pid": 74004,
+          "class": "Static",
+          "id": 1135,
+          "text": "IC Size:",
+          "visible": true,
+          "enabled": true,
+          "owner": 0
+        },
+        {
+          "hwnd": 6424564,
+          "pid": 74004,
+          "class": "Static",
+          "id": 1008,
+          "text": "0x20000 Bytes ( 131072 Bytes )",
+          "visible": true,
+          "enabled": true,
+          "owner": 0
+        },
+        {
+          "hwnd": 15144926,
+          "pid": 74004,
+          "class": "Button",
+          "id": 1020,
+          "text": "SPI EEPROM(25/35/95??) ???",
+          "visible": false,
+          "enabled": false,
+          "owner": 0,
+          "check_state": 0
+        },
+        {
+          "hwnd": 7281578,
+          "pid": 74004,
+          "class": "Button",
+          "id": 1278,
+          "text": "Options",
+          "visible": true,
+          "enabled": true,
+          "owner": 0,
+          "check_state": 0
+        },
+        {
+          "hwnd": 11803352,
+          "pid": 74004,
+          "class": "Button",
+          "id": 1025,
+          "text": "READ",
+          "visible": false,
+          "enabled": false,
+          "owner": 0,
+          "check_state": 0
+        },
+        {
+          "hwnd": 24583220,
+          "pid": 74004,
+          "class": "Button",
+          "id": 1026,
+          "text": "Set",
+          "visible": false,
+          "enabled": false,
+          "owner": 0,
+          "check_state": 0
+        },
+        {
+          "hwnd": 2099094,
+          "pid": 74004,
+          "class": "SysListView32",
+          "id": 1027,
+          "text": "List2",
+          "visible": false,
+          "enabled": false,
+          "owner": 0
+        },
+        {
+          "hwnd": 4201330,
+          "pid": 74004,
+          "class": "SysHeader32",
+          "id": 0,
+          "text": "",
+          "visible": false,
+          "enabled": true,
+          "owner": 0
+        },
+        {
+          "hwnd": 5637308,
+          "pid": 74004,
+          "class": "Static",
+          "id": 1277,
+          "text": "ChipType:",
+          "visible": true,
+          "enabled": true,
+          "owner": 0
+        },
+        {
+          "hwnd": 15477258,
+          "pid": 74004,
+          "class": "Static",
+          "id": 1034,
+          "text": "ChkSum:",
+          "visible": true,
+          "enabled": true,
+          "owner": 0
+        },
+        {
+          "hwnd": 13049976,
+          "pid": 74004,
+          "class": "Static",
+          "id": 1125,
+          "text": "E/PROM",
+          "visible": true,
+          "enabled": true,
+          "owner": 0
+        },
+        {
+          "hwnd": 9057082,
+          "pid": 74004,
+          "class": "Static",
+          "id": 1124,
+          "text": "0x0125 EEF6",
+          "visible": true,
+          "enabled": true,
+          "owner": 0
+        },
+        {
+          "hwnd": 13966000,
+          "pid": 74004,
+          "class": "Button",
+          "id": 1400,
+          "text": "Erase before",
+          "visible": true,
+          "enabled": false,
+          "owner": 0,
+          "check_state": 0
+        },
+        {
+          "hwnd": 11866376,
+          "pid": 74004,
+          "class": "Button",
+          "id": 1405,
+          "text": "Verify after",
+          "visible": true,
+          "enabled": true,
+          "owner": 0,
+          "check_state": 1
+        },
+        {
+          "hwnd": 2754318,
+          "pid": 74004,
+          "class": "Edit",
+          "id": 1081,
+          "text": "00000000",
+          "visible": true,
+          "enabled": false,
+          "owner": 0
+        },
+        {
+          "hwnd": 19866154,
+          "pid": 74004,
+          "class": "Edit",
+          "id": 1082,
+          "text": "0001FFFF",
+          "visible": true,
+          "enabled": false,
+          "owner": 0
+        },
+        {
+          "hwnd": 5968192,
+          "pid": 74004,
+          "class": "Static",
+          "id": 1269,
+          "text": "->",
+          "visible": true,
+          "enabled": true,
+          "owner": 0
+        },
+        {
+          "hwnd": 1509480,
+          "pid": 74004,
+          "class": "Button",
+          "id": 1423,
+          "text": "Skip Blank",
+          "visible": true,
+          "enabled": true,
+          "owner": 0,
+          "check_state": 1
+        },
+        {
+          "hwnd": 4392748,
+          "pid": 74004,
+          "class": "Static",
+          "id": 1279,
+          "text": "Addr.Range:",
+          "visible": true,
+          "enabled": true,
+          "owner": 0
+        },
+        {
+          "hwnd": 16133944,
+          "pid": 74004,
+          "class": "Button",
+          "id": 1076,
+          "text": "Others",
+          "visible": true,
+          "enabled": true,
+          "owner": 0,
+          "check_state": 0
+        },
+        {
+          "hwnd": 5774180,
+          "pid": 74004,
+          "class": "Static",
+          "id": 1268,
+          "text": "0x",
+          "visible": true,
+          "enabled": true,
+          "owner": 0
+        },
+        {
+          "hwnd": 3213348,
+          "pid": 74004,
+          "class": "ScrollBar",
+          "id": 1433,
+          "text": "",
+          "visible": true,
+          "enabled": true,
+          "owner": 0
+        },
+        {
+          "hwnd": 5899442,
+          "pid": 74004,
+          "class": "Button",
+          "id": 1434,
+          "text": "Blank Check",
+          "visible": true,
+          "enabled": true,
+          "owner": 0,
+          "check_state": 0
+        },
+        {
+          "hwnd": 14752558,
+          "pid": 74004,
+          "class": "Static",
+          "id": 1077,
+          "text": "static",
+          "visible": false,
+          "enabled": true,
+          "owner": 0
+        },
+        {
+          "hwnd": 3933822,
+          "pid": 74004,
+          "class": "Button",
+          "id": 1436,
+          "text": "Auto SN_NUM",
+          "visible": true,
+          "enabled": true,
+          "owner": 0,
+          "check_state": 0
+        },
+        {
+          "hwnd": 2623214,
+          "pid": 74004,
+          "class": "Static",
+          "id": 1083,
+          "text": "Static",
+          "visible": false,
+          "enabled": true,
+          "owner": 0
+        },
+        {
+          "hwnd": 1640584,
+          "pid": 74004,
+          "class": "Button",
+          "id": 1443,
+          "text": "Check ID",
+          "visible": true,
+          "enabled": true,
+          "owner": 0,
+          "check_state": 1
+        },
+        {
+          "hwnd": 12525378,
+          "pid": 74004,
+          "class": "Static",
+          "id": 1089,
+          "text": "USERID:",
+          "visible": false,
+          "enabled": true,
+          "owner": 0
+        },
+        {
+          "hwnd": 4788676,
+          "pid": 74004,
+          "class": "Button",
+          "id": 1092,
+          "text": "Unprotect before programming",
+          "visible": false,
+          "enabled": true,
+          "owner": 0,
+          "check_state": 0
+        },
+        {
+          "hwnd": 10761234,
+          "pid": 74004,
+          "class": "Button",
+          "id": 1093,
+          "text": "protect after programming",
+          "visible": false,
+          "enabled": true,
+          "owner": 0,
+          "check_state": 0
+        },
+        {
+          "hwnd": 7416470,
+          "pid": 74004,
+          "class": "Button",
+          "id": 1094,
+          "text": "Unprotect",
+          "visible": false,
+          "enabled": true,
+          "owner": 0,
+          "check_state": 0
+        },
+        {
+          "hwnd": 9837622,
+          "pid": 74004,
+          "class": "Button",
+          "id": 1276,
+          "text": "Set Interface",
+          "visible": true,
+          "enabled": true,
+          "owner": 0,
+          "check_state": 0
+        },
+        {
+          "hwnd": 6823110,
+          "pid": 74004,
+          "class": "Button",
+          "id": 1126,
+          "text": "IC Information (No Project opened)",
+          "visible": true,
+          "enabled": true,
+          "owner": 0,
+          "check_state": 0
+        },
+        {
+          "hwnd": 8466118,
+          "pid": 74004,
+          "class": "Static",
+          "id": 1133,
+          "text": "Cr.Time:",
+          "visible": false,
+          "enabled": true,
+          "owner": 0
+        },
+        {
+          "hwnd": 2753652,
+          "pid": 74004,
+          "class": "Static",
+          "id": 1036,
+          "text": "",
+          "visible": true,
+          "enabled": true,
+          "owner": 0
+        },
+        {
+          "hwnd": 10366566,
+          "pid": 74004,
+          "class": "Button",
+          "id": 1145,
+          "text": "ICSP_VCC Enable",
+          "visible": true,
+          "enabled": false,
+          "owner": 0,
+          "check_state": 0
+        },
+        {
+          "hwnd": 10225924,
+          "pid": 74004,
+          "class": "Button",
+          "id": 1203,
+          "text": "V",
+          "visible": true,
+          "enabled": true,
+          "owner": 0,
+          "check_state": 0
+        },
+        {
+          "hwnd": 6161388,
+          "pid": 74004,
+          "class": "Button",
+          "id": 1417,
+          "text": "EraseOTP",
+          "visible": false,
+          "enabled": true,
+          "owner": 0,
+          "check_state": 0
+        },
+        {
+          "hwnd": 11936370,
+          "pid": 74004,
+          "class": "Button",
+          "id": 1422,
+          "text": "Pin Detect",
+          "visible": true,
+          "enabled": true,
+          "owner": 0,
+          "check_state": 1
+        },
+        {
+          "hwnd": 15472564,
+          "pid": 74004,
+          "class": "Button",
+          "id": 1241,
+          "text": "Clear",
+          "visible": true,
+          "enabled": true,
+          "owner": 0,
+          "check_state": 0
+        },
+        {
+          "hwnd": 27005450,
+          "pid": 74004,
+          "class": "ListBox",
+          "id": 1261,
+          "text": "",
+          "visible": true,
+          "enabled": true,
+          "owner": 0,
+          "items": [
+            "",
+            " No Programmer Found.",
+            " ",
+            "AM27C010   @PLCC32",
+            "  Memory Size : 0x00020000",
+            "",
+            "Demo running as XGecu T48  Programmer",
+            "",
+            "*************************************************",
+            " 1 Programmer Connected.",
+            "*************************************************",
+            "  Device 1: T48 [TL866-3G] Ver: 00.01.39",
+            "       USB POWER VOLTAGE: 04.81V",
+            "       USB SPEED MODE: USB2.0 HS 480MHZ",
+            "",
+            "*************************************************"
+          ]
+        },
+        {
+          "hwnd": 8198098,
+          "pid": 74004,
+          "class": "Static",
+          "id": 1262,
+          "text": "Source File",
+          "visible": false,
+          "enabled": true,
+          "owner": 0
+        },
+        {
+          "hwnd": 2820340,
+          "pid": 74004,
+          "class": "Edit",
+          "id": 1429,
+          "text": "",
+          "visible": false,
+          "enabled": true,
+          "owner": 0
+        },
+        {
+          "hwnd": 11875214,
+          "pid": 74004,
+          "class": "Button",
+          "id": 1263,
+          "text": "Select File",
+          "visible": false,
+          "enabled": true,
+          "owner": 0,
+          "check_state": 0
+        },
+        {
+          "hwnd": 6951416,
+          "pid": 74004,
+          "class": "Static",
+          "id": 1264,
+          "text": "Save to File",
+          "visible": false,
+          "enabled": true,
+          "owner": 0
+        },
+        {
+          "hwnd": 4795774,
+          "pid": 74004,
+          "class": "Edit",
+          "id": 1431,
+          "text": "",
+          "visible": false,
+          "enabled": true,
+          "owner": 0
+        },
+        {
+          "hwnd": 10158956,
+          "pid": 74004,
+          "class": "Button",
+          "id": 1271,
+          "text": "Select File",
+          "visible": false,
+          "enabled": true,
+          "owner": 0,
+          "check_state": 0
+        },
+        {
+          "hwnd": 3344556,
+          "pid": 74004,
+          "class": "SysTabControl32",
+          "id": 1272,
+          "text": "",
+          "visible": true,
+          "enabled": true,
+          "owner": 0
+        },
+        {
+          "hwnd": 3414912,
+          "pid": 74004,
+          "class": "Static",
+          "id": 1450,
+          "text": "Upgrade is available",
+          "visible": false,
+          "enabled": true,
+          "owner": 0
+        },
+        {
+          "hwnd": 63974696,
+          "pid": 74004,
+          "class": "Static",
+          "id": 1111,
+          "text": "",
+          "visible": true,
+          "enabled": true,
+          "owner": 0
+        },
+        {
+          "hwnd": 9247814,
+          "pid": 74004,
+          "class": "Static",
+          "id": 1454,
+          "text": "Vcc Current Imax:",
+          "visible": true,
+          "enabled": true,
+          "owner": 0
+        },
+        {
+          "hwnd": 5382070,
+          "pid": 74004,
+          "class": "ComboBox",
+          "id": 1455,
+          "text": "Default",
+          "visible": true,
+          "enabled": true,
+          "owner": 0
+        },
+        {
+          "hwnd": 4468548,
+          "pid": 74004,
+          "class": "Button",
+          "id": 1242,
+          "text": "Save Log",
+          "visible": true,
+          "enabled": true,
+          "owner": 0,
+          "check_state": 0
+        },
+        {
+          "hwnd": 15341512,
+          "pid": 74004,
+          "class": "Static",
+          "id": 1549,
+          "text": "Block:",
+          "visible": false,
+          "enabled": true,
+          "owner": 0
+        },
+        {
+          "hwnd": 5971052,
+          "pid": 74004,
+          "class": "msctls_progress32",
+          "id": 8028,
+          "text": "",
+          "visible": true,
+          "enabled": true,
+          "owner": 0
+        },
+        {
+          "hwnd": 8849036,
+          "pid": 74004,
+          "class": "Static",
+          "id": 8444,
+          "text": "VPP Voltage:",
+          "visible": true,
+          "enabled": true,
+          "owner": 0
+        },
+        {
+          "hwnd": 2753710,
+          "pid": 74004,
+          "class": "ComboBox",
+          "id": 8434,
+          "text": "13.00V",
+          "visible": true,
+          "enabled": true,
+          "owner": 0
+        },
+        {
+          "hwnd": 919584,
+          "pid": 74004,
+          "class": "Static",
+          "id": 8444,
+          "text": "VDD Write:",
+          "visible": true,
+          "enabled": true,
+          "owner": 0
+        },
+        {
+          "hwnd": 1181368,
+          "pid": 74004,
+          "class": "ComboBox",
+          "id": 8435,
+          "text": "6.50V",
+          "visible": true,
+          "enabled": true,
+          "owner": 0
+        },
+        {
+          "hwnd": 8131204,
+          "pid": 74004,
+          "class": "Static",
+          "id": 8444,
+          "text": "VCC Verify:",
+          "visible": true,
+          "enabled": true,
+          "owner": 0
+        },
+        {
+          "hwnd": 12722156,
+          "pid": 74004,
+          "class": "ComboBox",
+          "id": 8436,
+          "text": "5.00V",
+          "visible": true,
+          "enabled": true,
+          "owner": 0
+        },
+        {
+          "hwnd": 19213826,
+          "pid": 74004,
+          "class": "Static",
+          "id": 8444,
+          "text": "Puls Delay:",
+          "visible": true,
+          "enabled": true,
+          "owner": 0
+        },
+        {
+          "hwnd": 20585586,
+          "pid": 74004,
+          "class": "ComboBox",
+          "id": 8437,
+          "text": "100us",
+          "visible": true,
+          "enabled": true,
+          "owner": 0
+        },
+        {
+          "hwnd": 8002840,
+          "pid": 74004,
+          "class": "ToolbarWindow32",
+          "id": 59392,
+          "text": "",
+          "visible": false,
+          "enabled": true,
+          "owner": 0
+        },
+        {
+          "hwnd": 5112842,
+          "pid": 74004,
+          "class": "ToolbarWindow32",
+          "id": 59392,
+          "text": "",
+          "visible": true,
+          "enabled": true,
+          "owner": 0
+        },
+        {
+          "hwnd": 18417984,
+          "pid": 74004,
+          "class": "msctls_statusbar32",
+          "id": 59393,
+          "text": "",
+          "visible": true,
+          "enabled": true,
+          "owner": 0
+        },
+        {
+          "hwnd": 20853784,
+          "pid": 74004,
+          "class": "Static",
+          "id": 8024,
+          "text": "Default Programmer(1): T48 [TL866-3G]",
+          "visible": true,
+          "enabled": true,
+          "owner": 0
+        },
+        {
+          "hwnd": 5313032,
+          "pid": 74004,
+          "class": "AfxControlBar140s",
+          "id": 59419,
+          "text": "",
+          "visible": true,
+          "enabled": true,
+          "owner": 0
+        },
+        {
+          "hwnd": 12003740,
+          "pid": 74004,
+          "class": "AfxControlBar140s",
+          "id": 59422,
+          "text": "",
+          "visible": true,
+          "enabled": true,
+          "owner": 0
+        },
+        {
+          "hwnd": 6691866,
+          "pid": 74004,
+          "class": "AfxControlBar140s",
+          "id": 59420,
+          "text": "",
+          "visible": true,
+          "enabled": true,
+          "owner": 0
+        },
+        {
+          "hwnd": 27660812,
+          "pid": 74004,
+          "class": "AfxControlBar140s",
+          "id": 59421,
+          "text": "",
+          "visible": true,
+          "enabled": true,
+          "owner": 0
+        }
+      ]
+    }
+  ],
+  "menus": [
+    {
+      "id": 57601,
+      "path": [
+        "File(&F)",
+        "Load File(&O) \tCtrl+O"
+      ]
+    },
+    {
+      "id": 1007,
+      "path": [
+        "File(&F)",
+        "Save(&S) \tCtrl+S"
+      ]
+    },
+    {
+      "id": 0,
+      "path": [
+        "File(&F)",
+        ""
+      ]
+    },
+    {
+      "id": 57634,
+      "path": [
+        "File(&F)",
+        "Copy     \tCtrl+C"
+      ]
+    },
+    {
+      "id": 57637,
+      "path": [
+        "File(&F)",
+        "Paste    \tCtrl+V"
+      ]
+    },
+    {
+      "id": 32825,
+      "path": [
+        "File(&F)",
+        "Block Save As(&S)\ttxt"
+      ]
+    },
+    {
+      "id": 32818,
+      "path": [
+        "File(&F)",
+        "Define Block \tCtrl+B"
+      ]
+    },
+    {
+      "id": 0,
+      "path": [
+        "File(&F)",
+        ""
+      ]
+    },
+    {
+      "id": 32782,
+      "path": [
+        "File(&F)",
+        "Fill Block/Swap(&F)"
+      ]
+    },
+    {
+      "id": 32800,
+      "path": [
+        "File(&F)",
+        "Clear current buffer(&C)"
+      ]
+    },
+    {
+      "id": 32821,
+      "path": [
+        "File(&F)",
+        "Clear all buffer(&A)"
+      ]
+    },
+    {
+      "id": 0,
+      "path": [
+        "File(&F)",
+        ""
+      ]
+    },
+    {
+      "id": 32822,
+      "path": [
+        "File(&F)",
+        "Find   \tCtrl+F"
+      ]
+    },
+    {
+      "id": 32823,
+      "path": [
+        "File(&F)",
+        "Find Next  \tF3"
+      ]
+    },
+    {
+      "id": 32824,
+      "path": [
+        "File(&F)",
+        "Goto(&G)  \tCtrl+G"
+      ]
+    },
+    {
+      "id": 0,
+      "path": [
+        "File(&F)",
+        ""
+      ]
+    },
+    {
+      "id": 57665,
+      "path": [
+        "File(&F)",
+        "Exit(&X)"
+      ]
+    },
+    {
+      "id": 1030,
+      "path": [
+        "Select IC(&S)",
+        "Search and Select IC(&S)"
+      ]
+    },
+    {
+      "id": 0,
+      "path": [
+        "Select IC(&S)",
+        ""
+      ]
+    },
+    {
+      "id": 32843,
+      "path": [
+        "Select IC(&S)",
+        "25 Flash Detect"
+      ]
+    },
+    {
+      "id": 0,
+      "path": [
+        "Select IC(&S)",
+        ""
+      ]
+    },
+    {
+      "id": 32858,
+      "path": [
+        "Select IC(&S)",
+        "Add IC by user"
+      ]
+    },
+    {
+      "id": 32826,
+      "path": [
+        "Project(&P)",
+        "Open Project(&O)"
+      ]
+    },
+    {
+      "id": 32827,
+      "path": [
+        "Project(&P)",
+        "Save Project(&B)"
+      ]
+    },
+    {
+      "id": 32828,
+      "path": [
+        "Project(&P)",
+        "Save Project As(&S)"
+      ]
+    },
+    {
+      "id": 0,
+      "path": [
+        "Project(&P)",
+        ""
+      ]
+    },
+    {
+      "id": 32829,
+      "path": [
+        "Project(&P)",
+        "Close Project(&C)"
+      ]
+    },
+    {
+      "id": 0,
+      "path": [
+        "Project(&P)",
+        ""
+      ]
+    },
+    {
+      "id": 32830,
+      "path": [
+        "Project(&P)",
+        "Project attrib(&A)"
+      ]
+    },
+    {
+      "id": 32831,
+      "path": [
+        "Project(&P)",
+        "Modify Password(&K)"
+      ]
+    },
+    {
+      "id": 1002,
+      "path": [
+        "Device(&D)",
+        "Read...(&R)"
+      ]
+    },
+    {
+      "id": 32798,
+      "path": [
+        "Device(&D)",
+        "Read ID(&I)"
+      ]
+    },
+    {
+      "id": 1005,
+      "path": [
+        "Device(&D)",
+        "Verify (&V)"
+      ]
+    },
+    {
+      "id": 0,
+      "path": [
+        "Device(&D)",
+        ""
+      ]
+    },
+    {
+      "id": 1003,
+      "path": [
+        "Device(&D)",
+        "Program(&P)"
+      ]
+    },
+    {
+      "id": 32796,
+      "path": [
+        "Device(&D)",
+        "Erase  (&E)"
+      ]
+    },
+    {
+      "id": 32801,
+      "path": [
+        "Device(&D)",
+        "Blank Check(&B)"
+      ]
+    },
+    {
+      "id": 0,
+      "path": [
+        "Device(&D)",
+        ""
+      ]
+    },
+    {
+      "id": 32807,
+      "path": [
+        "Device(&D)",
+        "Serials Number"
+      ]
+    },
+    {
+      "id": 0,
+      "path": [
+        "Device(&D)",
+        ""
+      ]
+    },
+    {
+      "id": 32810,
+      "path": [
+        "Device(&D)",
+        "Testing"
+      ]
+    },
+    {
+      "id": 0,
+      "path": [
+        "Device(&D)",
+        ""
+      ]
+    },
+    {
+      "id": 32847,
+      "path": [
+        "Device(&D)",
+        "Multi Prog."
+      ]
+    },
+    {
+      "id": 32849,
+      "path": [
+        "Device(&D)",
+        "NAND Bad Block Check"
+      ]
+    },
+    {
+      "id": 32864,
+      "path": [
+        "Device(&D)",
+        "Logic IC Test"
+      ]
+    },
+    {
+      "id": 32871,
+      "path": [
+        "Device(&D)",
+        "TV/LCD Tools"
+      ]
+    },
+    {
+      "id": 32772,
+      "path": [
+        "Tools(&V)",
+        "Calculator(&T)"
+      ]
+    },
+    {
+      "id": 0,
+      "path": [
+        "Tools(&V)",
+        ""
+      ]
+    },
+    {
+      "id": 32808,
+      "path": [
+        "Tools(&V)",
+        "System Self-check"
+      ]
+    },
+    {
+      "id": 0,
+      "path": [
+        "Tools(&V)",
+        ""
+      ]
+    },
+    {
+      "id": 32771,
+      "path": [
+        "Tools(&V)",
+        "Reflash firmware"
+      ]
+    },
+    {
+      "id": 32832,
+      "path": [
+        "Help(&H)",
+        "Help(&H)   \tF1"
+      ]
+    },
+    {
+      "id": 0,
+      "path": [
+        "Help(&H)",
+        ""
+      ]
+    },
+    {
+      "id": 57664,
+      "path": [
+        "Help(&H)",
+        "About(&A)"
+      ]
+    },
+    {
+      "id": 0,
+      "path": [
+        "Help(&H)",
+        ""
+      ]
+    },
+    {
+      "id": 32833,
+      "path": [
+        "Help(&H)",
+        "XGecu WEB"
+      ]
+    },
+    {
+      "id": 32834,
+      "path": [
+        "Language(&L)",
+        "Simple chinese(&S)"
+      ]
+    },
+    {
+      "id": 32835,
+      "path": [
+        "Language(&L)",
+        "English(&E)"
+      ]
+    },
+    {
+      "id": 32850,
+      "path": [
+        "Language(&L)",
+        "Russian(&R)"
+      ]
+    },
+    {
+      "id": 32851,
+      "path": [
+        "Language(&L)",
+        "Polish(&P)"
+      ]
+    },
+    {
+      "id": 32852,
+      "path": [
+        "Language(&L)",
+        "German(&G)"
+      ]
+    },
+    {
+      "id": 32854,
+      "path": [
+        "Language(&L)",
+        "Spanish(&h)"
+      ]
+    },
+    {
+      "id": 32855,
+      "path": [
+        "Language(&L)",
+        "Portuguese(&P)"
+      ]
+    },
+    {
+      "id": 32856,
+      "path": [
+        "Language(&L)",
+        "&Turkish(T)"
+      ]
+    },
+    {
+      "id": 32872,
+      "path": [
+        "Language(&L)",
+        "&CZech(C)"
+      ]
+    },
+    {
+      "id": 32874,
+      "path": [
+        "Language(&L)",
+        "&Italian(I)"
+      ]
+    },
+    {
+      "id": 32877,
+      "path": [
+        "Language(&L)",
+        "&French(F)"
+      ]
+    },
+    {
+      "id": 32878,
+      "path": [
+        "Language(&L)",
+        "&Hungarian"
+      ]
+    },
+    {
+      "id": 32873,
+      "path": [
+        "Language(&L)",
+        "User_Set"
+      ]
+    }
+  ],
+  "hardware_mutation_commands_available": false
+}

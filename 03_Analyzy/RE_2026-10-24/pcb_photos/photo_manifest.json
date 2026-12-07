@@ -1,0 +1,78 @@
+{
+  "date": "2026-10-24",
+  "provenance": "User supplied; AC ECU according to user. Standard ECU hardware not pictured.",
+  "photos": [
+    {
+      "path": "C:\\Users\\Lukasbertone\\Desktop\\fotky PCB ECU klíma\\IMG_20261024_123632_467.jpg",
+      "size_bytes": 3650851,
+      "pixel_dimensions": [
+        4608,
+        2016
+      ],
+      "sha256": "9937fa2ea127a0678b3547fe70da71f90bf8e4c8ad3216d5896fb0c639cf7f39"
+    },
+    {
+      "path": "C:\\Users\\Lukasbertone\\Desktop\\fotky PCB ECU klíma\\IMG_20261024_123635_283.jpg",
+      "size_bytes": 3533868,
+      "pixel_dimensions": [
+        4608,
+        2016
+      ],
+      "sha256": "307e6aa18708b4cd42506dd581b92632e3857041bfbe35cb1a19e0f93b1c6353"
+    },
+    {
+      "path": "C:\\Users\\Lukasbertone\\Desktop\\fotky PCB ECU klíma\\IMG_20261024_123638_835.jpg",
+      "size_bytes": 3699509,
+      "pixel_dimensions": [
+        4608,
+        2016
+      ],
+      "sha256": "337a289ed2232f172e5396610037e521ca97831440e2328b4ec15981fc8d51a1"
+    },
+    {
+      "path": "C:\\Users\\Lukasbertone\\Desktop\\fotky PCB ECU klíma\\IMG_20261024_123643_109.jpg",
+      "size_bytes": 3450056,
+      "pixel_dimensions": [
+        4608,
+        2016
+      ],
+      "sha256": "9ad29cff74b1105fd94527f6f9fc4918d1c59430594bef03575ed3f8460b2a29"
+    },
+    {
+      "path": "C:\\Users\\Lukasbertone\\Desktop\\fotky PCB ECU klíma\\IMG_20261024_123649_900.jpg",
+      "size_bytes": 3545958,
+      "pixel_dimensions": [
+        4608,
+        2016
+      ],
+      "sha256": "ef7e75cfafdd99fab2607bfc1f3f01cf554c41e0a8318566910aacd648bd543d"
+    },
+    {
+      "path": "C:\\Users\\Lukasbertone\\Desktop\\fotky PCB ECU klíma\\IMG_20261024_123702_298.jpg",
+      "size_bytes": 3894396,
+      "pixel_dimensions": [
+        4608,
+        2016
+      ],
+      "sha256": "ba8533035de993527849d9a7991359fe18007a275a8c64bc9bba67c7b833fd96"
+    },
+    {
+      "path": "C:\\Users\\Lukasbertone\\Desktop\\fotky PCB ECU klíma\\IMG_20261024_123712_950.jpg",
+      "size_bytes": 3348744,
+      "pixel_dimensions": [
+        4608,
+        2016
+      ],
+      "sha256": "7ef19c6867e8810507bd0d02a8f12872ffc8697a83f2aa83901aa881a554bf7c"
+    },
+    {
+      "path": "C:\\Users\\Lukasbertone\\Desktop\\fotky PCB ECU klíma\\IMG_20261024_123721_301.jpg",
+      "size_bytes": 3719074,
+      "pixel_dimensions": [
+        4608,
+        2016
+      ],
+      "sha256": "7f1b1cba5eb0bf53ffb1a9ec195b2b5c7d6c4ee5a2106200830da79520747152"
+    }
+  ]
+}

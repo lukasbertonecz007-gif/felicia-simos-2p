@@ -1,0 +1,724 @@
+{
+  "date": "2026-11-03",
+  "scope": "Axis-display definitions from static code and workshop manual",
+  "primary_evidence": [
+    "diagnostic_value_chain.md",
+    "diagnostic_bindings.json",
+    "rpm_chain.md",
+    "aux_corrections.md"
+  ],
+  "table_count": 12,
+  "axis_count": 17,
+  "tables": [
+    {
+      "id": "rom_11eac_u16_16x16",
+      "table_offset": "0x11EAC",
+      "dimensions": [
+        16,
+        16
+      ],
+      "value_encoding": "u16le",
+      "axes": [
+        {
+          "axis_number": 1,
+          "descriptor_offset": "0x1099A",
+          "source_ram_or_expression": "E002",
+          "unit": "rpm",
+          "formula": "raw",
+          "raw_nodes": [
+            448,
+            768,
+            1088,
+            1408,
+            1696,
+            1920,
+            2144,
+            2240,
+            2528,
+            2880,
+            3168,
+            3488,
+            4000,
+            4448,
+            5216,
+            5856
+          ],
+          "display_nodes": [
+            448,
+            768,
+            1088,
+            1408,
+            1696,
+            1920,
+            2144,
+            2240,
+            2528,
+            2880,
+            3168,
+            3488,
+            4000,
+            4448,
+            5216,
+            5856
+          ],
+          "basis": "Raw callsite input plus diagnostic/manual unit binding; ADC/raw rows remain raw."
+        },
+        {
+          "axis_number": 2,
+          "descriptor_offset": "0x107A1",
+          "source_ram_or_expression": "E258 (normal branch)",
+          "unit": "kPa absolute",
+          "formula": "raw*0.5",
+          "raw_nodes": [
+            28,
+            40,
+            52,
+            64,
+            76,
+            88,
+            100,
+            112,
+            124,
+            136,
+            148,
+            160,
+            172,
+            184,
+            196,
+            208
+          ],
+          "display_nodes": [
+            14.0,
+            20.0,
+            26.0,
+            32.0,
+            38.0,
+            44.0,
+            50.0,
+            56.0,
+            62.0,
+            68.0,
+            74.0,
+            80.0,
+            86.0,
+            92.0,
+            98.0,
+            104.0
+          ],
+          "basis": "Raw callsite input plus diagnostic/manual unit binding; ADC/raw rows remain raw.",
+          "condition": "E258 branch when FD2E.11=0. Other branch uses E01B; E01B is not independently diagnosed here."
+        }
+      ],
+      "output_unit": "raw; not assigned an absolute time or angle by this axis overlay",
+      "raw_catalog_reference": "raw_map_catalog.json"
+    },
+    {
+      "id": "rom_111ba_u8_16x16",
+      "table_offset": "0x111BA",
+      "dimensions": [
+        16,
+        16
+      ],
+      "value_encoding": "u8",
+      "axes": [
+        {
+          "axis_number": 1,
+          "descriptor_offset": "0x10AF6",
+          "source_ram_or_expression": "E002",
+          "unit": "rpm",
+          "formula": "raw",
+          "raw_nodes": [
+            448,
+            768,
+            1088,
+            1408,
+            1696,
+            1920,
+            2144,
+            2240,
+            2528,
+            2880,
+            3000,
+            3488,
+            4000,
+            4448,
+            5216,
+            5856
+          ],
+          "display_nodes": [
+            448,
+            768,
+            1088,
+            1408,
+            1696,
+            1920,
+            2144,
+            2240,
+            2528,
+            2880,
+            3000,
+            3488,
+            4000,
+            4448,
+            5216,
+            5856
+          ],
+          "basis": "Raw callsite input plus diagnostic/manual unit binding; ADC/raw rows remain raw."
+        },
+        {
+          "axis_number": 2,
+          "descriptor_offset": "0x1081D",
+          "source_ram_or_expression": "E258 (normal branch)",
+          "unit": "kPa absolute",
+          "formula": "raw*0.5",
+          "raw_nodes": [
+            28,
+            40,
+            52,
+            64,
+            76,
+            88,
+            100,
+            112,
+            124,
+            136,
+            148,
+            160,
+            172,
+            184,
+            200,
+            208
+          ],
+          "display_nodes": [
+            14.0,
+            20.0,
+            26.0,
+            32.0,
+            38.0,
+            44.0,
+            50.0,
+            56.0,
+            62.0,
+            68.0,
+            74.0,
+            80.0,
+            86.0,
+            92.0,
+            100.0,
+            104.0
+          ],
+          "basis": "Raw callsite input plus diagnostic/manual unit binding; ADC/raw rows remain raw."
+        }
+      ],
+      "output_unit": "raw; not assigned an absolute time or angle by this axis overlay",
+      "raw_catalog_reference": "raw_map_catalog.json"
+    },
+    {
+      "id": "rom_10d31_u8_len4",
+      "table_offset": "0x10D31",
+      "dimensions": [
+        4
+      ],
+      "value_encoding": "u8",
+      "axes": [
+        {
+          "axis_number": 1,
+          "descriptor_offset": "0x10652",
+          "source_ram_or_expression": "E24E",
+          "unit": "rpm",
+          "formula": "raw*32",
+          "raw_nodes": [
+            38,
+            78,
+            100,
+            153
+          ],
+          "display_nodes": [
+            1216,
+            2496,
+            3200,
+            4896
+          ],
+          "basis": "Raw callsite input plus diagnostic/manual unit binding; ADC/raw rows remain raw."
+        }
+      ],
+      "output_unit": "raw; not assigned an absolute time or angle by this axis overlay",
+      "raw_catalog_reference": "raw_map_catalog.json"
+    },
+    {
+      "id": "rom_10d35_u8_3x8",
+      "table_offset": "0x10D35",
+      "dimensions": [
+        3,
+        8
+      ],
+      "value_encoding": "u8",
+      "axes": [
+        {
+          "axis_number": 1,
+          "descriptor_offset": "0x109E0",
+          "source_ram_or_expression": "E002",
+          "unit": "rpm",
+          "formula": "raw",
+          "raw_nodes": [
+            208,
+            420,
+            890
+          ],
+          "display_nodes": [
+            208,
+            420,
+            890
+          ],
+          "basis": "Raw callsite input plus diagnostic/manual unit binding; ADC/raw rows remain raw."
+        },
+        {
+          "axis_number": 2,
+          "descriptor_offset": "0x10661",
+          "source_ram_or_expression": "E253",
+          "unit": "degC",
+          "formula": "raw*0.75-48",
+          "raw_nodes": [
+            24,
+            44,
+            64,
+            91,
+            117,
+            144,
+            177,
+            211
+          ],
+          "display_nodes": [
+            -30.0,
+            -15.0,
+            0.0,
+            20.25,
+            39.75,
+            60.0,
+            84.75,
+            110.25
+          ],
+          "basis": "Raw callsite input plus diagnostic/manual unit binding; ADC/raw rows remain raw."
+        }
+      ],
+      "output_unit": "raw; not assigned an absolute time or angle by this axis overlay",
+      "raw_catalog_reference": "raw_map_catalog.json"
+    },
+    {
+      "id": "rom_11570_u8_4x4",
+      "table_offset": "0x11570",
+      "dimensions": [
+        4,
+        4
+      ],
+      "value_encoding": "u8",
+      "axes": [
+        {
+          "axis_number": 1,
+          "descriptor_offset": "0x10B18",
+          "source_ram_or_expression": "E002",
+          "unit": "rpm",
+          "formula": "raw",
+          "raw_nodes": [
+            1152,
+            1400,
+            2800,
+            4000
+          ],
+          "display_nodes": [
+            1152,
+            1400,
+            2800,
+            4000
+          ],
+          "basis": "Raw callsite input plus diagnostic/manual unit binding; ADC/raw rows remain raw."
+        },
+        {
+          "axis_number": 2,
+          "descriptor_offset": "0x1065C",
+          "source_ram_or_expression": "E253",
+          "unit": "degC",
+          "formula": "raw*0.75-48",
+          "raw_nodes": [
+            51,
+            77,
+            104,
+            144
+          ],
+          "display_nodes": [
+            -9.75,
+            9.75,
+            30.0,
+            60.0
+          ],
+          "basis": "Raw callsite input plus diagnostic/manual unit binding; ADC/raw rows remain raw."
+        }
+      ],
+      "output_unit": "raw; not assigned an absolute time or angle by this axis overlay",
+      "raw_catalog_reference": "raw_map_catalog.json"
+    },
+    {
+      "id": "rom_10c50_u8_len16",
+      "table_offset": "0x10C50",
+      "dimensions": [
+        16
+      ],
+      "value_encoding": "u8",
+      "axes": [
+        {
+          "axis_number": 1,
+          "descriptor_offset": "0x1099A",
+          "source_ram_or_expression": "E002",
+          "unit": "rpm",
+          "formula": "raw",
+          "raw_nodes": [
+            448,
+            768,
+            1088,
+            1408,
+            1696,
+            1920,
+            2144,
+            2240,
+            2528,
+            2880,
+            3168,
+            3488,
+            4000,
+            4448,
+            5216,
+            5856
+          ],
+          "display_nodes": [
+            448,
+            768,
+            1088,
+            1408,
+            1696,
+            1920,
+            2144,
+            2240,
+            2528,
+            2880,
+            3168,
+            3488,
+            4000,
+            4448,
+            5216,
+            5856
+          ],
+          "basis": "Raw callsite input plus diagnostic/manual unit binding; ADC/raw rows remain raw."
+        }
+      ],
+      "output_unit": "raw; not assigned an absolute time or angle by this axis overlay",
+      "raw_catalog_reference": "raw_map_catalog.json"
+    },
+    {
+      "id": "timer_addend_11052",
+      "table_offset": "0x11052",
+      "dimensions": [
+        8
+      ],
+      "value_encoding": "u8",
+      "axes": [
+        {
+          "axis_number": 1,
+          "descriptor_offset": "0x105EC",
+          "source_ram_or_expression": "E252",
+          "unit": "V",
+          "formula": "raw*0.1",
+          "raw_nodes": [
+            49,
+            63,
+            77,
+            92,
+            107,
+            122,
+            138,
+            153
+          ],
+          "display_nodes": [
+            4.9,
+            6.3,
+            7.7,
+            9.2,
+            10.7,
+            12.2,
+            13.8,
+            15.3
+          ],
+          "basis": "Raw callsite input plus diagnostic/manual unit binding; ADC/raw rows remain raw."
+        }
+      ],
+      "output_unit": "raw; not assigned an absolute time or angle by this axis overlay",
+      "raw_catalog_reference": "raw_map_catalog.json"
+    },
+    {
+      "id": "coefficient_1104A",
+      "table_offset": "0x1104A",
+      "dimensions": [
+        8
+      ],
+      "value_encoding": "u8",
+      "axes": [
+        {
+          "axis_number": 1,
+          "descriptor_offset": "0x107B2",
+          "source_ram_or_expression": "E254",
+          "unit": "degC",
+          "formula": "raw*0.75-48",
+          "raw_nodes": [
+            37,
+            64,
+            77,
+            91,
+            104,
+            124,
+            144,
+            171
+          ],
+          "display_nodes": [
+            -20.25,
+            0.0,
+            9.75,
+            20.25,
+            30.0,
+            45.0,
+            60.0,
+            80.25
+          ],
+          "basis": "Raw callsite input plus diagnostic/manual unit binding; ADC/raw rows remain raw."
+        }
+      ],
+      "output_unit": "raw; not assigned an absolute time or angle by this axis overlay",
+      "raw_catalog_reference": "raw_map_catalog.json"
+    },
+    {
+      "id": "coefficient_114D4",
+      "table_offset": "0x114D4",
+      "dimensions": [
+        8,
+        8
+      ],
+      "value_encoding": "u8",
+      "axes": [
+        {
+          "axis_number": 1,
+          "descriptor_offset": "0x10B58",
+          "source_ram_or_expression": "E1EE",
+          "unit": "raw intermediate",
+          "formula": "raw",
+          "raw_nodes": [
+            38,
+            110,
+            220,
+            330,
+            438,
+            550,
+            660,
+            768
+          ],
+          "display_nodes": [
+            38,
+            110,
+            220,
+            330,
+            438,
+            550,
+            660,
+            768
+          ],
+          "basis": "Raw callsite input plus diagnostic/manual unit binding; ADC/raw rows remain raw."
+        },
+        {
+          "axis_number": 2,
+          "descriptor_offset": "0x108C3",
+          "source_ram_or_expression": "E28D=abs(E253-E254)",
+          "unit": "degC difference",
+          "formula": "raw*0.75",
+          "raw_nodes": [
+            0,
+            20,
+            40,
+            60,
+            80,
+            100,
+            120,
+            140
+          ],
+          "display_nodes": [
+            0.0,
+            15.0,
+            30.0,
+            45.0,
+            60.0,
+            75.0,
+            90.0,
+            105.0
+          ],
+          "basis": "Raw callsite input plus diagnostic/manual unit binding; ADC/raw rows remain raw."
+        }
+      ],
+      "output_unit": "raw; not assigned an absolute time or angle by this axis overlay",
+      "raw_catalog_reference": "raw_map_catalog.json"
+    },
+    {
+      "id": "alternate_base_11E9C",
+      "table_offset": "0x11E9C",
+      "dimensions": [
+        8
+      ],
+      "value_encoding": "u16le",
+      "axes": [
+        {
+          "axis_number": 1,
+          "descriptor_offset": "0x10661",
+          "source_ram_or_expression": "E253",
+          "unit": "degC",
+          "formula": "raw*0.75-48",
+          "raw_nodes": [
+            24,
+            44,
+            64,
+            91,
+            117,
+            144,
+            177,
+            211
+          ],
+          "display_nodes": [
+            -30.0,
+            -15.0,
+            0.0,
+            20.25,
+            39.75,
+            60.0,
+            84.75,
+            110.25
+          ],
+          "basis": "Raw callsite input plus diagnostic/manual unit binding; ADC/raw rows remain raw."
+        }
+      ],
+      "output_unit": "raw; not assigned an absolute time or angle by this axis overlay",
+      "raw_catalog_reference": "raw_map_catalog.json"
+    },
+    {
+      "id": "sensor_transfer_10C33",
+      "table_offset": "0x10C33",
+      "dimensions": [
+        16
+      ],
+      "value_encoding": "u8",
+      "axes": [
+        {
+          "axis_number": 1,
+          "descriptor_offset": "0x105F5",
+          "source_ram_or_expression": "(F7AE & 0x3FF)>>2",
+          "unit": "ADC count after >>2",
+          "formula": "raw",
+          "raw_nodes": [
+            4,
+            7,
+            11,
+            15,
+            20,
+            27,
+            36,
+            48,
+            65,
+            86,
+            111,
+            139,
+            168,
+            194,
+            215,
+            232
+          ],
+          "display_nodes": [
+            4,
+            7,
+            11,
+            15,
+            20,
+            27,
+            36,
+            48,
+            65,
+            86,
+            111,
+            139,
+            168,
+            194,
+            215,
+            232
+          ],
+          "basis": "Raw callsite input plus diagnostic/manual unit binding; ADC/raw rows remain raw."
+        }
+      ],
+      "output_unit": "raw; not assigned an absolute time or angle by this axis overlay",
+      "raw_catalog_reference": "raw_map_catalog.json"
+    },
+    {
+      "id": "sensor_transfer_10E7C",
+      "table_offset": "0x10E7C",
+      "dimensions": [
+        16
+      ],
+      "value_encoding": "u8",
+      "axes": [
+        {
+          "axis_number": 1,
+          "descriptor_offset": "0x10A52",
+          "source_ram_or_expression": "F7B0 & 0x3FF",
+          "unit": "ADC count, 10 bit",
+          "formula": "raw",
+          "raw_nodes": [
+            26,
+            52,
+            64,
+            82,
+            109,
+            137,
+            181,
+            244,
+            398,
+            500,
+            597,
+            720,
+            808,
+            874,
+            933,
+            972
+          ],
+          "display_nodes": [
+            26,
+            52,
+            64,
+            82,
+            109,
+            137,
+            181,
+            244,
+            398,
+            500,
+            597,
+            720,
+            808,
+            874,
+            933,
+            972
+          ],
+          "basis": "Raw callsite input plus diagnostic/manual unit binding; ADC/raw rows remain raw."
+        }
+      ],
+      "output_unit": "raw; not assigned an absolute time or angle by this axis overlay",
+      "raw_catalog_reference": "raw_map_catalog.json"
+    }
+  ],
+  "limits": [
+    "An axis physical label does not prove the output role of every table.",
+    "Raw catalog retains its original conservative output-unit labels.",
+    "Temperature and voltage scaling comes from documented decimal-group ranges; no live calibration measurement was performed.",
+    "Standard own lookup code has FF gaps; complete common-reference flow is explicitly distinguished."
+  ]
+}

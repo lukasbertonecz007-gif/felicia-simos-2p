@@ -1,0 +1,196 @@
+{
+  "date": "2026-11-04",
+  "source_manifest": {
+    "own_5WP4326": {
+      "path": "01_Originalni_dumpy/AM27C010@PLCC32(0).BIN",
+      "length_bytes": 131072,
+      "sha256": "67BAA02CFBE5416D2473581156769A3996FFBA78FBD8342ED33129A7C96A6D06"
+    },
+    "OK4326": {
+      "path": "02_Stazene_podklady/OKSkodn___S.4326",
+      "length_bytes": 131072,
+      "sha256": "C852F0D413A6C8B5BDB2DDA33B7C1FD7010CE78A486FBEC67E8CA70BEC179FA7"
+    },
+    "AC4329": {
+      "path": "01_Originalni_dumpy/AM27C010@PLCC32(1.3MPI 50kw)(klimatizace)(5WP4329 06)(047 906 030 N)(Benzin SIMONS2.3D.BIN",
+      "length_bytes": 131072,
+      "sha256": "5016EE83EE804A98D2BBA5FEAB3D0C9E0C6F65E5FAE411E61BFEB1291B278056"
+    }
+  },
+  "tables": [
+    {
+      "table_offset": 73096,
+      "table_offset_hex": "0x11D88",
+      "dimensions": [
+        8
+      ],
+      "value_encoding": "u16le",
+      "cell_count": 8,
+      "lookup_mode": "interpolating",
+      "axis_offset": 67052,
+      "axis_count": 8,
+      "axis_nodes_raw": [
+        49,
+        63,
+        77,
+        92,
+        107,
+        122,
+        138,
+        153
+      ],
+      "axis_input": "E252, documented battery-voltage byte",
+      "axis_display_V": [
+        4.9,
+        6.3,
+        7.7,
+        9.2,
+        10.7,
+        12.2,
+        13.8,
+        15.3
+      ],
+      "branch": "ordinary branch",
+      "destination": "F758 after signed F696<<4 correction",
+      "physical_output_unit": "UNPROVEN; internal pulse-width count",
+      "per_image": {
+        "own_5WP4326": {
+          "raw_hex": "A00FB20C4D08DC057E047503EE027102",
+          "sha256": "F6F28B0A66DB9E78606B0EACC87A0C1DE8DE6112223F135805C8B0411F2AD28B",
+          "values_raw": [
+            4000,
+            3250,
+            2125,
+            1500,
+            1150,
+            885,
+            750,
+            625
+          ],
+          "axis_raw_hex": "08313F4D5C6B7A8A99"
+        },
+        "OK4326": {
+          "raw_hex": "A00FB20C4D08DC057E047503EE027102",
+          "sha256": "F6F28B0A66DB9E78606B0EACC87A0C1DE8DE6112223F135805C8B0411F2AD28B",
+          "values_raw": [
+            4000,
+            3250,
+            2125,
+            1500,
+            1150,
+            885,
+            750,
+            625
+          ],
+          "axis_raw_hex": "08313F4D5C6B7A8A99"
+        },
+        "AC4329": {
+          "raw_hex": "A00FB20C4D08DC057E047503EE027102",
+          "sha256": "F6F28B0A66DB9E78606B0EACC87A0C1DE8DE6112223F135805C8B0411F2AD28B",
+          "values_raw": [
+            4000,
+            3250,
+            2125,
+            1500,
+            1150,
+            885,
+            750,
+            625
+          ],
+          "axis_raw_hex": "08313F4D5C6B7A8A99"
+        }
+      }
+    },
+    {
+      "table_offset": 73112,
+      "table_offset_hex": "0x11D98",
+      "dimensions": [
+        8
+      ],
+      "value_encoding": "u16le",
+      "cell_count": 8,
+      "lookup_mode": "interpolating",
+      "axis_offset": 67052,
+      "axis_count": 8,
+      "axis_nodes_raw": [
+        49,
+        63,
+        77,
+        92,
+        107,
+        122,
+        138,
+        153
+      ],
+      "axis_input": "E252, documented battery-voltage byte",
+      "axis_display_V": [
+        4.9,
+        6.3,
+        7.7,
+        9.2,
+        10.7,
+        12.2,
+        13.8,
+        15.3
+      ],
+      "branch": "low-speed/low-coolant branch",
+      "destination": "F758 after signed F696<<4 correction",
+      "physical_output_unit": "UNPROVEN; internal pulse-width count",
+      "per_image": {
+        "own_5WP4326": {
+          "raw_hex": "6A182F0D47093A070E06330439038A02",
+          "sha256": "E74A8F0895ED9E4E56ACEB82071FD7352C9EBB61DF6F7FDCA95F9B75B05A26BB",
+          "values_raw": [
+            6250,
+            3375,
+            2375,
+            1850,
+            1550,
+            1075,
+            825,
+            650
+          ],
+          "axis_raw_hex": "08313F4D5C6B7A8A99"
+        },
+        "OK4326": {
+          "raw_hex": "6A182F0D47093A070E06330439038A02",
+          "sha256": "E74A8F0895ED9E4E56ACEB82071FD7352C9EBB61DF6F7FDCA95F9B75B05A26BB",
+          "values_raw": [
+            6250,
+            3375,
+            2375,
+            1850,
+            1550,
+            1075,
+            825,
+            650
+          ],
+          "axis_raw_hex": "08313F4D5C6B7A8A99"
+        },
+        "AC4329": {
+          "raw_hex": "6A182F0D47093A070E06330439038A02",
+          "sha256": "E74A8F0895ED9E4E56ACEB82071FD7352C9EBB61DF6F7FDCA95F9B75B05A26BB",
+          "values_raw": [
+            6250,
+            3375,
+            2375,
+            1850,
+            1550,
+            1075,
+            825,
+            650
+          ],
+          "axis_raw_hex": "08313F4D5C6B7A8A99"
+        }
+      }
+    }
+  ],
+  "shared_code_window": "0x7C54..0x7CDD",
+  "shared_code_sha256": "C390AE1299BDEADDD399799B8EB99AF2A6074A8DAF7E556976594168F011864A",
+  "axis_inheritance_evidence": "7C54 sets voltage axis through C264. C3A8 reads but does not overwrite its index/weights. The 7C70..7CA4 selection branches contain no new axis-helper call or index write before C3C4.",
+  "branch_condition": "11D98 selected when E24E<ROM[101B4]=41 and E253<ROM[10143]=77; otherwise 11D88. Diagnostic display conventions imply about 1312 RPM and 9.75 degC thresholds.",
+  "downstream": "F758 is used by the CC5 phase/pulse state calculation, with derived F75A/F75C limits. Intended coil-dwell interpretation is plausible, but physical load and ms scale are not asserted by this table audit.",
+  "ghidra_evidence": "../RE_2026-11-03/ghidra_aux_probe/helper_callers.tsv confirms calls 7C88 and 7CA4 to C3C4",
+  "modified_bin_written": false,
+  "hardware_access": false
+}

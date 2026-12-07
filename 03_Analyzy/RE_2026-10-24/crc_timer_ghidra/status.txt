@@ -1,0 +1,7 @@
+program=AC4329.bin
+language=C166:LE:16:default
+headless_analysis_enabled=false
+read_only_requested=true (launcher flag)
+DPP_context=UNKNOWN_NOT_INJECTED
+init_entries_17444E_1746A_function_creation=NEVER
+function_creation_is_transient_and_project_changes_are_discarded_by_readOnly=true

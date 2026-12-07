@@ -1,0 +1,3 @@
+program=OK4326.bin
+DPP_context=UNKNOWN
+read_only_project=true

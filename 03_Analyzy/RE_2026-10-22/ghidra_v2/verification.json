@@ -1,0 +1,317 @@
+{
+  "results": [
+    {
+      "alias": "own_0",
+      "reconstructed_length": 131072,
+      "sha256": "67baa02cfbe5416d2473581156769a3996ffba78fbd8342ed33129a7c96a6d06",
+      "all_exported_bytes_match": true,
+      "decoded_instruction_count": 2951,
+      "probes": {
+        "000000": {
+          "pass": true,
+          "actual": {
+            "offset": "000000",
+            "hex": "FA01987A",
+            "decode": "jmps 0x017a98",
+            "refs": "UNCONDITIONAL_CALL@017a98"
+          },
+          "expected_decode_prefix": "jmps"
+        },
+        "0041A6": {
+          "pass": true,
+          "actual": {
+            "offset": "0041A6",
+            "hex": "E6FC9A09",
+            "decode": "mov r12,#0x99a",
+            "refs": ""
+          },
+          "expected_decode_prefix": "mov r12,#0x99a"
+        },
+        "0041B6": {
+          "pass": true,
+          "actual": {
+            "offset": "0041B6",
+            "hex": "E6FCA107",
+            "decode": "mov r12,#0x7a1",
+            "refs": ""
+          },
+          "expected_decode_prefix": "mov r12,#0x7a1"
+        },
+        "0041D0": {
+          "pass": true,
+          "actual": {
+            "offset": "0041D0",
+            "hex": "E6FCAC1E",
+            "decode": "mov r12,#0x1eac",
+            "refs": ""
+          },
+          "expected_decode_prefix": "mov r12,#0x1eac"
+        },
+        "0041D4": {
+          "pass": true,
+          "actual": {
+            "offset": "0041D4",
+            "hex": "DA012CC4",
+            "decode": "calls 0x01c42c",
+            "refs": "UNCONDITIONAL_CALL@01c42c"
+          },
+          "expected_decode_prefix": "calls 0x01c42c"
+        },
+        "017A9E": {
+          "pass": true,
+          "actual": {
+            "offset": "017A9E",
+            "hex": "E6000400",
+            "decode": "mov 0xfe00,#0x4",
+            "refs": "WRITE@00fe00"
+          },
+          "expected_decode_prefix": "mov 0xfe00,#0x4"
+        },
+        "017AA2": {
+          "pass": true,
+          "actual": {
+            "offset": "017AA2",
+            "hex": "E6010500",
+            "decode": "mov 0xfe02,#0x5",
+            "refs": "WRITE@00fe02"
+          },
+          "expected_decode_prefix": "mov 0xfe02,#0x5"
+        },
+        "017AA6": {
+          "pass": true,
+          "actual": {
+            "offset": "017AA6",
+            "hex": "E6020600",
+            "decode": "mov 0xfe04,#0x6",
+            "refs": "WRITE@00fe04"
+          },
+          "expected_decode_prefix": "mov 0xfe04,#0x6"
+        },
+        "01C2CC": {
+          "pass": true,
+          "actual": {
+            "offset": "01C2CC",
+            "hex": "485B",
+            "decode": "cmp r5,[r3]",
+            "refs": ""
+          },
+          "expected_decode_prefix": "cmp r5,[r3]"
+        }
+      },
+      "status": "program=own_0.bin\nlanguage=C166:LE:16:default\ncompiler=tasking\nanalysis_timed_out=false\ninstruction_count=2951\nDPP_context=UNKNOWN_NOT_INJECTED\ndevice_model=C167CR_core_variant_not_confirmed_for_this_hardware\n",
+      "log4j_configuration_warning": true
+    },
+    {
+      "alias": "OK4326",
+      "reconstructed_length": 131072,
+      "sha256": "c852f0d413a6c8b5bdb2dda33b7c1fd7010ce78a486fbec67e8ca70bec179fa7",
+      "all_exported_bytes_match": true,
+      "decoded_instruction_count": 3060,
+      "probes": {
+        "000000": {
+          "pass": true,
+          "actual": {
+            "offset": "000000",
+            "hex": "FA01987A",
+            "decode": "jmps 0x017a98",
+            "refs": "UNCONDITIONAL_CALL@017a98"
+          },
+          "expected_decode_prefix": "jmps"
+        },
+        "0041A6": {
+          "pass": true,
+          "actual": {
+            "offset": "0041A6",
+            "hex": "E6FC9A09",
+            "decode": "mov r12,#0x99a",
+            "refs": ""
+          },
+          "expected_decode_prefix": "mov r12,#0x99a"
+        },
+        "0041B6": {
+          "pass": true,
+          "actual": {
+            "offset": "0041B6",
+            "hex": "E6FCA107",
+            "decode": "mov r12,#0x7a1",
+            "refs": ""
+          },
+          "expected_decode_prefix": "mov r12,#0x7a1"
+        },
+        "0041D0": {
+          "pass": true,
+          "actual": {
+            "offset": "0041D0",
+            "hex": "E6FCAC1E",
+            "decode": "mov r12,#0x1eac",
+            "refs": ""
+          },
+          "expected_decode_prefix": "mov r12,#0x1eac"
+        },
+        "0041D4": {
+          "pass": true,
+          "actual": {
+            "offset": "0041D4",
+            "hex": "DA012CC4",
+            "decode": "calls 0x01c42c",
+            "refs": "UNCONDITIONAL_CALL@01c42c"
+          },
+          "expected_decode_prefix": "calls 0x01c42c"
+        },
+        "017A9E": {
+          "pass": true,
+          "actual": {
+            "offset": "017A9E",
+            "hex": "E6000400",
+            "decode": "mov 0xfe00,#0x4",
+            "refs": "WRITE@00fe00"
+          },
+          "expected_decode_prefix": "mov 0xfe00,#0x4"
+        },
+        "017AA2": {
+          "pass": true,
+          "actual": {
+            "offset": "017AA2",
+            "hex": "E6010500",
+            "decode": "mov 0xfe02,#0x5",
+            "refs": "WRITE@00fe02"
+          },
+          "expected_decode_prefix": "mov 0xfe02,#0x5"
+        },
+        "017AA6": {
+          "pass": true,
+          "actual": {
+            "offset": "017AA6",
+            "hex": "E6020600",
+            "decode": "mov 0xfe04,#0x6",
+            "refs": "WRITE@00fe04"
+          },
+          "expected_decode_prefix": "mov 0xfe04,#0x6"
+        },
+        "01C2CC": {
+          "pass": true,
+          "actual": {
+            "offset": "01C2CC",
+            "hex": "485B",
+            "decode": "cmp r5,[r3]",
+            "refs": ""
+          },
+          "expected_decode_prefix": "cmp r5,[r3]"
+        }
+      },
+      "status": "program=OK4326.bin\nlanguage=C166:LE:16:default\ncompiler=tasking\nanalysis_timed_out=false\ninstruction_count=3060\nDPP_context=UNKNOWN_NOT_INJECTED\ndevice_model=C167CR_core_variant_not_confirmed_for_this_hardware\n",
+      "log4j_configuration_warning": true
+    },
+    {
+      "alias": "AC4329",
+      "reconstructed_length": 131072,
+      "sha256": "5016ee83ee804a98d2bba5feab3d0c9e0c6f65e5fae411e61bfeb1291b278056",
+      "all_exported_bytes_match": true,
+      "decoded_instruction_count": 3060,
+      "probes": {
+        "000000": {
+          "pass": true,
+          "actual": {
+            "offset": "000000",
+            "hex": "FA01987A",
+            "decode": "jmps 0x017a98",
+            "refs": "UNCONDITIONAL_CALL@017a98"
+          },
+          "expected_decode_prefix": "jmps"
+        },
+        "0041A6": {
+          "pass": true,
+          "actual": {
+            "offset": "0041A6",
+            "hex": "E6FC9A09",
+            "decode": "mov r12,#0x99a",
+            "refs": ""
+          },
+          "expected_decode_prefix": "mov r12,#0x99a"
+        },
+        "0041B6": {
+          "pass": true,
+          "actual": {
+            "offset": "0041B6",
+            "hex": "E6FCA107",
+            "decode": "mov r12,#0x7a1",
+            "refs": ""
+          },
+          "expected_decode_prefix": "mov r12,#0x7a1"
+        },
+        "0041D0": {
+          "pass": true,
+          "actual": {
+            "offset": "0041D0",
+            "hex": "E6FCAC1E",
+            "decode": "mov r12,#0x1eac",
+            "refs": ""
+          },
+          "expected_decode_prefix": "mov r12,#0x1eac"
+        },
+        "0041D4": {
+          "pass": true,
+          "actual": {
+            "offset": "0041D4",
+            "hex": "DA012CC4",
+            "decode": "calls 0x01c42c",
+            "refs": "UNCONDITIONAL_CALL@01c42c"
+          },
+          "expected_decode_prefix": "calls 0x01c42c"
+        },
+        "017A9E": {
+          "pass": true,
+          "actual": {
+            "offset": "017A9E",
+            "hex": "E6000400",
+            "decode": "mov 0xfe00,#0x4",
+            "refs": "WRITE@00fe00"
+          },
+          "expected_decode_prefix": "mov 0xfe00,#0x4"
+        },
+        "017AA2": {
+          "pass": true,
+          "actual": {
+            "offset": "017AA2",
+            "hex": "E6010500",
+            "decode": "mov 0xfe02,#0x5",
+            "refs": "WRITE@00fe02"
+          },
+          "expected_decode_prefix": "mov 0xfe02,#0x5"
+        },
+        "017AA6": {
+          "pass": true,
+          "actual": {
+            "offset": "017AA6",
+            "hex": "E6020600",
+            "decode": "mov 0xfe04,#0x6",
+            "refs": "WRITE@00fe04"
+          },
+          "expected_decode_prefix": "mov 0xfe04,#0x6"
+        },
+        "01C2CC": {
+          "pass": true,
+          "actual": {
+            "offset": "01C2CC",
+            "hex": "485B",
+            "decode": "cmp r5,[r3]",
+            "refs": ""
+          },
+          "expected_decode_prefix": "cmp r5,[r3]"
+        }
+      },
+      "status": "program=AC4329.bin\nlanguage=C166:LE:16:default\ncompiler=tasking\nanalysis_timed_out=false\ninstruction_count=3060\nDPP_context=UNKNOWN_NOT_INJECTED\ndevice_model=C167CR_core_variant_not_confirmed_for_this_hardware\n",
+      "log4j_configuration_warning": true
+    }
+  ],
+  "scope": "Byte/address coverage and nine selected decode probes per image only",
+  "not_proven": [
+    "all instruction semantics",
+    "all map identities or physical units",
+    "persistent DPP context",
+    "correct ECU read",
+    "checksum",
+    "safe calibration"
+  ],
+  "initial_project_note": "Sibling ghidra directory is the first attempt with two incorrect seed boundaries; use ghidra_v2 projects and exports only."
+}

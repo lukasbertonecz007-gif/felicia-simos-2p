@@ -1,0 +1,543 @@
+{
+  "source_sha256": {
+    "own_5WP4326": "67BAA02CFBE5416D2473581156769A3996FFBA78FBD8342ED33129A7C96A6D06",
+    "OK4326": "C852F0D413A6C8B5BDB2DDA33B7C1FD7010CE78A486FBEC67E8CA70BEC179FA7",
+    "AC4329": "5016EE83EE804A98D2BBA5FEAB3D0C9E0C6F65E5FAE411E61BFEB1291B278056",
+    "TUN_5WP4352": "268FF44E09C289ED3A6F39BA6A553B568F96AEF7EBBEE24053702D86D609B762"
+  },
+  "code_ranges": {
+    "cc15_irq_vector": {
+      "range_exclusive": [
+        "0007C",
+        "00080"
+      ],
+      "reference_sha256": "08d31fc858a270e60af952536e5853a1f172659b751e9f1eebd4d8617923cbf1",
+      "own_missing_ranges_exclusive": []
+    },
+    "trap_60_and_61_vectors": {
+      "range_exclusive": [
+        "00180",
+        "00188"
+      ],
+      "reference_sha256": "32e80fb3c5a30d974263fb512b9cef1dd219d65f90d2845275a08979c06f6d0e",
+      "own_missing_ranges_exclusive": []
+    },
+    "cc15_dispatch": {
+      "range_exclusive": [
+        "00200",
+        "00208"
+      ],
+      "reference_sha256": "4f23b4fcac745744f74ce04de813665ae58e519ab973b10c5f8514d6a7708aa1",
+      "own_missing_ranges_exclusive": []
+    },
+    "cc15_first_capture_arms_fd56": {
+      "range_exclusive": [
+        "00208",
+        "00278"
+      ],
+      "reference_sha256": "3d72662d7634fc04b04c6ff1422c435680298ef01e07622cce11187aa6d184af",
+      "own_missing_ranges_exclusive": []
+    },
+    "short_capture_first_requests_fd54": {
+      "range_exclusive": [
+        "007E2",
+        "00874"
+      ],
+      "reference_sha256": "d75cf8ca680cc7333ba3dc39ef026ae18a780feabedc1b56bceaf33d0fe0404c",
+      "own_missing_ranges_exclusive": []
+    },
+    "short_capture_second_requests_fd54": {
+      "range_exclusive": [
+        "00BCC",
+        "00C02"
+      ],
+      "reference_sha256": "c5d24113d0ffd54f337667a504de38fb38f8cc6513c9fbce65f7830e5a493788",
+      "own_missing_ranges_exclusive": []
+    },
+    "cc15_start_context": {
+      "range_exclusive": [
+        "00C4A",
+        "00C5A"
+      ],
+      "reference_sha256": "9bf35df05a5b3ac15e3c1bf4e7a15a5a64b5e69c065d25f7ae3c29ec610f82f9",
+      "own_missing_ranges_exclusive": []
+    },
+    "cc25_period_copies_and_reset_values": {
+      "range_exclusive": [
+        "02622",
+        "026C4"
+      ],
+      "reference_sha256": "d9d16ded0f186bc1986949b63e3a1096c77c3ebd363105e286bc9c9b567e4888",
+      "own_missing_ranges_exclusive": []
+    },
+    "cc5_repeat_pulse_decision": {
+      "range_exclusive": [
+        "03616",
+        "036B8"
+      ],
+      "reference_sha256": "8adcca1ab71622b5b6fb63885b997f6ae71400e9e7d516a454393e539e68dfc2",
+      "own_missing_ranges_exclusive": []
+    },
+    "cc4_repeat_pulse_decision": {
+      "range_exclusive": [
+        "03766",
+        "03808"
+      ],
+      "reference_sha256": "f2cfb99e460a8da2105c711764ebf49008c4fccbb3710a8a2a6009d46e871922",
+      "own_missing_ranges_exclusive": [
+        [
+          "037C0",
+          "03800"
+        ]
+      ]
+    },
+    "f871_starting_value": {
+      "range_exclusive": [
+        "03812",
+        "0381A"
+      ],
+      "reference_sha256": "949f8c88e3dd41f47c3a6565714bcef759d019c9abfbf33bfe457c3ed6ad053b",
+      "own_missing_ranges_exclusive": []
+    },
+    "trap_61_compare_handler": {
+      "range_exclusive": [
+        "03F02",
+        "03FA2"
+      ],
+      "reference_sha256": "4f714b40fdb45249ae06fa7b3c9df68b1e2fb433b229606b33d2f19d5490c207",
+      "own_missing_ranges_exclusive": []
+    },
+    "repeat_pulse_enable": {
+      "range_exclusive": [
+        "07CE6",
+        "07D14"
+      ],
+      "reference_sha256": "7286652ddda38257790e146f2feb6b4d724efd681a405f38b15eb559ae8d6256",
+      "own_missing_ranges_exclusive": []
+    },
+    "slot_1_lookup_and_snapshot": {
+      "range_exclusive": [
+        "087F2",
+        "08836"
+      ],
+      "reference_sha256": "00d603eb2fdb15e16eb84f603b358773b7a94bd0883a7ac6e6dd7081a10dd0c2",
+      "own_missing_ranges_exclusive": []
+    },
+    "cc15_enable_start_routine": {
+      "range_exclusive": [
+        "1705E",
+        "17086"
+      ],
+      "reference_sha256": "55026fc9dc77cb7b6376a9c2b7f4cd6265cf37eaa6fd62a4c1087288c3f96645",
+      "own_missing_ranges_exclusive": []
+    },
+    "priority_dispatcher_clear_and_call": {
+      "range_exclusive": [
+        "179C0",
+        "17A00"
+      ],
+      "reference_sha256": "8cd72d80d6e074f5541cd6b74990e4c3418ed357922c281a36bdfbe00ef3fb53",
+      "own_missing_ranges_exclusive": []
+    },
+    "startup_data_page_context": {
+      "range_exclusive": [
+        "17A98",
+        "17AAA"
+      ],
+      "reference_sha256": "5094e90c2b7eeb6b4ff446c9e277071fda1ad12c02fe6915f60604216ceacd3a",
+      "own_missing_ranges_exclusive": []
+    },
+    "startup_ram_test": {
+      "range_exclusive": [
+        "17BE2",
+        "17C6A"
+      ],
+      "reference_sha256": "208f815f40294ece48a3476d4ee744cfdddb277a23b858ae924c37a5f4bfe626",
+      "own_missing_ranges_exclusive": []
+    },
+    "startup_calls_cc15_initialization": {
+      "range_exclusive": [
+        "17D7E",
+        "17D82"
+      ],
+      "reference_sha256": "4f7e900736350c360d047aceaee856111dc9135381652fbf74122bc61f619844",
+      "own_missing_ranges_exclusive": []
+    },
+    "normal_dispatcher_entry_after_init": {
+      "range_exclusive": [
+        "17DF4",
+        "17DFA"
+      ],
+      "reference_sha256": "07cdcfb4df749cd7529cef8c161672ff66ce0871326fa6f936bb5cfddbedd3a9",
+      "own_missing_ranges_exclusive": []
+    },
+    "priority_slot_1_far_pointer": {
+      "range_exclusive": [
+        "18576",
+        "1857A"
+      ],
+      "reference_sha256": "887a2779e653817d1d51722bd65b480cb1043d4b4c72b2152650f3ead893410c",
+      "own_missing_ranges_exclusive": []
+    },
+    "priority_slot_1_clear_mask": {
+      "range_exclusive": [
+        "1870C",
+        "1870E"
+      ],
+      "reference_sha256": "863bf45ccdbf1722607bf9b2bbe2eb50edaad8652b8872b9e89a6bff5f7d1d95",
+      "own_missing_ranges_exclusive": []
+    },
+    "ram_test_end": {
+      "range_exclusive": [
+        "1872C",
+        "1872E"
+      ],
+      "reference_sha256": "b13e100e581ecba4fc990eb6be29479b869220d4cfa3838d1c3d1c1b61f53334",
+      "own_missing_ranges_exclusive": []
+    },
+    "discrete_word_axis_helper": {
+      "range_exclusive": [
+        "1C50A",
+        "1C532"
+      ],
+      "reference_sha256": "2810bbd87f2eb988945bbdbbc1ce5618b8a4f98e4927aa7a47ff4477f0951b81",
+      "own_missing_ranges_exclusive": []
+    },
+    "discrete_byte_matrix_helper": {
+      "range_exclusive": [
+        "1C54A",
+        "1C56E"
+      ],
+      "reference_sha256": "1adb5334db36f5684999a076fbea376ff4d62b43f44659b159d2f5a2a0387e52",
+      "own_missing_ranges_exclusive": []
+    }
+  },
+  "instruction_and_pointer_anchors": {
+    "0007C": "FA000002",
+    "00180": "FA004A0C",
+    "00184": "FA00023F",
+    "0025A": "FF2B",
+    "0025C": "EF2B",
+    "00270": "E6F07802",
+    "0084E": "8A370C40",
+    "00852": "F6F3C8F7",
+    "0085A": "5A2A2CEE",
+    "0085E": "4A2B2AEE",
+    "00862": "9BC2",
+    "00BCC": "9A371950",
+    "00BE0": "F6F3E8F7",
+    "00BE8": "5A2A2CEE",
+    "00BEC": "4A2B2AEE",
+    "00BF0": "9BC2",
+    "0263E": "F6F466F7",
+    "0266A": "F7F871F8",
+    "02686": "F6F466F7",
+    "026B0": "F7F871F8",
+    "03618": "9A274C10",
+    "03662": "C2F371F8",
+    "03670": "E6F2E101",
+    "03692": "4024",
+    "03696": "024562F7",
+    "03768": "9A274C10",
+    "037B2": "C2F371F8",
+    "037E6": "024462F7",
+    "03816": "F7F871F8",
+    "07CEA": "43F8B401",
+    "07CF4": "43FA1001",
+    "07D0E": "1F27",
+    "087F2": "F2F466F7",
+    "08818": "DA010AC5",
+    "0882C": "DA014AC5",
+    "08830": "F7F871F8",
+    "1705E": "9BC0",
+    "17080": "E6CB7300",
+    "179D0": "2B49",
+    "179DE": "64F554FD",
+    "179F2": "DA01EC7F",
+    "179F6": "F2F454FD",
+    "17AA6": "E6020600",
+    "17BF4": "E6F030F6",
+    "17C34": "8862",
+    "17C40": "B892",
+    "17C4A": "B892",
+    "17C64": "8832",
+    "17D7E": "DA015E70",
+    "17DF4": "DA01C079",
+    "18576": "F2870000",
+    "1870C": "FFBF",
+    "1872C": "EEFD"
+  },
+  "tables_promoted": [
+    "11538"
+  ],
+  "table": {
+    "period_nodes_t1": [
+      2560,
+      3200,
+      5760,
+      9985,
+      12545,
+      14975,
+      22528,
+      32640
+    ],
+    "coolant_nodes_raw": [
+      17,
+      24,
+      31,
+      37,
+      44,
+      51
+    ],
+    "cells_identical_all_four": [
+      [
+        44,
+        44,
+        44,
+        44,
+        44,
+        36
+      ],
+      [
+        53,
+        53,
+        53,
+        53,
+        44,
+        36
+      ],
+      [
+        62,
+        62,
+        62,
+        53,
+        53,
+        36
+      ],
+      [
+        71,
+        71,
+        62,
+        53,
+        53,
+        36
+      ],
+      [
+        62,
+        62,
+        53,
+        53,
+        53,
+        36
+      ],
+      [
+        53,
+        53,
+        51,
+        44,
+        44,
+        36
+      ],
+      [
+        44,
+        44,
+        44,
+        44,
+        44,
+        36
+      ],
+      [
+        44,
+        44,
+        44,
+        44,
+        44,
+        36
+      ]
+    ]
+  },
+  "bit_writer_patterns": {
+    "own_5WP4326": {
+      "FD54.14": {
+        "word_address_operands": [
+          [
+            "179DE",
+            "64 f5 54 fd"
+          ],
+          [
+            "179F6",
+            "f2 f4 54 fd"
+          ]
+        ],
+        "bit_write_encodings": [
+          [
+            "0085E",
+            "4a 2b 2a ee"
+          ],
+          [
+            "00BEC",
+            "4a 2b 2a ee"
+          ]
+        ],
+        "explicit_cp_aliases": []
+      },
+      "FD56.14": {
+        "word_address_operands": [
+          [
+            "0BC76",
+            "ea 00 56 bd"
+          ]
+        ],
+        "bit_write_encodings": [
+          [
+            "0025C",
+            "ef 2b 6e a8"
+          ]
+        ],
+        "explicit_cp_aliases": []
+      }
+    },
+    "OK4326": {
+      "FD54.14": {
+        "word_address_operands": [
+          [
+            "179DE",
+            "64 f5 54 fd"
+          ],
+          [
+            "179F6",
+            "f2 f4 54 fd"
+          ]
+        ],
+        "bit_write_encodings": [
+          [
+            "0085E",
+            "4a 2b 2a ee"
+          ],
+          [
+            "00BEC",
+            "4a 2b 2a ee"
+          ]
+        ],
+        "explicit_cp_aliases": []
+      },
+      "FD56.14": {
+        "word_address_operands": [
+          [
+            "0BC76",
+            "ea 00 56 bd"
+          ]
+        ],
+        "bit_write_encodings": [
+          [
+            "0025C",
+            "ef 2b 6e a8"
+          ]
+        ],
+        "explicit_cp_aliases": []
+      }
+    },
+    "AC4329": {
+      "FD54.14": {
+        "word_address_operands": [
+          [
+            "179DE",
+            "64 f5 54 fd"
+          ],
+          [
+            "179F6",
+            "f2 f4 54 fd"
+          ]
+        ],
+        "bit_write_encodings": [
+          [
+            "0085E",
+            "4a 2b 2a ee"
+          ],
+          [
+            "00BEC",
+            "4a 2b 2a ee"
+          ]
+        ],
+        "explicit_cp_aliases": []
+      },
+      "FD56.14": {
+        "word_address_operands": [
+          [
+            "0BC76",
+            "ea 00 56 bd"
+          ]
+        ],
+        "bit_write_encodings": [
+          [
+            "0025C",
+            "ef 2b 6e a8"
+          ]
+        ],
+        "explicit_cp_aliases": []
+      }
+    },
+    "TUN_5WP4352": {
+      "FD54.14": {
+        "word_address_operands": [
+          [
+            "179DE",
+            "64 f5 54 fd"
+          ],
+          [
+            "179F6",
+            "f2 f4 54 fd"
+          ]
+        ],
+        "bit_write_encodings": [
+          [
+            "0085E",
+            "4a 2b 2a ee"
+          ],
+          [
+            "00BEC",
+            "4a 2b 2a ee"
+          ]
+        ],
+        "explicit_cp_aliases": []
+      },
+      "FD56.14": {
+        "word_address_operands": [
+          [
+            "0BC76",
+            "ea 00 56 bd"
+          ]
+        ],
+        "bit_write_encodings": [
+          [
+            "0025C",
+            "ef 2b 6e a8"
+          ]
+        ],
+        "explicit_cp_aliases": []
+      }
+    }
+  },
+  "slot_pointer_literal_by_image": {
+    "own_5WP4326": [
+      "18576"
+    ],
+    "OK4326": [
+      "18576"
+    ],
+    "AC4329": [
+      "18576"
+    ],
+    "TUN_5WP4352": [
+      "18576"
+    ]
+  },
+  "model_cases": {
+    "node_checks": 48,
+    "compare_arithmetic_cases": 42,
+    "threshold_examples_t1": [
+      1245,
+      846
+    ]
+  }
+}

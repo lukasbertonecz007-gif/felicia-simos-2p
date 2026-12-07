@@ -1,0 +1,521 @@
+{
+  "date": "2026-12-03",
+  "candidate_offset_hex": "0x120AC",
+  "candidate_span_end_exclusive_hex": "0x1214C",
+  "classification": "Strictly decoded two-axis u16 table candidate; call 04BAE to normal C42C.",
+  "encoding": "u16le",
+  "dimensions": [
+    10,
+    8
+  ],
+  "layout": "row-major: 8*axis1_index + axis2_index",
+  "axis1": {
+    "file_offset_hex": "0x107BB",
+    "input": "E284",
+    "writer": "E284 <- E253 at 073F8-073FC",
+    "count": 10,
+    "nodes_raw": [
+      21,
+      32,
+      44,
+      51,
+      64,
+      87,
+      88,
+      137,
+      177,
+      211
+    ],
+    "nodes_if_E253_scale_075xMinus48_degC": [
+      -32.25,
+      -24.0,
+      -15.0,
+      -9.75,
+      0.0,
+      17.25,
+      18.0,
+      54.75,
+      84.75,
+      110.25
+    ],
+    "raw_hex": "0A15202C3340575889B1D3"
+  },
+  "axis2": {
+    "file_offset_hex": "0x10AC0",
+    "input": "E0F6",
+    "format": "u16le count followed by u16le nodes",
+    "count": 8,
+    "nodes_raw": [
+      0,
+      32,
+      64,
+      128,
+      768,
+      1000,
+      1990,
+      2000
+    ],
+    "raw_hex": "080000002000400080000003E803C607D007",
+    "scale": "E0F6 resets to 0 at 04840 and increments by 1 per 04B88 call until saturating at FFFF; elapsed time per count is unestablished."
+  },
+  "downstream": {
+    "table_call": "04BAA-04BAE, MOV R12,#20AC; CALLS 01:C42C",
+    "table_result": "R7",
+    "temperature_scale_vector_offset_hex": "0x11AE8",
+    "temperature_scale_vector_values_raw": [
+      147,
+      147,
+      147,
+      147,
+      154,
+      154,
+      154,
+      154,
+      154,
+      154
+    ],
+    "scale_selection": "04BB4-04BBE, C3A8 consumes inherited E284 axis1 index F66F; R9 = vector[F66F] << 8",
+    "q15_branch": "If state bit 0014.3 is set, C0DE computes min(65535,floor(R7*R9/32768)), then C106 applies floor(value*E285/256).",
+    "q8_branch": "Otherwise C106 computes floor(R7*E285/256).",
+    "secondary_term": "R8 is calculated from additional lookups at 04BD0-04C24.",
+    "final": "BF6A saturating-adds the branch result and R8 into E0F2 at 04C40-04C60 in complete reference images.",
+    "fuel_consumer": "The existing 04554-04558 path adds E0F2 before the 2048 divisor for the effective fuel multiplier."
+  },
+  "conditions": {
+    "outer": "Routine 0482C calls 04B88 when PW3.1 is set, or after a state branch resets E0F6=0 and sets PW3.1.",
+    "counter_increment": "04BC0-04BCC increments E0F6 by 1 unless it has reached FFFF.",
+    "counter_reset": "04C? local state and callers include initialization/reset; physical time of each call is not established.",
+    "axis_table_selection": "No static table-pointer alternative is selected at 04BAA; runtime scale and later branch depend on state."
+  },
+  "per_image": {
+    "own_5WP4326": {
+      "table_raw_hex": "CD17CD170A169A11EC076A05020000000A130A133D12000C0B05720302000000AE0FD110960D2709B502DA0102000000100DD40DE90BA408EC01510102000000C30B3D0CA40B1408F400A7000200000033072906710548054801E0000000000033071F066605CD04F6000000000000009A035E0142013301520000000000000029024C011401B900000000000000000071011401CB00B9000000000000000000",
+      "table_values_u16le": [
+        [
+          6093,
+          6093,
+          5642,
+          4506,
+          2028,
+          1386,
+          2,
+          0
+        ],
+        [
+          4874,
+          4874,
+          4669,
+          3072,
+          1291,
+          882,
+          2,
+          0
+        ],
+        [
+          4014,
+          4305,
+          3478,
+          2343,
+          693,
+          474,
+          2,
+          0
+        ],
+        [
+          3344,
+          3540,
+          3049,
+          2212,
+          492,
+          337,
+          2,
+          0
+        ],
+        [
+          3011,
+          3133,
+          2980,
+          2068,
+          244,
+          167,
+          2,
+          0
+        ],
+        [
+          1843,
+          1577,
+          1393,
+          1352,
+          328,
+          224,
+          0,
+          0
+        ],
+        [
+          1843,
+          1567,
+          1382,
+          1229,
+          246,
+          0,
+          0,
+          0
+        ],
+        [
+          922,
+          350,
+          322,
+          307,
+          82,
+          0,
+          0,
+          0
+        ],
+        [
+          553,
+          332,
+          276,
+          185,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          369,
+          276,
+          203,
+          185,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "temperature_scale_vector_u8": [
+        147,
+        147,
+        147,
+        147,
+        154,
+        154,
+        154,
+        154,
+        154,
+        154
+      ]
+    },
+    "OK4326": {
+      "table_raw_hex": "CD17CD170A169A11EC076A05020000000A130A133D12000C0B05720302000000AE0FD110960D2709B502DA0102000000100DD40DE90BA408EC01510102000000C30B3D0CA40B1408F400A7000200000033072906710548054801E0000000000033071F066605CD04F6000000000000009A035E0142013301520000000000000029024C011401B900000000000000000071011401CB00B9000000000000000000",
+      "table_values_u16le": [
+        [
+          6093,
+          6093,
+          5642,
+          4506,
+          2028,
+          1386,
+          2,
+          0
+        ],
+        [
+          4874,
+          4874,
+          4669,
+          3072,
+          1291,
+          882,
+          2,
+          0
+        ],
+        [
+          4014,
+          4305,
+          3478,
+          2343,
+          693,
+          474,
+          2,
+          0
+        ],
+        [
+          3344,
+          3540,
+          3049,
+          2212,
+          492,
+          337,
+          2,
+          0
+        ],
+        [
+          3011,
+          3133,
+          2980,
+          2068,
+          244,
+          167,
+          2,
+          0
+        ],
+        [
+          1843,
+          1577,
+          1393,
+          1352,
+          328,
+          224,
+          0,
+          0
+        ],
+        [
+          1843,
+          1567,
+          1382,
+          1229,
+          246,
+          0,
+          0,
+          0
+        ],
+        [
+          922,
+          350,
+          322,
+          307,
+          82,
+          0,
+          0,
+          0
+        ],
+        [
+          553,
+          332,
+          276,
+          185,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          369,
+          276,
+          203,
+          185,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "temperature_scale_vector_u8": [
+        147,
+        147,
+        147,
+        147,
+        154,
+        154,
+        154,
+        154,
+        154,
+        154
+      ]
+    },
+    "AC4329": {
+      "table_raw_hex": "CD17CD170A169A11EC076A05020000000A130A133D12000C0B05720302000000AE0FD110960D2709B502DA0102000000100DD40DE90BA408EC01510102000000C30B3D0CA40B1408F400A7000200000033072906710548054801E0000000000033071F066605CD04F6000000000000009A035E0142013301520000000000000029024C011401B900000000000000000071011401CB00B9000000000000000000",
+      "table_values_u16le": [
+        [
+          6093,
+          6093,
+          5642,
+          4506,
+          2028,
+          1386,
+          2,
+          0
+        ],
+        [
+          4874,
+          4874,
+          4669,
+          3072,
+          1291,
+          882,
+          2,
+          0
+        ],
+        [
+          4014,
+          4305,
+          3478,
+          2343,
+          693,
+          474,
+          2,
+          0
+        ],
+        [
+          3344,
+          3540,
+          3049,
+          2212,
+          492,
+          337,
+          2,
+          0
+        ],
+        [
+          3011,
+          3133,
+          2980,
+          2068,
+          244,
+          167,
+          2,
+          0
+        ],
+        [
+          1843,
+          1577,
+          1393,
+          1352,
+          328,
+          224,
+          0,
+          0
+        ],
+        [
+          1843,
+          1567,
+          1382,
+          1229,
+          246,
+          0,
+          0,
+          0
+        ],
+        [
+          922,
+          350,
+          322,
+          307,
+          82,
+          0,
+          0,
+          0
+        ],
+        [
+          553,
+          332,
+          276,
+          185,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          369,
+          276,
+          203,
+          185,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "temperature_scale_vector_u8": [
+        147,
+        147,
+        147,
+        147,
+        154,
+        154,
+        154,
+        154,
+        154,
+        154
+      ]
+    }
+  },
+  "evidence": {
+    "own_5WP4326": {
+      "sha256": "67BAA02CFBE5416D2473581156769A3996FFBA78FBD8342ED33129A7C96A6D06",
+      "raw_instruction_anchors": {
+        "17A9E": "E6000400E6010500E602",
+        "073F8": "F3F853E2F7F884E2",
+        "04B92": "E6FCBB07C2FD84E2DA0164C2",
+        "04B9E": "E6FCC00AF2FDF6E0DA0102C3",
+        "04BAA": "E6FCAC20DA012CC4F074E6FCE81ADA01A8C3C0895C89",
+        "04BC0": "F2F4F6E046F4FFFF9D030841F6F4F6E0",
+        "04BD0": "E6FCC607C2FD58E2DA0164C2E6FC5A10DA01A8C3B980",
+        "04BE6": "E6FC6106C2FD53E2DA0164C2E6FC6210DA01A8C3F1C8",
+        "04BFC": "E6FCD20A",
+        "151E2": "DA0096C6DA0074C5DA001041DA002C48",
+        "1C302": "3E06F03C9823F124F7F470F600220032F05DF7F26EF6",
+        "1C32E": "43F26EF63D053F062921F7F26EF6DB00982324F266F6940368F6",
+        "1C42C": "C2FA70F6C2F16FF61BA1C2F16EF602F10EFE0011001CA841",
+        "1C3A8": "C2F16FF6001CA981",
+        "1C0DE": "F04C1B4DF2F40EFEF2F40CFE46F400809D08",
+        "1C0F0": "F2F40CFE5C14F2F50EFE7CF50045DB00E6F4FFFFDB00",
+        "1C106": "1BCDE6FD00017BDD5D02F2071EFFF2F40EFE",
+        "1BF6A": "00CD9A880310E6F4FFFFDB00F04CDB00"
+      }
+    },
+    "OK4326": {
+      "sha256": "C852F0D413A6C8B5BDB2DDA33B7C1FD7010CE78A486FBEC67E8CA70BEC179FA7",
+      "raw_instruction_anchors": {
+        "17A9E": "E6000400E6010500E602",
+        "073F8": "F3F853E2F7F884E2",
+        "04B92": "E6FCBB07C2FD84E2DA0164C2",
+        "04B9E": "E6FCC00AF2FDF6E0DA0102C3",
+        "04BAA": "E6FCAC20DA012CC4F074E6FCE81ADA01A8C3C0895C89",
+        "04BC0": "F2F4F6E046F4FFFF9D030841F6F4F6E0",
+        "04BD0": "E6FCC607C2FD58E2DA0164C2E6FC5A10DA01A8C3B980",
+        "04BE6": "E6FC6106C2FD53E2DA0164C2E6FC6210DA01A8C3F1C8",
+        "04BFC": "E6FCD20A",
+        "151E2": "DA0096C6DA0074C5DA001041DA002C48",
+        "1C302": "3E06F03C9823F124F7F470F600220032F05DF7F26EF6",
+        "1C32E": "43F26EF63D053F062921F7F26EF6DB00982324F266F6940368F6",
+        "1C42C": "C2FA70F6C2F16FF61BA1C2F16EF602F10EFE0011001CA841",
+        "1C3A8": "C2F16FF6001CA981",
+        "1C0DE": "F04C1B4DF2F40EFEF2F40CFE46F400809D08",
+        "1C0F0": "F2F40CFE5C14F2F50EFE7CF50045DB00E6F4FFFFDB00",
+        "1C106": "1BCDE6FD00017BDD5D02F2071EFFF2F40EFE",
+        "1BF6A": "00CD9A880310E6F4FFFFDB00F04CDB00"
+      }
+    },
+    "AC4329": {
+      "sha256": "5016EE83EE804A98D2BBA5FEAB3D0C9E0C6F65E5FAE411E61BFEB1291B278056",
+      "raw_instruction_anchors": {
+        "17A9E": "E6000400E6010500E602",
+        "073F8": "F3F853E2F7F884E2",
+        "04B92": "E6FCBB07C2FD84E2DA0164C2",
+        "04B9E": "E6FCC00AF2FDF6E0DA0102C3",
+        "04BAA": "E6FCAC20DA012CC4F074E6FCE81ADA01A8C3C0895C89",
+        "04BC0": "F2F4F6E046F4FFFF9D030841F6F4F6E0",
+        "04BD0": "E6FCC607C2FD58E2DA0164C2E6FC5A10DA01A8C3B980",
+        "04BE6": "E6FC6106C2FD53E2DA0164C2E6FC6210DA01A8C3F1C8",
+        "04BFC": "E6FCD20A",
+        "151E2": "DA0096C6DA0074C5DA001041DA002C48",
+        "1C302": "3E06F03C9823F124F7F470F600220032F05DF7F26EF6",
+        "1C32E": "43F26EF63D053F062921F7F26EF6DB00982324F266F6940368F6",
+        "1C42C": "C2FA70F6C2F16FF61BA1C2F16EF602F10EFE0011001CA841",
+        "1C3A8": "C2F16FF6001CA981",
+        "1C0DE": "F04C1B4DF2F40EFEF2F40CFE46F400809D08",
+        "1C0F0": "F2F40CFE5C14F2F50EFE7CF50045DB00E6F4FFFFDB00",
+        "1C106": "1BCDE6FD00017BDD5D02F2071EFFF2F40EFE",
+        "1BF6A": "00CD9A880310E6F4FFFFDB00F04CDB00"
+      }
+    }
+  },
+  "limits": [
+    "The 2D lookup dimensions, axes, helper and immediate downstream use are verified from common raw instructions and data in all three images.",
+    "The temperature nodes inherit the known E253 scale; no physical unit is assigned to E0F6 nodes.",
+    "The table result contributes to E0F2 with additional runtime coefficients, state gates and saturation, so no standalone percent or pulse-width unit is assigned to a cell.",
+    "In own 5WP4326, lower-code FF span 04C00-04C3F interrupts the tail that computes R8 and writes final E0F2; that continuation is verified only in complete OK4326 and AC4329 references.",
+    "No chassis, dynamometer, lambda or live ECU measurement was performed."
+  ]
+}

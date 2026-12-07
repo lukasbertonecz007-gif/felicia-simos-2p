@@ -1,0 +1,493 @@
+{
+  "date": "2026-11-05",
+  "image_manifest": {
+    "own_5WP4326": {
+      "path": "01_Originalni_dumpy/AM27C010@PLCC32(0).BIN",
+      "length_bytes": 131072,
+      "sha256": "67BAA02CFBE5416D2473581156769A3996FFBA78FBD8342ED33129A7C96A6D06"
+    },
+    "OK4326": {
+      "path": "02_Stazene_podklady/OKSkodn___S.4326",
+      "length_bytes": 131072,
+      "sha256": "C852F0D413A6C8B5BDB2DDA33B7C1FD7010CE78A486FBEC67E8CA70BEC179FA7"
+    },
+    "AC4329": {
+      "path": "01_Originalni_dumpy/AM27C010@PLCC32(1.3MPI 50kw)(klimatizace)(5WP4329 06)(047 906 030 N)(Benzin SIMONS2.3D.BIN",
+      "length_bytes": 131072,
+      "sha256": "5016EE83EE804A98D2BBA5FEAB3D0C9E0C6F65E5FAE411E61BFEB1291B278056"
+    }
+  },
+  "raw_anchor_checks": 48,
+  "tables": [
+    {
+      "table_offset": 68651,
+      "table_offset_hex": "0x10C2B",
+      "dimensions": [
+        8
+      ],
+      "cell_count": 8,
+      "value_encoding": "u8",
+      "lookup_mode": "interpolating",
+      "role": "Signed actuator-command voltage multiplier, gain raw/128",
+      "per_image": {
+        "own_5WP4326": {
+          "raw_hex": "8080808080808080",
+          "values_raw": [
+            128,
+            128,
+            128,
+            128,
+            128,
+            128,
+            128,
+            128
+          ],
+          "sha256": "5D5C717BCF5008538DF90F0D980CA679BB2DB08B75CFFB79C3009AE507D40635",
+          "axes": [
+            {
+              "offset": 67052,
+              "encoding": "u8",
+              "count": 8,
+              "nodes_raw": [
+                49,
+                63,
+                77,
+                92,
+                107,
+                122,
+                138,
+                153
+              ],
+              "raw_hex": "08313F4D5C6B7A8A99"
+            }
+          ]
+        },
+        "OK4326": {
+          "raw_hex": "8080808080808080",
+          "values_raw": [
+            128,
+            128,
+            128,
+            128,
+            128,
+            128,
+            128,
+            128
+          ],
+          "sha256": "5D5C717BCF5008538DF90F0D980CA679BB2DB08B75CFFB79C3009AE507D40635",
+          "axes": [
+            {
+              "offset": 67052,
+              "encoding": "u8",
+              "count": 8,
+              "nodes_raw": [
+                49,
+                63,
+                77,
+                92,
+                107,
+                122,
+                138,
+                153
+              ],
+              "raw_hex": "08313F4D5C6B7A8A99"
+            }
+          ]
+        },
+        "AC4329": {
+          "raw_hex": "8080808080808080",
+          "values_raw": [
+            128,
+            128,
+            128,
+            128,
+            128,
+            128,
+            128,
+            128
+          ],
+          "sha256": "5D5C717BCF5008538DF90F0D980CA679BB2DB08B75CFFB79C3009AE507D40635",
+          "axes": [
+            {
+              "offset": 67052,
+              "encoding": "u8",
+              "count": 8,
+              "nodes_raw": [
+                49,
+                63,
+                77,
+                92,
+                107,
+                122,
+                138,
+                153
+              ],
+              "raw_hex": "08313F4D5C6B7A8A99"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "table_offset": 74872,
+      "table_offset_hex": "0x12478",
+      "dimensions": [
+        8
+      ],
+      "cell_count": 8,
+      "value_encoding": "u16le",
+      "lookup_mode": "interpolating",
+      "role": "Integrator increment per controller update, decoded as raw-32768",
+      "per_image": {
+        "own_5WP4326": {
+          "raw_hex": "5C7F5C7F7D7FDF7F21808D8010821082",
+          "values_raw": [
+            32604,
+            32604,
+            32637,
+            32735,
+            32801,
+            32909,
+            33296,
+            33296
+          ],
+          "sha256": "53A04D6033DCAE9449AFA183F31BAFF852DE731A99B2B2FA42697E5D2765FB0B",
+          "axes": [
+            {
+              "offset": 68386,
+              "encoding": "u16le",
+              "count": 8,
+              "nodes_raw": [
+                31393,
+                32480,
+                32702,
+                32735,
+                32801,
+                32831,
+                33056,
+                34143
+              ],
+              "raw_hex": "0800A17AE07EBE7FDF7F21803F8020815F85"
+            }
+          ]
+        },
+        "OK4326": {
+          "raw_hex": "5C7F5C7F7D7FDF7F21808D8010821082",
+          "values_raw": [
+            32604,
+            32604,
+            32637,
+            32735,
+            32801,
+            32909,
+            33296,
+            33296
+          ],
+          "sha256": "53A04D6033DCAE9449AFA183F31BAFF852DE731A99B2B2FA42697E5D2765FB0B",
+          "axes": [
+            {
+              "offset": 68386,
+              "encoding": "u16le",
+              "count": 8,
+              "nodes_raw": [
+                31393,
+                32480,
+                32702,
+                32735,
+                32801,
+                32831,
+                33056,
+                34143
+              ],
+              "raw_hex": "0800A17AE07EBE7FDF7F21803F8020815F85"
+            }
+          ]
+        },
+        "AC4329": {
+          "raw_hex": "5C7F5C7F7D7FDF7F21808D8010821082",
+          "values_raw": [
+            32604,
+            32604,
+            32637,
+            32735,
+            32801,
+            32909,
+            33296,
+            33296
+          ],
+          "sha256": "53A04D6033DCAE9449AFA183F31BAFF852DE731A99B2B2FA42697E5D2765FB0B",
+          "axes": [
+            {
+              "offset": 68386,
+              "encoding": "u16le",
+              "count": 8,
+              "nodes_raw": [
+                31393,
+                32480,
+                32702,
+                32735,
+                32801,
+                32831,
+                33056,
+                34143
+              ],
+              "raw_hex": "0800A17AE07EBE7FDF7F21803F8020815F85"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "table_offset": 74888,
+      "table_offset_hex": "0x12488",
+      "dimensions": [
+        8
+      ],
+      "cell_count": 8,
+      "value_encoding": "u16le",
+      "lookup_mode": "interpolating",
+      "role": "Proportional actuator command, decoded as raw-32768",
+      "per_image": {
+        "own_5WP4326": {
+          "raw_hex": "C375C375857B8B7C7583D783ED8E148E",
+          "values_raw": [
+            30147,
+            30147,
+            31621,
+            31883,
+            33653,
+            33751,
+            36589,
+            36372
+          ],
+          "sha256": "E7F55EE318AFCEAD9A3DF85465CA03F050A268F3D30AE61A820AA100CB2C31CF",
+          "axes": [
+            {
+              "offset": 68404,
+              "encoding": "u16le",
+              "count": 8,
+              "nodes_raw": [
+                31393,
+                32480,
+                32702,
+                32735,
+                32801,
+                32831,
+                33056,
+                34143
+              ],
+              "raw_hex": "0800A17AE07EBE7FDF7F21803F8020815F85"
+            }
+          ]
+        },
+        "OK4326": {
+          "raw_hex": "C375C375857B8B7C7583D783ED8E148E",
+          "values_raw": [
+            30147,
+            30147,
+            31621,
+            31883,
+            33653,
+            33751,
+            36589,
+            36372
+          ],
+          "sha256": "E7F55EE318AFCEAD9A3DF85465CA03F050A268F3D30AE61A820AA100CB2C31CF",
+          "axes": [
+            {
+              "offset": 68404,
+              "encoding": "u16le",
+              "count": 8,
+              "nodes_raw": [
+                31393,
+                32480,
+                32702,
+                32735,
+                32801,
+                32831,
+                33056,
+                34143
+              ],
+              "raw_hex": "0800A17AE07EBE7FDF7F21803F8020815F85"
+            }
+          ]
+        },
+        "AC4329": {
+          "raw_hex": "C375C375857B8B7C7583D783ED8E148E",
+          "values_raw": [
+            30147,
+            30147,
+            31621,
+            31883,
+            33653,
+            33751,
+            36589,
+            36372
+          ],
+          "sha256": "E7F55EE318AFCEAD9A3DF85465CA03F050A268F3D30AE61A820AA100CB2C31CF",
+          "axes": [
+            {
+              "offset": 68404,
+              "encoding": "u16le",
+              "count": 8,
+              "nodes_raw": [
+                31393,
+                32480,
+                32702,
+                32735,
+                32801,
+                32831,
+                33056,
+                34143
+              ],
+              "raw_hex": "0800A17AE07EBE7FDF7F21803F8020815F85"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "target_11E5C": {
+    "axis_offset": "0x10A86",
+    "axis_raw_hex": "080000009A193333CD4C6666008000C0FFFF",
+    "axis_nodes_raw": [
+      0,
+      6554,
+      13107,
+      19661,
+      26214,
+      32768,
+      49152,
+      65535
+    ],
+    "table_offset": "0x11E5C",
+    "raw_hex": "0000B5046B09200ED512471886265D33",
+    "values_raw": [
+      0,
+      1205,
+      2411,
+      3616,
+      4821,
+      6215,
+      9862,
+      13149
+    ],
+    "programmed_target_deg": [
+      0.0,
+      2.353515625,
+      4.708984375,
+      7.0625,
+      9.416015625,
+      12.138671875,
+      19.26171875,
+      25.681640625
+    ],
+    "all_three_images_equal": true
+  },
+  "angle_domain": {
+    "E275": "floor(5BA6(E076)/256), diagnosed0.5degree perbytecount",
+    "word_scale_deg_per_count": 0.001953125,
+    "shared_calibration": "E060/E030 scale5BA6; E05E samehelper;5B18 interpolates between E030/E05E angularanchors",
+    "E028": "lookup11E5C result, conditionally copied toE024 target",
+    "E04C": "floor(u16(E024)/2)-floor(u16(E022)/2), signedBFAA result",
+    "error_scale_deg_per_count": 0.00390625,
+    "limit": "Programmed/diagnostic angular convention, not a mechanical angle measurement"
+  },
+  "controller": {
+    "P": "E04A=interp12488(E04C+32768)-32768",
+    "I": "E048=clamp(sat_s16(previousE048+interp12478(E04C+32768)-32768),-22938,22938)",
+    "sum": "E046=sat_s16(E04A+E048)",
+    "position_dependent_offsets": {
+      "ROM1019C_byte": 2,
+      "programmed_deadband_deg": 1,
+      "ROM103FE_signed": -1638,
+      "ROM10400_signed": 1638,
+      "normalized_offset_percent": 4.998779296875
+    },
+    "voltage_stage": "E044=clip_s16(sign(x)*floor(abs(x)*interp10C2B(E252)/128))",
+    "fault_gates": "DecodedFD02.11 branch can clearE044 before the PWMwrite; other branches can bypassPI or chooseother targets"
+  },
+  "C042_unity_model_cases": 65536,
+  "C042_boundary_random_model_cases": 10036,
+  "PWM_word_model_cases": 65536,
+  "PWM2": {
+    "PW2_register": "FE34",
+    "PT2_register": "F034",
+    "PP2_register": "F03C",
+    "PP2_initial": 31999,
+    "period_CPU_counts_if_PTI2_0_PM2_0": 32000,
+    "nominal_frequency_Hz_if_fCPU_16MHz": 500,
+    "formula": "PW2=floor(min(65535,floor(abs(s16(E044))*65535/32768))*32000/65536)",
+    "pin": "P7.2; initializedlatch1 invertsmodulePWM; P8.1latch selectsbranch sign",
+    "examples": [
+      {
+        "E044_signed": 0,
+        "normalized_command_percent": 0.0,
+        "PW2": 0,
+        "P8_1_latch": 0,
+        "P7_2_high_percent_if_configured_as_init": 0.0
+      },
+      {
+        "E044_signed": 1,
+        "normalized_command_percent": 0.0030517578125,
+        "PW2": 0,
+        "P8_1_latch": 0,
+        "P7_2_high_percent_if_configured_as_init": 0.0
+      },
+      {
+        "E044_signed": 16384,
+        "normalized_command_percent": 50.0,
+        "PW2": 15999,
+        "P8_1_latch": 0,
+        "P7_2_high_percent_if_configured_as_init": 49.996875
+      },
+      {
+        "E044_signed": 32767,
+        "normalized_command_percent": 99.9969482421875,
+        "PW2": 31998,
+        "P8_1_latch": 0,
+        "P7_2_high_percent_if_configured_as_init": 99.99375
+      },
+      {
+        "E044_signed": -32768,
+        "normalized_command_percent": -100.0,
+        "PW2": 31999,
+        "P8_1_latch": 1,
+        "P7_2_high_percent_if_configured_as_init": 99.996875
+      },
+      {
+        "E044_signed": -16384,
+        "normalized_command_percent": -50.0,
+        "PW2": 15999,
+        "P8_1_latch": 1,
+        "P7_2_high_percent_if_configured_as_init": 49.996875
+      },
+      {
+        "E044_signed": -1,
+        "normalized_command_percent": -0.0030517578125,
+        "PW2": 0,
+        "P8_1_latch": 1,
+        "P7_2_high_percent_if_configured_as_init": 0.0
+      }
+    ],
+    "limits": "Configurationandoutputenableconditional; neither vehicleconnector nor motor wire was traced/measured"
+  },
+  "EXTR2_register_correction": {
+    "source": "17E38 D190;17E3A E61A0000;17E3E E61EFF7C",
+    "correct_destinations": [
+      "F034/PT2",
+      "F03C/PP2"
+    ],
+    "observed_Ghidra_second_instruction": "017E3E\tE61EFF7C\tmov 0xfe3c,#0x7cff\t",
+    "primary_basis": "C166ISM p39/77: twoinstructions evenifmulti-cycle;C167UM Table16-2 period/counteraddresses"
+  },
+  "limits": [
+    "These are local instruction/data proofs, not live closed-loop motor tests.",
+    "Nominal angular units follow the proven diagnostic convention and shared arithmetic domains.",
+    "PWMperiodinseconds still depends on activefCPU; other modes/disablebranches can overrideoutput.",
+    "Inputdomain E094 has not been physically identified as an airmass/percentage; it remains an internal request."
+  ],
+  "inputs_unchanged": true,
+  "modified_bin_written": false,
+  "hardware_access": false
+}

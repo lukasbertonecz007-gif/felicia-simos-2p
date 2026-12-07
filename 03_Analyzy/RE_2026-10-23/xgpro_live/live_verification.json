@@ -1,0 +1,97 @@
+{
+  "date_local": "2026-10-23 Europe/Prague",
+  "scope": "Live XGPro 13.16 / T48 / AM27C010 PLCC32 read-save-verify",
+  "user_statement": "User confirmed the car previously started and drove normally with this original chip. Not independently tested in the vehicle here.",
+  "exports": [
+    {
+      "path": "03_Analyzy\\RE_2026-10-23\\xgpro_live\\4326_live_20261023_214318_7fe683db.BIN",
+      "bytes": 131072,
+      "sha256": "67baa02cfbe5416d2473581156769a3996ffba78fbd8342ed33129a7c96a6d06",
+      "byte_sum": "0x0125EEF6",
+      "equals_original": true,
+      "different_from_OK4326": 2037,
+      "old_FF_blocks_still_FF": 32
+    },
+    {
+      "path": "03_Analyzy\\RE_2026-10-23\\xgpro_live\\4326_live_20261023_214541_395cda37.BIN",
+      "bytes": 131072,
+      "sha256": "67baa02cfbe5416d2473581156769a3996ffba78fbd8342ed33129a7c96a6d06",
+      "byte_sum": "0x0125EEF6",
+      "equals_original": true,
+      "different_from_OK4326": 2037,
+      "old_FF_blocks_still_FF": 32
+    },
+    {
+      "path": "03_Analyzy\\RE_2026-10-23\\xgpro_live\\4326_live_20261023_215205_8172936a.BIN",
+      "bytes": 131072,
+      "sha256": "67baa02cfbe5416d2473581156769a3996ffba78fbd8342ed33129a7c96a6d06",
+      "byte_sum": "0x0125EEF6",
+      "equals_original": true,
+      "different_from_OK4326": 2037,
+      "old_FF_blocks_still_FF": 32
+    }
+  ],
+  "live_logs": {
+    "controller_read_1": {
+      "snapshot": "read_completed_02.json",
+      "title": "Chip Read    APP Version: 13.16 Device Model: T48 [TL866-3G]",
+      "status": "Read successful !",
+      "log": [
+        "Pins Detected Passed!",
+        "ID: 0x 01 0E ......OK!",
+        "Reading FLASH ...Succeeded. Time : 1031ms",
+        "Read Finished!"
+      ]
+    },
+    "controller_read_2": {
+      "snapshot": "read_completed_03.json",
+      "title": "Chip Read    APP Version: 13.16 Device Model: T48 [TL866-3G]",
+      "status": "Read successful !",
+      "log": [
+        "Pins Detected Passed!",
+        "ID: 0x 01 0E ......OK!",
+        "Reading FLASH ...Succeeded. Time : 1015ms",
+        "Read Finished!"
+      ]
+    },
+    "controller_verify_1": {
+      "snapshot": "verify_completed_01.json",
+      "title": "Chip Verify    APP Version: 13.16 Device Model: T48 [TL866-3G]",
+      "status": "Verify Result: Successful! ",
+      "log": [
+        "Pins Detected Passed!",
+        "ID: 0x 01 0E ......OK!",
+        "Verifying FLASH ...Succeeded. Time : 1031ms",
+        "Verify Finished!"
+      ]
+    },
+    "controller_verify_2": {
+      "snapshot": "verify_completed_02.json",
+      "title": "Chip Verify    APP Version: 13.16 Device Model: T48 [TL866-3G]",
+      "status": "Verify Result: Successful! ",
+      "log": [
+        "Pins Detected Passed!",
+        "ID: 0x 01 0E ......OK!",
+        "Verifying FLASH ...Succeeded. Time : 1047ms",
+        "Verify Finished!"
+      ]
+    }
+  },
+  "controller": {
+    "script": "08_Nastroje/xgpro_readonly/xgpro_readonly.py",
+    "sha256": "40a487e3c3061b2d6d03cf21a3c08d9ef79202e4c26b9e1b7e872582747a5983",
+    "guard_tests_passed": 32,
+    "program_or_erase_actions_supported": false
+  },
+  "original_sha256_after": "67baa02cfbe5416d2473581156769a3996ffba78fbd8342ed33129a7c96a6d06",
+  "OK4326_sha256_after": "c852f0d413a6c8b5bdb2dda33b7c1fd7010ce78a486fbec67e8ca70bec179fa7",
+  "limits": [
+    "Read and Verify use the same programmer, adapter, chip profile and software; systematic read errors remain possible.",
+    "The reported Verify result is an application-level result, not independent verification of ECU logic or checksum.",
+    "The FF pattern remains unexplained. Do not automatically replace it from an internet image.",
+    "Map engineering units, complete control paths and checksum algorithm remain unproven.",
+    "Skip Blank remained enabled. Documentation describes its skip behavior in the write/verify-after-programming context, but standalone Verify coverage of every FF byte is not independently established here."
+  ],
+  "observed_skip_blank_enabled": true,
+  "final_state_snapshot": "final_main_state.json"
+}

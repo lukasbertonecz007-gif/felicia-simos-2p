@@ -1,0 +1,376 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-04",
+  "input": {
+    "image": "AC4329",
+    "length_bytes": 131072,
+    "sha256": "5016ee83ee804a98d2bba5feab3d0c9e0c6f65e5fae411e61bfeb1291b278056",
+    "original_and_analysis_copy_hash_match": true
+  },
+  "analysis": {
+    "mode": "offline static, read-only targeted Ghidra decode",
+    "dpp_context": "UNKNOWN_NOT_INJECTED",
+    "hardware_or_live_diagnostic_used": false,
+    "program_data_saved": false,
+    "auxiliary_ghidra_metadata_may_change": true,
+    "unit_rule": "Manual display labels bind by proven group/field position; scaling and ADC channel claims remain separate."
+  },
+  "manual": {
+    "file": "02_Stazene_podklady/MPI_Simos_2P.pdf",
+    "sha256": "70cae5bf68e51c2562995861311d7e7ddae35437515c453ed502388a6464c7ca",
+    "printed_pages": {
+      "01-21": 27,
+      "01-22": 28,
+      "01-23": 29
+    }
+  },
+  "dispatch": {
+    "entry": "0x01909E",
+    "group_argument": "RL3 is compared with the requested group value",
+    "group_blocks": {
+      "003": "0x019CBE",
+      "006": "0x019C50",
+      "008": "0x019BF2",
+      "009": "0x019BC8",
+      "011": "0x019B56",
+      "015": "0x019AC0",
+      "016": "0x019A9C",
+      "018": "0x019A2C",
+      "019": "0x0199EE"
+    },
+    "common_payload_finalizer": "0x019E00 -> 0x01A676"
+  },
+  "groups": [
+    {
+      "group": "003",
+      "manual_page": "01-21",
+      "entry": "0x019CBE",
+      "fields": [
+        {
+          "field": 1,
+          "slot": "E67A",
+          "source": "E24E",
+          "label": "engine speed",
+          "unit": "1/min",
+          "confidence": "high"
+        },
+        {
+          "field": 2,
+          "slot": "E67B",
+          "source": "E258",
+          "label": "not considered by manual",
+          "unit": null,
+          "confidence": "high_for_slot"
+        },
+        {
+          "field": 3,
+          "slot": "E67C",
+          "source": "E275",
+          "label": "throttle angle",
+          "manual_range": "3-7 degrees",
+          "confidence": "high"
+        },
+        {
+          "field": 4,
+          "slot": "E67D",
+          "source": "E044",
+          "operation": "(E044 XOR 0x8000) >> 8",
+          "label": "throttle-actuator control-signal duty cycle",
+          "manual_range": "0-100 percent",
+          "confidence": "medium_high"
+        }
+      ]
+    },
+    {
+      "group": "006",
+      "manual_page": "01-21",
+      "entry": "0x019C50",
+      "fields": [
+        {
+          "field": 1,
+          "slot": "E67A",
+          "source": "E24E",
+          "label": "engine speed",
+          "unit": "1/min",
+          "confidence": "high"
+        },
+        {
+          "field": 2,
+          "slot": "E67B",
+          "source": "E258",
+          "label": "not considered by manual",
+          "unit": null,
+          "confidence": "high_for_slot"
+        },
+        {
+          "field": 3,
+          "slot": "E67C",
+          "source": "E275",
+          "label": "throttle angle",
+          "manual_range": "3-7 degrees",
+          "confidence": "high"
+        },
+        {
+          "field": 4,
+          "slot": "E67D",
+          "source": "E25A",
+          "label": "altitude correction coefficient",
+          "unit": null,
+          "confidence": "high_for_field_position"
+        }
+      ]
+    },
+    {
+      "group": "008",
+      "manual_page": "01-22",
+      "entry": "0x019BF2",
+      "fields": [
+        {
+          "field": 1,
+          "slot": "E67A",
+          "source": "E24E",
+          "label": "idle engine speed",
+          "unit": "1/min",
+          "confidence": "high"
+        },
+        {
+          "field": 2,
+          "slot": "E67B",
+          "source": "E0D0",
+          "operation": "E0D0 >> 5",
+          "label": "requested idle speed",
+          "manual_value": "760 1/min",
+          "confidence": "high_for_field_and_unit"
+        },
+        {
+          "field": 3,
+          "slot": "E67C",
+          "source": "E0A8",
+          "operation": "arithmetic shift right 8; XOR low byte with 0x80",
+          "label": "idle-speed controller",
+          "unit": "percent",
+          "confidence": "high_for_field_position; scaling_not_live_verified"
+        },
+        {
+          "field": 4,
+          "slot": "E67D",
+          "source": "E120",
+          "operation": "E120 >> 8",
+          "label": "not considered by manual",
+          "unit": null,
+          "confidence": "high_for_slot"
+        }
+      ]
+    },
+    {
+      "group": "009",
+      "manual_page": "01-22",
+      "entry": "0x019BC8",
+      "fields": [
+        {
+          "field": 1,
+          "slot": "E67A",
+          "source": "E0A8",
+          "operation": "arithmetic shift right 8; XOR low byte with 0x80",
+          "label": "idle-speed controller",
+          "unit": "percent",
+          "confidence": "high_for_field_position; scaling_not_live_verified"
+        },
+        {
+          "field": 2,
+          "slot": "E67B",
+          "source": "return from 0x01A7BE",
+          "label": "throttle-control-unit state",
+          "unit": null,
+          "confidence": "medium"
+        },
+        {
+          "field": 3,
+          "slot": "E67C",
+          "source": "E253",
+          "label": "coolant temperature",
+          "manual_range": "80-115 degrees C",
+          "confidence": "high"
+        },
+        {
+          "field": 4,
+          "slot": "E67D",
+          "source": "E24E",
+          "label": "idle engine speed",
+          "unit": "1/min",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "group": "011",
+      "manual_page": "01-22",
+      "entry": "0x019B56",
+      "fields": [
+        {
+          "field": 1,
+          "slot": "E67A",
+          "source": "E0E8",
+          "conversion_helper": "0x01B9A8: unsigned divide by 25, clamp to 255",
+          "label": "injection duration",
+          "manual_range": "1.02-3.06 ms",
+          "confidence": "high_for_source_and_field; exact displayed scaling_not_fully_reconstructed"
+        },
+        {
+          "field": 2,
+          "slot": "E67B",
+          "source": "E1BC",
+          "operation": "signed/bias transform",
+          "label": "idle lambda value",
+          "manual_unit": "ms",
+          "confidence": "medium"
+        },
+        {
+          "field": 3,
+          "slot": "E67C",
+          "source": "E1C2",
+          "operation": "XOR with 0x8000 then shift right 8",
+          "label": "lambda value at partial load",
+          "unit": null,
+          "confidence": "medium"
+        },
+        {
+          "field": 4,
+          "slot": "E67D",
+          "source": "FD38",
+          "operation": "FD38 AND 0x7F",
+          "label": "activated-charcoal-canister solenoid state",
+          "unit": null,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "group": "015",
+      "manual_page": "01-23",
+      "entry": "0x019AC0",
+      "fields": [
+        {
+          "field": 3,
+          "slot": "E67C",
+          "source_chain": "E2E9 -> F6A2 -> E67C",
+          "label": "knock-control ignition retard, cylinder 1 or 4",
+          "unit": "crankshaft degrees",
+          "confidence": "high_for_diagnostic_field"
+        },
+        {
+          "field": 4,
+          "slot": "E67D",
+          "source_chain": "E2EC -> F6A5 -> E67D",
+          "label": "knock-control ignition retard, cylinder 2 or 3",
+          "unit": "crankshaft degrees",
+          "confidence": "high_for_diagnostic_field"
+        }
+      ]
+    },
+    {
+      "group": "016",
+      "manual_page": "01-23",
+      "entry": "0x019A9C",
+      "fields": [
+        {
+          "field": 3,
+          "slot": "E67C",
+          "source_chain": "E2EA -> F6A3 -> E67C",
+          "label": "knock-control ignition retard, cylinder 2 or 3",
+          "unit": "crankshaft degrees",
+          "confidence": "high_for_diagnostic_field"
+        },
+        {
+          "field": 4,
+          "slot": "E67D",
+          "source_chain": "E2EB -> F6A4 -> E67D",
+          "label": "knock-control ignition retard, cylinder 1 or 4",
+          "unit": "crankshaft degrees",
+          "confidence": "high_for_diagnostic_field"
+        }
+      ]
+    },
+    {
+      "group": "018",
+      "manual_page": null,
+      "entry": "0x019A2C",
+      "fields": [
+        {
+          "field": 1,
+          "slot": "E67A",
+          "source": "E24E",
+          "label": null,
+          "unit": null,
+          "confidence": "low_no_manual_overview"
+        }
+      ],
+      "observed_other_slots": {
+        "field_2": "E258 -> E67B",
+        "field_3": "F6A2 -> E67C",
+        "field_4": "E2C5 -> E67D (initial store); overwritten before transmit with min(64,floor((u8(E2C5)+17)/4))"
+      },
+      "caution": "The local manual overview omits group 018. No unit or field meaning is assigned to these source bytes."
+    },
+    {
+      "group": "019",
+      "manual_page": "01-23",
+      "entry": "0x0199EE",
+      "fields": [
+        {
+          "field": 1,
+          "slot": "E67A",
+          "source": "E24E",
+          "label": "engine speed",
+          "unit": "1/min",
+          "confidence": "high"
+        },
+        {
+          "field": 2,
+          "slot": "E67B",
+          "source": "FD18.6 branch",
+          "label": "not considered by manual",
+          "unit": null,
+          "confidence": "medium"
+        },
+        {
+          "field": 3,
+          "slot": "E67C",
+          "source": "FD18.4",
+          "label": "air-conditioning state",
+          "manual_values": {
+            "0": "off",
+            "1": "on"
+          },
+          "confidence": "high_raw_verified"
+        },
+        {
+          "field": 4,
+          "slot": "E67D",
+          "source": "FD18.5",
+          "label": "A/C compressor state",
+          "manual_values": {
+            "0": "off",
+            "1": "on"
+          },
+          "confidence": "high_raw_verified"
+        }
+      ],
+      "evidence": "Raw dispatch at 0x1987E compares RL3 with 0x13 and branches to 0x199EE. Raw bit branches at 0x19A06 and 0x19A16 fill fields 3 and 4."
+    }
+  ],
+  "unresolved_ram": {
+    "E002": "No direct measurement-field assignment found in this pass.",
+    "E0E6": "No direct measurement-field assignment found in this pass.",
+    "E0EE": "No direct measurement-field assignment found in this pass.",
+    "E0F0": "No direct measurement-field assignment found in this pass.",
+    "E2C4": "No direct measurement-field assignment found in this pass.",
+    "E2C5": "Appears in an unlisted group-018 block and elsewhere in control code; no global physical meaning assigned."
+  },
+  "outputs": {
+    "script": "04_Skripty/ghidra_re_2026/ProbeExtendedMeasurementGroups04112026.java",
+    "targeted_listing": "03_Analyzy/RE_2026-11-04/ghidra_extended_groups/targeted_listing.tsv",
+    "status": "03_Analyzy/RE_2026-11-04/ghidra_extended_groups/status.txt",
+    "group_019_raw_checks": "03_Analyzy/RE_2026-11-04/runtime_signal_bindings.json"
+  }
+}

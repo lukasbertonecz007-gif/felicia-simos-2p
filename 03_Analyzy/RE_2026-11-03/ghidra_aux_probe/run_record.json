@@ -1,0 +1,36 @@
+{
+  "date": "2026-11-03",
+  "project": "ghidra_final/projects/own_0",
+  "program": "own_0.bin",
+  "mode": "-process -readOnly -noanalysis",
+  "script": "ProbeAuxCorrections20261103.java",
+  "exit_code": 0,
+  "source_sha256_before": "67baa02cfbe5416d2473581156769a3996ffba78fbd8342ed33129a7c96a6d06",
+  "source_sha256_after": "67baa02cfbe5416d2473581156769a3996ffba78fbd8342ed33129a7c96a6d06",
+  "source_unchanged": true,
+  "project_snapshot_unchanged": false,
+  "project_files_before": 10,
+  "project_files_after": 9,
+  "changed_project_snapshot_entries": [
+    {
+      "InputObject": "own_0.rep\\idata\\~index.bak|b47f64a01f4477bc24b9975aa97dd651a40c6d0d03b5bcef0b85a98f0a04316a",
+      "SideIndicator": "=>"
+    },
+    {
+      "InputObject": "own_0.rep\\idata\\~index.bak|afed071b228a87fbbb18d8bf39667792d6912c1d1ad2ea2f4f41dac320db8b2f",
+      "SideIndicator": "<="
+    },
+    {
+      "InputObject": "own_0.rep\\idata\\~journal.bak|2ce5c4a374824e0e00c0b57375d3747e1c2e447f07695f468cfa2125b4288cf1",
+      "SideIndicator": "<="
+    }
+  ],
+  "java_home": "C:\\Users\\LUKASB~1\\Desktop\\KODAFE~1\\08_NAS~1\\RE_202~1\\JDK-21~1.1_1",
+  "user_profile": "C:\\Users\\LUKASB~1\\Desktop\\KODAFE~1\\08_NAS~1\\RE_202~1\\USER-P~1",
+  "log": "03_Analyzy/RE_2026-11-03/ghidra_aux_probe/logs/own_0_probe.log",
+  "script_log": "03_Analyzy/RE_2026-11-03/ghidra_aux_probe/logs/own_0_probe.scripts.log",
+  "exported_listing_rows": 73,
+  "exported_raw_bytes_match_source": true,
+  "project_readonly_metadata_change": "Ghidra -readOnly removed idata/~journal.bak and changed idata/~index.bak; no restore attempted",
+  "log4j_warning": "Ghidra logged XML include failure because the install path was rendered with a replacement character; script still exported outputs, process exit 0"
+}

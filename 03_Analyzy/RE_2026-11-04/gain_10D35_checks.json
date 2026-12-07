@@ -1,0 +1,29 @@
+{
+  "date": "2026-11-04",
+  "source_sha256_before_and_after": {
+    "own_5WP4326": "67BAA02CFBE5416D2473581156769A3996FFBA78FBD8342ED33129A7C96A6D06",
+    "OK4326": "C852F0D413A6C8B5BDB2DDA33B7C1FD7010CE78A486FBEC67E8CA70BEC179FA7",
+    "AC4329": "5016EE83EE804A98D2BBA5FEAB3D0C9E0C6F65E5FAE411E61BFEB1291B278056"
+  },
+  "caller_raw": "0x9410..0x942D",
+  "helper_raw": "0x1C0BC..0x1C0C9",
+  "formula": "E09C=min(65535,4*floor(E09A*v/256)) in the map-using branch",
+  "lookup_byte": "v is the u8 result of 2D lookup 0x10D35, before its subsequent modifiers",
+  "approximate_numeric_gain": "v/64; exact arithmetic truncates before multiplying by 4",
+  "raw64": "a-(a mod4), not an exact bit-preserving identity",
+  "checks": {
+    "rotate_saturation_q_values": 65536,
+    "product_cases": 9608,
+    "raw64_base_values": 65536,
+    "passed": true
+  },
+  "limits": [
+    "This identifies numeric normalization, not the physical quantity E09A.",
+    "Does not label this table as fuel, ignition or A/C merely from its changed cells.",
+    "No interrupts or transient intermediate E09C writes are modeled.",
+    "Later code modifies E094/E098 and related controller state; this is one local stage.",
+    "Not physical ECU/engine execution."
+  ],
+  "hardware_access": false,
+  "modified_bin_written": false
+}

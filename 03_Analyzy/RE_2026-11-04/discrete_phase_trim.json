@@ -1,0 +1,693 @@
+{
+  "title": "Discrete u8 correction candidate at 0x113BA",
+  "date": "2026-11-04",
+  "scope": "Offline raw-byte identity, lower-bin lookup model, and neutral-offset arithmetic only.",
+  "image_manifest": {
+    "own_5WP4326": {
+      "path": "01_Originalni_dumpy/AM27C010@PLCC32(0).BIN",
+      "length_bytes": 131072,
+      "sha256": "67BAA02CFBE5416D2473581156769A3996FFBA78FBD8342ED33129A7C96A6D06"
+    },
+    "OK4326": {
+      "path": "02_Stazene_podklady/OKSkodn___S.4326",
+      "length_bytes": 131072,
+      "sha256": "C852F0D413A6C8B5BDB2DDA33B7C1FD7010CE78A486FBEC67E8CA70BEC179FA7"
+    },
+    "AC4329": {
+      "path": "01_Originalni_dumpy/AM27C010@PLCC32(1.3MPI 50kw)(klimatizace)(5WP4329 06)(047 906 030 N)(Benzin SIMONS2.3D.BIN",
+      "length_bytes": 131072,
+      "sha256": "5016EE83EE804A98D2BBA5FEAB3D0C9E0C6F65E5FAE411E61BFEB1291B278056"
+    }
+  },
+  "raw_data": {
+    "axis_descriptor": {
+      "offset": 67692,
+      "offset_hex": "0x1086C",
+      "raw_encoding": "u8 count followed by u8 nodes",
+      "expected_count": 8,
+      "expected_nodes_raw": [
+        0,
+        3,
+        6,
+        16,
+        27,
+        94,
+        125,
+        250
+      ],
+      "conditional_display_nodes": [
+        0,
+        96,
+        192,
+        512,
+        864,
+        3008,
+        4000,
+        8000
+      ],
+      "display_note": "Multiplication by 32 is included only as a conditional display reference if E24E is the RPM/32 byte established in the separate RPM chain.",
+      "per_image": {
+        "own_5WP4326": {
+          "offset": 67692,
+          "offset_hex": "0x1086C",
+          "encoding": "u8 count + 8 u8 raw nodes",
+          "end_exclusive": 67701,
+          "raw_hex": "08 00 03 06 10 1B 5E 7D FA",
+          "sha256": "F6C0E1B3B3B287D8271561ED02D48047B97287B2FF68EC54D787BE6CA4B27C2A",
+          "count": 8,
+          "nodes_raw": [
+            0,
+            3,
+            6,
+            16,
+            27,
+            94,
+            125,
+            250
+          ],
+          "nodes_times_32_if_E24E_is_RPM_div_32": [
+            0,
+            96,
+            192,
+            512,
+            864,
+            3008,
+            4000,
+            8000
+          ],
+          "strictly_increasing": true,
+          "bounds_checked": true
+        },
+        "OK4326": {
+          "offset": 67692,
+          "offset_hex": "0x1086C",
+          "encoding": "u8 count + 8 u8 raw nodes",
+          "end_exclusive": 67701,
+          "raw_hex": "08 00 03 06 10 1B 5E 7D FA",
+          "sha256": "F6C0E1B3B3B287D8271561ED02D48047B97287B2FF68EC54D787BE6CA4B27C2A",
+          "count": 8,
+          "nodes_raw": [
+            0,
+            3,
+            6,
+            16,
+            27,
+            94,
+            125,
+            250
+          ],
+          "nodes_times_32_if_E24E_is_RPM_div_32": [
+            0,
+            96,
+            192,
+            512,
+            864,
+            3008,
+            4000,
+            8000
+          ],
+          "strictly_increasing": true,
+          "bounds_checked": true
+        },
+        "AC4329": {
+          "offset": 67692,
+          "offset_hex": "0x1086C",
+          "encoding": "u8 count + 8 u8 raw nodes",
+          "end_exclusive": 67701,
+          "raw_hex": "08 00 03 06 10 1B 5E 7D FA",
+          "sha256": "F6C0E1B3B3B287D8271561ED02D48047B97287B2FF68EC54D787BE6CA4B27C2A",
+          "count": 8,
+          "nodes_raw": [
+            0,
+            3,
+            6,
+            16,
+            27,
+            94,
+            125,
+            250
+          ],
+          "nodes_times_32_if_E24E_is_RPM_div_32": [
+            0,
+            96,
+            192,
+            512,
+            864,
+            3008,
+            4000,
+            8000
+          ],
+          "strictly_increasing": true,
+          "bounds_checked": true
+        }
+      },
+      "byte_identical_all_three": true
+    },
+    "table": {
+      "offset": 70586,
+      "offset_hex": "0x113BA",
+      "end_exclusive": 70594,
+      "dimensions": [
+        8
+      ],
+      "cell_count": 8,
+      "value_encoding": "u8",
+      "raw_values": [
+        128,
+        128,
+        128,
+        128,
+        128,
+        128,
+        128,
+        128
+      ],
+      "raw_unit": "UNPROVEN",
+      "physical_output_unit": "UNPROVEN",
+      "interpretation": "All bytes are 0x80; exact code below maps 0x80 to signed offset zero.",
+      "per_image": {
+        "own_5WP4326": {
+          "offset": 70586,
+          "offset_hex": "0x113BA",
+          "end_exclusive": 70594,
+          "end_exclusive_hex": "0x113C2",
+          "length_bytes": 8,
+          "encoding": "u8",
+          "raw_hex": "80 80 80 80 80 80 80 80",
+          "sha256": "5D5C717BCF5008538DF90F0D980CA679BB2DB08B75CFFB79C3009AE507D40635",
+          "values_raw": [
+            128,
+            128,
+            128,
+            128,
+            128,
+            128,
+            128,
+            128
+          ],
+          "minimum_raw": 128,
+          "maximum_raw": 128,
+          "bounds_checked": true
+        },
+        "OK4326": {
+          "offset": 70586,
+          "offset_hex": "0x113BA",
+          "end_exclusive": 70594,
+          "end_exclusive_hex": "0x113C2",
+          "length_bytes": 8,
+          "encoding": "u8",
+          "raw_hex": "80 80 80 80 80 80 80 80",
+          "sha256": "5D5C717BCF5008538DF90F0D980CA679BB2DB08B75CFFB79C3009AE507D40635",
+          "values_raw": [
+            128,
+            128,
+            128,
+            128,
+            128,
+            128,
+            128,
+            128
+          ],
+          "minimum_raw": 128,
+          "maximum_raw": 128,
+          "bounds_checked": true
+        },
+        "AC4329": {
+          "offset": 70586,
+          "offset_hex": "0x113BA",
+          "end_exclusive": 70594,
+          "end_exclusive_hex": "0x113C2",
+          "length_bytes": 8,
+          "encoding": "u8",
+          "raw_hex": "80 80 80 80 80 80 80 80",
+          "sha256": "5D5C717BCF5008538DF90F0D980CA679BB2DB08B75CFFB79C3009AE507D40635",
+          "values_raw": [
+            128,
+            128,
+            128,
+            128,
+            128,
+            128,
+            128,
+            128
+          ],
+          "minimum_raw": 128,
+          "maximum_raw": 128,
+          "bounds_checked": true
+        }
+      },
+      "byte_identical_all_three": true
+    },
+    "code_regions": {
+      "caller_8C80_8CB0": {
+        "start": 35968,
+        "start_hex": "0x08C80",
+        "end_exclusive": 36016,
+        "end_exclusive_hex": "0x08CB0",
+        "length_bytes": 48,
+        "expected_raw_hex": "E6 FC 6C 08 C2 FD 4E E2 DA 01 BA C4 E6 FC BA 13 DA 01 32 C5 F7 F8 C3 E2 F0 49 7C 84 C0 8C F3 F8 C3 E2 07 F8 80 00 D0 8D DA 01 26 BF F7 F8 C5 E2",
+        "byte_identical_all_three": true,
+        "per_image": {
+          "own_5WP4326": {
+            "raw_hex": "E6 FC 6C 08 C2 FD 4E E2 DA 01 BA C4 E6 FC BA 13 DA 01 32 C5 F7 F8 C3 E2 F0 49 7C 84 C0 8C F3 F8 C3 E2 07 F8 80 00 D0 8D DA 01 26 BF F7 F8 C5 E2",
+            "sha256": "1C4927D09A78CA400C848820A14D49735452D982C37A0AC132D2DF835AC1BAEF",
+            "matches_raw_manifest": true
+          },
+          "OK4326": {
+            "raw_hex": "E6 FC 6C 08 C2 FD 4E E2 DA 01 BA C4 E6 FC BA 13 DA 01 32 C5 F7 F8 C3 E2 F0 49 7C 84 C0 8C F3 F8 C3 E2 07 F8 80 00 D0 8D DA 01 26 BF F7 F8 C5 E2",
+            "sha256": "1C4927D09A78CA400C848820A14D49735452D982C37A0AC132D2DF835AC1BAEF",
+            "matches_raw_manifest": true
+          },
+          "AC4329": {
+            "raw_hex": "E6 FC 6C 08 C2 FD 4E E2 DA 01 BA C4 E6 FC BA 13 DA 01 32 C5 F7 F8 C3 E2 F0 49 7C 84 C0 8C F3 F8 C3 E2 07 F8 80 00 D0 8D DA 01 26 BF F7 F8 C5 E2",
+            "sha256": "1C4927D09A78CA400C848820A14D49735452D982C37A0AC132D2DF835AC1BAEF",
+            "matches_raw_manifest": true
+          }
+        }
+      },
+      "helper_C4BA_1C4BA_1C4E0": {
+        "start": 115898,
+        "start_hex": "0x1C4BA",
+        "end_exclusive": 115936,
+        "end_exclusive_hex": "0x1C4E0",
+        "length_bytes": 38,
+        "expected_raw_hex": "F0 3C 99 43 E1 05 00 32 F0 5D F7 F4 6F F6 28 31 49 AB 9D 05 29 41 3D FB F7 F4 6F F6 DB 00 29 41 F7 F4 6F F6 DB 00",
+        "byte_identical_all_three": true,
+        "per_image": {
+          "own_5WP4326": {
+            "raw_hex": "F0 3C 99 43 E1 05 00 32 F0 5D F7 F4 6F F6 28 31 49 AB 9D 05 29 41 3D FB F7 F4 6F F6 DB 00 29 41 F7 F4 6F F6 DB 00",
+            "sha256": "6A9CFD3D27186123789C8B856019B6FCFF146F91CD774477F36342D5DA46AE7E",
+            "matches_raw_manifest": true
+          },
+          "OK4326": {
+            "raw_hex": "F0 3C 99 43 E1 05 00 32 F0 5D F7 F4 6F F6 28 31 49 AB 9D 05 29 41 3D FB F7 F4 6F F6 DB 00 29 41 F7 F4 6F F6 DB 00",
+            "sha256": "6A9CFD3D27186123789C8B856019B6FCFF146F91CD774477F36342D5DA46AE7E",
+            "matches_raw_manifest": true
+          },
+          "AC4329": {
+            "raw_hex": "F0 3C 99 43 E1 05 00 32 F0 5D F7 F4 6F F6 28 31 49 AB 9D 05 29 41 3D FB F7 F4 6F F6 DB 00 29 41 F7 F4 6F F6 DB 00",
+            "sha256": "6A9CFD3D27186123789C8B856019B6FCFF146F91CD774477F36342D5DA46AE7E",
+            "matches_raw_manifest": true
+          }
+        }
+      },
+      "helper_C532_1C532_1C53E": {
+        "start": 116018,
+        "start_hex": "0x1C532",
+        "end_exclusive": 116030,
+        "end_exclusive_hex": "0x1C53E",
+        "length_bytes": 12,
+        "expected_raw_hex": "C2 F1 6F F6 00 1C E1 09 A9 81 DB 00",
+        "byte_identical_all_three": true,
+        "per_image": {
+          "own_5WP4326": {
+            "raw_hex": "C2 F1 6F F6 00 1C E1 09 A9 81 DB 00",
+            "sha256": "5841D2AA90DC9372FE64DA207EA7501151F417B86EC176D15A9F0B74240A9C92",
+            "matches_raw_manifest": true
+          },
+          "OK4326": {
+            "raw_hex": "C2 F1 6F F6 00 1C E1 09 A9 81 DB 00",
+            "sha256": "5841D2AA90DC9372FE64DA207EA7501151F417B86EC176D15A9F0B74240A9C92",
+            "matches_raw_manifest": true
+          },
+          "AC4329": {
+            "raw_hex": "C2 F1 6F F6 00 1C E1 09 A9 81 DB 00",
+            "sha256": "5841D2AA90DC9372FE64DA207EA7501151F417B86EC176D15A9F0B74240A9C92",
+            "matches_raw_manifest": true
+          }
+        }
+      },
+      "helper_BF26_1BF26_1BF46": {
+        "start": 114470,
+        "start_hex": "0x1BF26",
+        "end_exclusive": 114502,
+        "end_exclusive_hex": "0x1BF46",
+        "length_bytes": 32,
+        "expected_raw_hex": "F0 4C 00 4D 8A FD 05 70 9A F4 09 80 C2 F4 1E FF 0D 06 9A F4 03 F0 F2 F4 1C FF 0D 01 C0 84 DB 00",
+        "byte_identical_all_three": true,
+        "per_image": {
+          "own_5WP4326": {
+            "raw_hex": "F0 4C 00 4D 8A FD 05 70 9A F4 09 80 C2 F4 1E FF 0D 06 9A F4 03 F0 F2 F4 1C FF 0D 01 C0 84 DB 00",
+            "sha256": "7C6B071FE1757F4234576D2FEE2B66A858376C2F6DD15A03A0CB0BB3708C56BF",
+            "matches_raw_manifest": true
+          },
+          "OK4326": {
+            "raw_hex": "F0 4C 00 4D 8A FD 05 70 9A F4 09 80 C2 F4 1E FF 0D 06 9A F4 03 F0 F2 F4 1C FF 0D 01 C0 84 DB 00",
+            "sha256": "7C6B071FE1757F4234576D2FEE2B66A858376C2F6DD15A03A0CB0BB3708C56BF",
+            "matches_raw_manifest": true
+          },
+          "AC4329": {
+            "raw_hex": "F0 4C 00 4D 8A FD 05 70 9A F4 09 80 C2 F4 1E FF 0D 06 9A F4 03 F0 F2 F4 1C FF 0D 01 C0 84 DB 00",
+            "sha256": "7C6B071FE1757F4234576D2FEE2B66A858376C2F6DD15A03A0CB0BB3708C56BF",
+            "matches_raw_manifest": true
+          }
+        }
+      }
+    },
+    "ghidra_final_decode_crosschecks": {
+      "all_expected_rows_match_raw_bytes_and_decode": true,
+      "per_image": {
+        "own_5WP4326": {
+          "0x08C88": {
+            "listing_path": "03_Analyzy/RE_2026-10-22/ghidra_final/own_0/listing.tsv",
+            "offset": "008C88",
+            "hex": "DA01BAC4",
+            "decode": "calls 0x01c4ba",
+            "raw_hex_matches": true,
+            "decode_matches_expected": true,
+            "expected_hex": "DA01BAC4",
+            "expected_decode": "calls 0x01c4ba"
+          },
+          "0x08C90": {
+            "listing_path": "03_Analyzy/RE_2026-10-22/ghidra_final/own_0/listing.tsv",
+            "offset": "008C90",
+            "hex": "DA0132C5",
+            "decode": "calls 0x01c532",
+            "raw_hex_matches": true,
+            "decode_matches_expected": true,
+            "expected_hex": "DA0132C5",
+            "expected_decode": "calls 0x01c532"
+          },
+          "0x08CA8": {
+            "listing_path": "03_Analyzy/RE_2026-10-22/ghidra_final/own_0/listing.tsv",
+            "offset": "008CA8",
+            "hex": "DA0126BF",
+            "decode": "calls 0x01bf26",
+            "raw_hex_matches": true,
+            "decode_matches_expected": true,
+            "expected_hex": "DA0126BF",
+            "expected_decode": "calls 0x01bf26"
+          },
+          "0x1C4CA": {
+            "listing_path": "03_Analyzy/RE_2026-10-22/ghidra_final/own_0/listing.tsv",
+            "offset": "01C4CA",
+            "hex": "49AB",
+            "decode": "cmpb RL5,[r3]",
+            "raw_hex_matches": true,
+            "decode_matches_expected": true,
+            "expected_hex": "49AB",
+            "expected_decode": "cmpb RL5,[r3]"
+          },
+          "0x1C532": {
+            "listing_path": "03_Analyzy/RE_2026-10-22/ghidra_final/own_0/listing.tsv",
+            "offset": "01C532",
+            "hex": "C2F16FF6",
+            "decode": "movbz r1,0xf66f",
+            "raw_hex_matches": true,
+            "decode_matches_expected": true,
+            "expected_hex": "C2F16FF6",
+            "expected_decode": "movbz r1,0xf66f"
+          },
+          "0x1C53A": {
+            "listing_path": "03_Analyzy/RE_2026-10-22/ghidra_final/own_0/listing.tsv",
+            "offset": "01C53A",
+            "hex": "A981",
+            "decode": "movb RL4,[r1]",
+            "raw_hex_matches": true,
+            "decode_matches_expected": true,
+            "expected_hex": "A981",
+            "expected_decode": "movb RL4,[r1]"
+          }
+        },
+        "OK4326": {
+          "0x08C88": {
+            "listing_path": "03_Analyzy/RE_2026-10-22/ghidra_final/OK4326/listing.tsv",
+            "offset": "008C88",
+            "hex": "DA01BAC4",
+            "decode": "calls 0x01c4ba",
+            "raw_hex_matches": true,
+            "decode_matches_expected": true,
+            "expected_hex": "DA01BAC4",
+            "expected_decode": "calls 0x01c4ba"
+          },
+          "0x08C90": {
+            "listing_path": "03_Analyzy/RE_2026-10-22/ghidra_final/OK4326/listing.tsv",
+            "offset": "008C90",
+            "hex": "DA0132C5",
+            "decode": "calls 0x01c532",
+            "raw_hex_matches": true,
+            "decode_matches_expected": true,
+            "expected_hex": "DA0132C5",
+            "expected_decode": "calls 0x01c532"
+          },
+          "0x08CA8": {
+            "listing_path": "03_Analyzy/RE_2026-10-22/ghidra_final/OK4326/listing.tsv",
+            "offset": "008CA8",
+            "hex": "DA0126BF",
+            "decode": "calls 0x01bf26",
+            "raw_hex_matches": true,
+            "decode_matches_expected": true,
+            "expected_hex": "DA0126BF",
+            "expected_decode": "calls 0x01bf26"
+          },
+          "0x1C4CA": {
+            "listing_path": "03_Analyzy/RE_2026-10-22/ghidra_final/OK4326/listing.tsv",
+            "offset": "01C4CA",
+            "hex": "49AB",
+            "decode": "cmpb RL5,[r3]",
+            "raw_hex_matches": true,
+            "decode_matches_expected": true,
+            "expected_hex": "49AB",
+            "expected_decode": "cmpb RL5,[r3]"
+          },
+          "0x1C532": {
+            "listing_path": "03_Analyzy/RE_2026-10-22/ghidra_final/OK4326/listing.tsv",
+            "offset": "01C532",
+            "hex": "C2F16FF6",
+            "decode": "movbz r1,0xf66f",
+            "raw_hex_matches": true,
+            "decode_matches_expected": true,
+            "expected_hex": "C2F16FF6",
+            "expected_decode": "movbz r1,0xf66f"
+          },
+          "0x1C53A": {
+            "listing_path": "03_Analyzy/RE_2026-10-22/ghidra_final/OK4326/listing.tsv",
+            "offset": "01C53A",
+            "hex": "A981",
+            "decode": "movb RL4,[r1]",
+            "raw_hex_matches": true,
+            "decode_matches_expected": true,
+            "expected_hex": "A981",
+            "expected_decode": "movb RL4,[r1]"
+          }
+        },
+        "AC4329": {
+          "0x08C88": {
+            "listing_path": "03_Analyzy/RE_2026-10-22/ghidra_final/AC4329/listing.tsv",
+            "offset": "008C88",
+            "hex": "DA01BAC4",
+            "decode": "calls 0x01c4ba",
+            "raw_hex_matches": true,
+            "decode_matches_expected": true,
+            "expected_hex": "DA01BAC4",
+            "expected_decode": "calls 0x01c4ba"
+          },
+          "0x08C90": {
+            "listing_path": "03_Analyzy/RE_2026-10-22/ghidra_final/AC4329/listing.tsv",
+            "offset": "008C90",
+            "hex": "DA0132C5",
+            "decode": "calls 0x01c532",
+            "raw_hex_matches": true,
+            "decode_matches_expected": true,
+            "expected_hex": "DA0132C5",
+            "expected_decode": "calls 0x01c532"
+          },
+          "0x08CA8": {
+            "listing_path": "03_Analyzy/RE_2026-10-22/ghidra_final/AC4329/listing.tsv",
+            "offset": "008CA8",
+            "hex": "DA0126BF",
+            "decode": "calls 0x01bf26",
+            "raw_hex_matches": true,
+            "decode_matches_expected": true,
+            "expected_hex": "DA0126BF",
+            "expected_decode": "calls 0x01bf26"
+          },
+          "0x1C4CA": {
+            "listing_path": "03_Analyzy/RE_2026-10-22/ghidra_final/AC4329/listing.tsv",
+            "offset": "01C4CA",
+            "hex": "49AB",
+            "decode": "cmpb RL5,[r3]",
+            "raw_hex_matches": true,
+            "decode_matches_expected": true,
+            "expected_hex": "49AB",
+            "expected_decode": "cmpb RL5,[r3]"
+          },
+          "0x1C532": {
+            "listing_path": "03_Analyzy/RE_2026-10-22/ghidra_final/AC4329/listing.tsv",
+            "offset": "01C532",
+            "hex": "C2F16FF6",
+            "decode": "movbz r1,0xf66f",
+            "raw_hex_matches": true,
+            "decode_matches_expected": true,
+            "expected_hex": "C2F16FF6",
+            "expected_decode": "movbz r1,0xf66f"
+          },
+          "0x1C53A": {
+            "listing_path": "03_Analyzy/RE_2026-10-22/ghidra_final/AC4329/listing.tsv",
+            "offset": "01C53A",
+            "hex": "A981",
+            "decode": "movb RL4,[r1]",
+            "raw_hex_matches": true,
+            "decode_matches_expected": true,
+            "expected_hex": "A981",
+            "expected_decode": "movb RL4,[r1]"
+          }
+        }
+      },
+      "interpretation": "Cross-check only; direct BIN slices are primary evidence."
+    }
+  },
+  "lookup_and_trim_arithmetic": {
+    "C4BA_behavior_from_raw": "Reverse scan to the greatest axis node <= E24E; endpoint index is clamped to 0..7. This is a discrete lower-bin lookup, not interpolation.",
+    "C532_behavior_from_raw": "Read one u8 table byte at table_base + F66F.",
+    "callsites": {
+      "axis_pointer_load": {
+        "offset": "0x08C80",
+        "bytes": "E6 FC 6C 08",
+        "argument": "0x086C"
+      },
+      "axis_lookup_call": {
+        "offset": "0x08C88",
+        "bytes": "DA 01 BA C4",
+        "target": "01:C4BA"
+      },
+      "table_pointer_load": {
+        "offset": "0x08C8C",
+        "bytes": "E6 FC BA 13",
+        "argument": "0x13BA"
+      },
+      "table_lookup_call": {
+        "offset": "0x08C90",
+        "bytes": "DA 01 32 C5",
+        "target": "01:C532"
+      },
+      "save_E2C3": {
+        "offset": "0x08C94",
+        "bytes": "F7 F8 C3 E2"
+      },
+      "bias_add": {
+        "offset": "0x08CA2",
+        "bytes": "07 F8 80 00",
+        "operation": "ADDB RL4,#0x80"
+      },
+      "signed_extend": {
+        "offset": "0x08CA6",
+        "bytes": "D0 8D",
+        "operation": "MOVBS R13,RL4"
+      },
+      "saturating_add_helper_call": {
+        "offset": "0x08CA8",
+        "bytes": "DA 01 26 BF",
+        "target": "01:BF26"
+      },
+      "save_E2C5": {
+        "offset": "0x08CAC",
+        "bytes": "F7 F8 C5 E2"
+      }
+    },
+    "E2C3_from_table": 128,
+    "bias_added_u8": 0,
+    "signed_trim_after_MOVBS": 0,
+    "tested_E24E_values": 256,
+    "lower_bin_counts_for_byte_inputs": {
+      "0": 3,
+      "1": 3,
+      "2": 10,
+      "3": 11,
+      "4": 67,
+      "5": 31,
+      "6": 125,
+      "7": 6
+    },
+    "table_values_reached": [
+      128
+    ],
+    "base_byte_values_swept": 256,
+    "neutral_pass_through_cases": 65536,
+    "neutral_output_mismatches": [],
+    "neutral_pass_through_verified": true,
+    "sample_boundary_cases": [
+      {
+        "E24E": 0,
+        "index": 0,
+        "table_value": 128,
+        "trim_u8": 0
+      },
+      {
+        "E24E": 2,
+        "index": 0,
+        "table_value": 128,
+        "trim_u8": 0
+      },
+      {
+        "E24E": 3,
+        "index": 1,
+        "table_value": 128,
+        "trim_u8": 0
+      },
+      {
+        "E24E": 95,
+        "index": 5,
+        "table_value": 128,
+        "trim_u8": 0
+      },
+      {
+        "E24E": 96,
+        "index": 5,
+        "table_value": 128,
+        "trim_u8": 0
+      },
+      {
+        "E24E": 191,
+        "index": 6,
+        "table_value": 128,
+        "trim_u8": 0
+      },
+      {
+        "E24E": 192,
+        "index": 6,
+        "table_value": 128,
+        "trim_u8": 0
+      },
+      {
+        "E24E": 255,
+        "index": 7,
+        "table_value": 128,
+        "trim_u8": 0
+      }
+    ]
+  },
+  "provenance": {
+    "all_three_raw_images_share_axis_table_and_code_regions": true,
+    "all_source_hashes_unchanged_after_audit": true,
+    "script_recomputes_all_raw_hashes_and_tests_bounds": true
+  },
+  "semantic_status": "UNPROVEN",
+  "engineering_units": "UNPROVEN",
+  "degree_assignment": false,
+  "timer_period_or_crank_angle_assignment": false,
+  "hardware_or_ECU_run": false,
+  "related_context_only": {
+    "C11A_nonzero_divisor_formula": "min(255, floor(256*u16(R12)/u16(R13)))",
+    "C11A_physical_unit": "UNPROVEN",
+    "C11A_nominal_milliseconds_claim": false,
+    "note": "C11A is a separate helper; it is not used to assign physical units to this table."
+  },
+  "limits": [
+    "This verifies a discrete raw lookup and its centered-zero arithmetic effect, not a physical phase angle.",
+    "Only the 256 byte values E24E are tested; no ECU or timer execution is simulated.",
+    "Axis display values multiplied by 32 are conditional on the separate E24E RPM/32 evidence."
+  ],
+  "sources": [
+    {
+      "title": "Infineon C166 Family Instruction Set Manual V2.0",
+      "url": "https://www.keil.com/dd/docs/datashts/infineon/c166ism.pdf",
+      "relevant_sections": "CMPB unsigned compare; MOVBZ; MOVBS; ADD/ADDB; CALLS/RETS; C166 instruction encodings"
+    },
+    {
+      "title": "Siemens/Infineon C167 Derivatives User's Manual",
+      "url": "https://community.infineon.com/gfawx74859/attachments/gfawx74859/LegacyMicrocontrollers/6434/1/2594108.pdf",
+      "relevant_section": "C167 data and SFR address mapping"
+    }
+  ]
+}

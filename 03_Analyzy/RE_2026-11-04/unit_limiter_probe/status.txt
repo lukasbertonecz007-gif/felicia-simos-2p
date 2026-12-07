@@ -1,0 +1,4 @@
+program=OK4326.bin
+project_mode=readOnly
+analysis_mode=noanalysis; explicit transient seeds only
+DPP_context=UNKNOWN_NOT_INJECTED

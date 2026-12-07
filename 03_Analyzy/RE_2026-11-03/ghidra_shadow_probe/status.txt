@@ -1,0 +1,9 @@
+program=AC4329.bin
+project_mode=read_only
+analysis_mode=noanalysis; only selected raw entries disassembled
+DPP_context=UNKNOWN_NOT_INJECTED
+seed=0194A8 already_instruction=false disassemble=true
+seed=019C50 already_instruction=false disassemble=true
+seed=019C76 already_instruction=false disassemble=true
+seed=019C98 already_instruction=false disassemble=true
+seed=019CC0 already_instruction=false disassemble=true

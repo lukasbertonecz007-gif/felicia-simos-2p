@@ -1,0 +1,36 @@
+AC4329 discrete lower-interval boundary check
+============================================
+Input: 03_Analyzy\RE_2026-10-22\ghidra_final\inputs\AC4329.bin
+Size: 131072 bytes
+SHA-256: 5016ee83ee804a98d2bba5feab3d0c9e0c6f65e5fae411e61bfeb1291b278056
+Candidate raw axis record at file offset 0x1086C: 08 00 03 06 10 1B 5E 7D FA
+Candidate raw table at file offset 0x113BA: 80 80 80 80 80 80 80 80
+The program passes logical data pointers 0x086C and 0x13BA; file offsets above are conditional on DPP0=4.
+
+Axis nodes: [0, 3, 6, 16, 27, 94, 125, 250]
+Compared the C166 loop translation against max(i: axis[i] <= x), clamped to the first/last index.
+All 256 u8 inputs agree: True.
+
+Input -> returned index:
+  0 -> 0
+  1 -> 0
+  2 -> 0
+  3 -> 1
+  5 -> 1
+  6 -> 2
+ 15 -> 2
+ 16 -> 3
+ 26 -> 3
+ 27 -> 4
+ 93 -> 4
+ 94 -> 5
+124 -> 5
+125 -> 6
+249 -> 6
+250 -> 7
+251 -> 7
+255 -> 7
+
+Comparison rationale: the loop visits nodes from highest to lowest. CMPB subtracts the memory operand from the input; JNC takes the branch when no unsigned borrow occurs, i.e. input >= current node. It returns that node's index. If every comparison borrows, the index decrements to zero and the helper returns zero. This is a clamped lower-interval selector, not interpolation.
+The separate 1C532/1C53E/1C54A helpers fetch a byte, word, or row-major 2D byte after the index is selected.
+No ECU, DPP state, live measurement, or input file was modified.

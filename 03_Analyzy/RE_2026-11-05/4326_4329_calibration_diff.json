@@ -1,0 +1,316 @@
+{
+  "total_different_bytes": 383,
+  "copy_list_bytes": 298,
+  "crc_and_id_bytes": 3,
+  "other_calibration_bytes": 82,
+  "lookup_cell_bytes": 36,
+  "lookup_axis_bytes": 1,
+  "scalar_bytes": 25,
+  "inactive_copy_slot_bytes": 18,
+  "copy_metadata_bytes_total": 316,
+  "identity_text_bytes_in_crc_region": 2,
+  "unassigned_bytes": 0,
+  "source_manifest": {
+    "own_5WP4326": {
+      "path": "01_Originalni_dumpy/AM27C010@PLCC32(0).BIN",
+      "length_bytes": 131072,
+      "sha256": "67BAA02CFBE5416D2473581156769A3996FFBA78FBD8342ED33129A7C96A6D06"
+    },
+    "OK4326": {
+      "path": "02_Stazene_podklady/OKSkodn___S.4326",
+      "length_bytes": 131072,
+      "sha256": "C852F0D413A6C8B5BDB2DDA33B7C1FD7010CE78A486FBEC67E8CA70BEC179FA7"
+    },
+    "AC4329": {
+      "path": "01_Originalni_dumpy/AM27C010@PLCC32(1.3MPI 50kw)(klimatizace)(5WP4329 06)(047 906 030 N)(Benzin SIMONS2.3D.BIN",
+      "length_bytes": 131072,
+      "sha256": "5016EE83EE804A98D2BBA5FEAB3D0C9E0C6F65E5FAE411E61BFEB1291B278056"
+    }
+  },
+  "verified_raw_anchors_per_image": {
+    "099B0": "42F416029D024F18",
+    "099BC": "C2F4E7008840F2FC04E0DA00F2DF98504045DD023F18",
+    "099DE": "048FE2E0",
+    "099F0": "C2F23101F6F2E2E0",
+    "099FA": "C2F43101F6F4E2E0",
+    "09A26": "F2FDDC03F2FEFC03C2FF0801DA00BC98F6F4ACE0",
+    "09A48": "F2FDDE03F2FEFA03C2FF0901DA00BC98F6F4B0E0",
+    "09A82": "F2FDDC03F2FEFC03C2FF0801DA00BC98F6F4AEE0",
+    "09930": "4098DD02F0980D034097BD01F097",
+    "098C4": "F07EF08DF09C",
+    "09DAC": "F2FDEA03F2FEE403DA0070A2",
+    "09DEE": "F2FDE603F2FEE003DA0070A2",
+    "09E00": "F2FDE803F2FEE203DA0070A2",
+    "0A270": "40CDDD02F0CD0D0340CEBD01F0CE42FCBCE0",
+    "0A1A0": "9A140D10F2F4CC0304F4D0E0F2F5D0E046F5E01F",
+    "03A8A": "F2F1ACF766F1FF03C410CCF6F2F1A4F766F1FF03C410C2F6",
+    "03B30": "E6F094F7F6F0E2FC",
+    "0DFA2": "E6F494F7F6F4E2FCE6F5A0FEF6F5E0FCE660FF02E6CC7800E6CD6B00E6D0AF02DB00",
+    "053B4": "E6FCC2F6E6FDCAF6DA00D25BF6F436E042F4A8028D0342F4A602FD022F010D2B",
+    "0542A": "E6FCCCF6E6FDD4F6DA00D25BF6F438E042F49C028D0342F49A02FD024F010D2B",
+    "05524": "E6FCC2F6E6FDCAF6DA00D25BF074F2F8A402F2F9A20240789D114079FD0F",
+    "055C4": "F2F43EE042F49E028D0342F4A002FD035F014F0D0D2B",
+    "056F8": "E6FCC2F6E6FDCAF6DA00D25BF6F440E0",
+    "05716": "42F4A2028D0342F4A402FD031F014F0D0D2B",
+    "0577E": "E6FCCCF6E6FDD4F6DA00D25BF6F442E042F496028D0342F49802FD033F014F0D0D64",
+    "05806": "E6FCC2F6E6FDCAF6DA00D25BF6F43AE042F4A8028D0342F4A602FD022F010D04",
+    "0582E": "E6FCCCF6E6FDD4F6DA00D25BF6F43CE042F49C028D0342F49A02FD024F010D04",
+    "05BD2": "E00EE00F0D03984C00E408F140CDFDFBF04EF6F40EFE5BFFF2F40EFEDB00",
+    "09AE0": "6F18F2F402E0F6F4D6E00D13F2F4D6E002F40E0242F402E09D051F17F68EDEF66E180D07F2F402E042F4D6E09D02F6F4D6E0"
+  },
+  "scalars": [
+    {
+      "offset": "100E7",
+      "width_bytes": 1,
+      "signed": false,
+      "standard": 60,
+      "AC": 100,
+      "changed_bytes": 1,
+      "use": "abs16(E004) threshold for FD30.3 at 99BC"
+    },
+    {
+      "offset": "10131",
+      "width_bytes": 1,
+      "signed": false,
+      "standard": 80,
+      "AC": 60,
+      "changed_bytes": 1,
+      "use": "E0E2 countdown reload at 99F0 and 99FA"
+    },
+    {
+      "offset": "10216",
+      "width_bytes": 2,
+      "signed": false,
+      "standard": 3277,
+      "AC": 6554,
+      "changed_bytes": 2,
+      "use": "absolute-value result threshold for FD30.4 at 99B0"
+    },
+    {
+      "offset": "103CC",
+      "width_bytes": 2,
+      "signed": false,
+      "standard": 50,
+      "AC": 120,
+      "changed_bytes": 1,
+      "use": "conditional E0D0 idle target increment at A1A4"
+    },
+    {
+      "offset": "103DC",
+      "width_bytes": 2,
+      "signed": true,
+      "standard": -5898,
+      "AC": -6666,
+      "changed_bytes": 1,
+      "use": "signed lower bound for E0AC/E0AE update at 9A26/9A82"
+    },
+    {
+      "offset": "103DE",
+      "width_bytes": 2,
+      "signed": true,
+      "standard": -2621,
+      "AC": -3389,
+      "changed_bytes": 1,
+      "use": "signed lower bound for E0B0 update at 9A48"
+    },
+    {
+      "offset": "103E6",
+      "width_bytes": 2,
+      "signed": true,
+      "standard": -2621,
+      "AC": -6018,
+      "changed_bytes": 2,
+      "use": "signed lower bound for E0B2 target at 9DEE"
+    },
+    {
+      "offset": "103E8",
+      "width_bytes": 2,
+      "signed": true,
+      "standard": -2621,
+      "AC": -5243,
+      "changed_bytes": 2,
+      "use": "signed lower bound for E0B2 target at 9E00"
+    },
+    {
+      "offset": "103EA",
+      "width_bytes": 2,
+      "signed": true,
+      "standard": -2621,
+      "AC": -6018,
+      "changed_bytes": 2,
+      "use": "signed lower bound for E0BC target at 9DAC"
+    },
+    {
+      "offset": "1020E",
+      "width_bytes": 2,
+      "signed": false,
+      "standard": 20,
+      "AC": 40,
+      "changed_bytes": 1,
+      "use": "RPM increment above tracked E0D6 minimum at 9AF0"
+    },
+    {
+      "offset": "10296",
+      "width_bytes": 2,
+      "signed": false,
+      "standard": 532,
+      "AC": 512,
+      "changed_bytes": 1,
+      "use": "E042 lower ADC range limit at 578E"
+    },
+    {
+      "offset": "10298",
+      "width_bytes": 2,
+      "signed": false,
+      "standard": 818,
+      "AC": 839,
+      "changed_bytes": 1,
+      "use": "E042 upper ADC range limit at 5794"
+    },
+    {
+      "offset": "1029A",
+      "width_bytes": 2,
+      "signed": false,
+      "standard": 955,
+      "AC": 976,
+      "changed_bytes": 1,
+      "use": "E038/E03C upper ADC range limit at 5440/5844"
+    },
+    {
+      "offset": "1029C",
+      "width_bytes": 2,
+      "signed": false,
+      "standard": 716,
+      "AC": 696,
+      "changed_bytes": 1,
+      "use": "E038/E03C lower ADC range limit at 543A/583E"
+    },
+    {
+      "offset": "1029E",
+      "width_bytes": 2,
+      "signed": false,
+      "standard": 890,
+      "AC": 870,
+      "changed_bytes": 1,
+      "use": "E03E lower ADC range limit at 55C8"
+    },
+    {
+      "offset": "102A0",
+      "width_bytes": 2,
+      "signed": false,
+      "standard": 1003,
+      "AC": 1023,
+      "changed_bytes": 1,
+      "use": "E03E upper ADC range limit at 55CE"
+    },
+    {
+      "offset": "102A2",
+      "width_bytes": 2,
+      "signed": false,
+      "standard": 557,
+      "AC": 536,
+      "changed_bytes": 1,
+      "use": "E040 lower ADC range limit at 5716, also compared at 553E"
+    },
+    {
+      "offset": "102A4",
+      "width_bytes": 2,
+      "signed": false,
+      "standard": 763,
+      "AC": 784,
+      "changed_bytes": 2,
+      "use": "E040 upper ADC range limit at 571C, also compared at 553A"
+    },
+    {
+      "offset": "102A6",
+      "width_bytes": 2,
+      "signed": false,
+      "standard": 906,
+      "AC": 931,
+      "changed_bytes": 1,
+      "use": "E036/E03A upper ADC range limit at 53CA/581C"
+    },
+    {
+      "offset": "102A8",
+      "width_bytes": 2,
+      "signed": false,
+      "standard": 647,
+      "AC": 626,
+      "changed_bytes": 1,
+      "use": "E036/E03A lower ADC range limit at 53C4/5816"
+    }
+  ],
+  "inactive_copy_list": {
+    "file_offset": "102B0",
+    "entry_count_in_all_four_images": 0,
+    "AC_inactive_source_address_slots": [
+      "F606",
+      "F607",
+      "FDF0",
+      "FDF1",
+      "F604",
+      "F605",
+      "F691",
+      "FD26",
+      "FD27"
+    ],
+    "AC_active_list_positions_1_based": {
+      "10404": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        34,
+        37,
+        38
+      ],
+      "1047C": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        33,
+        36,
+        37
+      ],
+      "104F4": [
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        31,
+        34,
+        35
+      ],
+      "1056C": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        33,
+        36,
+        37
+      ]
+    },
+    "raw_header_and_slots": {
+      "own_5WP4326": "0000000000000000000000000000000000000000",
+      "OK4326": "0000000000000000000000000000000000000000",
+      "AC4329": "000006F607F6F0FDF1FD04F605F691F626FD27FD",
+      "TUN_5WP4352": "000006F607F6F0FDF1FD04F605F691F626FD27FD"
+    },
+    "raw_code_anchors_in_all_four_images": {
+      "05FE6": "E6FCB002DA01A86CE7F81000F7F8F03FDB00",
+      "16D28": "98DC0D0798ECF02EF0F266FFFF3FC9FE28D148D0EDF7DB00",
+      "17A9E": "E6000400"
+    },
+    "TUN_sha256": "268ff44e09c289ed3a6f39ba6a553b568f96aef7ebbee24053702d86d609b762"
+  }
+}

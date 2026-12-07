@@ -1,0 +1,384 @@
+{
+  "source": "Infineon C166 Instruction Set Manual V2.0, printed pp.132-133",
+  "url": "https://www.keil.com/dd/docs/datashts/infineon/c166ism.pdf",
+  "scope": "Nine selected raw bit instructions per image, not whole-firmware decoding",
+  "hardware_variant": "SAK-C167SR-LM as confirmed by the user",
+  "results": [
+    {
+      "label": "own_4326",
+      "path": "01_Originalni_dumpy\\AM27C010@PLCC32(0).BIN",
+      "sha256": "67baa02cfbe5416d2473581156769a3996ffba78fbd8342ed33129a7c96a6d06",
+      "source_unchanged": true,
+      "probes": [
+        {
+          "offset": "0x1C2B4",
+          "hex": "2E 06",
+          "old_perl_label": "BCLR MDH.2",
+          "corrected": {
+            "mnemonic": "BCLR",
+            "operand": {
+              "space": "IRAM",
+              "word_address": "0xFD0C",
+              "bit": 2
+            }
+          }
+        },
+        {
+          "offset": "0x1C2D8",
+          "hex": "2F 06",
+          "old_perl_label": "BSET MDH.2",
+          "corrected": {
+            "mnemonic": "BSET",
+            "operand": {
+              "space": "IRAM",
+              "word_address": "0xFD0C",
+              "bit": 2
+            }
+          }
+        },
+        {
+          "offset": "0x1C302",
+          "hex": "3E 06",
+          "old_perl_label": "BCLR MDH.3",
+          "corrected": {
+            "mnemonic": "BCLR",
+            "operand": {
+              "space": "IRAM",
+              "word_address": "0xFD0C",
+              "bit": 3
+            }
+          }
+        },
+        {
+          "offset": "0x1C354",
+          "hex": "3E 06",
+          "old_perl_label": "BCLR MDH.3",
+          "corrected": {
+            "mnemonic": "BCLR",
+            "operand": {
+              "space": "IRAM",
+              "word_address": "0xFD0C",
+              "bit": 3
+            }
+          }
+        },
+        {
+          "offset": "0x04350",
+          "hex": "6E 00",
+          "old_perl_label": "BCLR DPP0.6",
+          "corrected": {
+            "mnemonic": "BCLR",
+            "operand": {
+              "space": "IRAM",
+              "word_address": "0xFD00",
+              "bit": 6
+            }
+          }
+        },
+        {
+          "offset": "0x0883E",
+          "hex": "9A 02 0D 40",
+          "old_perl_label": "JNB DPP2.4,...",
+          "corrected": {
+            "mnemonic": "JNB",
+            "operand": {
+              "space": "IRAM",
+              "word_address": "0xFD04",
+              "bit": 4
+            }
+          }
+        },
+        {
+          "offset": "0x08842",
+          "hex": "8A 09 0B 10",
+          "old_perl_label": "JB SP.1,...",
+          "corrected": {
+            "mnemonic": "JB",
+            "operand": {
+              "space": "IRAM",
+              "word_address": "0xFD12",
+              "bit": 1
+            }
+          }
+        },
+        {
+          "offset": "0x0887C",
+          "hex": "8A 21 27 90",
+          "old_perl_label": "JB T3.9,...",
+          "corrected": {
+            "mnemonic": "JB",
+            "operand": {
+              "space": "IRAM",
+              "word_address": "0xFD42",
+              "bit": 9
+            }
+          }
+        },
+        {
+          "offset": "0x088B2",
+          "hex": "AF 21",
+          "old_perl_label": "BSET T3.10",
+          "corrected": {
+            "mnemonic": "BSET",
+            "operand": {
+              "space": "IRAM",
+              "word_address": "0xFD42",
+              "bit": 10
+            }
+          }
+        }
+      ]
+    },
+    {
+      "label": "OK4326",
+      "path": "02_Stazene_podklady\\OKSkodn___S.4326",
+      "sha256": "c852f0d413a6c8b5bdb2dda33b7c1fd7010ce78a486fbec67e8ca70bec179fa7",
+      "source_unchanged": true,
+      "probes": [
+        {
+          "offset": "0x1C2B4",
+          "hex": "2E 06",
+          "old_perl_label": "BCLR MDH.2",
+          "corrected": {
+            "mnemonic": "BCLR",
+            "operand": {
+              "space": "IRAM",
+              "word_address": "0xFD0C",
+              "bit": 2
+            }
+          }
+        },
+        {
+          "offset": "0x1C2D8",
+          "hex": "2F 06",
+          "old_perl_label": "BSET MDH.2",
+          "corrected": {
+            "mnemonic": "BSET",
+            "operand": {
+              "space": "IRAM",
+              "word_address": "0xFD0C",
+              "bit": 2
+            }
+          }
+        },
+        {
+          "offset": "0x1C302",
+          "hex": "3E 06",
+          "old_perl_label": "BCLR MDH.3",
+          "corrected": {
+            "mnemonic": "BCLR",
+            "operand": {
+              "space": "IRAM",
+              "word_address": "0xFD0C",
+              "bit": 3
+            }
+          }
+        },
+        {
+          "offset": "0x1C354",
+          "hex": "3E 06",
+          "old_perl_label": "BCLR MDH.3",
+          "corrected": {
+            "mnemonic": "BCLR",
+            "operand": {
+              "space": "IRAM",
+              "word_address": "0xFD0C",
+              "bit": 3
+            }
+          }
+        },
+        {
+          "offset": "0x04350",
+          "hex": "6E 00",
+          "old_perl_label": "BCLR DPP0.6",
+          "corrected": {
+            "mnemonic": "BCLR",
+            "operand": {
+              "space": "IRAM",
+              "word_address": "0xFD00",
+              "bit": 6
+            }
+          }
+        },
+        {
+          "offset": "0x0883E",
+          "hex": "9A 02 0D 40",
+          "old_perl_label": "JNB DPP2.4,...",
+          "corrected": {
+            "mnemonic": "JNB",
+            "operand": {
+              "space": "IRAM",
+              "word_address": "0xFD04",
+              "bit": 4
+            }
+          }
+        },
+        {
+          "offset": "0x08842",
+          "hex": "8A 09 0B 10",
+          "old_perl_label": "JB SP.1,...",
+          "corrected": {
+            "mnemonic": "JB",
+            "operand": {
+              "space": "IRAM",
+              "word_address": "0xFD12",
+              "bit": 1
+            }
+          }
+        },
+        {
+          "offset": "0x0887C",
+          "hex": "8A 21 27 90",
+          "old_perl_label": "JB T3.9,...",
+          "corrected": {
+            "mnemonic": "JB",
+            "operand": {
+              "space": "IRAM",
+              "word_address": "0xFD42",
+              "bit": 9
+            }
+          }
+        },
+        {
+          "offset": "0x088B2",
+          "hex": "AF 21",
+          "old_perl_label": "BSET T3.10",
+          "corrected": {
+            "mnemonic": "BSET",
+            "operand": {
+              "space": "IRAM",
+              "word_address": "0xFD42",
+              "bit": 10
+            }
+          }
+        }
+      ]
+    },
+    {
+      "label": "AC4329",
+      "path": "01_Originalni_dumpy\\AM27C010@PLCC32(1.3MPI 50kw)(klimatizace)(5WP4329 06)(047 906 030 N)(Benzin SIMONS2.3D.BIN",
+      "sha256": "5016ee83ee804a98d2bba5feab3d0c9e0c6f65e5fae411e61bfeb1291b278056",
+      "source_unchanged": true,
+      "probes": [
+        {
+          "offset": "0x1C2B4",
+          "hex": "2E 06",
+          "old_perl_label": "BCLR MDH.2",
+          "corrected": {
+            "mnemonic": "BCLR",
+            "operand": {
+              "space": "IRAM",
+              "word_address": "0xFD0C",
+              "bit": 2
+            }
+          }
+        },
+        {
+          "offset": "0x1C2D8",
+          "hex": "2F 06",
+          "old_perl_label": "BSET MDH.2",
+          "corrected": {
+            "mnemonic": "BSET",
+            "operand": {
+              "space": "IRAM",
+              "word_address": "0xFD0C",
+              "bit": 2
+            }
+          }
+        },
+        {
+          "offset": "0x1C302",
+          "hex": "3E 06",
+          "old_perl_label": "BCLR MDH.3",
+          "corrected": {
+            "mnemonic": "BCLR",
+            "operand": {
+              "space": "IRAM",
+              "word_address": "0xFD0C",
+              "bit": 3
+            }
+          }
+        },
+        {
+          "offset": "0x1C354",
+          "hex": "3E 06",
+          "old_perl_label": "BCLR MDH.3",
+          "corrected": {
+            "mnemonic": "BCLR",
+            "operand": {
+              "space": "IRAM",
+              "word_address": "0xFD0C",
+              "bit": 3
+            }
+          }
+        },
+        {
+          "offset": "0x04350",
+          "hex": "6E 00",
+          "old_perl_label": "BCLR DPP0.6",
+          "corrected": {
+            "mnemonic": "BCLR",
+            "operand": {
+              "space": "IRAM",
+              "word_address": "0xFD00",
+              "bit": 6
+            }
+          }
+        },
+        {
+          "offset": "0x0883E",
+          "hex": "9A 02 0D 40",
+          "old_perl_label": "JNB DPP2.4,...",
+          "corrected": {
+            "mnemonic": "JNB",
+            "operand": {
+              "space": "IRAM",
+              "word_address": "0xFD04",
+              "bit": 4
+            }
+          }
+        },
+        {
+          "offset": "0x08842",
+          "hex": "8A 09 0B 10",
+          "old_perl_label": "JB SP.1,...",
+          "corrected": {
+            "mnemonic": "JB",
+            "operand": {
+              "space": "IRAM",
+              "word_address": "0xFD12",
+              "bit": 1
+            }
+          }
+        },
+        {
+          "offset": "0x0887C",
+          "hex": "8A 21 27 90",
+          "old_perl_label": "JB T3.9,...",
+          "corrected": {
+            "mnemonic": "JB",
+            "operand": {
+              "space": "IRAM",
+              "word_address": "0xFD42",
+              "bit": 9
+            }
+          }
+        },
+        {
+          "offset": "0x088B2",
+          "hex": "AF 21",
+          "old_perl_label": "BSET T3.10",
+          "corrected": {
+            "mnemonic": "BSET",
+            "operand": {
+              "space": "IRAM",
+              "word_address": "0xFD42",
+              "bit": 10
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "conclusion": "Perl labels for bit operands Q<0x80 use the wrong base; the checked targets are IRAM, not the named SFRs."
+}

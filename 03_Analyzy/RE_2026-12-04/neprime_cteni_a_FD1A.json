@@ -1,0 +1,71 @@
+{
+  "source_sha256": {
+    "own_5WP4326": "67BAA02CFBE5416D2473581156769A3996FFBA78FBD8342ED33129A7C96A6D06",
+    "OK4326": "C852F0D413A6C8B5BDB2DDA33B7C1FD7010CE78A486FBEC67E8CA70BEC179FA7",
+    "AC4329": "5016EE83EE804A98D2BBA5FEAB3D0C9E0C6F65E5FAE411E61BFEB1291B278056",
+    "TUN_5WP4352": "268FF44E09C289ED3A6F39BA6A553B568F96AEF7EBBEE24053702D86D609B762"
+  },
+  "hits": [
+    {
+      "instruction": "0723C",
+      "raw": "64F41AFD",
+      "address": "FD1A",
+      "kind": "FD1A_low_byte",
+      "form": "literal"
+    }
+  ],
+  "gaps": {
+    "10C48": {
+      "bytes": "80 80 80 80 80 80 80 80",
+      "previous": "10C43",
+      "previous_end_exclusive": "10C48",
+      "previous_dimensions": "5",
+      "previous_calls": "060B4, 06482",
+      "next": "10C50"
+    },
+    "10D2D": {
+      "bytes": "0A 0C 0F 12",
+      "previous": "10D29",
+      "previous_end_exclusive": "10D2D",
+      "previous_dimensions": "4",
+      "previous_calls": "1598A",
+      "next": "10D31"
+    },
+    "10D79": {
+      "bytes": "95 8D 80 80 80 80 66 75 8D A0 AB AB AB AB",
+      "previous": "10D75",
+      "previous_end_exclusive": "10D79",
+      "previous_dimensions": "4",
+      "previous_calls": "15670",
+      "next": "10D87"
+    },
+    "10F5C": {
+      "bytes": "01 01 01 01 01 01 80 80 80 80 80 80",
+      "previous": "10F38",
+      "previous_end_exclusive": "10F5C",
+      "previous_dimensions": "6\u00d76",
+      "previous_calls": "16A48",
+      "next": "10F68"
+    },
+    "11DC8": {
+      "bytes": "C0 04 C0 04 C0 04 C0 04 C0 04 C0 04 78 05 78 05 78 05 78 05 78 05 78 05",
+      "previous": "11DA8",
+      "previous_end_exclusive": "11DC8",
+      "previous_dimensions": "16",
+      "previous_calls": "0A758",
+      "next": "11DE0"
+    }
+  },
+  "direct_FD1A_2_bit_refs": [
+    [
+      "151D4",
+      "2F0D"
+    ],
+    [
+      "151D8",
+      "2E0D"
+    ]
+  ],
+  "modeled_local_pointer_reads_and_writes": 6,
+  "limit": "Unknown register indices, EXTP/EXTS paths, indirect calls and unmodeled instructions are outside this result."
+}

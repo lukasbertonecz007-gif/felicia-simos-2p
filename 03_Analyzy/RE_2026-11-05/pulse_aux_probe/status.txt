@@ -1,0 +1,4 @@
+program=OK4326.bin
+mode=readOnly/noanalysis
+DPP_context=UNKNOWN_NOT_INJECTED
+address_mapping=normalDPP conditional, not whole-program invariant

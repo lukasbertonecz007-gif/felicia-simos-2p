@@ -1,0 +1,355 @@
+{
+  "date": "2026-11-04",
+  "image_manifest": {
+    "own_5WP4326": {
+      "path": "01_Originalni_dumpy/AM27C010@PLCC32(0).BIN",
+      "length_bytes": 131072,
+      "sha256": "67BAA02CFBE5416D2473581156769A3996FFBA78FBD8342ED33129A7C96A6D06"
+    },
+    "OK4326": {
+      "path": "02_Stazene_podklady/OKSkodn___S.4326",
+      "length_bytes": 131072,
+      "sha256": "C852F0D413A6C8B5BDB2DDA33B7C1FD7010CE78A486FBEC67E8CA70BEC179FA7"
+    },
+    "AC4329": {
+      "path": "01_Originalni_dumpy/AM27C010@PLCC32(1.3MPI 50kw)(klimatizace)(5WP4329 06)(047 906 030 N)(Benzin SIMONS2.3D.BIN",
+      "length_bytes": 131072,
+      "sha256": "5016EE83EE804A98D2BBA5FEAB3D0C9E0C6F65E5FAE411E61BFEB1291B278056"
+    }
+  },
+  "raw_anchor_checks": 36,
+  "common_code_windows": {
+    "0AEBA-0B007": "02CF783EDDF037C34D4CA7A6841016FBC6EC1175B9BFB72307DF800F2F852E4F",
+    "0B0AA-0B23F": "406182DFC3C8AE6ADB976B8463C6E469C142D47B3F116200F23C1FBA8AD1B98D",
+    "1C01E-1C041": "9E8132C443F7DBDAE029371BFBE156238A1FCFB66E21879B317F13402D46FFC2",
+    "1C0DE-1C105": "94CBB8CC8D3122F9F4BA54832610726D6908BA8C53FB9C802BF6510227E6E139"
+  },
+  "scalar_parameters": [
+    {
+      "offset": "0x100DB",
+      "role": "default initial threshold",
+      "reference_raw": 188,
+      "reference_RPM_or_delta": 6016,
+      "TUN_raw": 197,
+      "TUN_RPM_or_delta": 6304
+    },
+    {
+      "offset": "0x100DD",
+      "role": "alternate initial threshold",
+      "reference_raw": 78,
+      "reference_RPM_or_delta": 2496,
+      "TUN_raw": 78,
+      "TUN_RPM_or_delta": 2496
+    },
+    {
+      "offset": "0x100DE",
+      "role": "special initial threshold",
+      "reference_raw": 125,
+      "reference_RPM_or_delta": 4000,
+      "TUN_raw": 125,
+      "TUN_RPM_or_delta": 4000
+    },
+    {
+      "offset": "0x100DF",
+      "role": "upper bound on F68E",
+      "reference_raw": 205,
+      "reference_RPM_or_delta": 6560,
+      "TUN_raw": 205,
+      "TUN_RPM_or_delta": 6560
+    },
+    {
+      "offset": "0x100E0",
+      "role": "release margin",
+      "reference_raw": 1,
+      "reference_RPM_or_delta": 32,
+      "TUN_raw": 1,
+      "TUN_RPM_or_delta": 32
+    },
+    {
+      "offset": "0x100E1",
+      "role": "E3F8.1 extra threshold, strict greater-than",
+      "reference_raw": 194,
+      "reference_RPM_or_delta": 6208,
+      "TUN_raw": 198,
+      "TUN_RPM_or_delta": 6336
+    }
+  ],
+  "initial_selector_truth_table": [
+    {
+      "FD26_9": 0,
+      "FD48_3": 0,
+      "FD46_4": 0,
+      "FD46_5": 0,
+      "initial_source": "0x100DB",
+      "raw": 188,
+      "RPM": 6016
+    },
+    {
+      "FD26_9": 1,
+      "FD48_3": 0,
+      "FD46_4": 0,
+      "FD46_5": 0,
+      "initial_source": "0x100DE",
+      "raw": 125,
+      "RPM": 4000
+    },
+    {
+      "FD26_9": 0,
+      "FD48_3": 1,
+      "FD46_4": 0,
+      "FD46_5": 0,
+      "initial_source": "0x100DB",
+      "raw": 188,
+      "RPM": 6016
+    },
+    {
+      "FD26_9": 1,
+      "FD48_3": 1,
+      "FD46_4": 0,
+      "FD46_5": 0,
+      "initial_source": "0x10C28",
+      "raw": 156,
+      "RPM": 4992
+    },
+    {
+      "FD26_9": 0,
+      "FD48_3": 0,
+      "FD46_4": 1,
+      "FD46_5": 0,
+      "initial_source": "0x100DB",
+      "raw": 188,
+      "RPM": 6016
+    },
+    {
+      "FD26_9": 1,
+      "FD48_3": 0,
+      "FD46_4": 1,
+      "FD46_5": 0,
+      "initial_source": "0x100DE",
+      "raw": 125,
+      "RPM": 4000
+    },
+    {
+      "FD26_9": 0,
+      "FD48_3": 1,
+      "FD46_4": 1,
+      "FD46_5": 0,
+      "initial_source": "0x100DD",
+      "raw": 78,
+      "RPM": 2496
+    },
+    {
+      "FD26_9": 1,
+      "FD48_3": 1,
+      "FD46_4": 1,
+      "FD46_5": 0,
+      "initial_source": "0x10C28",
+      "raw": 156,
+      "RPM": 4992
+    },
+    {
+      "FD26_9": 0,
+      "FD48_3": 0,
+      "FD46_4": 0,
+      "FD46_5": 1,
+      "initial_source": "0x100DB",
+      "raw": 188,
+      "RPM": 6016
+    },
+    {
+      "FD26_9": 1,
+      "FD48_3": 0,
+      "FD46_4": 0,
+      "FD46_5": 1,
+      "initial_source": "0x100DE",
+      "raw": 125,
+      "RPM": 4000
+    },
+    {
+      "FD26_9": 0,
+      "FD48_3": 1,
+      "FD46_4": 0,
+      "FD46_5": 1,
+      "initial_source": "0x100DD",
+      "raw": 78,
+      "RPM": 2496
+    },
+    {
+      "FD26_9": 1,
+      "FD48_3": 1,
+      "FD46_4": 0,
+      "FD46_5": 1,
+      "initial_source": "0x10C28",
+      "raw": 156,
+      "RPM": 4992
+    },
+    {
+      "FD26_9": 0,
+      "FD48_3": 0,
+      "FD46_4": 1,
+      "FD46_5": 1,
+      "initial_source": "0x100DB",
+      "raw": 188,
+      "RPM": 6016
+    },
+    {
+      "FD26_9": 1,
+      "FD48_3": 0,
+      "FD46_4": 1,
+      "FD46_5": 1,
+      "initial_source": "0x100DE",
+      "raw": 125,
+      "RPM": 4000
+    },
+    {
+      "FD26_9": 0,
+      "FD48_3": 1,
+      "FD46_4": 1,
+      "FD46_5": 1,
+      "initial_source": "0x100DD",
+      "raw": 78,
+      "RPM": 2496
+    },
+    {
+      "FD26_9": 1,
+      "FD48_3": 1,
+      "FD46_4": 1,
+      "FD46_5": 1,
+      "initial_source": "0x10C28",
+      "raw": 156,
+      "RPM": 4992
+    }
+  ],
+  "hysteresis": [
+    {
+      "threshold_raw": 78,
+      "set_first_RPM": 2496,
+      "clear_last_RPM": 2432,
+      "hold_RPM": 2464
+    },
+    {
+      "threshold_raw": 125,
+      "set_first_RPM": 4000,
+      "clear_last_RPM": 3936,
+      "hold_RPM": 3968
+    },
+    {
+      "threshold_raw": 156,
+      "set_first_RPM": 4992,
+      "clear_last_RPM": 4928,
+      "hold_RPM": 4960
+    },
+    {
+      "threshold_raw": 188,
+      "set_first_RPM": 6016,
+      "clear_last_RPM": 5952,
+      "hold_RPM": 5984
+    },
+    {
+      "threshold_raw": 205,
+      "set_first_RPM": 6560,
+      "clear_last_RPM": 6496,
+      "hold_RPM": 6528
+    }
+  ],
+  "tables": [
+    {
+      "table_offset": 68648,
+      "table_offset_hex": "0x10C28",
+      "value_encoding": "u8",
+      "dimensions": [
+        3
+      ],
+      "cell_count": 3,
+      "lookup_mode": "interpolating",
+      "axis_offset": 67048,
+      "axis_count": 3,
+      "axis_nodes_raw": [
+        3,
+        11,
+        64
+      ],
+      "axis_input": "E275, diagnosed throttle-angle byte",
+      "axis_display_deg": [
+        1.5,
+        5.5,
+        32
+      ],
+      "output_raw_scale_RPM": 32,
+      "values_RPM": [
+        4992,
+        4992,
+        4992
+      ],
+      "per_image": {
+        "own_5WP4326": {
+          "raw_hex": "9C9C9C",
+          "axis_raw_hex": "03030B40",
+          "values_raw": [
+            156,
+            156,
+            156
+          ]
+        },
+        "OK4326": {
+          "raw_hex": "9C9C9C",
+          "axis_raw_hex": "03030B40",
+          "values_raw": [
+            156,
+            156,
+            156
+          ]
+        },
+        "AC4329": {
+          "raw_hex": "9C9C9C",
+          "axis_raw_hex": "03030B40",
+          "values_raw": [
+            156,
+            156,
+            156
+          ]
+        }
+      },
+      "selection_condition": "FD26.9=1 and FD48.3=1; supplies initial F68E before later mode clamps and upper bound",
+      "physical_mode_name": "UNASSIGNED; status flags have not been diagnosed as a physical operating mode"
+    }
+  ],
+  "arithmetic_checks": {
+    "q15_cases": 10100,
+    "signed_highword_cases": 458752,
+    "F69C_128_exact_unity_cases": 65536,
+    "rounding_counterexample": {
+      "E0E6": 1,
+      "F69C": 64,
+      "actual": 0,
+      "rejected_rounding_result": 1
+    }
+  },
+  "formula_C0DE": "min(65535,floor(a*b/32768)); no round-to-nearest",
+  "formula_C01E_for_byte_k": "sign(d)*floor(abs(d)*k/256)",
+  "warm_E144_writer": "(u16(E142)>>4)+(u16(E146)>>4), when E253>=157 and R9=E12A",
+  "E0E6_floor": {
+    "logical_ROM_address": "0x0226",
+    "file_offset_if_DPP0_4": "0x10226",
+    "encoding": "u16le",
+    "raw_hex": "2001",
+    "value_raw": 288,
+    "consumer_offset": "0x0461A",
+    "consumer_raw_hex": "F2F4E6E042F426029D06F2F52602F6F5E6E0",
+    "consumer_checked_in": [
+      "OK4326",
+      "AC4329"
+    ],
+    "own_consumer_gap": "Original own 0x4600..0x463F is FF; parameter bytes at 0x10226 are preserved.",
+    "physical_time_unit": "Not electrically measured; not asserted here"
+  },
+  "limits": [
+    "Normal DPP0=4 required for logical-to-file ROM mapping.",
+    "Local instruction models are not full ECU/engine emulation.",
+    "Later state branches can lower the chosen F68E; the extra E3F8.1 threshold is conditional on entering the set branch.",
+    "The exact physical compare output load and live activation were not measured."
+  ],
+  "inputs_unchanged": true,
+  "modified_bin_written": false,
+  "hardware_access": false
+}

@@ -1,0 +1,7 @@
+program=OK4326.bin
+language=C166:LE:16:default
+compiler=tasking
+analysis_timed_out=false
+instruction_count=2908
+DPP_context=UNKNOWN_NOT_INJECTED
+device_model=C167CR_core_variant_not_confirmed_for_this_hardware

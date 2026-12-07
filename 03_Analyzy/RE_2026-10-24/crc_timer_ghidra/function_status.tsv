@@ -1,0 +1,5 @@
+entry	disassemble	function	entry_listing
+016A5A	true	PROBE_CRC_CHECK	F2F434E2	mov r4,0xe234
+016C76	true	PROBE_CRC16_BYTE	8890	mov [-r0],r9
+001F86	true	PROBE_TIMER_IRQ_1F86	C68800B8	scxt 0xff10,#0xb800
+0021C4	true	PROBE_TIMER_IRQ_21C4	C68800B8	scxt 0xff10,#0xb800

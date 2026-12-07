@@ -1,0 +1,41 @@
+﻿region;address;rpm;load_raw;stock;50TUN;delta;interpretation
+rpm_correction_1d;0x10C57;2240;;23;24;1;output is shifted left by 4 in code
+rpm_correction_1d;0x10C58;2528;;23;25;2;output is shifted left by 4 in code
+rpm_correction_1d;0x10C59;2880;;23;26;3;output is shifted left by 4 in code
+rpm_correction_1d;0x10C5A;3168;;23;27;4;output is shifted left by 4 in code
+rpm_correction_1d;0x10C5B;3488;;23;28;5;output is shifted left by 4 in code
+rpm_correction_1d;0x10C5C;4000;;23;29;6;output is shifted left by 4 in code
+rpm_correction_1d;0x10C5D;4448;;23;30;7;output is shifted left by 4 in code
+rpm_correction_1d;0x10C5E;5216;;23;31;8;output is shifted left by 4 in code
+rpm_correction_1d;0x10C5F;5856;;23;31;8;output is shifted left by 4 in code
+rpm_event_threshold_16bit;0x11DBC;3136;;60;56;-4;active RPM-indexed scheduling/threshold table
+rpm_event_threshold_16bit;0x11DBE;3584;;60;70;10;active RPM-indexed scheduling/threshold table
+rpm_event_threshold_16bit;0x11DC0;3808;;60;78;18;active RPM-indexed scheduling/threshold table
+rpm_event_threshold_16bit;0x11DC2;4384;;60;105;45;active RPM-indexed scheduling/threshold table
+rpm_event_threshold_16bit;0x11DC4;4704;;60;137;77;active RPM-indexed scheduling/threshold table
+rpm_event_threshold_16bit;0x11DC6;5408;;50;137;87;active RPM-indexed scheduling/threshold table
+event_map_A;0x11988;4704;112;56;58;2;high-RPM engine-event timing/scheduling map
+event_map_A;0x11989;4704;136;55;57;2;high-RPM engine-event timing/scheduling map
+event_map_A;0x1198A;4704;160;55;57;2;high-RPM engine-event timing/scheduling map
+event_map_A;0x1198B;4704;184;57;59;2;high-RPM engine-event timing/scheduling map
+event_map_A;0x1198C;5408;112;56;59;3;high-RPM engine-event timing/scheduling map
+event_map_A;0x1198D;5408;136;55;58;3;high-RPM engine-event timing/scheduling map
+event_map_A;0x1198E;5408;160;55;58;3;high-RPM engine-event timing/scheduling map
+event_map_A;0x1198F;5408;184;56;59;3;high-RPM engine-event timing/scheduling map
+event_map_B;0x119C8;4704;112;62;64;2;high-RPM engine-event timing/scheduling map
+event_map_B;0x119C9;4704;136;60;62;2;high-RPM engine-event timing/scheduling map
+event_map_B;0x119CA;4704;160;62;64;2;high-RPM engine-event timing/scheduling map
+event_map_B;0x119CB;4704;184;60;62;2;high-RPM engine-event timing/scheduling map
+event_map_B;0x119CC;5408;112;62;65;3;high-RPM engine-event timing/scheduling map
+event_map_B;0x119CD;5408;136;60;63;3;high-RPM engine-event timing/scheduling map
+event_map_B;0x119CE;5408;160;61;64;3;high-RPM engine-event timing/scheduling map
+event_map_B;0x119CF;5408;184;59;62;3;high-RPM engine-event timing/scheduling map
+rpm_transition_A;0x10DCB;3392;;10;4;-6;RPM transition/event-control table
+rpm_transition_A;0x10DCD;3808;;10;4;-6;RPM transition/event-control table
+rpm_transition_A;0x10DCE;4384;;10;4;-6;RPM transition/event-control table
+rpm_transition_A;0x10DCF;4704;;10;4;-6;RPM transition/event-control table
+rpm_transition_A;0x10DD0;5408;;10;4;-6;RPM transition/event-control table
+rpm_transition_B;0x10DDD;3808;;11;8;-3;RPM transition/event-control table
+rpm_transition_B;0x10DDE;4384;;12;8;-4;RPM transition/event-control table
+rpm_transition_B;0x10DDF;4704;;12;8;-4;RPM transition/event-control table
+rpm_transition_B;0x10DE0;5408;;13;8;-5;RPM transition/event-control table

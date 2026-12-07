@@ -1,0 +1,49 @@
+C167 partial software analysis - 5WP4329 / 7016
+=================================================
+
+Input files
+-----------
+OK4326: OKSkodn___S.4326
+SHA256: C852F0D413A6C8B5BDB2DDA33B7C1FD7010CE78A486FBEC67E8CA70BEC179FA7
+
+AC4329: AM27C010@PLCC32(1.3MPI 50kw)(klimatizace)(5WP4329 06)(047 906 030 N)(Benzin SIMONS2.3D.BIN
+SHA256: 5016EE83EE804A98D2BBA5FEAB3D0C9E0C6F65E5FAE411E61BFEB1291B278056
+
+Processor and memory layout
+---------------------------
+- Reset vector: JMPS 01:7A98, physical file address 0x17A98.
+- Startup code sets DPP0=4, DPP1=5 and DPP2=6.
+- Direct address 0x0D31 therefore maps to EPROM address 0x10D31.
+
+Confirmed code references
+-------------------------
+- Code 0x09730 selects table 0x10D31, calls the 8-bit linear
+  interpolator at 01:C3A8, multiplies the result by four and stores it.
+- Code 0x09408 selects the 3x8 table at 0x10D35.
+- The 0x10D35 result is shifted to Q8 and multiplied with a base value:
+  corrected = base * map_value / 256.
+- Code 0x086FA selects the 4x4 table at 0x11570, subtracts 0x80 and
+  adds the result as a signed correction.
+- Code 0x0A1A0 adds the word at 0x103CC to requested RPM when coding
+  flag 0x14.1 is active.
+
+Requested idle compensation
+----------------------------
+- OK4326 value at 0x103CC: 50 RPM
+- AC4329 value at 0x103CC: 120 RPM
+- Difference: +70 RPM
+
+Identified axes
+---------------
+- 0x10D31 RPM axis: [1216, 2496, 3200, 4896]
+- 0x10D35 RPM axis: [208, 420, 890]
+- 0x10D35 coolant axis: [-30.0, -15.0, 0.0, 20.25, 39.75, 60.0, 84.75, 110.25] C
+- 0x11570 RPM axis: [1152, 1400, 2800, 4000]
+- 0x11570 coolant axis: [-9.75, 9.75, 30.0, 60.0] C
+
+Limits
+------
+- This is a partial emulation of confirmed lookup and arithmetic paths.
+- It does not emulate C167 timers, ADC, ignition outputs or the complete ECU.
+- The physical meaning of every output is not yet proven, but RPM,
+  coolant temperature, interpolation and idle compensation are confirmed.

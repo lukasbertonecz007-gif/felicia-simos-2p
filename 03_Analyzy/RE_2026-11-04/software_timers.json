@@ -1,0 +1,323 @@
+{
+  "date": "2026-11-05",
+  "image_manifest": {
+    "own_5WP4326": {
+      "path": "01_Originalni_dumpy/AM27C010@PLCC32(0).BIN",
+      "length_bytes": 131072,
+      "sha256": "67BAA02CFBE5416D2473581156769A3996FFBA78FBD8342ED33129A7C96A6D06"
+    },
+    "OK4326": {
+      "path": "02_Stazene_podklady/OKSkodn___S.4326",
+      "length_bytes": 131072,
+      "sha256": "C852F0D413A6C8B5BDB2DDA33B7C1FD7010CE78A486FBEC67E8CA70BEC179FA7"
+    },
+    "AC4329": {
+      "path": "01_Originalni_dumpy/AM27C010@PLCC32(1.3MPI 50kw)(klimatizace)(5WP4329 06)(047 906 030 N)(Benzin SIMONS2.3D.BIN",
+      "length_bytes": 131072,
+      "sha256": "5016EE83EE804A98D2BBA5FEAB3D0C9E0C6F65E5FAE411E61BFEB1291B278056"
+    }
+  },
+  "raw_anchor_checks": 63,
+  "source_period_T8_counts": 250,
+  "base_scheduler_flag_every_source_irqs": 5,
+  "CC26_interrupt_enable": "17436 D180 is EXTR#1; following17438 E6BA5B00 writes ESFRF174/CC26IC=005B withIEbit6=1",
+  "base_flag_period_T8_counts": 1250,
+  "divider_model_source_irqs": 2000,
+  "divider_model_fires": {
+    "2": 200,
+    "20": 20,
+    "200": 2
+  },
+  "F6E8_bank": {
+    "base": "F6DE",
+    "index": 5,
+    "count_descriptor_file": "185F4",
+    "count": 12,
+    "divider": 2,
+    "counter_tick_T8_counts": 2500,
+    "nominal_counter_tick_ms_if_T8_4us": 10,
+    "callback_pointer_file": "185D8",
+    "callback": "0096F4",
+    "effect": "BSET FD30.0"
+  },
+  "10D31_timer_curve": {
+    "own_5WP4326": {
+      "raw_nodes": [
+        128,
+        128,
+        160,
+        180
+      ],
+      "counter_nodes": [
+        512,
+        512,
+        640,
+        720
+      ],
+      "T8_counts_per_raw_unit": 10000,
+      "nominal_ms_if_T8_4us_per_raw_unit": 40,
+      "nominal_seconds_at_knots_if_T8_4us": [
+        5.12,
+        5.12,
+        6.4,
+        7.2
+      ]
+    },
+    "OK4326": {
+      "raw_nodes": [
+        128,
+        128,
+        160,
+        180
+      ],
+      "counter_nodes": [
+        512,
+        512,
+        640,
+        720
+      ],
+      "T8_counts_per_raw_unit": 10000,
+      "nominal_ms_if_T8_4us_per_raw_unit": 40,
+      "nominal_seconds_at_knots_if_T8_4us": [
+        5.12,
+        5.12,
+        6.4,
+        7.2
+      ]
+    },
+    "AC4329": {
+      "raw_nodes": [
+        88,
+        96,
+        120,
+        135
+      ],
+      "counter_nodes": [
+        352,
+        384,
+        480,
+        540
+      ],
+      "T8_counts_per_raw_unit": 10000,
+      "nominal_ms_if_T8_4us_per_raw_unit": 40,
+      "nominal_seconds_at_knots_if_T8_4us": [
+        3.52,
+        3.84,
+        4.8,
+        5.4
+      ]
+    }
+  },
+  "F726_bank": {
+    "base": "F718",
+    "index": 7,
+    "count_descriptor_file": "18664",
+    "count": 10,
+    "divider": 200,
+    "counter_tick_T8_counts": 250000,
+    "nominal_counter_tick_seconds_if_T8_4us": 1,
+    "callback_pointer_file": "18658",
+    "callback": "00CBFC",
+    "effect": "conditional F720 preload, then BSET FD16.10"
+  },
+  "F726_delay_parameters": {
+    "ROM101CB": 110,
+    "ROM101CC": 1,
+    "nominal_seconds_if_T8_4us": [
+      110,
+      1
+    ]
+  },
+  "E000_counter": {
+    "increment": "17672..1767E when FD22.3=1",
+    "divider": 20,
+    "tick_T8_counts": 25000,
+    "nominal_tick_seconds_if_T8_4us": 0.1,
+    "reset": "7AB8",
+    "saturates_at": 65535,
+    "meaning": "Qualified software elapsed-interval counter; no physical reset event assigned"
+  },
+  "gate_basic_requirements": {
+    "FD34_0": 0,
+    "E275": "at least selected threshold",
+    "E24E_min": 31,
+    "E002_RPM_lower_bin_start": 992,
+    "E253_min": 104,
+    "coolant_min_degC": 30,
+    "FD36_15": 0
+  },
+  "gate_long_delay_window": {
+    "E24E_strictly_above": 81,
+    "E24E_strictly_below": 109,
+    "E000_strictly_above": 10692,
+    "E000_strictly_below": 11793,
+    "FD08_B_C": "latch/control delay reload; no simple instantaneous equivalence claimed"
+  },
+  "tables": [
+    {
+      "table_offset": 68832,
+      "table_offset_hex": "0x10CE0",
+      "dimensions": [
+        16
+      ],
+      "cell_count": 16,
+      "value_encoding": "u8",
+      "lookup_mode": "discrete",
+      "per_image": {
+        "own_5WP4326": {
+          "raw_hex": "95959595959595959595959595959090",
+          "values_raw": [
+            149,
+            149,
+            149,
+            149,
+            149,
+            149,
+            149,
+            149,
+            149,
+            149,
+            149,
+            149,
+            149,
+            149,
+            144,
+            144
+          ],
+          "axes": [
+            {
+              "offset": 67994,
+              "encoding": "u16le",
+              "count": 16,
+              "nodes_raw": [
+                448,
+                768,
+                1088,
+                1408,
+                1696,
+                1920,
+                2144,
+                2240,
+                2528,
+                2880,
+                3168,
+                3488,
+                4000,
+                4448,
+                5216,
+                5856
+              ],
+              "raw_hex": "1000C001000340048005A00680076008C008E009400B600CA00DA00F60116014E016"
+            }
+          ]
+        },
+        "OK4326": {
+          "raw_hex": "95959595959595959595959595959090",
+          "values_raw": [
+            149,
+            149,
+            149,
+            149,
+            149,
+            149,
+            149,
+            149,
+            149,
+            149,
+            149,
+            149,
+            149,
+            149,
+            144,
+            144
+          ],
+          "axes": [
+            {
+              "offset": 67994,
+              "encoding": "u16le",
+              "count": 16,
+              "nodes_raw": [
+                448,
+                768,
+                1088,
+                1408,
+                1696,
+                1920,
+                2144,
+                2240,
+                2528,
+                2880,
+                3168,
+                3488,
+                4000,
+                4448,
+                5216,
+                5856
+              ],
+              "raw_hex": "1000C001000340048005A00680076008C008E009400B600CA00DA00F60116014E016"
+            }
+          ]
+        },
+        "AC4329": {
+          "raw_hex": "95959595959595959595959595959090",
+          "values_raw": [
+            149,
+            149,
+            149,
+            149,
+            149,
+            149,
+            149,
+            149,
+            149,
+            149,
+            149,
+            149,
+            149,
+            149,
+            144,
+            144
+          ],
+          "axes": [
+            {
+              "offset": 67994,
+              "encoding": "u16le",
+              "count": 16,
+              "nodes_raw": [
+                448,
+                768,
+                1088,
+                1408,
+                1696,
+                1920,
+                2144,
+                2240,
+                2528,
+                2880,
+                3168,
+                3488,
+                4000,
+                4448,
+                5216,
+                5856
+              ],
+              "raw_hex": "1000C001000340048005A00680076008C008E009400B600CA00DA00F60116014E016"
+            }
+          ]
+        }
+      },
+      "output_unit": "Throttle-angle threshold: raw*0.5 degrees by diagnosed E275 convention",
+      "selection_condition": "Basic retention gate for FD16.10; equality passes, timer callback is also required for setting the bit",
+      "meaning": "RPM-dependent large-throttle qualification for the additive fuel correction mode"
+    }
+  ],
+  "limits": [
+    "Nominal cadence assumes timely flag consumption and valid divider state; flag coalescing and scheduler latency can delay expiration.",
+    "Seconds depend on active T8 clock; exact timer-count conversion does not measure crystal/CPUclock.",
+    "CC26 ISR has own FF holes after the preserved flag-setting anchors; complete ISR reasoning uses references.",
+    "The exact vehicle function of FD30.0 remains open even though its countdown source and software-time unit are now identified."
+  ],
+  "inputs_unchanged": true,
+  "modified_bin_written": false,
+  "hardware_access": false
+}

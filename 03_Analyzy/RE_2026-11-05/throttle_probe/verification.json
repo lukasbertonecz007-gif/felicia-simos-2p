@@ -1,0 +1,20 @@
+{
+  "returncode": 0,
+  "sha256_before": {
+    "C:\\Users\\Lukasbertone\\Desktop\\\u0160koda felicia ECU DUMP\\01_Originalni_dumpy\\AM27C010@PLCC32(0).BIN": "67baa02cfbe5416d2473581156769a3996ffba78fbd8342ed33129a7c96a6d06",
+    "C:\\Users\\Lukasbertone\\Desktop\\\u0160koda felicia ECU DUMP\\02_Stazene_podklady\\OKSkodn___S.4326": "c852f0d413a6c8b5bdb2dda33b7c1fd7010ce78a486fbec67e8ca70bec179fa7",
+    "C:\\Users\\Lukasbertone\\Desktop\\\u0160koda felicia ECU DUMP\\01_Originalni_dumpy\\AM27C010@PLCC32(1.3MPI 50kw)(klimatizace)(5WP4329 06)(047 906 030 N)(Benzin SIMONS2.3D.BIN": "5016ee83ee804a98d2bba5feab3d0c9e0c6f65e5fae411e61bfeb1291b278056",
+    "C:\\Users\\Lukasbertone\\Desktop\\\u0160koda felicia ECU DUMP\\03_Analyzy\\RE_2026-10-22\\ghidra_final\\inputs\\OK4326.bin": "c852f0d413a6c8b5bdb2dda33b7c1fd7010ce78a486fbec67e8ca70bec179fa7",
+    "C:\\Users\\Lukasbertone\\Desktop\\\u0160koda felicia ECU DUMP\\03_Analyzy\\RE_2026-10-22\\ghidra_final\\projects\\OK4326.rep\\idata\\00\\~00000000.db\\db.1.gbf": "0255ad44656e80a660aa1b1f11a53d8086a420b8c5d5a1c4895659c036f19f26"
+  },
+  "sha256_after": {
+    "C:\\Users\\Lukasbertone\\Desktop\\\u0160koda felicia ECU DUMP\\01_Originalni_dumpy\\AM27C010@PLCC32(0).BIN": "67baa02cfbe5416d2473581156769a3996ffba78fbd8342ed33129a7c96a6d06",
+    "C:\\Users\\Lukasbertone\\Desktop\\\u0160koda felicia ECU DUMP\\02_Stazene_podklady\\OKSkodn___S.4326": "c852f0d413a6c8b5bdb2dda33b7c1fd7010ce78a486fbec67e8ca70bec179fa7",
+    "C:\\Users\\Lukasbertone\\Desktop\\\u0160koda felicia ECU DUMP\\01_Originalni_dumpy\\AM27C010@PLCC32(1.3MPI 50kw)(klimatizace)(5WP4329 06)(047 906 030 N)(Benzin SIMONS2.3D.BIN": "5016ee83ee804a98d2bba5feab3d0c9e0c6f65e5fae411e61bfeb1291b278056",
+    "C:\\Users\\Lukasbertone\\Desktop\\\u0160koda felicia ECU DUMP\\03_Analyzy\\RE_2026-10-22\\ghidra_final\\inputs\\OK4326.bin": "c852f0d413a6c8b5bdb2dda33b7c1fd7010ce78a486fbec67e8ca70bec179fa7",
+    "C:\\Users\\Lukasbertone\\Desktop\\\u0160koda felicia ECU DUMP\\03_Analyzy\\RE_2026-10-22\\ghidra_final\\projects\\OK4326.rep\\idata\\00\\~00000000.db\\db.1.gbf": "0255ad44656e80a660aa1b1f11a53d8086a420b8c5d5a1c4895659c036f19f26"
+  },
+  "inputs_and_program_db_unchanged": true,
+  "support_metadata_excluded": "readOnly can change journal/index backups",
+  "status_created": true
+}

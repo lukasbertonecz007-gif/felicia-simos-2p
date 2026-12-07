@@ -1,0 +1,5 @@
+program=OK4326.bin
+project_mode=read_only; probe disassembly is transient
+analysis_mode=noanalysis; only requested ranges seeded
+DPP_context=UNKNOWN_NOT_INJECTED
+BFLDL labels are retained as Ghidra text only; mask/data interpretation must use the primary ISA erratum.

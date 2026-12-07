@@ -1,0 +1,191 @@
+{
+  "schema_version": 1,
+  "created_utc": "2026-10-22T04:37:53Z",
+  "release": {
+    "repository": "rizinorg/rizin",
+    "tag": "v0.9.1",
+    "published_utc": "2026-06-29T17:48:24Z",
+    "asset": "rizin-windows-static-v0.9.1.zip",
+    "asset_url": "https://github.com/rizinorg/rizin/releases/download/v0.9.1/rizin-windows-static-v0.9.1.zip",
+    "official_asset_size": 115391593,
+    "official_sha256": "2d14e0a6ecba1196dcd742d63de83bbaffed2a7a78ef5a0a9b4e92a0f73d1d28",
+    "downloaded_size": 115391593,
+    "downloaded_sha256": "2d14e0a6ecba1196dcd742d63de83bbaffed2a7a78ef5a0a9b4e92a0f73d1d28",
+    "hash_matches_official": true,
+    "download_path": "08_Nastroje/RE_2026-10-22/rizin/rizin-windows-static-v0.9.1.zip",
+    "extracted_directory": "08_Nastroje/RE_2026-10-22/rizin/portable/rizin-win-installer-vs2019_static-64",
+    "system_installed": false,
+    "runtime_version": "rizin 0.9.1 @ windows-x86-64\r\ncommit: c3a90e9226d977f58f4e9c75f78fa6b07afe13c7"
+  },
+  "analysis": {
+    "method": "raw instruction decoding only; no RzBin, no auto-analysis/xref scan, no user config/scripts; every requested byte offset was passed explicitly",
+    "command_template": "rizin -q -n -N -a c166 -b 16 -m 0 -s <offset> -e scr.color=0 -c \"pd <count>\" <binary>",
+    "rz_asm_probe": "rz-asm -a c166 -b 16 -d 485B -> cmp r5, [r3]",
+    "targets": [
+      {
+        "name": "OK4326",
+        "relative_path": "02_Stazene_podklady/OKSkodn___S.4326",
+        "bytes": 131072,
+        "sha256": "c852f0d413a6c8b5bdb2dda33b7c1fd7010ce78a486fbec67e8ca70bec179fa7",
+        "signature_windows": [
+          {
+            "name": "reset_vector",
+            "offset": "0x00000",
+            "bytes": "FA 01 98 7A"
+          },
+          {
+            "name": "startup_DPP0_DPP1_DPP2",
+            "offset": "0x17A9E",
+            "bytes": "E6 00 04 00 E6 01 05 00 E6 02 06 00"
+          },
+          {
+            "name": "helper_call_C3A8",
+            "offset": "0x04142",
+            "bytes": "DA 01 A8 C3"
+          },
+          {
+            "name": "select_axis16",
+            "offset": "0x041A6",
+            "bytes": "E6 FC 9A 09"
+          },
+          {
+            "name": "select_axis8",
+            "offset": "0x041B6",
+            "bytes": "E6 FC A1 07"
+          },
+          {
+            "name": "select_table",
+            "offset": "0x041D0",
+            "bytes": "E6 FC AC 1E"
+          },
+          {
+            "name": "helper_call_C42C",
+            "offset": "0x041D4",
+            "bytes": "DA 01 2C C4"
+          },
+          {
+            "name": "movbz_case",
+            "offset": "0x04136",
+            "bytes": "C2 FD 54 E2"
+          },
+          {
+            "name": "cmp_case_1",
+            "offset": "0x1C2CC",
+            "bytes": "48 5B"
+          },
+          {
+            "name": "cmp_case_2",
+            "offset": "0x1C31E",
+            "bytes": "48 5B"
+          },
+          {
+            "name": "cmp_case_3",
+            "offset": "0x1C51C",
+            "bytes": "48 5B"
+          }
+        ],
+        "raw_485b_occurrences": [
+          "0x1C2CC",
+          "0x1C31E",
+          "0x1C51C"
+        ]
+      },
+      {
+        "name": "OWN0",
+        "relative_path": "01_Originalni_dumpy/AM27C010@PLCC32(0).BIN",
+        "bytes": 131072,
+        "sha256": "67baa02cfbe5416d2473581156769a3996ffba78fbd8342ed33129a7c96a6d06",
+        "signature_windows": [
+          {
+            "name": "reset_vector",
+            "offset": "0x00000",
+            "bytes": "FA 01 98 7A"
+          },
+          {
+            "name": "startup_DPP0_DPP1_DPP2",
+            "offset": "0x17A9E",
+            "bytes": "E6 00 04 00 E6 01 05 00 E6 02 06 00"
+          },
+          {
+            "name": "helper_call_C3A8",
+            "offset": "0x04142",
+            "bytes": "DA 01 A8 C3"
+          },
+          {
+            "name": "select_axis16",
+            "offset": "0x041A6",
+            "bytes": "E6 FC 9A 09"
+          },
+          {
+            "name": "select_axis8",
+            "offset": "0x041B6",
+            "bytes": "E6 FC A1 07"
+          },
+          {
+            "name": "select_table",
+            "offset": "0x041D0",
+            "bytes": "E6 FC AC 1E"
+          },
+          {
+            "name": "helper_call_C42C",
+            "offset": "0x041D4",
+            "bytes": "DA 01 2C C4"
+          },
+          {
+            "name": "movbz_case",
+            "offset": "0x04136",
+            "bytes": "FF FF FF FF"
+          },
+          {
+            "name": "cmp_case_1",
+            "offset": "0x1C2CC",
+            "bytes": "48 5B"
+          },
+          {
+            "name": "cmp_case_2",
+            "offset": "0x1C31E",
+            "bytes": "48 5B"
+          },
+          {
+            "name": "cmp_case_3",
+            "offset": "0x1C51C",
+            "bytes": "48 5B"
+          }
+        ],
+        "raw_485b_occurrences": [
+          "0x1C2CC",
+          "0x1C31E",
+          "0x1C51C"
+        ]
+      }
+    ],
+    "observations": {
+      "reset_vector": "JMPS to 0x017A98",
+      "dpp_init": "0x17A9E writes DPP0=4, DPP1=5, DPP2=6",
+      "call_04142": "CALLS 0x01C3A8 in both images",
+      "call_041D4": "CALLS 0x01C42C in both images",
+      "cmp_485b": "three raw 48 5B pairs at 0x1C2CC, 0x1C31E, 0x1C51C in each image; Rizin reports CMP R5,[R3]",
+      "movbz_04136": "OK4326 bytes C2 FD 54 E2; Rizin reports MOVBZ RH6 but Infineon form is MOVBZ reg,mem and the independent Ghidra listing identifies word destination R13. OWN0 has FF fill at this offset, so it is not an executable instruction there."
+    },
+    "limitations": [
+      "Do not use Rizin-generated DPP/EXTP xrefs as authority; none were used in this run.",
+      "The 0x04136 MOVBZ word-destination register name is misdecoded by Rizin 0.9.1 in this sample.",
+      "Static disassembly does not validate a full ECU execution, map physical units, or checksum behavior."
+    ],
+    "output_files": [
+      "03_Analyzy/RE_2026-10-22/rizin/OK4326_raw_disassembly.txt",
+      "03_Analyzy/RE_2026-10-22/rizin/OWN0_raw_disassembly.txt",
+      "03_Analyzy/RE_2026-10-22/rizin/RIZIN_CROSSCHECK.md"
+    ]
+  },
+  "primary_sources": [
+    "https://github.com/rizinorg/rizin/releases/tag/v0.9.1",
+    "https://github.com/rizinorg/rizin/releases/tag/v0.9.0",
+    "https://github.com/rizinorg/rizin/pull/6321",
+    "https://github.com/rizinorg/rizin/blob/v0.9.1/librz/arch/p/analysis/analysis_c166.c",
+    "https://github.com/rizinorg/rizin/blob/v0.9.1/librz/arch/isa/c166/c166_disas.c",
+    "https://www.infineon.com/gated/c166-ism-v2.0-2001-03_7001a149-68a4-4ff4-8cd6-4982810f53b8",
+    "https://www.keil.com/dd/docs/datashts/infineon/c166ism.pdf",
+    "https://www.infineon.com/assets/row/public/documents/10/57/infineon-c167cr-ds-en.pdf?ack=t&fileId=db3a304412b407950112b41daf9f30b4"
+  ]
+}

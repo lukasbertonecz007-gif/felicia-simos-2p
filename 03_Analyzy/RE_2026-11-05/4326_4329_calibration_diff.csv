@@ -1,0 +1,83 @@
+file_offset_hex;4326_hex;4329_hex;classification;object_offset_hex;verified_use
+10007;36;62;identity_text;10000;Firmware filename text
+10082;34;36;identity_text;1006C;SIMOS software identity text
+100E7;3C;64;scalar;100E7;abs16(E004) threshold for FD30.3 at 99BC
+10131;50;3C;scalar;10131;E0E2 countdown reload at 99F0 and 99FA
+1020E;14;28;scalar;1020E;RPM increment above tracked E0D6 minimum at 9AF0
+10216;CD;9A;scalar;10216;absolute-value result threshold for FD30.4 at 99B0
+10217;0C;19;scalar;10216;absolute-value result threshold for FD30.4 at 99B0
+10296;14;00;scalar;10296;E042 lower ADC range limit at 578E
+10298;32;47;scalar;10298;E042 upper ADC range limit at 5794
+1029A;BB;D0;scalar;1029A;E038/E03C upper ADC range limit at 5440/5844
+1029C;CC;B8;scalar;1029C;E038/E03C lower ADC range limit at 543A/583E
+1029E;7A;66;scalar;1029E;E03E lower ADC range limit at 55C8
+102A0;EB;FF;scalar;102A0;E03E upper ADC range limit at 55CE
+102A2;2D;18;scalar;102A2;E040 lower ADC range limit at 5716, also compared at 553E
+102A4;FB;10;scalar;102A4;E040 upper ADC range limit at 571C, also compared at 553A
+102A5;02;03;scalar;102A4;E040 upper ADC range limit at 571C, also compared at 553A
+102A6;8A;A3;scalar;102A6;E036/E03A upper ADC range limit at 53CA/581C
+102A8;87;72;scalar;102A8;E036/E03A lower ADC range limit at 53C4/5816
+102B2;00;06;inactive_copy_slot;102B0;"Count zero; helper 16D28..16D3E skips these slots"
+102B3;00;F6;inactive_copy_slot;102B0;"Count zero; helper 16D28..16D3E skips these slots"
+102B4;00;07;inactive_copy_slot;102B0;"Count zero; helper 16D28..16D3E skips these slots"
+102B5;00;F6;inactive_copy_slot;102B0;"Count zero; helper 16D28..16D3E skips these slots"
+102B6;00;F0;inactive_copy_slot;102B0;"Count zero; helper 16D28..16D3E skips these slots"
+102B7;00;FD;inactive_copy_slot;102B0;"Count zero; helper 16D28..16D3E skips these slots"
+102B8;00;F1;inactive_copy_slot;102B0;"Count zero; helper 16D28..16D3E skips these slots"
+102B9;00;FD;inactive_copy_slot;102B0;"Count zero; helper 16D28..16D3E skips these slots"
+102BA;00;04;inactive_copy_slot;102B0;"Count zero; helper 16D28..16D3E skips these slots"
+102BB;00;F6;inactive_copy_slot;102B0;"Count zero; helper 16D28..16D3E skips these slots"
+102BC;00;05;inactive_copy_slot;102B0;"Count zero; helper 16D28..16D3E skips these slots"
+102BD;00;F6;inactive_copy_slot;102B0;"Count zero; helper 16D28..16D3E skips these slots"
+102BE;00;91;inactive_copy_slot;102B0;"Count zero; helper 16D28..16D3E skips these slots"
+102BF;00;F6;inactive_copy_slot;102B0;"Count zero; helper 16D28..16D3E skips these slots"
+102C0;00;26;inactive_copy_slot;102B0;"Count zero; helper 16D28..16D3E skips these slots"
+102C1;00;FD;inactive_copy_slot;102B0;"Count zero; helper 16D28..16D3E skips these slots"
+102C2;00;27;inactive_copy_slot;102B0;"Count zero; helper 16D28..16D3E skips these slots"
+102C3;00;FD;inactive_copy_slot;102B0;"Count zero; helper 16D28..16D3E skips these slots"
+103CC;32;78;scalar;103CC;conditional E0D0 idle target increment at A1A4
+103DD;E8;E5;scalar;103DC;signed lower bound for E0AC/E0AE update at 9A26/9A82
+103DF;F5;F2;scalar;103DE;signed lower bound for E0B0 update at 9A48
+103E6;C3;7E;scalar;103E6;signed lower bound for E0B2 target at 9DEE
+103E7;F5;E8;scalar;103E6;signed lower bound for E0B2 target at 9DEE
+103E8;C3;85;scalar;103E8;signed lower bound for E0B2 target at 9E00
+103E9;F5;EB;scalar;103E8;signed lower bound for E0B2 target at 9E00
+103EA;C3;7E;scalar;103EA;signed lower bound for E0BC target at 9DAC
+103EB;F5;E8;scalar;103EA;signed lower bound for E0BC target at 9DAC
+10B90;0D;14;lookup_axis;10B7C;E0F4 counter axis of 12498
+10D31;80;58;lookup_cell;10D31;
+10D32;80;60;lookup_cell;10D31;
+10D33;A0;78;lookup_cell;10D31;
+10D34;B4;87;lookup_cell;10D31;
+10D38;C0;FF;lookup_cell;10D35;
+10D39;C0;FF;lookup_cell;10D35;
+10D3A;A0;FF;lookup_cell;10D35;
+10D3B;B3;E0;lookup_cell;10D35;
+10D40;C0;ED;lookup_cell;10D35;
+10D41;C0;DA;lookup_cell;10D35;
+10D42;6D;C0;lookup_cell;10D35;
+10D43;7A;8D;lookup_cell;10D35;
+10D48;6D;A0;lookup_cell;10D35;
+10D49;61;73;lookup_cell;10D35;
+10D4A;51;5A;lookup_cell;10D35;
+10D58;16;11;lookup_cell;10D55;
+10E66;40;36;lookup_cell;10E64;
+10E67;60;59;lookup_cell;10E64;
+1151C;31;30;lookup_cell;1151A;
+1151D;1B;19;lookup_cell;1151A;
+1151E;11;0E;lookup_cell;1151A;
+11571;80;7D;lookup_cell;11570;
+11572;7E;75;lookup_cell;11570;
+11573;6C;67;lookup_cell;11570;
+11574;6A;68;lookup_cell;11570;
+11575;6A;64;lookup_cell;11570;
+11576;66;5A;lookup_cell;11570;
+11577;55;49;lookup_cell;11570;
+1157A;55;4D;lookup_cell;11570;
+1157B;30;2E;lookup_cell;11570;
+12558;6A;00;lookup_cell;12498;
+12559;07;06;lookup_cell;12498;
+1255A;A3;0A;lookup_cell;12498;
+1255B;04;03;lookup_cell;12498;
+1255C;BA;66;lookup_cell;12498;
+1255E;BA;66;lookup_cell;12498;

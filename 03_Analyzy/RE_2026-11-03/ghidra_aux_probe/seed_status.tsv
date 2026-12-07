@@ -1,0 +1,7 @@
+seed	raw16	was_instruction	disassemble_return	decode_after	function_after
+004354	F3F88AE247F8FF009D0AC08CC2FD0A01	false	true	movb RL4,0xe28a	<none>
+007C54	E6FCEC05C2FD52E2DA0164C2E6FC5210	false	true	mov r12,#0x5ec	<none>
+01534A	88608870F3FE54E2F2F4AEF766F4FF03	false	true	mov [-r0],r6	<none>
+01542A	8860F3FC53E2F2F4B0F766F4FF03F6F4	false	true	mov [-r0],r6	<none>
+017018	9A2704004E26DA006A7B0D044F26DF02	false	true	jnb 0xfd4e.0x0,0x017024	<none>
+01C11A	F6FC0CFEF2071CFF7BDD5D02F2071EFF	false	true	mov 0xfe0c,r12	FUN_01c11a

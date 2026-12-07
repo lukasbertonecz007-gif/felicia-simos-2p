@@ -1,0 +1,271 @@
+{
+  "source_image": {
+    "path": "01_Originalni_dumpy\\AM27C010@PLCC32(1.3MPI 50kw)(klimatizace)(5WP4329 06)(047 906 030 N)(Benzin SIMONS2.3D.BIN",
+    "length": 131072,
+    "sha256_before": "5016ee83ee804a98d2bba5feab3d0c9e0c6f65e5fae411e61bfeb1291b278056",
+    "sha256_after": "5016ee83ee804a98d2bba5feab3d0c9e0c6f65e5fae411e61bfeb1291b278056",
+    "unchanged": true
+  },
+  "existing_project_input": {
+    "path": "03_Analyzy\\RE_2026-10-22\\ghidra_final\\inputs\\AC4329.bin",
+    "length": 131072,
+    "sha256_before": "5016ee83ee804a98d2bba5feab3d0c9e0c6f65e5fae411e61bfeb1291b278056",
+    "sha256_after": "5016ee83ee804a98d2bba5feab3d0c9e0c6f65e5fae411e61bfeb1291b278056",
+    "unchanged": true
+  },
+  "existing_project_database": {
+    "gpr_sha256_before": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "gpr_sha256_after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "rep_files_before": 9,
+    "rep_files_after": 8,
+    "all_file_hashes_and_sizes_unchanged": false,
+    "changed_project_rep_files": [
+      {
+        "path_in_AC4329.rep": "idata\\~index.bak",
+        "before": {
+          "length": 63,
+          "sha256": "afed071b228a87fbbb18d8bf39667792d6912c1d1ad2ea2f4f41dac320db8b2f"
+        },
+        "after": {
+          "length": 115,
+          "sha256": "95360dd823a0b69a2010705124ca943b44f109003075dbf67302db01770025f7"
+        }
+      },
+      {
+        "path_in_AC4329.rep": "idata\\~journal.bak",
+        "before": {
+          "length": 75,
+          "sha256": "bcfc4279575a43f6ddb506158fea0991f0c9d6900a26518b6757c486d2c0f279"
+        },
+        "after": null
+      }
+    ],
+    "program_data_files_unchanged": true,
+    "read_only_metadata_note": "Although the .gpr and program data files remained unchanged, the Ghidra read-only process rotated idata/~index.bak and removed idata/~journal.bak. No restoration was attempted."
+  },
+  "ghidra_memory_export": {
+    "path": "03_Analyzy\\RE_2026-10-24\\crc_timer_ghidra\\AC4329_ghidra_memory_export.bin",
+    "length": 131072,
+    "sha256": "5016ee83ee804a98d2bba5feab3d0c9e0c6f65e5fae411e61bfeb1291b278056",
+    "matches_AC4329_source_byte_for_byte": true
+  },
+  "selected_listing": {
+    "rows_with_raw_hex_checked": 317,
+    "all_raw_hex_rows_match_AC4329_source": true
+  },
+  "function_entries": [
+    {
+      "entry": "016A5A",
+      "disassemble": "true",
+      "function": "PROBE_CRC_CHECK",
+      "entry_listing": "F2F434E2",
+      "null": [
+        "mov r4,0xe234"
+      ]
+    },
+    {
+      "entry": "016C76",
+      "disassemble": "true",
+      "function": "PROBE_CRC16_BYTE",
+      "entry_listing": "8890",
+      "null": [
+        "mov [-r0],r9"
+      ]
+    },
+    {
+      "entry": "001F86",
+      "disassemble": "true",
+      "function": "PROBE_TIMER_IRQ_1F86",
+      "entry_listing": "C68800B8",
+      "null": [
+        "scxt 0xff10,#0xb800"
+      ]
+    },
+    {
+      "entry": "0021C4",
+      "disassemble": "true",
+      "function": "PROBE_TIMER_IRQ_21C4",
+      "entry_listing": "C68800B8",
+      "null": [
+        "scxt 0xff10,#0xb800"
+      ]
+    }
+  ],
+  "init_boundary_probes": [
+    {
+      "offset": "017434",
+      "boundary": "INSTRUCTION_START",
+      "seed_action": "DISASSEMBLED_NO_FUNCTION",
+      "before": "NONE",
+      "exact_instruction": "DB00",
+      "after": "rets",
+      "null": [
+        "017434",
+        "DB00",
+        "rets"
+      ]
+    },
+    {
+      "offset": "017436",
+      "boundary": "INSTRUCTION_START",
+      "seed_action": "DISASSEMBLED_NO_FUNCTION",
+      "before": "NONE",
+      "exact_instruction": "D180",
+      "after": "extr #0x1",
+      "null": [
+        "017436",
+        "D180",
+        "extr #0x1"
+      ]
+    },
+    {
+      "offset": "01744C",
+      "boundary": "INSTRUCTION_START",
+      "seed_action": "NOT_NEEDED",
+      "before": "01744C",
+      "exact_instruction": "DB00",
+      "after": "rets",
+      "null": [
+        "DB00",
+        "rets",
+        "01744C",
+        "DB00",
+        "rets"
+      ]
+    },
+    {
+      "offset": "01744E",
+      "boundary": "INSTRUCTION_START",
+      "seed_action": "DISASSEMBLED_NO_FUNCTION",
+      "before": "NONE",
+      "exact_instruction": "1AA8004F",
+      "after": "bfldh 0xff50,#0x4f,#0x0",
+      "null": [
+        "01744E",
+        "1AA8004F",
+        "bfldh 0xff50,#0x4f,#0x0"
+      ]
+    },
+    {
+      "offset": "017452",
+      "boundary": "INSTRUCTION_START",
+      "seed_action": "NOT_NEEDED",
+      "before": "017452",
+      "exact_instruction": "1A90004F",
+      "after": "bfldh 0xff20,#0x4f,#0x0",
+      "null": [
+        "1A90004F",
+        "bfldh 0xff20,#0x4f,#0x0",
+        "017452",
+        "1A90004F",
+        "bfldh 0xff20,#0x4f,#0x0"
+      ]
+    },
+    {
+      "offset": "01745A",
+      "boundary": "INSTRUCTION_START",
+      "seed_action": "NOT_NEEDED",
+      "before": "01745A",
+      "exact_instruction": "D180",
+      "after": "extr #0x1",
+      "null": [
+        "D180",
+        "extr #0x1",
+        "01745A",
+        "D180",
+        "extr #0x1"
+      ]
+    },
+    {
+      "offset": "017464",
+      "boundary": "INSTRUCTION_START",
+      "seed_action": "NOT_NEEDED",
+      "before": "017464",
+      "exact_instruction": "D180",
+      "after": "extr #0x1",
+      "null": [
+        "D180",
+        "extr #0x1",
+        "017464",
+        "D180",
+        "extr #0x1"
+      ]
+    },
+    {
+      "offset": "017466",
+      "boundary": "INSTRUCTION_START",
+      "seed_action": "NOT_NEEDED",
+      "before": "017466",
+      "exact_instruction": "E6BE7500",
+      "after": "mov 0xff7c,#0x75",
+      "null": [
+        "E6BE7500",
+        "mov 0xff7c,#0x75",
+        "017466",
+        "E6BE7500",
+        "mov 0xff7c,#0x75"
+      ]
+    },
+    {
+      "offset": "01746A",
+      "boundary": "INSTRUCTION_START",
+      "seed_action": "NOT_NEEDED",
+      "before": "01746A",
+      "exact_instruction": "1AA8434F",
+      "after": "bfldh 0xff50,#0x4f,#0x43",
+      "null": [
+        "1AA8434F",
+        "bfldh 0xff50,#0x4f,#0x43",
+        "01746A",
+        "1AA8434F",
+        "bfldh 0xff50,#0x4f,#0x43"
+      ]
+    },
+    {
+      "offset": "01746E",
+      "boundary": "INSTRUCTION_START",
+      "seed_action": "NOT_NEEDED",
+      "before": "01746E",
+      "exact_instruction": "1A90434F",
+      "after": "bfldh 0xff20,#0x4f,#0x43",
+      "null": [
+        "1A90434F",
+        "bfldh 0xff20,#0x4f,#0x43",
+        "01746E",
+        "1A90434F",
+        "bfldh 0xff20,#0x4f,#0x43"
+      ]
+    },
+    {
+      "offset": "017472",
+      "boundary": "INSTRUCTION_START",
+      "seed_action": "NOT_NEEDED",
+      "before": "017472",
+      "exact_instruction": "DB00",
+      "after": "rets",
+      "null": [
+        "DB00",
+        "rets",
+        "017472",
+        "DB00",
+        "rets"
+      ]
+    }
+  ],
+  "ghidra_headless_analysis_enabled": false,
+  "DPP_context": "UNKNOWN_NOT_INJECTED",
+  "notes": [
+    "The process emitted a Log4j XML/include warning because a Unicode path was present in the Java runtime URL; the postscript still completed and wrote the full exact memory export and evidence files.",
+    "Function creation was attempted only at 0x16A5A, 0x16C76, 0x1F86 and 0x21C4; no function was created at 0x1744E or 0x1746A."
+  ],
+  "logs": {
+    "logs/ghidra.log": {
+      "exists": true,
+      "length_bytes": 0
+    },
+    "logs/scripts.log": {
+      "exists": true,
+      "length_bytes": 0
+    }
+  }
+}

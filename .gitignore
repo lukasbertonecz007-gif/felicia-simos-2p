@@ -1,0 +1,29 @@
+# Python and local analysis profiles
+__pycache__/
+*.py[cod]
+/99_Archiv/python_cache/
+/03_Analyzy/**/profile/
+/03_Analyzy/RE_2026-10-23/xgpro_live/controller.lock
+
+# Installed dependencies and downloaded installers
+/08_Nastroje/7z2601-x64.exe
+/08_Nastroje/RE_2026-10-22/_downloads/
+/08_Nastroje/RE_2026-10-22/.user-profile/
+/08_Nastroje/RE_2026-10-22/ghidra_12.1.2_PUBLIC/
+/08_Nastroje/RE_2026-10-22/jdk-21.0.12.1+1/
+/08_Nastroje/RE_2026-10-22/rizin/portable/
+/08_Nastroje/RE_2026-10-22/rizin/*.zip
+
+# Vehicle-specific EEPROM snapshots and historical local notes
+/01_Originalni_dumpy/M93C56*.BIN
+/03_Analyzy/EEPROM/
+/06_Poznamky/poznamky_felicia_ecu.txt
+/AUDIT_PRAVDIVOSTI_2026-09-15.md
+/07_Testy_programatoru/W49F002_test_soubory/M93C56*.BIN
+/07_Testy_programatoru/W49F002U@PLCC32(bios ze staré zákldaní desky).BIN
+
+.env
+.env.*
+*.pem
+*.pfx
+*.p12

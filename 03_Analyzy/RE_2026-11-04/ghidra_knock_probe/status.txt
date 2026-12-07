@@ -1,0 +1,14 @@
+program=AC4329.bin
+project_mode=read_only
+analysis_mode=noanalysis; selected knock-retard/group paths only
+DPP_context=UNKNOWN_NOT_INJECTED
+seed=005FCE already_instruction=false disassemble=true
+seed=005FE0 already_instruction=true disassemble=true
+seed=005FEA already_instruction=false disassemble=true
+seed=005FFC already_instruction=false disassemble=true
+seed=00601C already_instruction=false disassemble=true
+seed=016CA8 already_instruction=true disassemble=true
+seed=016CE8 already_instruction=true disassemble=true
+seed=019890 already_instruction=false disassemble=true
+seed=019A9C already_instruction=true disassemble=true
+seed=019AC0 already_instruction=true disassemble=true

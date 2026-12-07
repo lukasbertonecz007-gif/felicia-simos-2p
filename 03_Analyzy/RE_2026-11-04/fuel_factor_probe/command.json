@@ -1,0 +1,16 @@
+[
+  "C:\\Users\\LUKASB~1\\Desktop\\KODAFE~1\\08_NAS~1\\RE_202~1\\GHIDRA~1.2_P\\support\\ANALYZ~1.BAT",
+  "C:\\Users\\LUKASB~1\\Desktop\\KODAFE~1\\03_ANA~1\\RE_202~1\\GHIDRA~2\\projects",
+  "OK4326",
+  "-process",
+  "OK4326.bin",
+  "-readOnly",
+  "-noanalysis",
+  "-scriptPath",
+  "C:\\Users\\LUKASB~1\\Desktop\\KODAFE~1\\03_ANA~1\\REDF6F~1\\FUEL_F~1",
+  "-postScript",
+  "ProbeFuelFactor04112026.java",
+  "C:\\Users\\LUKASB~1\\Desktop\\KODAFE~1\\03_ANA~1\\REDF6F~1\\FUEL_F~1",
+  "-max-cpu",
+  "2"
+]

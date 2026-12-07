@@ -1,0 +1,17 @@
+program=OK4326.bin
+read_only_project=true
+no_original_import=true
+targets ASC0 RX/TX plus reset-call chain 0x17D48->0x17FC8 S0BG init
+entry=003FEA disassembled=true function=PROBE_3FEA
+entry=0040B4 disassembled=true function=PROBE_40B4
+entry=01D086 disassembled=true function=PROBE_1D086
+entry=01D094 disassembled=true function=PROBE_1D094
+entry=01D0C0 disassembled=true function=PROBE_1D0C0
+entry=01D0E2 disassembled=true function=PROBE_1D0E2
+entry=01D104 disassembled=true function=PROBE_1D104
+entry=01D192 disassembled=true function=PROBE_1D192
+entry=01D228 disassembled=true function=PROBE_1D228
+entry=01D304 disassembled=true function=PROBE_1D304
+entry=01D368 disassembled=true function=PROBE_1D368
+entry=017D48 disassembled=true function=PROBE_17D48
+entry=017FC8 disassembled=true function=PROBE_17FC8

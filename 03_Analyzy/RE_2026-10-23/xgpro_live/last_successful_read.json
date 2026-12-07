@@ -1,0 +1,14 @@
+{
+  "utc": "2026-10-23T19:51:32.542060+00:00",
+  "pid": 74004,
+  "main_hwnd": 6954748,
+  "exe_sha256": "4eb0a063151ffcaee1f7acd19b1548cadfafcad22162ed311dc78d2d799c35ba",
+  "buffer_checksum": "0x0125 EEF6",
+  "read_label": "Read successful !",
+  "read_log": [
+    "Pins Detected Passed!",
+    "ID: 0x 01 0E ......OK!",
+    "Reading FLASH ...Succeeded. Time : 1015ms",
+    "Read Finished!"
+  ]
+}

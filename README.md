@@ -1,0 +1,48 @@
+# Škoda Felicia 1.3 MPI · Simos 2P
+
+Rozbor řídicí jednotky Siemens **5WP4326 / 047906030N** z vlastní Felicie. Projekt dohledává, jak firmware čte mapy paliva, zážehu, regulace klepání, volnoběhu a teplot. Ke každé tabulce zaznamenává adresu, osy, uložený formát, podmínky výběru a případné korekce.
+
+![Stav inventáře Simos 2P. Ze 184 tabulkových adres je 171 doložených, u 13 chybí část důkazu.](docs/img/stav-map.png)
+
+[Proklikávací přehled map](docs/prehled-map.html) · [Inventura a její kritéria](03_Analyzy/RE_2026-12-03/prehled_inventury.md) · [Index analýz](06_Poznamky/RE_PREDANI.md)
+
+Proklikávací přehled otevři v prohlížeči z naklonované složky nebo ze staženého souboru. Vyhledává podle adres a popisků a ukazuje důkazy i otevřené body u každého políčka.
+
+## Co víme a co zbývá
+
+| Oblast | Doložené | Otevřené |
+|---|---|---|
+| **Palivo** | `11EAC` určuje základ dávky podle otáček a absolutního tlaku. `10C50` přidává otáčkový člen při plné zátěži. Dohledali jsme adaptace, napěťový přídavek i výsledný povel vstřiku v krocích T1. [Palivový výpočet](03_Analyzy/RE_2026-12-04/palivo_ustalena_plna_zatez_4326.md) | Skutečná směs, provozní čas vstřiku v milisekundách a přínos v kW/Nm. |
+| **Zážeh** | `111BA` dává základ fázové větve. Kód dokládá stavové korekce, regulaci klepání a relativní časování výstupů CC4/CC5. [Rozbor zážehu](03_Analyzy/RE_2026-12-04/audit_zazeh_od_mapy_k_compare.md) | Absolutní úhel jiskry před mechanickou horní úvratí. Tuto referenci musí dodat měření na motoru. |
+| **Klapka a volnoběh** | Jsou popsané cíle, přechodové rampy, náhradní poloha a povel PWM včetně kódových větví pro klimatizaci. [Regulace klapky](03_Analyzy/RE_2026-12-04/audit_rizeni_klapky.md) | Skutečná odezva pohonu a mechanická poloha klapky v provozu. |
+| **Zbývající adresy** | U 13 částečně podložených adres známe tvar a alespoň část funkce. [Otevřené tabulky](03_Analyzy/RE_2026-12-04/audit_zbyvajici_cteni.md) | Pět nenulových úseků o 62 bajtech čeká na přiřazení k použití v řízení motoru. Jsou vedené mimo 184 identifikovaných adres. [Meze čtení](03_Analyzy/RE_2026-12-04/audit_neprirazenych_cteni_4326.md) |
+
+Ověřená položka znamená doloženou softwarovou větev. Důkaz o chování běžícího motoru má v projektu samostatný záznam. Vlastní čtení EPROM má v programové části 32 bloků vyplněných `FF`. Úplný referenční **OK4326** doplňuje dotčené instrukce a má totožných horních 64 KiB včetně kalibrace. [Porovnání opakovaných čtení](03_Analyzy/RE_2026-10-23/DRUHE_CTENI_4326.md)
+
+## Kalibrační pokusy
+
+| Verze | Obsah | Ověření |
+|---|---|---|
+| [**V1**](07_Testy_programatoru/5WP4326_WOT_V1/OVERENI.md) | Polovina zvýšení `10C50` z porovnávacího obrazu `50.TUN`. | Úspěšný zápis a shodné zpětné čtení celého čipu SST27SF010 v T48. |
+| [**V2**](07_Testy_programatoru/5WP4326_WOT_V2/OVERENI.md) | Celá ověřená křivka přídavku `10C50` z `50.TUN`. | Ověřený soubor, kontrolní součet a výpočet. |
+| [**V3**](07_Testy_programatoru/5WP4326_WOT_V3/OVERENI.md) | V2 s upravenými 18 buňkami základu `11EAC` ve vysokém zatížení. | Ověřený soubor a model. Chování na motoru čeká na zkoušku. |
+
+[Srovnání map se sérií a 50.TUN](03_Analyzy/RE_2026-11-05/50TUN_rozbor.md)
+
+## Podklady a reprodukce
+
+- [**01_Originalni_dumpy**](01_Originalni_dumpy) obsahuje čtení EPROM. [**02_Stazene_podklady**](02_Stazene_podklady) drží referenční obrazy, manuály a archiv `50.TUN`.
+- [**03_Analyzy**](03_Analyzy) obsahuje inventář, disassemblované výpisy, kontrolní součty a ověřené výpočty.
+- [**04_Skripty**](04_Skripty) generuje inventář, ověřuje binární obrazy a skládá samostatné kalibrační pokusy.
+- [**05_Vizualizace_3D**](05_Vizualizace_3D) obsahuje dřívější prohlížeč palivové matice.
+- [**07_Testy_programatoru**](07_Testy_programatoru) obsahuje zkušební BINy a výsledky programátoru.
+- [**08_Nastroje**](08_Nastroje) obsahuje pomocné skripty a [manifest Ghidry, C166, Javy a Rizinu](08_Nastroje/RE_2026-10-22/manifest.json).
+
+Kontrola obrazů a obnovení vizuálu fungují z kořene projektu v Pythonu. Generátor obrázku používá Pillow.
+
+```powershell
+python 04_Skripty/verify_c166_crc_2026_10_24.py
+python 04_Skripty/build_project_dashboard.py
+```
+
+[Rozsah privátního repozitáře a lokální závislosti](docs/rozsah-repozitare.md)

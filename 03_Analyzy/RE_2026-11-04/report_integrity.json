@@ -1,0 +1,51 @@
+{
+  "date": "2026-11-05",
+  "local_links_checked": 283,
+  "missing": [],
+  "report_sha256": {
+    "VYSLEDEK_4_11.md": "6ccdec48230051a8774c45d41e4639be2630596c1ccb4ad514fd77f1a68e976c",
+    "EVIDENCE_INDEX.md": "eddb53bc19f2d5db4b33a65b9db5d7921468230e34a7b1a73b15c70eae4e9b4c",
+    "fuel_unit_chain.md": "934d4b5de85cb6d237f7362b1c2d71de200643e6de1ea7603a5b6fc5846125cd",
+    "rpm_limiter_candidates.md": "593dd7989dd0cf70b547713ad1b1c22dc4dc7e48fb3cef308564925f42fc7565",
+    "capture_state_chain.md": "f768a776d6afff799ff70bc8043c607339e27964ecc66644df7e36387e5b7e19",
+    "phase_slope_audit.md": "e855a0aa702fa8c6a977c181aedbb916d9afb9dc8d17f0b1ecc912254ee2fe77",
+    "injection_timer_domain.md": "942fca3adfad2f13d376514b15857d4440eca2589a4c3d4eb3a0d3bbe6b38de7",
+    "fuel_base_scale_source_probe.md": "4dc3d645868e77b485b985bd53783c13d73218500f10404513c975ee28690805",
+    "primary_flywheel_geometry_135M_136M.md": "53c01c840ba66c25c7b47fe64f383856ed13b9fba8fad151661ce71c08a247d8",
+    "diagnostic_read_memory_scope.md": "c1a4a364127ac77ff26f474b315197a6c9d1284d182b07bca479d0c9a376100d",
+    "external_trigger_crosscheck.md": "b2269122ec9ca9765abc7a8a2f5207352c0c3167a0cc0150202895cb964e7f34",
+    "fuel_factor_paths.md": "f27df6da314dac48b20a732f1d1f61815e5c4a5bd83cedcd51390221b1cb7a97",
+    "software_timers.md": "86b9f0925edaf42dfa3e2c6d4275bb0c9f6e07fbd847b685c214c43ba31bb614",
+    "f6e8_downstream_audit.md": "4e6825a05c610f694fa77186610177929f38d581bacd788e228a1a2073de59b7",
+    "ac_changed_table_roles.md": "355ecb5c1d4f1da5d913877b85f6359b74e30c528290792aa67839d72188bad3",
+    "ac_copy_lists.md": "febb07ff59c7eff163b3d7317b9097ced2110876c16eca0fbd8983dab70be257",
+    "voltage_pulse_tables.md": "71e37f31e625c6240420cd4618b6d8d75cdaffdb3ae9274940d262c506dd92f5",
+    "diagnostic_extended_signals.md": "b029525411a2364724c358499fabf178ec996268731bf8d80e766bfea1b27b49",
+    "../RE_2026-11-05/throttle_controller.md": "36cc1d08566ba6f2756358e9fe866363fd46ae20c77e2defb7501ca8016704b6",
+    "../RE_2026-11-05/extr2_pwm_register_note.md": "e6e9422b47f010497aafddb40e7ad0ff05f167e2a95e9de669a1ea61574bd9a8",
+    "../RE_2026-11-05/fd30_status_audit.md": "d1f3a1ca7709cc1b468ed4006db22739ca49ffe61534b402c389b42f80dfb37d",
+    "../RE_2026-11-05/idle_gain_10D35_e09a_chain_2026-11-05.md": "d559269fb5d6f5575d349d3110ddbc4d29254a4a5eb1c306d4c49e8d17bc6d82",
+    "../RE_2026-11-05/phase_pulse_domain.md": "9fcfa3fd4e0d48a778cc03b5fc60cc95e770084b09cbb4c703e46a53a945f9cc",
+    "../RE_2026-11-05/aux_throttle_tables.md": "6f33cde0a66bd4b406b056e2e40c87a904e260e8f6dcdf9cdbaeae6349911423",
+    "../RE_2026-11-05/group018_quantization.md": "96497d5072e487c025af30660b905a8b37ee607058d9a9b74961634e58d01edd",
+    "../RE_2026-11-05/ac_scalar_differences.md": "26adbdcc00ae0dfa74aa272d7897d19cfa25dad0ba76f74c96809796c375a371",
+    "../RE_2026-11-05/ac_lookup_paths.md": "b5b06950e4c173bac16daae8e9bccc0e327fa50864e8df12560e6c31416c1b14",
+    "../RE_2026-11-05/50TUN_rozbor.md": "f7ef045836b06d82c134203ce177d51f0d725c650cbf9ed2c53aeeb427947fa2",
+    "../../06_Poznamky/RE_PREDANI.md": "ec5199d64697add248476f3998e1ade7473cebd4fa7079b7890fe61299ab2010",
+    "../RE_2026-11-05/VYSLEDEK_5_11.md": "c1a7dc79decb0f003294d520f6c692d15d3b7f1de25f3dd2368f7d6240957b69"
+  },
+  "catalog_objects": 67,
+  "catalog_cells": 1487,
+  "families": {
+    "interpolating": 53,
+    "discrete": 14
+  },
+  "overlapping_table_spans": 0,
+  "current_source_sha256": {
+    "own_5WP4326": "67BAA02CFBE5416D2473581156769A3996FFBA78FBD8342ED33129A7C96A6D06",
+    "OK4326": "C852F0D413A6C8B5BDB2DDA33B7C1FD7010CE78A486FBEC67E8CA70BEC179FA7",
+    "AC4329": "5016EE83EE804A98D2BBA5FEAB3D0C9E0C6F65E5FAE411E61BFEB1291B278056"
+  },
+  "factory_1_3L_manual_sha256": "025062ff2d748d3cbe048663629e5fb32cad70f20ca7e25dea766b0f6446d781",
+  "limits": "Artifact integrity and local models do not establish live ECU behavior or absolute BTDC."
+}

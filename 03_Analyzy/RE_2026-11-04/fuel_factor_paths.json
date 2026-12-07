@@ -1,0 +1,553 @@
+{
+  "date": "2026-11-04",
+  "image_manifest": {
+    "own_5WP4326": {
+      "path": "01_Originalni_dumpy/AM27C010@PLCC32(0).BIN",
+      "length_bytes": 131072,
+      "sha256": "67BAA02CFBE5416D2473581156769A3996FFBA78FBD8342ED33129A7C96A6D06"
+    },
+    "OK4326": {
+      "path": "02_Stazene_podklady/OKSkodn___S.4326",
+      "length_bytes": 131072,
+      "sha256": "C852F0D413A6C8B5BDB2DDA33B7C1FD7010CE78A486FBEC67E8CA70BEC179FA7"
+    },
+    "AC4329": {
+      "path": "01_Originalni_dumpy/AM27C010@PLCC32(1.3MPI 50kw)(klimatizace)(5WP4329 06)(047 906 030 N)(Benzin SIMONS2.3D.BIN",
+      "length_bytes": 131072,
+      "sha256": "5016EE83EE804A98D2BBA5FEAB3D0C9E0C6F65E5FAE411E61BFEB1291B278056"
+    }
+  },
+  "common_raw_anchor_checks": 21,
+  "reference_only_producer_checks": 4,
+  "tables": [
+    {
+      "table_offset": 70728,
+      "table_offset_hex": "0x11448",
+      "dimensions": [
+        8,
+        8
+      ],
+      "cell_count": 64,
+      "value_encoding": "u8",
+      "lookup_mode": "interpolating",
+      "per_image": {
+        "own_5WP4326": {
+          "raw_hex": "110D0C0909000000100D0B09090000000D0C0908080600000D0B0807070600000C0A0706060605000B0906060505050000000000000000000000000000000000",
+          "sha256": "AF025CDF6D411E870D1F8AA288FC62E20AF92D17C1959328FBA21B464FBF0B4E",
+          "values_raw": [
+            17,
+            13,
+            12,
+            9,
+            9,
+            0,
+            0,
+            0,
+            16,
+            13,
+            11,
+            9,
+            9,
+            0,
+            0,
+            0,
+            13,
+            12,
+            9,
+            8,
+            8,
+            6,
+            0,
+            0,
+            13,
+            11,
+            8,
+            7,
+            7,
+            6,
+            0,
+            0,
+            12,
+            10,
+            7,
+            6,
+            6,
+            6,
+            5,
+            0,
+            11,
+            9,
+            6,
+            6,
+            5,
+            5,
+            5,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "axes": [
+            {
+              "offset": 67752,
+              "encoding": "u8",
+              "count": 8,
+              "nodes_raw": [
+                112,
+                124,
+                136,
+                148,
+                160,
+                172,
+                184,
+                196
+              ],
+              "raw_hex": "08707C8894A0ACB8C4",
+              "input": "E25A altitude correction signal, scale not assigned"
+            },
+            {
+              "offset": 67761,
+              "encoding": "u8",
+              "count": 8,
+              "nodes_raw": [
+                40,
+                64,
+                88,
+                112,
+                136,
+                160,
+                184,
+                208
+              ],
+              "raw_hex": "082840587088A0B8D0",
+              "input": "E258 absolute MAP, raw*0.5 kPa"
+            }
+          ]
+        },
+        "OK4326": {
+          "raw_hex": "110D0C0909000000100D0B09090000000D0C0908080600000D0B0807070600000C0A0706060605000B0906060505050000000000000000000000000000000000",
+          "sha256": "AF025CDF6D411E870D1F8AA288FC62E20AF92D17C1959328FBA21B464FBF0B4E",
+          "values_raw": [
+            17,
+            13,
+            12,
+            9,
+            9,
+            0,
+            0,
+            0,
+            16,
+            13,
+            11,
+            9,
+            9,
+            0,
+            0,
+            0,
+            13,
+            12,
+            9,
+            8,
+            8,
+            6,
+            0,
+            0,
+            13,
+            11,
+            8,
+            7,
+            7,
+            6,
+            0,
+            0,
+            12,
+            10,
+            7,
+            6,
+            6,
+            6,
+            5,
+            0,
+            11,
+            9,
+            6,
+            6,
+            5,
+            5,
+            5,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "axes": [
+            {
+              "offset": 67752,
+              "encoding": "u8",
+              "count": 8,
+              "nodes_raw": [
+                112,
+                124,
+                136,
+                148,
+                160,
+                172,
+                184,
+                196
+              ],
+              "raw_hex": "08707C8894A0ACB8C4",
+              "input": "E25A altitude correction signal, scale not assigned"
+            },
+            {
+              "offset": 67761,
+              "encoding": "u8",
+              "count": 8,
+              "nodes_raw": [
+                40,
+                64,
+                88,
+                112,
+                136,
+                160,
+                184,
+                208
+              ],
+              "raw_hex": "082840587088A0B8D0",
+              "input": "E258 absolute MAP, raw*0.5 kPa"
+            }
+          ]
+        },
+        "AC4329": {
+          "raw_hex": "110D0C0909000000100D0B09090000000D0C0908080600000D0B0807070600000C0A0706060605000B0906060505050000000000000000000000000000000000",
+          "sha256": "AF025CDF6D411E870D1F8AA288FC62E20AF92D17C1959328FBA21B464FBF0B4E",
+          "values_raw": [
+            17,
+            13,
+            12,
+            9,
+            9,
+            0,
+            0,
+            0,
+            16,
+            13,
+            11,
+            9,
+            9,
+            0,
+            0,
+            0,
+            13,
+            12,
+            9,
+            8,
+            8,
+            6,
+            0,
+            0,
+            13,
+            11,
+            8,
+            7,
+            7,
+            6,
+            0,
+            0,
+            12,
+            10,
+            7,
+            6,
+            6,
+            6,
+            5,
+            0,
+            11,
+            9,
+            6,
+            6,
+            5,
+            5,
+            5,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "axes": [
+            {
+              "offset": 67752,
+              "encoding": "u8",
+              "count": 8,
+              "nodes_raw": [
+                112,
+                124,
+                136,
+                148,
+                160,
+                172,
+                184,
+                196
+              ],
+              "raw_hex": "08707C8894A0ACB8C4",
+              "input": "E25A altitude correction signal, scale not assigned"
+            },
+            {
+              "offset": 67761,
+              "encoding": "u8",
+              "count": 8,
+              "nodes_raw": [
+                40,
+                64,
+                88,
+                112,
+                136,
+                160,
+                184,
+                208
+              ],
+              "raw_hex": "082840587088A0B8D0",
+              "input": "E258 absolute MAP, raw*0.5 kPa"
+            }
+          ]
+        }
+      },
+      "producer_context": "Complete OK/AC program; own has FF at4500..453F, data and later arithmetic preserved"
+    },
+    {
+      "table_offset": 70330,
+      "table_offset_hex": "0x112BA",
+      "dimensions": [
+        8
+      ],
+      "cell_count": 8,
+      "value_encoding": "u8",
+      "lookup_mode": "interpolating",
+      "per_image": {
+        "own_5WP4326": {
+          "raw_hex": "FFFFFFFFEFC7AC96",
+          "sha256": "B26536CF260AF3300F9EF97763D613454987823F8919195DECE1FE6D1FC351C1",
+          "values_raw": [
+            255,
+            255,
+            255,
+            255,
+            239,
+            199,
+            172,
+            150
+          ],
+          "axes": [
+            {
+              "offset": 67630,
+              "encoding": "u8",
+              "count": 8,
+              "nodes_raw": [
+                25,
+                38,
+                53,
+                70,
+                97,
+                136,
+                170,
+                182
+              ],
+              "raw_hex": "08192635466188AAB6",
+              "input": "E24E intended RPM/32 byte"
+            }
+          ]
+        },
+        "OK4326": {
+          "raw_hex": "FFFFFFFFEFC7AC96",
+          "sha256": "B26536CF260AF3300F9EF97763D613454987823F8919195DECE1FE6D1FC351C1",
+          "values_raw": [
+            255,
+            255,
+            255,
+            255,
+            239,
+            199,
+            172,
+            150
+          ],
+          "axes": [
+            {
+              "offset": 67630,
+              "encoding": "u8",
+              "count": 8,
+              "nodes_raw": [
+                25,
+                38,
+                53,
+                70,
+                97,
+                136,
+                170,
+                182
+              ],
+              "raw_hex": "08192635466188AAB6",
+              "input": "E24E intended RPM/32 byte"
+            }
+          ]
+        },
+        "AC4329": {
+          "raw_hex": "FFFFFFFFEFC7AC96",
+          "sha256": "B26536CF260AF3300F9EF97763D613454987823F8919195DECE1FE6D1FC351C1",
+          "values_raw": [
+            255,
+            255,
+            255,
+            255,
+            239,
+            199,
+            172,
+            150
+          ],
+          "axes": [
+            {
+              "offset": 67630,
+              "encoding": "u8",
+              "count": 8,
+              "nodes_raw": [
+                25,
+                38,
+                53,
+                70,
+                97,
+                136,
+                170,
+                182
+              ],
+              "raw_hex": "08192635466188AAB6",
+              "input": "E24E intended RPM/32 byte"
+            }
+          ]
+        }
+      },
+      "producer_context": "Complete OK/AC program; own has FF at4500..453F, data and later arithmetic preserved"
+    }
+  ],
+  "C080_formula": "floor(u8(a)*u8(b)/256)",
+  "C080_model_cases": 65536,
+  "normal_path": "FD12.1=0; initialE0EC shiftedright1 at4552 before modifications and divisionby2048 at45E4",
+  "effective_G": "sat_u16(sat_u16(floor(initialE0EC/2)+E0F2)+8*q), then signed8*(z-128) ifFD2E.1=1, otherwise satadd floor(E0FE/2)",
+  "q": "floor(interp11448(E25A,E258)*interp112BA(E24E)/256)",
+  "initial_4096_neutral_G": 2048,
+  "neutral_gain": 1,
+  "neutral_reference_assumptions": {
+    "FD12_1": 0,
+    "initial_E0EC": 4096,
+    "E0F2": 0,
+    "q": 0,
+    "FD2E_1": 0,
+    "E0FE": 0,
+    "E291": 128,
+    "E144": 4096,
+    "E13E": 0,
+    "other_offsets": 0,
+    "F69C": 128,
+    "k_at_ROM10194": 0,
+    "minimum_at_ROM10226": 288
+  },
+  "neutral_model_cases": 65536,
+  "actual_base_cells_exact_copy_in_neutral_reference": 256,
+  "base_raw_range": [
+    334,
+    2350
+  ],
+  "neutral_reference_unit": "One lookup-result count equals one E0E8/T1 count under explicit neutral assumptions",
+  "base_nominal_ms_if_T1_4us": [
+    1.336,
+    9.4
+  ],
+  "steady_10C50_contribution": "v/256 added to multiplier; 0.390625 percentagepoint perraw v unit, when E0FE has reached16*v and FD2E.1=0",
+  "stock_10C50_v23_contribution_percent": 8.984375,
+  "TUN_10C50_max_contribution_percent": 12.109375,
+  "stock_10C50_values_raw": [
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23
+  ],
+  "TUN_10C50_values_raw": [
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    31
+  ],
+  "TUN_sha256": "268FF44E09C289ED3A6F39BA6A553B568F96AEF7EBBEE24053702D86D609B762",
+  "combined_11448_112BA_max_q": 16,
+  "combined_max_gain_increment_percent": 6.25,
+  "fifo_context": "15000 queues11,12,13 consecutively; table186AA maps11->15160,12->8390,13->4442. Event11 calls482C. No-overrun and completed dispatch required; not a live scheduler trace.",
+  "limits": [
+    "A neutral reference is an explicit software state, not a measured running-engine state.",
+    "Actual duration also contains interpolation, dynamic modifiers, clamps and voltage correction.",
+    "Seconds remain nominal conditional on the active T1 clock; no ECU was operated.",
+    "OwnFF gaps remain; the missing producer code was decoded from complete references."
+  ],
+  "inputs_unchanged": true,
+  "modified_bin_written": false,
+  "hardware_access": false
+}

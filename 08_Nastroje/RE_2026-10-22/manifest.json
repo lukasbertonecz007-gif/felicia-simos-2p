@@ -1,0 +1,115 @@
+{
+  "created": "2026-10-22 Europe/Prague",
+  "platform": {
+    "os": "Windows x64",
+    "machine_architecture": "x64"
+  },
+  "root": "C:\\Users\\Lukasbertone\\Desktop\\Škoda felicia ECU DUMP\\08_Nastroje\\RE_2026-10-22",
+  "assets": [
+    {
+      "name": "Ghidra",
+      "version": "12.1.2",
+      "tag": "Ghidra_12.1.2_build",
+      "asset": "ghidra_12.1.2_PUBLIC_20260605.zip",
+      "size_bytes": 572803866,
+      "sha256": "b62e81a0390618466c019c60d8c2f796ced2509c4c1aea4a37644a77272cf99d",
+      "url": "https://github.com/NationalSecurityAgency/ghidra/releases/download/Ghidra_12.1.2_build/ghidra_12.1.2_PUBLIC_20260605.zip",
+      "metadata_url": "https://api.github.com/repos/NationalSecurityAgency/ghidra/releases/tags/Ghidra_12.1.2_build",
+      "sha256_source": "Official GitHub release body",
+      "install_directory": "C:\\Users\\Lukasbertone\\Desktop\\Škoda felicia ECU DUMP\\08_Nastroje\\RE_2026-10-22\\ghidra_12.1.2_PUBLIC"
+    },
+    {
+      "name": "Eclipse Temurin JDK",
+      "version": "21.0.12.1+1",
+      "openjdk_version": "21.0.12.1+1-LTS",
+      "architecture": "x64",
+      "asset": "OpenJDK21U-jdk_x64_windows_hotspot_21.0.12.1_1.zip",
+      "size_bytes": 205073461,
+      "sha256": "f9d6e191ab098c0d416e7d588a24420a8621cd2f4720dab2459b8b7b2d2d8b4e",
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.12.1%2B1/OpenJDK21U-jdk_x64_windows_hotspot_21.0.12.1_1.zip",
+      "metadata_url": "https://api.adoptium.net/v3/assets/latest/21/hotspot?architecture=x64&image_type=jdk&jvm_impl=hotspot&os=windows&page_size=1&vendor=eclipse",
+      "sha256_url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.12.1%2B1/OpenJDK21U-jdk_x64_windows_hotspot_21.0.12.1_1.zip.sha256.txt",
+      "install_directory": "C:\\Users\\Lukasbertone\\Desktop\\Škoda felicia ECU DUMP\\08_Nastroje\\RE_2026-10-22\\jdk-21.0.12.1+1"
+    },
+    {
+      "name": "Infineon C166 Ghidra Module",
+      "release_version": "1.2.2",
+      "tag": "v1.2.2",
+      "ghidra_extension_version": "12.1.2",
+      "asset": "ghidra_12.1.2_PUBLIC_20260820_c166-ghidra-module.zip",
+      "size_bytes": 1127709,
+      "sha256": "fd7d880c32620917501d0e87b1c4495fbf0cb1f57c8eade2c139438754d9de92",
+      "url": "https://github.com/keyhana/c166-ghidra-module/releases/download/v1.2.2/ghidra_12.1.2_PUBLIC_20260820_c166-ghidra-module.zip",
+      "metadata_url": "https://api.github.com/repos/keyhana/c166-ghidra-module/releases/tags/v1.2.2",
+      "sha256_source": "GitHub release asset digest",
+      "install_directory": "C:\\Users\\Lukasbertone\\Desktop\\Škoda felicia ECU DUMP\\08_Nastroje\\RE_2026-10-22\\ghidra_12.1.2_PUBLIC\\Ghidra\\Extensions\\c166-ghidra-module"
+    }
+  ],
+  "language_ids": [
+    {
+      "id": "C166:LE:16:default",
+      "processor": "Infineon C167CR",
+      "endian": "little",
+      "compiler_spec": "tasking"
+    },
+    {
+      "id": "C166:CS:LE:16:default",
+      "processor": "Infineon C167CS Dual CAN",
+      "endian": "little",
+      "compiler_spec": "tasking"
+    }
+  ],
+  "headless": {
+    "batch_file": "C:\\Users\\Lukasbertone\\Desktop\\Škoda felicia ECU DUMP\\08_Nastroje\\RE_2026-10-22\\ghidra_12.1.2_PUBLIC\\support\\analyzeHeadless.bat",
+    "batch_file_short_path": "C:\\Users\\LUKASB~1\\Desktop\\KODAFE~1\\08_NAS~1\\RE_202~1\\GHIDRA~1.2_P\\support\\ANALYZ~1.BAT",
+    "local_java_directory": "C:\\Users\\Lukasbertone\\Desktop\\Škoda felicia ECU DUMP\\08_Nastroje\\RE_2026-10-22\\jdk-21.0.12.1+1",
+    "java_exe": "C:\\Users\\Lukasbertone\\Desktop\\Škoda felicia ECU DUMP\\08_Nastroje\\RE_2026-10-22\\jdk-21.0.12.1+1\\bin\\java.exe",
+    "java_home_override_short_path": "C:\\Users\\LUKASB~1\\Desktop\\KODAFE~1\\08_NAS~1\\RE_202~1\\JDK-21~1.1_1",
+    "launch_properties": "C:\\Users\\Lukasbertone\\Desktop\\Škoda felicia ECU DUMP\\08_Nastroje\\RE_2026-10-22\\ghidra_12.1.2_PUBLIC\\support\\launch.properties",
+    "userprofile_directory": "C:\\Users\\Lukasbertone\\Desktop\\Škoda felicia ECU DUMP\\08_Nastroje\\RE_2026-10-22\\.user-profile",
+    "userprofile_short_path": "C:\\Users\\LUKASB~1\\Desktop\\KODAFE~1\\08_NAS~1\\RE_202~1\\USER-P~1",
+    "global_path_modified": false,
+    "system_java_on_path": "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path\\java.exe",
+    "run_with_short_dos_paths": true
+  },
+  "documentation_read": [
+    {
+      "name": "Ghidra Getting Started",
+      "path": "C:\\Users\\Lukasbertone\\Desktop\\Škoda felicia ECU DUMP\\08_Nastroje\\RE_2026-10-22\\ghidra_12.1.2_PUBLIC\\GettingStarted.md",
+      "sections": [
+        "Java 21 requirement",
+        "headless mode",
+        "extensions"
+      ]
+    },
+    {
+      "name": "Ghidra Headless Analyzer README",
+      "path": "C:\\Users\\Lukasbertone\\Desktop\\Škoda felicia ECU DUMP\\08_Nastroje\\RE_2026-10-22\\ghidra_12.1.2_PUBLIC\\support\\analyzeHeadlessREADME.html",
+      "sections": [
+        "CLI usage",
+        "processor, compiler and loader options",
+        "read-only mode"
+      ]
+    },
+    {
+      "name": "C166 Ghidra Module README",
+      "path": "C:\\Users\\Lukasbertone\\Desktop\\Škoda felicia ECU DUMP\\08_Nastroje\\RE_2026-10-22\\ghidra_12.1.2_PUBLIC\\Ghidra\\Extensions\\c166-ghidra-module\\README.md"
+    },
+    {
+      "name": "GitHub-provided Ghidra Headless skill",
+      "path": "C:\\Users\\Lukasbertone\\Desktop\\Škoda felicia ECU DUMP\\08_Nastroje\\RE_2026-10-22\\ghidra_12.1.2_PUBLIC\\Ghidra\\Extensions\\c166-ghidra-module\\.agents\\skills\\ghidra-headless\\SKILL.md"
+    },
+    {
+      "name": "C166 language definitions",
+      "path": "C:\\Users\\Lukasbertone\\Desktop\\Škoda felicia ECU DUMP\\08_Nastroje\\RE_2026-10-22\\ghidra_12.1.2_PUBLIC\\Ghidra\\Extensions\\c166-ghidra-module\\data\\languages\\c166.ldefs"
+    }
+  ],
+  "validation": {
+    "archive_sizes_and_sha256": "PASS all 3 archives matched official metadata",
+    "temurin_java_version": "21.0.12.1+1 LTS",
+    "headless_cli": "Usage printed; Ghidra headless startup reached AnalyzeHeadless",
+    "headless_help_exit_code": 1,
+    "help_exit_note": "The launcher treats -help as nonzero and may print Press any key when called from PowerShell; pass stdin=DEVNULL for unattended subprocess calls.",
+    "firmware_imports": "NONE; no original binary analyzed in setup task"
+  }
+}

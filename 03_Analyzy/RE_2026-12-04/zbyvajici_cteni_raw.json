@@ -1,0 +1,923 @@
+{
+  "source_sha256": {
+    "own_5WP4326": "67BAA02CFBE5416D2473581156769A3996FFBA78FBD8342ED33129A7C96A6D06",
+    "OK4326": "C852F0D413A6C8B5BDB2DDA33B7C1FD7010CE78A486FBEC67E8CA70BEC179FA7",
+    "AC4329": "5016EE83EE804A98D2BBA5FEAB3D0C9E0C6F65E5FAE411E61BFEB1291B278056",
+    "TUN_5WP4352": "268FF44E09C289ED3A6F39BA6A553B568F96AEF7EBBEE24053702D86D609B762"
+  },
+  "code_ranges": {
+    "speed_init": {
+      "range_exclusive": [
+        "08DC4",
+        "08DCA"
+      ],
+      "sha256_identical_in_all_four": "166c3f1b65961e575b602f831f3a35defe415f507b006ec49cd64f5907f8be46"
+    },
+    "speed_lookup": {
+      "range_exclusive": [
+        "16998",
+        "169DE"
+      ],
+      "sha256_identical_in_all_four": "02e6fdc73a0aa1ae55238c165c0879b0e437344bd4e02bfb162105819ef63609"
+    },
+    "next_speed_dependent_routine": {
+      "range_exclusive": [
+        "169E2",
+        "16A5A"
+      ],
+      "sha256_identical_in_all_four": "9da3d6af0cb9edb35c928c37503a44fb952bf0d02907b8727625e38f9e34c91b"
+    },
+    "temperature_startup_calls": {
+      "range_exclusive": [
+        "08D6C",
+        "08D80"
+      ],
+      "sha256_identical_in_all_four": "c916e2b5f6f5460dfa656e53bc535072422f91fb22b9783f6b29e28ff8946ec4"
+    },
+    "temperature_dispatch": {
+      "range_exclusive": [
+        "15584",
+        "1559C"
+      ],
+      "sha256_identical_in_all_four": "70c1c647a4a480fc3c56c190256b8319368761a7362fa027b72f9058a302af12"
+    },
+    "temperature_phase_four": {
+      "range_exclusive": [
+        "1593A",
+        "159A6"
+      ],
+      "sha256_identical_in_all_four": "2c9f6499c666ea5280cb872c59c4a424ef271c6274029970dc94e8c19c78829f"
+    },
+    "temperature_phase_pointers": {
+      "range_exclusive": [
+        "18222",
+        "1822C"
+      ],
+      "sha256_identical_in_all_four": "b71f5e8d8e7959d508aace61b65807b52c983c27f28633b9397411bd680f11aa"
+    },
+    "temperature_event_pointer": {
+      "range_exclusive": [
+        "1866E",
+        "18672"
+      ],
+      "sha256_identical_in_all_four": "f065d068e2d1d80998bb9c46eafebab5e8f99d789fda1570a14a8581639b31c9"
+    },
+    "engine_reset_timer": {
+      "range_exclusive": [
+        "0733E",
+        "07344"
+      ],
+      "sha256_identical_in_all_four": "514d09464e5fc32f6a33d503c848e6f3421bf7eb84a7ea16e39882d3a8b94012"
+    },
+    "timer_reload_and_scheduler": {
+      "range_exclusive": [
+        "096F4",
+        "098BC"
+      ],
+      "sha256_identical_in_all_four": "595fff4933285fe573104c0a0ca33f78aa4ea1bed39471447b29f89bb2f2c487"
+    },
+    "runtime_poll_gate_init": {
+      "range_exclusive": [
+        "08E00",
+        "08E06"
+      ],
+      "sha256_identical_in_all_four": "5e0191feb416e63800f89505af3378e736c0ba6046bad0ae9c1a1a8adf900a5c"
+    },
+    "runtime_poll_gate_and_call": {
+      "range_exclusive": [
+        "1751A",
+        "17584"
+      ],
+      "sha256_identical_in_all_four": "edc24b3c0820976c07630829a3a8a5d2f911e35d99229d4c98d358d708cbeb31"
+    },
+    "timer_bank_and_callback_dispatch": {
+      "range_exclusive": [
+        "17830",
+        "17882"
+      ],
+      "sha256_identical_in_all_four": "fd868ee0ff5c68f87d43f5df236acb5637386c2609f111c101b8b88b9fc7234e"
+    },
+    "timer_bank_callback_pointer": {
+      "range_exclusive": [
+        "185D8",
+        "185DC"
+      ],
+      "sha256_identical_in_all_four": "80f7be24c215db53a2e44b131917c4e2c12d4054bb73c924b08b25c7fd431784"
+    },
+    "rpm_interpolation_reader": {
+      "range_exclusive": [
+        "1C3A8",
+        "1C3DE"
+      ],
+      "sha256_identical_in_all_four": "173bb52ac2f65a4eef27e871606efd3d7228a6236168dbd181b153b1daef65c9"
+    },
+    "byte_axis_discrete_reader": {
+      "range_exclusive": [
+        "1C4BA",
+        "1C4E0"
+      ],
+      "sha256_identical_in_all_four": "6a9cfd3d27186123789c8b856019b6fcff146f91cd774477f36342d5da46ae7e"
+    },
+    "byte_value_discrete_reader": {
+      "range_exclusive": [
+        "1C532",
+        "1C53E"
+      ],
+      "sha256_identical_in_all_four": "5841d2aa90dc9372fe64da207ea7501151f417b86ec176d15a9f0b74240a9c92"
+    }
+  },
+  "tables": {
+    "10D24": {
+      "axis": "1064C",
+      "axis_nodes_raw": [
+        30,
+        70,
+        120,
+        160,
+        200
+      ],
+      "cells": {
+        "own_5WP4326": [
+          18,
+          18,
+          18,
+          18,
+          18
+        ],
+        "OK4326": [
+          18,
+          18,
+          18,
+          18,
+          18
+        ],
+        "AC4329": [
+          18,
+          18,
+          18,
+          18,
+          18
+        ],
+        "TUN_5WP4352": [
+          18,
+          18,
+          18,
+          18,
+          18
+        ]
+      }
+    },
+    "10D29": {
+      "axis": "10657",
+      "axis_nodes_raw": [
+        51,
+        104,
+        132,
+        172
+      ],
+      "cells": {
+        "own_5WP4326": [
+          0,
+          70,
+          160,
+          211
+        ],
+        "OK4326": [
+          0,
+          70,
+          160,
+          211
+        ],
+        "AC4329": [
+          0,
+          70,
+          160,
+          211
+        ],
+        "TUN_5WP4352": [
+          0,
+          70,
+          160,
+          211
+        ]
+      }
+    },
+    "10D31": {
+      "axis": "10652",
+      "axis_nodes_raw": [
+        38,
+        78,
+        100,
+        153
+      ],
+      "cells": {
+        "own_5WP4326": [
+          128,
+          128,
+          160,
+          180
+        ],
+        "OK4326": [
+          128,
+          128,
+          160,
+          180
+        ],
+        "AC4329": [
+          88,
+          96,
+          120,
+          135
+        ],
+        "TUN_5WP4352": [
+          128,
+          128,
+          160,
+          180
+        ]
+      },
+      "nominal_node_times_ms": {
+        "own_5WP4326": [
+          5120,
+          5120,
+          6400,
+          7200
+        ],
+        "OK4326": [
+          5120,
+          5120,
+          6400,
+          7200
+        ],
+        "AC4329": [
+          3520,
+          3840,
+          4800,
+          5400
+        ],
+        "TUN_5WP4352": [
+          5120,
+          5120,
+          6400,
+          7200
+        ]
+      }
+    }
+  },
+  "instruction_and_pointer_anchors": {
+    "08DC4": "E118F7F890F6",
+    "1699E": "8D10",
+    "169D0": "E6FC240DDA0132C5F7F890F6DB00",
+    "18626": "E2690100",
+    "186FA": "E2690100",
+    "15594": "06F42282A8449C04",
+    "15986": "E6FC290DDA0132C5F7F8CEE2",
+    "15992": "258FCFE2",
+    "1822A": "3A59",
+    "1866E": "84550100",
+    "0733E": "F68EE8F60E18",
+    "096F4": "0F18DB00",
+    "09712": "8A0916009A1A14008A181500",
+    "09730": "E6FC310DDA01A8C3C0845C24F6F4E8F6",
+    "09742": "F68EE8F60E18",
+    "17580": "DA00F896",
+    "17830": "058F26F8",
+    "1783A": "E12AF7FA26F8DA01AE74",
+    "1784C": "D494DEF6",
+    "185D8": "F4960000"
+  },
+  "raw_candidates_by_image": {
+    "own_5WP4326": {
+      "direct_alias_candidates": {
+        "0F690": [
+          [
+            "08DC6",
+            "f7 f8 90 f6",
+            "0F690",
+            1
+          ],
+          [
+            "169D8",
+            "f7 f8 90 f6",
+            "0F690",
+            1
+          ]
+        ],
+        "0E2CE": [
+          [
+            "1598E",
+            "f7 f8 ce e2",
+            "0E2CE",
+            1
+          ]
+        ],
+        "0F6E8": [
+          [
+            "0733E",
+            "f6 8e e8 f6",
+            "0F6E8",
+            2
+          ],
+          [
+            "0971E",
+            "f2 f4 e8 f6",
+            "0F6E8",
+            2
+          ],
+          [
+            "0973C",
+            "f6 f4 e8 f6",
+            "0F6E8",
+            2
+          ],
+          [
+            "09742",
+            "f6 8e e8 f6",
+            "0F6E8",
+            2
+          ]
+        ],
+        "0FD30": []
+      },
+      "bit_encoding_candidates": {
+        "FD30.0": [
+          [
+            "07342",
+            "0e 18 f6 8e",
+            "clear"
+          ],
+          [
+            "096F4",
+            "0f 18 db 00",
+            "set"
+          ],
+          [
+            "0971A",
+            "8a 18 15 00",
+            "branch"
+          ],
+          [
+            "09746",
+            "0e 18 f2 f4",
+            "clear"
+          ],
+          [
+            "10804",
+            "0e 18 22 2c",
+            "clear"
+          ],
+          [
+            "11D98",
+            "6a 18 2f 0d",
+            "bit pair"
+          ]
+        ],
+        "FD1A.2": [
+          [
+            "02D28",
+            "5a f7 0d 02",
+            "bit pair"
+          ],
+          [
+            "0347A",
+            "5a f7 0d 02",
+            "bit pair"
+          ],
+          [
+            "048C8",
+            "9a 0d 17 20",
+            "branch"
+          ],
+          [
+            "049CA",
+            "9a 0d 0d 20",
+            "branch"
+          ],
+          [
+            "076D0",
+            "2a 0d 0b 2b",
+            "bit pair"
+          ],
+          [
+            "07872",
+            "2a 0d 0b 2b",
+            "bit pair"
+          ],
+          [
+            "079FC",
+            "2a 0d 0b 2b",
+            "bit pair"
+          ],
+          [
+            "08932",
+            "9a 0d 0e 20",
+            "branch"
+          ],
+          [
+            "0C960",
+            "7a e2 0d 02",
+            "bit pair"
+          ],
+          [
+            "11D9A",
+            "2f 0d 47 09",
+            "set"
+          ],
+          [
+            "151D4",
+            "2f 0d 0d 01",
+            "set"
+          ],
+          [
+            "151D8",
+            "2e 0d da 00",
+            "clear"
+          ]
+        ]
+      }
+    },
+    "OK4326": {
+      "direct_alias_candidates": {
+        "0F690": [
+          [
+            "08DC6",
+            "f7 f8 90 f6",
+            "0F690",
+            1
+          ],
+          [
+            "169D8",
+            "f7 f8 90 f6",
+            "0F690",
+            1
+          ]
+        ],
+        "0E2CE": [
+          [
+            "1598E",
+            "f7 f8 ce e2",
+            "0E2CE",
+            1
+          ]
+        ],
+        "0F6E8": [
+          [
+            "0733E",
+            "f6 8e e8 f6",
+            "0F6E8",
+            2
+          ],
+          [
+            "0971E",
+            "f2 f4 e8 f6",
+            "0F6E8",
+            2
+          ],
+          [
+            "0973C",
+            "f6 f4 e8 f6",
+            "0F6E8",
+            2
+          ],
+          [
+            "09742",
+            "f6 8e e8 f6",
+            "0F6E8",
+            2
+          ]
+        ],
+        "0FD30": []
+      },
+      "bit_encoding_candidates": {
+        "FD30.0": [
+          [
+            "07342",
+            "0e 18 f6 8e",
+            "clear"
+          ],
+          [
+            "096F4",
+            "0f 18 db 00",
+            "set"
+          ],
+          [
+            "0971A",
+            "8a 18 15 00",
+            "branch"
+          ],
+          [
+            "09746",
+            "0e 18 f2 f4",
+            "clear"
+          ],
+          [
+            "10804",
+            "0e 18 22 2c",
+            "clear"
+          ],
+          [
+            "11D98",
+            "6a 18 2f 0d",
+            "bit pair"
+          ]
+        ],
+        "FD1A.2": [
+          [
+            "02D28",
+            "5a f7 0d 02",
+            "bit pair"
+          ],
+          [
+            "0347A",
+            "5a f7 0d 02",
+            "bit pair"
+          ],
+          [
+            "048C8",
+            "9a 0d 17 20",
+            "branch"
+          ],
+          [
+            "049CA",
+            "9a 0d 0d 20",
+            "branch"
+          ],
+          [
+            "076D0",
+            "2a 0d 0b 2b",
+            "bit pair"
+          ],
+          [
+            "07872",
+            "2a 0d 0b 2b",
+            "bit pair"
+          ],
+          [
+            "079FC",
+            "2a 0d 0b 2b",
+            "bit pair"
+          ],
+          [
+            "08932",
+            "9a 0d 0e 20",
+            "branch"
+          ],
+          [
+            "0C960",
+            "7a e2 0d 02",
+            "bit pair"
+          ],
+          [
+            "11D9A",
+            "2f 0d 47 09",
+            "set"
+          ],
+          [
+            "151D4",
+            "2f 0d 0d 01",
+            "set"
+          ],
+          [
+            "151D8",
+            "2e 0d da 00",
+            "clear"
+          ]
+        ]
+      }
+    },
+    "AC4329": {
+      "direct_alias_candidates": {
+        "0F690": [
+          [
+            "08DC6",
+            "f7 f8 90 f6",
+            "0F690",
+            1
+          ],
+          [
+            "169D8",
+            "f7 f8 90 f6",
+            "0F690",
+            1
+          ]
+        ],
+        "0E2CE": [
+          [
+            "1598E",
+            "f7 f8 ce e2",
+            "0E2CE",
+            1
+          ]
+        ],
+        "0F6E8": [
+          [
+            "0733E",
+            "f6 8e e8 f6",
+            "0F6E8",
+            2
+          ],
+          [
+            "0971E",
+            "f2 f4 e8 f6",
+            "0F6E8",
+            2
+          ],
+          [
+            "0973C",
+            "f6 f4 e8 f6",
+            "0F6E8",
+            2
+          ],
+          [
+            "09742",
+            "f6 8e e8 f6",
+            "0F6E8",
+            2
+          ]
+        ],
+        "0FD30": []
+      },
+      "bit_encoding_candidates": {
+        "FD30.0": [
+          [
+            "07342",
+            "0e 18 f6 8e",
+            "clear"
+          ],
+          [
+            "096F4",
+            "0f 18 db 00",
+            "set"
+          ],
+          [
+            "0971A",
+            "8a 18 15 00",
+            "branch"
+          ],
+          [
+            "09746",
+            "0e 18 f2 f4",
+            "clear"
+          ],
+          [
+            "10804",
+            "0e 18 22 2c",
+            "clear"
+          ],
+          [
+            "11D98",
+            "6a 18 2f 0d",
+            "bit pair"
+          ]
+        ],
+        "FD1A.2": [
+          [
+            "02D28",
+            "5a f7 0d 02",
+            "bit pair"
+          ],
+          [
+            "0347A",
+            "5a f7 0d 02",
+            "bit pair"
+          ],
+          [
+            "048C8",
+            "9a 0d 17 20",
+            "branch"
+          ],
+          [
+            "049CA",
+            "9a 0d 0d 20",
+            "branch"
+          ],
+          [
+            "076D0",
+            "2a 0d 0b 2b",
+            "bit pair"
+          ],
+          [
+            "07872",
+            "2a 0d 0b 2b",
+            "bit pair"
+          ],
+          [
+            "079FC",
+            "2a 0d 0b 2b",
+            "bit pair"
+          ],
+          [
+            "08932",
+            "9a 0d 0e 20",
+            "branch"
+          ],
+          [
+            "0C960",
+            "7a e2 0d 02",
+            "bit pair"
+          ],
+          [
+            "11D9A",
+            "2f 0d 47 09",
+            "set"
+          ],
+          [
+            "151D4",
+            "2f 0d 0d 01",
+            "set"
+          ],
+          [
+            "151D8",
+            "2e 0d da 00",
+            "clear"
+          ]
+        ]
+      }
+    },
+    "TUN_5WP4352": {
+      "direct_alias_candidates": {
+        "0F690": [
+          [
+            "08DC6",
+            "f7 f8 90 f6",
+            "0F690",
+            1
+          ],
+          [
+            "169D8",
+            "f7 f8 90 f6",
+            "0F690",
+            1
+          ]
+        ],
+        "0E2CE": [
+          [
+            "1598E",
+            "f7 f8 ce e2",
+            "0E2CE",
+            1
+          ]
+        ],
+        "0F6E8": [
+          [
+            "0733E",
+            "f6 8e e8 f6",
+            "0F6E8",
+            2
+          ],
+          [
+            "0971E",
+            "f2 f4 e8 f6",
+            "0F6E8",
+            2
+          ],
+          [
+            "0973C",
+            "f6 f4 e8 f6",
+            "0F6E8",
+            2
+          ],
+          [
+            "09742",
+            "f6 8e e8 f6",
+            "0F6E8",
+            2
+          ]
+        ],
+        "0FD30": []
+      },
+      "bit_encoding_candidates": {
+        "FD30.0": [
+          [
+            "07342",
+            "0e 18 f6 8e",
+            "clear"
+          ],
+          [
+            "096F4",
+            "0f 18 db 00",
+            "set"
+          ],
+          [
+            "0971A",
+            "8a 18 15 00",
+            "branch"
+          ],
+          [
+            "09746",
+            "0e 18 f2 f4",
+            "clear"
+          ],
+          [
+            "10804",
+            "0e 18 22 2c",
+            "clear"
+          ],
+          [
+            "11D98",
+            "6a 18 2f 0d",
+            "bit pair"
+          ]
+        ],
+        "FD1A.2": [
+          [
+            "02D28",
+            "5a f7 0d 02",
+            "bit pair"
+          ],
+          [
+            "0347A",
+            "5a f7 0d 02",
+            "bit pair"
+          ],
+          [
+            "048C8",
+            "9a 0d 17 20",
+            "branch"
+          ],
+          [
+            "049CA",
+            "9a 0d 0d 20",
+            "branch"
+          ],
+          [
+            "076D0",
+            "2a 0d 0b 2b",
+            "bit pair"
+          ],
+          [
+            "07872",
+            "2a 0d 0b 2b",
+            "bit pair"
+          ],
+          [
+            "079FC",
+            "2a 0d 0b 2b",
+            "bit pair"
+          ],
+          [
+            "08932",
+            "9a 0d 0e 20",
+            "branch"
+          ],
+          [
+            "0C960",
+            "7a e2 0d 02",
+            "bit pair"
+          ],
+          [
+            "11D9A",
+            "2f 0d 47 09",
+            "set"
+          ],
+          [
+            "151D4",
+            "2f 0d 0d 01",
+            "set"
+          ],
+          [
+            "151D8",
+            "2e 0d da 00",
+            "clear"
+          ]
+        ]
+      }
+    }
+  },
+  "reference_local_pointer_screen": {
+    "accesses_resolved": 21,
+    "candidate_aliases_and_gap_reads": []
+  },
+  "speed_entry_screen": {
+    "own_5WP4326": {
+      "entry_literal_present": false,
+      "possible_relative_entries": []
+    },
+    "OK4326": {
+      "entry_literal_present": false,
+      "possible_relative_entries": []
+    },
+    "AC4329": {
+      "entry_literal_present": false,
+      "possible_relative_entries": []
+    },
+    "TUN_5WP4352": {
+      "entry_literal_present": false,
+      "possible_relative_entries": []
+    }
+  },
+  "stock_option_and_threshold_bytes": {
+    "1004D": 128,
+    "1004F": 8,
+    "1018F": 255,
+    "101E8": 128
+  },
+  "unassigned_ranges": {
+    "10C48": "80 80 80 80 80 80 80 80",
+    "10D2D": "0a 0c 0f 12",
+    "10D79": "95 8d 80 80 80 80 66 75 8d a0 ab ab ab ab",
+    "10F5C": "01 01 01 01 01 01 80 80 80 80 80 80",
+    "11DC8": "c0 04 c0 04 c0 04 c0 04 c0 04 c0 04 78 05 78 05 78 05 78 05 78 05 78 05"
+  },
+  "limit": "Aligned hits include data and non-default DPP aliases. Local propagation does not resolve dynamic indices, indirect calls or page overrides. The timer bank has a separately proven indexed read."
+}

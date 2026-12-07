@@ -1,0 +1,193 @@
+{
+  "schema": "simos_crc_scope_checks_v1",
+  "date": "2026-10-24",
+  "case_count": 16,
+  "all_pass": true,
+  "changed_images_saved": false,
+  "hardware_access": false,
+  "source_sha256_before_and_after": {
+    "own_5WP4326": "67baa02cfbe5416d2473581156769a3996ffba78fbd8342ed33129a7c96a6d06",
+    "OK4326": "c852f0d413a6c8b5bdb2dda33b7c1fd7010ce78a486fbec67e8ca70bec179fa7",
+    "AC4329": "5016ee83ee804a98d2bba5feab3d0c9e0c6f65e5fae411e61bfeb1291b278056",
+    "50TUN_archive_validated": "268ff44e09c289ed3a6f39ba6a553b568f96aef7ebbee24053702d86d609b762"
+  },
+  "cases": [
+    {
+      "image": "own_5WP4326",
+      "case": "original",
+      "in_memory_flip_offset": null,
+      "computed_crc": "0xA3CB",
+      "stored_word": "0xA3CB",
+      "computed_crc_unchanged": true,
+      "matches_stored_word": true,
+      "both_implementations_agree": true,
+      "expectations_pass": true
+    },
+    {
+      "image": "own_5WP4326",
+      "case": "flip_main_table_bit",
+      "in_memory_flip_offset": "0x11EAC",
+      "computed_crc": "0x2FF1",
+      "stored_word": "0xA3CB",
+      "computed_crc_unchanged": false,
+      "matches_stored_word": false,
+      "both_implementations_agree": true,
+      "expectations_pass": true
+    },
+    {
+      "image": "own_5WP4326",
+      "case": "flip_outside_coverage_4110",
+      "in_memory_flip_offset": "0x04110",
+      "computed_crc": "0xA3CB",
+      "stored_word": "0xA3CB",
+      "computed_crc_unchanged": true,
+      "matches_stored_word": true,
+      "both_implementations_agree": true,
+      "expectations_pass": true
+    },
+    {
+      "image": "own_5WP4326",
+      "case": "flip_stored_checkword_bit",
+      "in_memory_flip_offset": "0x125EA",
+      "computed_crc": "0xA3CB",
+      "stored_word": "0xA3CA",
+      "computed_crc_unchanged": true,
+      "matches_stored_word": false,
+      "both_implementations_agree": true,
+      "expectations_pass": true
+    },
+    {
+      "image": "OK4326",
+      "case": "original",
+      "in_memory_flip_offset": null,
+      "computed_crc": "0xA3CB",
+      "stored_word": "0xA3CB",
+      "computed_crc_unchanged": true,
+      "matches_stored_word": true,
+      "both_implementations_agree": true,
+      "expectations_pass": true
+    },
+    {
+      "image": "OK4326",
+      "case": "flip_main_table_bit",
+      "in_memory_flip_offset": "0x11EAC",
+      "computed_crc": "0x2FF1",
+      "stored_word": "0xA3CB",
+      "computed_crc_unchanged": false,
+      "matches_stored_word": false,
+      "both_implementations_agree": true,
+      "expectations_pass": true
+    },
+    {
+      "image": "OK4326",
+      "case": "flip_outside_coverage_4110",
+      "in_memory_flip_offset": "0x04110",
+      "computed_crc": "0xA3CB",
+      "stored_word": "0xA3CB",
+      "computed_crc_unchanged": true,
+      "matches_stored_word": true,
+      "both_implementations_agree": true,
+      "expectations_pass": true
+    },
+    {
+      "image": "OK4326",
+      "case": "flip_stored_checkword_bit",
+      "in_memory_flip_offset": "0x125EA",
+      "computed_crc": "0xA3CB",
+      "stored_word": "0xA3CA",
+      "computed_crc_unchanged": true,
+      "matches_stored_word": false,
+      "both_implementations_agree": true,
+      "expectations_pass": true
+    },
+    {
+      "image": "AC4329",
+      "case": "original",
+      "in_memory_flip_offset": null,
+      "computed_crc": "0x6006",
+      "stored_word": "0x6006",
+      "computed_crc_unchanged": true,
+      "matches_stored_word": true,
+      "both_implementations_agree": true,
+      "expectations_pass": true
+    },
+    {
+      "image": "AC4329",
+      "case": "flip_main_table_bit",
+      "in_memory_flip_offset": "0x11EAC",
+      "computed_crc": "0xEC3C",
+      "stored_word": "0x6006",
+      "computed_crc_unchanged": false,
+      "matches_stored_word": false,
+      "both_implementations_agree": true,
+      "expectations_pass": true
+    },
+    {
+      "image": "AC4329",
+      "case": "flip_outside_coverage_4110",
+      "in_memory_flip_offset": "0x04110",
+      "computed_crc": "0x6006",
+      "stored_word": "0x6006",
+      "computed_crc_unchanged": true,
+      "matches_stored_word": true,
+      "both_implementations_agree": true,
+      "expectations_pass": true
+    },
+    {
+      "image": "AC4329",
+      "case": "flip_stored_checkword_bit",
+      "in_memory_flip_offset": "0x125EA",
+      "computed_crc": "0x6006",
+      "stored_word": "0x6007",
+      "computed_crc_unchanged": true,
+      "matches_stored_word": false,
+      "both_implementations_agree": true,
+      "expectations_pass": true
+    },
+    {
+      "image": "50TUN_archive_validated",
+      "case": "original",
+      "in_memory_flip_offset": null,
+      "computed_crc": "0xD54B",
+      "stored_word": "0xD54B",
+      "computed_crc_unchanged": true,
+      "matches_stored_word": true,
+      "both_implementations_agree": true,
+      "expectations_pass": true
+    },
+    {
+      "image": "50TUN_archive_validated",
+      "case": "flip_main_table_bit",
+      "in_memory_flip_offset": "0x11EAC",
+      "computed_crc": "0x5971",
+      "stored_word": "0xD54B",
+      "computed_crc_unchanged": false,
+      "matches_stored_word": false,
+      "both_implementations_agree": true,
+      "expectations_pass": true
+    },
+    {
+      "image": "50TUN_archive_validated",
+      "case": "flip_outside_coverage_4110",
+      "in_memory_flip_offset": "0x04110",
+      "computed_crc": "0xD54B",
+      "stored_word": "0xD54B",
+      "computed_crc_unchanged": true,
+      "matches_stored_word": true,
+      "both_implementations_agree": true,
+      "expectations_pass": true
+    },
+    {
+      "image": "50TUN_archive_validated",
+      "case": "flip_stored_checkword_bit",
+      "in_memory_flip_offset": "0x125EA",
+      "computed_crc": "0xD54B",
+      "stored_word": "0xD54A",
+      "computed_crc_unchanged": true,
+      "matches_stored_word": false,
+      "both_implementations_agree": true,
+      "expectations_pass": true
+    }
+  ],
+  "limit": "Checks CRC arithmetic and selected coverage boundaries; does not prove ECU runtime activation or map engineering units."
+}

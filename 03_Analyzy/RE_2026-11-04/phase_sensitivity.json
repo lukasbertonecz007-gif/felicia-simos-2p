@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-04",
+  "source_sha256_before_and_after": "67baa02cfbe5416d2473581156769a3996ffba78fbd8342ed33129a7c96a6d06",
+  "raw_code_verified": "0x2CC0..0x2D0F",
+  "raw_model_file": "04_Skripty\\verify_phase_fraction_2026_11_03.py",
+  "synthetic_comparisons": 306,
+  "monotonic_adjacent_byte_checks": 1530,
+  "result": "Increasing processed phase byte A never increases F76E; adjacent step is floor(D/512) or ceil(D/512). No subtraction wrap occurs for tested u8 A and u16 D cases.",
+  "limits": [
+    "A is the processed per-slot byte, not automatically an unmodified ROM map cell.",
+    "Only the 2CB8 branch's arithmetic primitive is modeled; later output limiting can change the final pin timing.",
+    "D values are synthesized from 7500000/RPM, not live capture samples.",
+    "4 us per count is a nominal inference, not a measured CPU clock.",
+    "No absolute crank angle, BTDC offset, or physical load is assigned."
+  ],
+  "modified_bin_written": false,
+  "hardware_access": false
+}

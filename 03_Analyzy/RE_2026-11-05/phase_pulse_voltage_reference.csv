@@ -1,0 +1,25 @@
+﻿battery_V;table;value_T1_counts;nominal_ms_if_T1_4us;role
+4.9;0x11D88;4000;16.000;Base pulse-width term F758
+6.3;0x11D88;3250;13.000;Base pulse-width term F758
+7.7;0x11D88;2125;8.500;Base pulse-width term F758
+9.2;0x11D88;1500;6.000;Base pulse-width term F758
+10.7;0x11D88;1150;4.600;Base pulse-width term F758
+12.2;0x11D88;885;3.540;Base pulse-width term F758
+13.8;0x11D88;750;3.000;Base pulse-width term F758
+15.3;0x11D88;625;2.500;Base pulse-width term F758
+4.9;0x11D98;6250;25.000;Base pulse-width term F758
+6.3;0x11D98;3375;13.500;Base pulse-width term F758
+7.7;0x11D98;2375;9.500;Base pulse-width term F758
+9.2;0x11D98;1850;7.400;Base pulse-width term F758
+10.7;0x11D98;1550;6.200;Base pulse-width term F758
+12.2;0x11D98;1075;4.300;Base pulse-width term F758
+13.8;0x11D98;825;3.300;Base pulse-width term F758
+15.3;0x11D98;650;2.600;Base pulse-width term F758
+4.9;0x11E8C;944;3.776;Repeated-transition interval F764
+6.3;0x11E8C;944;3.776;Repeated-transition interval F764
+7.7;0x11E8C;496;1.984;Repeated-transition interval F764
+9.2;0x11E8C;384;1.536;Repeated-transition interval F764
+10.7;0x11E8C;304;1.216;Repeated-transition interval F764
+12.2;0x11E8C;192;0.768;Repeated-transition interval F764
+13.8;0x11E8C;144;0.576;Repeated-transition interval F764
+15.3;0x11E8C;128;0.512;Repeated-transition interval F764

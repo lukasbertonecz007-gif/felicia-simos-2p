@@ -1,0 +1,5 @@
+program=OK4326.bin
+project_mode=read_only; probe disassembly is transient
+analysis_mode=noanalysis; only six state-branch pairs and CC compare handlers seeded
+DPP_context=UNKNOWN_NOT_INJECTED
+Low bitoff operands are interpreted using the recorded C166 bit-address erratum.

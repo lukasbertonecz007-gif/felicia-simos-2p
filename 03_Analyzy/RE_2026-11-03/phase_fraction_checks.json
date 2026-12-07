@@ -1,0 +1,814 @@
+{
+  "title": "C166 raw-word arithmetic audit at file offset 0x2CC0",
+  "date": "2026-11-03",
+  "scope": "Byte-faithful local model of the 26-instruction span; no hardware/ECU execution and no physical-unit assignment.",
+  "inputs": {
+    "own_5WP4326": {
+      "path": "01_Originalni_dumpy/AM27C010@PLCC32(0).BIN",
+      "length_bytes": 131072,
+      "sha256": "67BAA02CFBE5416D2473581156769A3996FFBA78FBD8342ED33129A7C96A6D06",
+      "sha256_after": "67BAA02CFBE5416D2473581156769A3996FFBA78FBD8342ED33129A7C96A6D06",
+      "unchanged": true
+    },
+    "OK4326": {
+      "path": "02_Stazene_podklady/OKSkodn___S.4326",
+      "length_bytes": 131072,
+      "sha256": "C852F0D413A6C8B5BDB2DDA33B7C1FD7010CE78A486FBEC67E8CA70BEC179FA7",
+      "sha256_after": "C852F0D413A6C8B5BDB2DDA33B7C1FD7010CE78A486FBEC67E8CA70BEC179FA7",
+      "unchanged": true
+    },
+    "AC4329": {
+      "path": "01_Originalni_dumpy/AM27C010@PLCC32(1.3MPI 50kw)(klimatizace)(5WP4329 06)(047 906 030 N)(Benzin SIMONS2.3D.BIN",
+      "length_bytes": 131072,
+      "sha256": "5016EE83EE804A98D2BBA5FEAB3D0C9E0C6F65E5FAE411E61BFEB1291B278056",
+      "sha256_after": "5016EE83EE804A98D2BBA5FEAB3D0C9E0C6F65E5FAE411E61BFEB1291B278056",
+      "unchanged": true
+    }
+  },
+  "raw_region": {
+    "description": "complete instruction span including the store at 0x2D0C",
+    "start_inclusive": 11456,
+    "start_hex": "0x02CC0",
+    "end_exclusive": 11536,
+    "end_exclusive_hex": "0x02D10",
+    "length_bytes": 80,
+    "byte_identical_across_all_three_images": true,
+    "per_image": {
+      "own_5WP4326": {
+        "start_inclusive": 11456,
+        "start_hex": "0x02CC0",
+        "end_exclusive": 11536,
+        "end_exclusive_hex": "0x02D10",
+        "length_bytes": 80,
+        "sha256": "B3471F0689DFE9533D7AF513DC5F924E6E2B4A9E24ACC6200AED588EFC222D9C",
+        "raw_hex": "E6 F4 00 80 F2 F5 C0 F7 1B 54 F2 F5 0E FE 5C 15 16 06 00 00 F2 F4 0C FE F6 F4 76 F7 F2 F4 C0 F7 E6 F5 FF 00 20 56 1B 54 F2 FA 0C FE F2 F5 0E FE E6 F4 80 00 1B 54 EC 06 EC 07 1B A4 FC F5 FC FA 5C 15 12 FA 0E FE F2 F5 76 F7 20 5A F6 F5 6E F7",
+        "matches_manifest_exactly": true,
+        "instruction_steps": [
+          {
+            "offset": 11456,
+            "offset_hex": "0x02CC0",
+            "raw_hex": "E6 F4 00 80",
+            "annotated_operation": "MOV R4,#0x8000"
+          },
+          {
+            "offset": 11460,
+            "offset_hex": "0x02CC4",
+            "raw_hex": "F2 F5 C0 F7",
+            "annotated_operation": "MOV R5,[F7C0]"
+          },
+          {
+            "offset": 11464,
+            "offset_hex": "0x02CC8",
+            "raw_hex": "1B 54",
+            "annotated_operation": "MULU R5,R4"
+          },
+          {
+            "offset": 11466,
+            "offset_hex": "0x02CCA",
+            "raw_hex": "F2 F5 0E FE",
+            "annotated_operation": "MOV R5,[FE0E] (MDL)"
+          },
+          {
+            "offset": 11470,
+            "offset_hex": "0x02CCE",
+            "raw_hex": "5C 15",
+            "annotated_operation": "SHL R5,#1"
+          },
+          {
+            "offset": 11472,
+            "offset_hex": "0x02CD0",
+            "raw_hex": "16 06 00 00",
+            "annotated_operation": "ADDC [FE0C],#0 (MDH)"
+          },
+          {
+            "offset": 11476,
+            "offset_hex": "0x02CD4",
+            "raw_hex": "F2 F4 0C FE",
+            "annotated_operation": "MOV R4,[FE0C] (MDH)"
+          },
+          {
+            "offset": 11480,
+            "offset_hex": "0x02CD8",
+            "raw_hex": "F6 F4 76 F7",
+            "annotated_operation": "MOV [F776],R4"
+          },
+          {
+            "offset": 11484,
+            "offset_hex": "0x02CDC",
+            "raw_hex": "F2 F4 C0 F7",
+            "annotated_operation": "MOV R4,[F7C0]"
+          },
+          {
+            "offset": 11488,
+            "offset_hex": "0x02CE0",
+            "raw_hex": "E6 F5 FF 00",
+            "annotated_operation": "MOV R5,#0x00FF"
+          },
+          {
+            "offset": 11492,
+            "offset_hex": "0x02CE4",
+            "raw_hex": "20 56",
+            "annotated_operation": "SUB R5,R6"
+          },
+          {
+            "offset": 11494,
+            "offset_hex": "0x02CE6",
+            "raw_hex": "1B 54",
+            "annotated_operation": "MULU R5,R4"
+          },
+          {
+            "offset": 11496,
+            "offset_hex": "0x02CE8",
+            "raw_hex": "F2 FA 0C FE",
+            "annotated_operation": "MOV R10,[FE0C] (MDH)"
+          },
+          {
+            "offset": 11500,
+            "offset_hex": "0x02CEC",
+            "raw_hex": "F2 F5 0E FE",
+            "annotated_operation": "MOV R5,[FE0E] (MDL)"
+          },
+          {
+            "offset": 11504,
+            "offset_hex": "0x02CF0",
+            "raw_hex": "E6 F4 80 00",
+            "annotated_operation": "MOV R4,#0x0080"
+          },
+          {
+            "offset": 11508,
+            "offset_hex": "0x02CF4",
+            "raw_hex": "1B 54",
+            "annotated_operation": "MULU R5,R4"
+          },
+          {
+            "offset": 11510,
+            "offset_hex": "0x02CF6",
+            "raw_hex": "EC 06",
+            "annotated_operation": "PUSH MDH"
+          },
+          {
+            "offset": 11512,
+            "offset_hex": "0x02CF8",
+            "raw_hex": "EC 07",
+            "annotated_operation": "PUSH MDL"
+          },
+          {
+            "offset": 11514,
+            "offset_hex": "0x02CFA",
+            "raw_hex": "1B A4",
+            "annotated_operation": "MULU R10,R4"
+          },
+          {
+            "offset": 11516,
+            "offset_hex": "0x02CFC",
+            "raw_hex": "FC F5",
+            "annotated_operation": "POP R5"
+          },
+          {
+            "offset": 11518,
+            "offset_hex": "0x02CFE",
+            "raw_hex": "FC FA",
+            "annotated_operation": "POP R10"
+          },
+          {
+            "offset": 11520,
+            "offset_hex": "0x02D00",
+            "raw_hex": "5C 15",
+            "annotated_operation": "SHL R5,#1"
+          },
+          {
+            "offset": 11522,
+            "offset_hex": "0x02D02",
+            "raw_hex": "12 FA 0E FE",
+            "annotated_operation": "ADDC R10,[FE0E] (MDL)"
+          },
+          {
+            "offset": 11526,
+            "offset_hex": "0x02D06",
+            "raw_hex": "F2 F5 76 F7",
+            "annotated_operation": "MOV R5,[F776]"
+          },
+          {
+            "offset": 11530,
+            "offset_hex": "0x02D0A",
+            "raw_hex": "20 5A",
+            "annotated_operation": "SUB R5,R10"
+          },
+          {
+            "offset": 11532,
+            "offset_hex": "0x02D0C",
+            "raw_hex": "F6 F5 6E F7",
+            "annotated_operation": "MOV [F76E],R5"
+          }
+        ]
+      },
+      "OK4326": {
+        "start_inclusive": 11456,
+        "start_hex": "0x02CC0",
+        "end_exclusive": 11536,
+        "end_exclusive_hex": "0x02D10",
+        "length_bytes": 80,
+        "sha256": "B3471F0689DFE9533D7AF513DC5F924E6E2B4A9E24ACC6200AED588EFC222D9C",
+        "raw_hex": "E6 F4 00 80 F2 F5 C0 F7 1B 54 F2 F5 0E FE 5C 15 16 06 00 00 F2 F4 0C FE F6 F4 76 F7 F2 F4 C0 F7 E6 F5 FF 00 20 56 1B 54 F2 FA 0C FE F2 F5 0E FE E6 F4 80 00 1B 54 EC 06 EC 07 1B A4 FC F5 FC FA 5C 15 12 FA 0E FE F2 F5 76 F7 20 5A F6 F5 6E F7",
+        "matches_manifest_exactly": true,
+        "instruction_steps": [
+          {
+            "offset": 11456,
+            "offset_hex": "0x02CC0",
+            "raw_hex": "E6 F4 00 80",
+            "annotated_operation": "MOV R4,#0x8000"
+          },
+          {
+            "offset": 11460,
+            "offset_hex": "0x02CC4",
+            "raw_hex": "F2 F5 C0 F7",
+            "annotated_operation": "MOV R5,[F7C0]"
+          },
+          {
+            "offset": 11464,
+            "offset_hex": "0x02CC8",
+            "raw_hex": "1B 54",
+            "annotated_operation": "MULU R5,R4"
+          },
+          {
+            "offset": 11466,
+            "offset_hex": "0x02CCA",
+            "raw_hex": "F2 F5 0E FE",
+            "annotated_operation": "MOV R5,[FE0E] (MDL)"
+          },
+          {
+            "offset": 11470,
+            "offset_hex": "0x02CCE",
+            "raw_hex": "5C 15",
+            "annotated_operation": "SHL R5,#1"
+          },
+          {
+            "offset": 11472,
+            "offset_hex": "0x02CD0",
+            "raw_hex": "16 06 00 00",
+            "annotated_operation": "ADDC [FE0C],#0 (MDH)"
+          },
+          {
+            "offset": 11476,
+            "offset_hex": "0x02CD4",
+            "raw_hex": "F2 F4 0C FE",
+            "annotated_operation": "MOV R4,[FE0C] (MDH)"
+          },
+          {
+            "offset": 11480,
+            "offset_hex": "0x02CD8",
+            "raw_hex": "F6 F4 76 F7",
+            "annotated_operation": "MOV [F776],R4"
+          },
+          {
+            "offset": 11484,
+            "offset_hex": "0x02CDC",
+            "raw_hex": "F2 F4 C0 F7",
+            "annotated_operation": "MOV R4,[F7C0]"
+          },
+          {
+            "offset": 11488,
+            "offset_hex": "0x02CE0",
+            "raw_hex": "E6 F5 FF 00",
+            "annotated_operation": "MOV R5,#0x00FF"
+          },
+          {
+            "offset": 11492,
+            "offset_hex": "0x02CE4",
+            "raw_hex": "20 56",
+            "annotated_operation": "SUB R5,R6"
+          },
+          {
+            "offset": 11494,
+            "offset_hex": "0x02CE6",
+            "raw_hex": "1B 54",
+            "annotated_operation": "MULU R5,R4"
+          },
+          {
+            "offset": 11496,
+            "offset_hex": "0x02CE8",
+            "raw_hex": "F2 FA 0C FE",
+            "annotated_operation": "MOV R10,[FE0C] (MDH)"
+          },
+          {
+            "offset": 11500,
+            "offset_hex": "0x02CEC",
+            "raw_hex": "F2 F5 0E FE",
+            "annotated_operation": "MOV R5,[FE0E] (MDL)"
+          },
+          {
+            "offset": 11504,
+            "offset_hex": "0x02CF0",
+            "raw_hex": "E6 F4 80 00",
+            "annotated_operation": "MOV R4,#0x0080"
+          },
+          {
+            "offset": 11508,
+            "offset_hex": "0x02CF4",
+            "raw_hex": "1B 54",
+            "annotated_operation": "MULU R5,R4"
+          },
+          {
+            "offset": 11510,
+            "offset_hex": "0x02CF6",
+            "raw_hex": "EC 06",
+            "annotated_operation": "PUSH MDH"
+          },
+          {
+            "offset": 11512,
+            "offset_hex": "0x02CF8",
+            "raw_hex": "EC 07",
+            "annotated_operation": "PUSH MDL"
+          },
+          {
+            "offset": 11514,
+            "offset_hex": "0x02CFA",
+            "raw_hex": "1B A4",
+            "annotated_operation": "MULU R10,R4"
+          },
+          {
+            "offset": 11516,
+            "offset_hex": "0x02CFC",
+            "raw_hex": "FC F5",
+            "annotated_operation": "POP R5"
+          },
+          {
+            "offset": 11518,
+            "offset_hex": "0x02CFE",
+            "raw_hex": "FC FA",
+            "annotated_operation": "POP R10"
+          },
+          {
+            "offset": 11520,
+            "offset_hex": "0x02D00",
+            "raw_hex": "5C 15",
+            "annotated_operation": "SHL R5,#1"
+          },
+          {
+            "offset": 11522,
+            "offset_hex": "0x02D02",
+            "raw_hex": "12 FA 0E FE",
+            "annotated_operation": "ADDC R10,[FE0E] (MDL)"
+          },
+          {
+            "offset": 11526,
+            "offset_hex": "0x02D06",
+            "raw_hex": "F2 F5 76 F7",
+            "annotated_operation": "MOV R5,[F776]"
+          },
+          {
+            "offset": 11530,
+            "offset_hex": "0x02D0A",
+            "raw_hex": "20 5A",
+            "annotated_operation": "SUB R5,R10"
+          },
+          {
+            "offset": 11532,
+            "offset_hex": "0x02D0C",
+            "raw_hex": "F6 F5 6E F7",
+            "annotated_operation": "MOV [F76E],R5"
+          }
+        ]
+      },
+      "AC4329": {
+        "start_inclusive": 11456,
+        "start_hex": "0x02CC0",
+        "end_exclusive": 11536,
+        "end_exclusive_hex": "0x02D10",
+        "length_bytes": 80,
+        "sha256": "B3471F0689DFE9533D7AF513DC5F924E6E2B4A9E24ACC6200AED588EFC222D9C",
+        "raw_hex": "E6 F4 00 80 F2 F5 C0 F7 1B 54 F2 F5 0E FE 5C 15 16 06 00 00 F2 F4 0C FE F6 F4 76 F7 F2 F4 C0 F7 E6 F5 FF 00 20 56 1B 54 F2 FA 0C FE F2 F5 0E FE E6 F4 80 00 1B 54 EC 06 EC 07 1B A4 FC F5 FC FA 5C 15 12 FA 0E FE F2 F5 76 F7 20 5A F6 F5 6E F7",
+        "matches_manifest_exactly": true,
+        "instruction_steps": [
+          {
+            "offset": 11456,
+            "offset_hex": "0x02CC0",
+            "raw_hex": "E6 F4 00 80",
+            "annotated_operation": "MOV R4,#0x8000"
+          },
+          {
+            "offset": 11460,
+            "offset_hex": "0x02CC4",
+            "raw_hex": "F2 F5 C0 F7",
+            "annotated_operation": "MOV R5,[F7C0]"
+          },
+          {
+            "offset": 11464,
+            "offset_hex": "0x02CC8",
+            "raw_hex": "1B 54",
+            "annotated_operation": "MULU R5,R4"
+          },
+          {
+            "offset": 11466,
+            "offset_hex": "0x02CCA",
+            "raw_hex": "F2 F5 0E FE",
+            "annotated_operation": "MOV R5,[FE0E] (MDL)"
+          },
+          {
+            "offset": 11470,
+            "offset_hex": "0x02CCE",
+            "raw_hex": "5C 15",
+            "annotated_operation": "SHL R5,#1"
+          },
+          {
+            "offset": 11472,
+            "offset_hex": "0x02CD0",
+            "raw_hex": "16 06 00 00",
+            "annotated_operation": "ADDC [FE0C],#0 (MDH)"
+          },
+          {
+            "offset": 11476,
+            "offset_hex": "0x02CD4",
+            "raw_hex": "F2 F4 0C FE",
+            "annotated_operation": "MOV R4,[FE0C] (MDH)"
+          },
+          {
+            "offset": 11480,
+            "offset_hex": "0x02CD8",
+            "raw_hex": "F6 F4 76 F7",
+            "annotated_operation": "MOV [F776],R4"
+          },
+          {
+            "offset": 11484,
+            "offset_hex": "0x02CDC",
+            "raw_hex": "F2 F4 C0 F7",
+            "annotated_operation": "MOV R4,[F7C0]"
+          },
+          {
+            "offset": 11488,
+            "offset_hex": "0x02CE0",
+            "raw_hex": "E6 F5 FF 00",
+            "annotated_operation": "MOV R5,#0x00FF"
+          },
+          {
+            "offset": 11492,
+            "offset_hex": "0x02CE4",
+            "raw_hex": "20 56",
+            "annotated_operation": "SUB R5,R6"
+          },
+          {
+            "offset": 11494,
+            "offset_hex": "0x02CE6",
+            "raw_hex": "1B 54",
+            "annotated_operation": "MULU R5,R4"
+          },
+          {
+            "offset": 11496,
+            "offset_hex": "0x02CE8",
+            "raw_hex": "F2 FA 0C FE",
+            "annotated_operation": "MOV R10,[FE0C] (MDH)"
+          },
+          {
+            "offset": 11500,
+            "offset_hex": "0x02CEC",
+            "raw_hex": "F2 F5 0E FE",
+            "annotated_operation": "MOV R5,[FE0E] (MDL)"
+          },
+          {
+            "offset": 11504,
+            "offset_hex": "0x02CF0",
+            "raw_hex": "E6 F4 80 00",
+            "annotated_operation": "MOV R4,#0x0080"
+          },
+          {
+            "offset": 11508,
+            "offset_hex": "0x02CF4",
+            "raw_hex": "1B 54",
+            "annotated_operation": "MULU R5,R4"
+          },
+          {
+            "offset": 11510,
+            "offset_hex": "0x02CF6",
+            "raw_hex": "EC 06",
+            "annotated_operation": "PUSH MDH"
+          },
+          {
+            "offset": 11512,
+            "offset_hex": "0x02CF8",
+            "raw_hex": "EC 07",
+            "annotated_operation": "PUSH MDL"
+          },
+          {
+            "offset": 11514,
+            "offset_hex": "0x02CFA",
+            "raw_hex": "1B A4",
+            "annotated_operation": "MULU R10,R4"
+          },
+          {
+            "offset": 11516,
+            "offset_hex": "0x02CFC",
+            "raw_hex": "FC F5",
+            "annotated_operation": "POP R5"
+          },
+          {
+            "offset": 11518,
+            "offset_hex": "0x02CFE",
+            "raw_hex": "FC FA",
+            "annotated_operation": "POP R10"
+          },
+          {
+            "offset": 11520,
+            "offset_hex": "0x02D00",
+            "raw_hex": "5C 15",
+            "annotated_operation": "SHL R5,#1"
+          },
+          {
+            "offset": 11522,
+            "offset_hex": "0x02D02",
+            "raw_hex": "12 FA 0E FE",
+            "annotated_operation": "ADDC R10,[FE0E] (MDL)"
+          },
+          {
+            "offset": 11526,
+            "offset_hex": "0x02D06",
+            "raw_hex": "F2 F5 76 F7",
+            "annotated_operation": "MOV R5,[F776]"
+          },
+          {
+            "offset": 11530,
+            "offset_hex": "0x02D0A",
+            "raw_hex": "20 5A",
+            "annotated_operation": "SUB R5,R10"
+          },
+          {
+            "offset": 11532,
+            "offset_hex": "0x02D0C",
+            "raw_hex": "F6 F5 6E F7",
+            "annotated_operation": "MOV [F76E],R5"
+          }
+        ]
+      }
+    },
+    "instruction_semantics_basis": [
+      "C166 opcode formats for MULU, SHL, ADDC, MOV, PUSH and POP",
+      "C166 MULU uses unsigned 16x16 input and writes a 32-bit MDH:MDL result",
+      "C166 SHL by one places the shifted-out MSB in carry",
+      "C166 ADDC computes destination + source + carry-in modulo 16 bits"
+    ]
+  },
+  "register_model": {
+    "D_source": "u16 word read from F7C0",
+    "R6_test_domain": "all 256 byte values 0..255",
+    "A_relation": "A = (0x00FF - R6) mod 0x10000; for byte R6 this is 0..255",
+    "MDH_address": "FE0C",
+    "MDL_address": "FE0E",
+    "F776_store": "ceil(D/2), formed by MULU(D,0x8000), SHL MDL,#1 and ADDC MDH,#0",
+    "product": "P = A * D, full unsigned 32-bit result in MDH:MDL",
+    "R4_alias_note": "MULU leaves GPR operands unchanged; after MOV R4,#0x80, R4 remains 0x80 for both scaling multiplies.",
+    "stack_note": "PUSH MDH then PUSH MDL; POP R5 then POP R10 restores low then high halves of the saved low-word-times-0x80 product.",
+    "quotient_model": "round_half_up(P/512) = floor((P + 256)/512)",
+    "F76E_model": "(ceil(D/2) - round_half_up(A*D/512)) mod 65536",
+    "MDU_interrupts": "MULU is interruptable per manual; this model does not simulate interrupt interleaving or peripheral state."
+  },
+  "test_suite": {
+    "D_values_hex": [
+      "0x0000",
+      "0x0001",
+      "0x0002",
+      "0x0003",
+      "0x0004",
+      "0x0005",
+      "0x0006",
+      "0x0007",
+      "0x0008",
+      "0x0009",
+      "0x000A",
+      "0x000B",
+      "0x000C",
+      "0x000D",
+      "0x000E",
+      "0x000F",
+      "0x001F",
+      "0x0020",
+      "0x003F",
+      "0x0040",
+      "0x007F",
+      "0x0080",
+      "0x0081",
+      "0x00FF",
+      "0x0100",
+      "0x0101",
+      "0x01FF",
+      "0x0200",
+      "0x0201",
+      "0x03FF",
+      "0x0400",
+      "0x7FFE",
+      "0x7FFF",
+      "0x8000",
+      "0x8001",
+      "0xFFFE",
+      "0xFFFF",
+      "0x1234",
+      "0x5555",
+      "0xAAAA"
+    ],
+    "D_value_count": 40,
+    "R6_values_tested": "0x00..0xFF, all 256 values",
+    "case_count": 10240,
+    "cases_are_exhaustive_over_all_D_words": false,
+    "f776_mismatch_count": 0,
+    "quotient_mismatch_count": 0,
+    "f76e_mismatch_count": 0,
+    "first_mismatches": [],
+    "max_A_times_D": 16711425,
+    "edge_samples": {
+      "D=0x0000,R6=0x00,A=0xFF": {
+        "D_u16": 0,
+        "R6_u8": 0,
+        "A_255_minus_R6": 255,
+        "F776_ceil_D_over_2": 0,
+        "Q_from_MULU_SHL_ADDC": 0,
+        "F76E_u16": 0,
+        "algebra_F776": 0,
+        "algebra_round_half_up_A_times_D_over_512": 0,
+        "algebra_F76E_u16": 0,
+        "matches": true
+      },
+      "D=0x0001,R6=0x00,A=0xFF": {
+        "D_u16": 1,
+        "R6_u8": 0,
+        "A_255_minus_R6": 255,
+        "F776_ceil_D_over_2": 1,
+        "Q_from_MULU_SHL_ADDC": 0,
+        "F76E_u16": 1,
+        "algebra_F776": 1,
+        "algebra_round_half_up_A_times_D_over_512": 0,
+        "algebra_F76E_u16": 1,
+        "matches": true
+      },
+      "D=0x00FF,R6=0xFE,A=0x01": {
+        "D_u16": 255,
+        "R6_u8": 254,
+        "A_255_minus_R6": 1,
+        "F776_ceil_D_over_2": 128,
+        "Q_from_MULU_SHL_ADDC": 0,
+        "F76E_u16": 128,
+        "algebra_F776": 128,
+        "algebra_round_half_up_A_times_D_over_512": 0,
+        "algebra_F76E_u16": 128,
+        "matches": true
+      },
+      "D=0x0100,R6=0xFE,A=0x01": {
+        "D_u16": 256,
+        "R6_u8": 254,
+        "A_255_minus_R6": 1,
+        "F776_ceil_D_over_2": 128,
+        "Q_from_MULU_SHL_ADDC": 1,
+        "F76E_u16": 127,
+        "algebra_F776": 128,
+        "algebra_round_half_up_A_times_D_over_512": 1,
+        "algebra_F76E_u16": 127,
+        "matches": true
+      },
+      "D=0x0101,R6=0xFE,A=0x01": {
+        "D_u16": 257,
+        "R6_u8": 254,
+        "A_255_minus_R6": 1,
+        "F776_ceil_D_over_2": 129,
+        "Q_from_MULU_SHL_ADDC": 1,
+        "F76E_u16": 128,
+        "algebra_F776": 129,
+        "algebra_round_half_up_A_times_D_over_512": 1,
+        "algebra_F76E_u16": 128,
+        "matches": true
+      },
+      "D=0x0200,R6=0x00,A=0xFF": {
+        "D_u16": 512,
+        "R6_u8": 0,
+        "A_255_minus_R6": 255,
+        "F776_ceil_D_over_2": 256,
+        "Q_from_MULU_SHL_ADDC": 255,
+        "F76E_u16": 1,
+        "algebra_F776": 256,
+        "algebra_round_half_up_A_times_D_over_512": 255,
+        "algebra_F76E_u16": 1,
+        "matches": true
+      },
+      "D=0x7FFF,R6=0x7F,A=0x80": {
+        "D_u16": 32767,
+        "R6_u8": 127,
+        "A_255_minus_R6": 128,
+        "F776_ceil_D_over_2": 16384,
+        "Q_from_MULU_SHL_ADDC": 8192,
+        "F76E_u16": 8192,
+        "algebra_F776": 16384,
+        "algebra_round_half_up_A_times_D_over_512": 8192,
+        "algebra_F76E_u16": 8192,
+        "matches": true
+      },
+      "D=0x8000,R6=0x7F,A=0x80": {
+        "D_u16": 32768,
+        "R6_u8": 127,
+        "A_255_minus_R6": 128,
+        "F776_ceil_D_over_2": 16384,
+        "Q_from_MULU_SHL_ADDC": 8192,
+        "F76E_u16": 8192,
+        "algebra_F776": 16384,
+        "algebra_round_half_up_A_times_D_over_512": 8192,
+        "algebra_F76E_u16": 8192,
+        "matches": true
+      },
+      "D=0xFFFF,R6=0x00,A=0xFF": {
+        "D_u16": 65535,
+        "R6_u8": 0,
+        "A_255_minus_R6": 255,
+        "F776_ceil_D_over_2": 32768,
+        "Q_from_MULU_SHL_ADDC": 32640,
+        "F76E_u16": 128,
+        "algebra_F776": 32768,
+        "algebra_round_half_up_A_times_D_over_512": 32640,
+        "algebra_F76E_u16": 128,
+        "matches": true
+      },
+      "D=0xFFFF,R6=0xFF,A=0x00": {
+        "D_u16": 65535,
+        "R6_u8": 255,
+        "A_255_minus_R6": 0,
+        "F776_ceil_D_over_2": 32768,
+        "Q_from_MULU_SHL_ADDC": 0,
+        "F76E_u16": 32768,
+        "algebra_F776": 32768,
+        "algebra_round_half_up_A_times_D_over_512": 0,
+        "algebra_F76E_u16": 32768,
+        "matches": true
+      }
+    },
+    "rounding_boundary_witnesses": [
+      {
+        "D": 255,
+        "R6": 254,
+        "A": 1,
+        "A_times_D": 255,
+        "remainder_mod_512": 255,
+        "rounded_quotient": 0,
+        "F776": 128,
+        "F76E": 128,
+        "matches": true
+      },
+      {
+        "D": 256,
+        "R6": 254,
+        "A": 1,
+        "A_times_D": 256,
+        "remainder_mod_512": 256,
+        "rounded_quotient": 1,
+        "F776": 128,
+        "F76E": 127,
+        "matches": true
+      },
+      {
+        "D": 257,
+        "R6": 254,
+        "A": 1,
+        "A_times_D": 257,
+        "remainder_mod_512": 257,
+        "rounded_quotient": 1,
+        "F776": 129,
+        "F76E": 128,
+        "matches": true
+      }
+    ],
+    "all_checked_cases_pass": true
+  },
+  "related_helper_context_only": {
+    "C11A": {
+      "formula_nonzero_divisor": "min(255, floor(256*u16(R12)/u16(R13)))",
+      "engineering_units": "UNPROVEN",
+      "nominal_milliseconds": false,
+      "note": "Separate audited helper; not used to assign units to F76E."
+    }
+  },
+  "source_integrity_before_after": {
+    "all_three_BINs_unchanged": true
+  },
+  "semantic_status": "UNPROVEN",
+  "engineering_units": "UNPROVEN",
+  "angle_degrees_assigned": false,
+  "timer_period_assumed": false,
+  "engine_or_hardware_emulated": false,
+  "limits": [
+    "This verifies the decoded word operations and their arithmetic for the stated test domain; it is not a physical CPU run.",
+    "The sample sweep checks every byte R6 for 40 selected u16 D values, not every possible D word.",
+    "No relationship to degrees, crank angle, milliseconds, timer period, spark, or an injector is inferred.",
+    "The C11A calculation is separately described as raw arithmetic; it is not treated as a nominal-millisecond conversion."
+  ],
+  "sources": [
+    {
+      "title": "Infineon C166 Family Instruction Set Manual V2.0",
+      "url": "https://www.keil.com/dd/docs/datashts/infineon/c166ism.pdf",
+      "used_for": [
+        "MULU unsigned 16x16 and MD result behavior",
+        "SHL carry behavior",
+        "ADDC destination+source+carry behavior"
+      ]
+    },
+    {
+      "title": "Siemens/Infineon C167 Derivatives User's Manual",
+      "url": "https://community.infineon.com/gfawx74859/attachments/gfawx74859/LegacyMicrocontrollers/6434/1/2594108.pdf",
+      "used_for": [
+        "C167 SFR mapping for MDH/MDL"
+      ]
+    }
+  ]
+}

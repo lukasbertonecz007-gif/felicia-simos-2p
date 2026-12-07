@@ -1,0 +1,14 @@
+{
+  "date": "2026-11-04",
+  "structures": 13,
+  "cells": 700,
+  "table_bytes": 964,
+  "image_table_readbacks": 39,
+  "no_new_overlap": true,
+  "source_hashes_unchanged": true,
+  "source_catalogs": [
+    "../RE_2026-11-03/raw_map_catalog.json",
+    "discrete_phase_trim.json"
+  ],
+  "scope": "Review index of 13 explicitly analysed objects; not a complete tuning definition or firmware image."
+}

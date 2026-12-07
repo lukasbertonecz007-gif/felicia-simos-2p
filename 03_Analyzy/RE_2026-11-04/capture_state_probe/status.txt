@@ -1,0 +1,5 @@
+program=OK4326.bin
+project_mode=readOnly
+analysis_mode=noanalysis; transient explicit seeds
+DPP_context=UNKNOWN_NOT_INJECTED
+BFLDL labels require manual mask/data order; bitoff<80 is RAM.

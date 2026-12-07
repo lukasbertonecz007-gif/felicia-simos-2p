@@ -1,0 +1,14 @@
+program=AC4329.bin
+project_mode=read_only
+analysis_mode=noanalysis; selected target addresses only
+DPP_context=UNKNOWN_NOT_INJECTED
+BFLDL operand-order erratum: no conclusions from Ghidra BFLDL operand labels
+seed=019816 already_instruction=false disassemble=true
+seed=019824 already_instruction=false disassemble=true
+seed=01982E already_instruction=true disassemble=true
+seed=019848 already_instruction=true disassemble=true
+seed=019856 already_instruction=true disassemble=true
+seed=0198D0 already_instruction=false disassemble=true
+seed=019C74 already_instruction=true disassemble=true
+seed=019E00 already_instruction=true disassemble=true
+seed=01A676 already_instruction=true disassemble=true

@@ -1,0 +1,74 @@
+{
+  "date": "2026-11-04",
+  "comparisons": [
+    {
+      "name": "OK4326",
+      "path": "02_Stazene_podklady\\OKSkodn___S.4326",
+      "sha256": "c852f0d413a6c8b5bdb2dda33b7c1fd7010ce78a486fbec67e8ca70bec179fa7",
+      "length": 131072,
+      "id_ascii": "5WP4326",
+      "id_region_excerpt": "0180336577292275",
+      "differences_vs_OK": 0,
+      "differences_calibration_crc_input": 0,
+      "differences_crc_word": 0,
+      "differences_outside_calibration_and_crc": [],
+      "all_other_bytes_equal_OK": true
+    },
+    {
+      "name": "AC4329",
+      "path": "01_Originalni_dumpy\\AM27C010@PLCC32(1.3MPI 50kw)(klimatizace)(5WP4329 06)(047 906 030 N)(Benzin SIMONS2.3D.BIN",
+      "sha256": "5016ee83ee804a98d2bba5feab3d0c9e0c6f65e5fae411e61bfeb1291b278056",
+      "length": 131072,
+      "id_ascii": "5WP4329",
+      "id_region_excerpt": "0180336577292275",
+      "differences_vs_OK": 383,
+      "differences_calibration_crc_input": 380,
+      "differences_crc_word": 2,
+      "differences_outside_calibration_and_crc": [
+        {
+          "offset": "0x18006",
+          "OK_ascii": "6",
+          "image_ascii": "9"
+        }
+      ],
+      "all_other_bytes_equal_OK": true
+    },
+    {
+      "name": "TUN_5WP4352",
+      "path": "02_Stazene_podklady\\felda50mpi_898_7z\\Felda50MPI\\50.TUN",
+      "sha256": "268ff44e09c289ed3a6f39ba6a553b568f96aef7ebbee24053702d86d609b762",
+      "length": 131072,
+      "id_ascii": "5WP4352",
+      "id_region_excerpt": "0180336577292279",
+      "differences_vs_OK": 424,
+      "differences_calibration_crc_input": 419,
+      "differences_crc_word": 2,
+      "differences_outside_calibration_and_crc": [
+        {
+          "offset": "0x18005",
+          "OK_ascii": "2",
+          "image_ascii": "5"
+        },
+        {
+          "offset": "0x18006",
+          "OK_ascii": "6",
+          "image_ascii": "2"
+        },
+        {
+          "offset": "0x18043",
+          "OK_ascii": "5",
+          "image_ascii": "9"
+        }
+      ],
+      "all_other_bytes_equal_OK": true
+    }
+  ],
+  "conclusion": "Complete references differ only within calibration+CRC and explicitly listed numeric ID characters. This supports using their common stored program for static analysis.",
+  "limits": [
+    "Comparison does not assign a code/data type to every byte.",
+    "50.TUN identifies as 5WP4352; matching stored program does not make its calibration a stock 4326 or a tuning recommendation.",
+    "Own4326 FF gaps remain unchanged and are covered by the separate provenance report."
+  ],
+  "modified_bin_written": false,
+  "hardware_access": false
+}

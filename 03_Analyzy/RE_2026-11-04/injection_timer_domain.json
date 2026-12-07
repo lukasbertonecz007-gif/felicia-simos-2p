@@ -1,0 +1,102 @@
+{
+  "date": "2026-11-04",
+  "image_manifest": {
+    "own_5WP4326": {
+      "path": "01_Originalni_dumpy/AM27C010@PLCC32(0).BIN",
+      "length_bytes": 131072,
+      "sha256": "67BAA02CFBE5416D2473581156769A3996FFBA78FBD8342ED33129A7C96A6D06"
+    },
+    "OK4326": {
+      "path": "02_Stazene_podklady/OKSkodn___S.4326",
+      "length_bytes": 131072,
+      "sha256": "C852F0D413A6C8B5BDB2DDA33B7C1FD7010CE78A486FBEC67E8CA70BEC179FA7"
+    },
+    "AC4329": {
+      "path": "01_Originalni_dumpy/AM27C010@PLCC32(1.3MPI 50kw)(klimatizace)(5WP4329 06)(047 906 030 N)(Benzin SIMONS2.3D.BIN",
+      "length_bytes": 131072,
+      "sha256": "5016EE83EE804A98D2BBA5FEAB3D0C9E0C6F65E5FAE411E61BFEB1291B278056"
+    }
+  },
+  "raw_anchor_checks": 36,
+  "anchors": {
+    "0x043DE": "E6FCEC05C2FD52E2DA0164C2E6FC5210DA01A8C3C0845C34F6F446F7",
+    "0x07C54": "E6FCEC05C2FD52E2DA0164C2E6FC5210DA01A8C3C0845C34F6F446F7",
+    "0x046A4": "F6F4E8E0F0C4F2FD46F7DA016ABFF6F442F7",
+    "0x1BF6A": "00CD9A880310E6F4FFFFDB00F04CDB00",
+    "0x0203A": "8A3427008A3425108A3423308A342150",
+    "0x0204A": "F2F242F7",
+    "0x02288": "F2F242F7",
+    "0x02058": "02F256F7",
+    "0x02068": "02F252FE",
+    "0x0206C": "F6F286FE",
+    "0x022A6": "02F252FE",
+    "0x022AA": "F6F280FE"
+  },
+  "producer": "46A4 storesE0E8, then46A8..46B2 callsBF6A to formF742=sat_u16(E0E8+F746)",
+  "helper": "1BF6A is saturating unsigned addition, without a shift/multiply/divide",
+  "CC3_consumer": "204A..206C: loadF742, optional saturating addF756 whenFD6A.13=1, addcurrentT1(FE52), storeCC3(FE86)",
+  "CC0_consumer": "2288..22AA: analogous path fromF742 through optional correction toT1 andCC0(FE80)",
+  "unit_conclusion": "In the traced unsaturated active path, one raw increment ofE0E8 contributes oneT1 compare count. This identifies the timer-count domain without measuring the clock.",
+  "nominal_time_if_T1_4us": "4us perE0E8 raw count before the traced additionalpulse corrections, not a direct11EAC cell conversion",
+  "voltage_offset_table": {
+    "table_offset": "0x11052",
+    "axis_offset": "0x105EC",
+    "axis_input": "E252 battery-voltage byte",
+    "axis_V": [
+      4.9,
+      6.3,
+      7.7,
+      9.2,
+      10.7,
+      12.2,
+      13.8,
+      15.3
+    ],
+    "values_raw": [
+      191,
+      89,
+      57,
+      40,
+      30,
+      22,
+      18,
+      15
+    ],
+    "values_T1_counts": [
+      1528,
+      712,
+      456,
+      320,
+      240,
+      176,
+      144,
+      120
+    ],
+    "nominal_ms_if_T1_4us": [
+      6.112,
+      2.848,
+      1.824,
+      1.28,
+      0.96,
+      0.704,
+      0.576,
+      0.48
+    ],
+    "formula": "F746=8*interpolated_u8(11052,E252); F742=sat_u16(E0E8+F746)",
+    "lookup_mode": "interpolating",
+    "output_unit_proven": "T1 counts, raw lookup result multiplied by8",
+    "physical_role": "Voltage-dependent additive timing term in injection compare duration path",
+    "physical_mechanism": "Injector opening/dead-time interpretation not independently measured",
+    "ms_scale_status": "NOMINAL_IF_T1_4us; not an electrical timing measurement"
+  },
+  "limits": [
+    "Branches can skip compare updates; saturating sums can hide an input increment.",
+    "Late-compare recovery and other scheduler states can change realized outputs.",
+    "T1 tick in seconds still depends on the active CPUclock and prescaler.",
+    "Own has FF gaps elsewhere in the complete producer function, despite these anchors being preserved.",
+    "No physical injector-pin timing was measured; no11EAC engineering-unit override was made."
+  ],
+  "inputs_unchanged": true,
+  "modified_bin_written": false,
+  "hardware_access": false
+}

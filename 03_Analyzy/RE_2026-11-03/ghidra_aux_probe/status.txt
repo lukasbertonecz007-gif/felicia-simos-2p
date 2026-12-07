@@ -1,0 +1,6 @@
+program=own_0.bin
+language=C166:LE:16:default
+compiler=tasking
+project_mode=read_only_expected_from_command
+DPP_context=UNKNOWN_NOT_INJECTED
+hardware_access=false

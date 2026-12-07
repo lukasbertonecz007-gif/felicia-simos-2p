@@ -1,0 +1,382 @@
+{
+  "date": "2026-11-05",
+  "image_manifest": {
+    "own_5WP4326": {
+      "path": "01_Originalni_dumpy/AM27C010@PLCC32(0).BIN",
+      "length_bytes": 131072,
+      "sha256": "67BAA02CFBE5416D2473581156769A3996FFBA78FBD8342ED33129A7C96A6D06"
+    },
+    "OK4326": {
+      "path": "02_Stazene_podklady/OKSkodn___S.4326",
+      "length_bytes": 131072,
+      "sha256": "C852F0D413A6C8B5BDB2DDA33B7C1FD7010CE78A486FBEC67E8CA70BEC179FA7"
+    },
+    "AC4329": {
+      "path": "01_Originalni_dumpy/AM27C010@PLCC32(1.3MPI 50kw)(klimatizace)(5WP4329 06)(047 906 030 N)(Benzin SIMONS2.3D.BIN",
+      "length_bytes": 131072,
+      "sha256": "5016EE83EE804A98D2BBA5FEAB3D0C9E0C6F65E5FAE411E61BFEB1291B278056"
+    }
+  },
+  "common_raw_anchor_checks": 27,
+  "reference_only_consumer_checks": 16,
+  "tables": [
+    {
+      "table_offset": 73096,
+      "table_offset_hex": "0x11D88",
+      "dimensions": [
+        8
+      ],
+      "cell_count": 8,
+      "value_encoding": "u16le",
+      "lookup_mode": "interpolating",
+      "per_image": {
+        "own_5WP4326": {
+          "raw_hex": "A00FB20C4D08DC057E047503EE027102",
+          "values_raw": [
+            4000,
+            3250,
+            2125,
+            1500,
+            1150,
+            885,
+            750,
+            625
+          ],
+          "sha256": "F6F28B0A66DB9E78606B0EACC87A0C1DE8DE6112223F135805C8B0411F2AD28B",
+          "axes": [
+            {
+              "offset": 67052,
+              "encoding": "u8",
+              "count": 8,
+              "nodes_raw": [
+                49,
+                63,
+                77,
+                92,
+                107,
+                122,
+                138,
+                153
+              ],
+              "raw_hex": "08313F4D5C6B7A8A99"
+            }
+          ]
+        },
+        "OK4326": {
+          "raw_hex": "A00FB20C4D08DC057E047503EE027102",
+          "values_raw": [
+            4000,
+            3250,
+            2125,
+            1500,
+            1150,
+            885,
+            750,
+            625
+          ],
+          "sha256": "F6F28B0A66DB9E78606B0EACC87A0C1DE8DE6112223F135805C8B0411F2AD28B",
+          "axes": [
+            {
+              "offset": 67052,
+              "encoding": "u8",
+              "count": 8,
+              "nodes_raw": [
+                49,
+                63,
+                77,
+                92,
+                107,
+                122,
+                138,
+                153
+              ],
+              "raw_hex": "08313F4D5C6B7A8A99"
+            }
+          ]
+        },
+        "AC4329": {
+          "raw_hex": "A00FB20C4D08DC057E047503EE027102",
+          "values_raw": [
+            4000,
+            3250,
+            2125,
+            1500,
+            1150,
+            885,
+            750,
+            625
+          ],
+          "sha256": "F6F28B0A66DB9E78606B0EACC87A0C1DE8DE6112223F135805C8B0411F2AD28B",
+          "axes": [
+            {
+              "offset": 67052,
+              "encoding": "u8",
+              "count": 8,
+              "nodes_raw": [
+                49,
+                63,
+                77,
+                92,
+                107,
+                122,
+                138,
+                153
+              ],
+              "raw_hex": "08313F4D5C6B7A8A99"
+            }
+          ]
+        }
+      },
+      "role": "Base pulse-width term F758",
+      "output_unit": "T1 timer counts before later state/limit effects"
+    },
+    {
+      "table_offset": 73112,
+      "table_offset_hex": "0x11D98",
+      "dimensions": [
+        8
+      ],
+      "cell_count": 8,
+      "value_encoding": "u16le",
+      "lookup_mode": "interpolating",
+      "per_image": {
+        "own_5WP4326": {
+          "raw_hex": "6A182F0D47093A070E06330439038A02",
+          "values_raw": [
+            6250,
+            3375,
+            2375,
+            1850,
+            1550,
+            1075,
+            825,
+            650
+          ],
+          "sha256": "E74A8F0895ED9E4E56ACEB82071FD7352C9EBB61DF6F7FDCA95F9B75B05A26BB",
+          "axes": [
+            {
+              "offset": 67052,
+              "encoding": "u8",
+              "count": 8,
+              "nodes_raw": [
+                49,
+                63,
+                77,
+                92,
+                107,
+                122,
+                138,
+                153
+              ],
+              "raw_hex": "08313F4D5C6B7A8A99"
+            }
+          ]
+        },
+        "OK4326": {
+          "raw_hex": "6A182F0D47093A070E06330439038A02",
+          "values_raw": [
+            6250,
+            3375,
+            2375,
+            1850,
+            1550,
+            1075,
+            825,
+            650
+          ],
+          "sha256": "E74A8F0895ED9E4E56ACEB82071FD7352C9EBB61DF6F7FDCA95F9B75B05A26BB",
+          "axes": [
+            {
+              "offset": 67052,
+              "encoding": "u8",
+              "count": 8,
+              "nodes_raw": [
+                49,
+                63,
+                77,
+                92,
+                107,
+                122,
+                138,
+                153
+              ],
+              "raw_hex": "08313F4D5C6B7A8A99"
+            }
+          ]
+        },
+        "AC4329": {
+          "raw_hex": "6A182F0D47093A070E06330439038A02",
+          "values_raw": [
+            6250,
+            3375,
+            2375,
+            1850,
+            1550,
+            1075,
+            825,
+            650
+          ],
+          "sha256": "E74A8F0895ED9E4E56ACEB82071FD7352C9EBB61DF6F7FDCA95F9B75B05A26BB",
+          "axes": [
+            {
+              "offset": 67052,
+              "encoding": "u8",
+              "count": 8,
+              "nodes_raw": [
+                49,
+                63,
+                77,
+                92,
+                107,
+                122,
+                138,
+                153
+              ],
+              "raw_hex": "08313F4D5C6B7A8A99"
+            }
+          ]
+        }
+      },
+      "role": "Base pulse-width term F758",
+      "output_unit": "T1 timer counts before later state/limit effects"
+    },
+    {
+      "table_offset": 73356,
+      "table_offset_hex": "0x11E8C",
+      "dimensions": [
+        8
+      ],
+      "cell_count": 8,
+      "value_encoding": "u16le",
+      "lookup_mode": "interpolating",
+      "per_image": {
+        "own_5WP4326": {
+          "raw_hex": "B003B003F00180013001C00090008000",
+          "values_raw": [
+            944,
+            944,
+            496,
+            384,
+            304,
+            192,
+            144,
+            128
+          ],
+          "sha256": "BFBB9335314A831AF2AECF3AE9A707499153397B09F1BAF19EAF90932C3E7190",
+          "axes": [
+            {
+              "offset": 67052,
+              "encoding": "u8",
+              "count": 8,
+              "nodes_raw": [
+                49,
+                63,
+                77,
+                92,
+                107,
+                122,
+                138,
+                153
+              ],
+              "raw_hex": "08313F4D5C6B7A8A99"
+            }
+          ]
+        },
+        "OK4326": {
+          "raw_hex": "B003B003F00180013001C00090008000",
+          "values_raw": [
+            944,
+            944,
+            496,
+            384,
+            304,
+            192,
+            144,
+            128
+          ],
+          "sha256": "BFBB9335314A831AF2AECF3AE9A707499153397B09F1BAF19EAF90932C3E7190",
+          "axes": [
+            {
+              "offset": 67052,
+              "encoding": "u8",
+              "count": 8,
+              "nodes_raw": [
+                49,
+                63,
+                77,
+                92,
+                107,
+                122,
+                138,
+                153
+              ],
+              "raw_hex": "08313F4D5C6B7A8A99"
+            }
+          ]
+        },
+        "AC4329": {
+          "raw_hex": "B003B003F00180013001C00090008000",
+          "values_raw": [
+            944,
+            944,
+            496,
+            384,
+            304,
+            192,
+            144,
+            128
+          ],
+          "sha256": "BFBB9335314A831AF2AECF3AE9A707499153397B09F1BAF19EAF90932C3E7190",
+          "axes": [
+            {
+              "offset": 67052,
+              "encoding": "u8",
+              "count": 8,
+              "nodes_raw": [
+                49,
+                63,
+                77,
+                92,
+                107,
+                122,
+                138,
+                153
+              ],
+              "raw_hex": "08313F4D5C6B7A8A99"
+            }
+          ]
+        }
+      },
+      "role": "Repeated-transition interval F764",
+      "output_unit": "T1 timer counts before later state/limit effects"
+    }
+  ],
+  "default_limit_identity_cases": 65536,
+  "synthetic_fixed_anchor_width_cases": 48,
+  "F758_producer": "sat_u16(interpolated table word + 16*s8(F696))",
+  "default_loader_fields": {
+    "ROM10095_F696": 0,
+    "ROM102AE_F760": 0,
+    "ROM101B6_lower_factor": "31/256",
+    "ROM101B5_upper_factor": "255/128"
+  },
+  "base_path": "F758 + adaptive term -> bounded R8/R9 -> phase minus width -> F76C/F772 -> CC5/CC4 compared against T1",
+  "repeat_path": "C3C4 table11E8C -> F764 -> ADD CC5,F764 or ADD CC4,F764, without rescaling",
+  "repeat_condition": "E24E < ROM101B4=41 and E253 < ROM10110=91 enables FD4E.1; further state guards apply",
+  "repeat_other_interval": {
+    "ROM101C8_F762": 35,
+    "unit": "T1 counts",
+    "nominal_us_if_T1_4us": 140
+  },
+  "axis_inheritance": "105EC voltage axis persists across value-only lookup and scalar helpers; no new axis write before C3C4(11E8C)",
+  "limits": [
+    "Base tables are timer-count terms, not guaranteed final pulse durations across all scheduler states.",
+    "F76A/F770 minimum spacing, initial phase clipping, late recovery and repeated transitions can change realized intervals.",
+    "T1 count in seconds still depends on the active CPUclock; ms columns are nominal at4us/count.",
+    "The physical coil/load and connector were not traced or measured; a dwell interpretation remains a hardware-level inference.",
+    "Whole compare consumers use complete references where own contains FF holes."
+  ],
+  "inputs_unchanged": true,
+  "modified_bin_written": false,
+  "hardware_access": false
+}

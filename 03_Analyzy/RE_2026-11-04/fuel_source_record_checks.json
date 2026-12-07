@@ -1,0 +1,11 @@
+{
+  "rom_and_instruction_checks": 42,
+  "neutral_cold_coefficient_cases": 256,
+  "neutral_E144": 4096,
+  "E13E_reference_range_before_clamp": [
+    160,
+    173
+  ],
+  "inputs_unchanged": true,
+  "scope": "Local records and arithmetic; no live ECU state or base-map time unit asserted"
+}

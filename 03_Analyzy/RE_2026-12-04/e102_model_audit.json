@@ -1,0 +1,97 @@
+{
+  "source_sha256": {
+    "own_5WP4326": "67BAA02CFBE5416D2473581156769A3996FFBA78FBD8342ED33129A7C96A6D06",
+    "OK4326": "C852F0D413A6C8B5BDB2DDA33B7C1FD7010CE78A486FBEC67E8CA70BEC179FA7",
+    "AC4329": "5016EE83EE804A98D2BBA5FEAB3D0C9E0C6F65E5FAE411E61BFEB1291B278056",
+    "TUN_5WP4352": "268FF44E09C289ED3A6F39BA6A553B568F96AEF7EBBEE24053702D86D609B762"
+  },
+  "code_checked": [
+    [
+      17198,
+      17222,
+      "10d7f387b1197dfbf71d5b3dd97148d4c1cb95faa7e4e469da67f358c503581d",
+      false
+    ],
+    [
+      18558,
+      18582,
+      "445cc56074e222f6559fe8bf435c3da14bf6aec340ec84d1b5736ae1c8f946dc",
+      true
+    ],
+    [
+      19864,
+      20700,
+      "fb72f8df693df3aa60efe24477e03c87af323f8b4929e2711df82b7d756863e7",
+      false
+    ],
+    [
+      17482,
+      17490,
+      "087d1335aa300397425d9bc8f15a2ef5935e296bb9285e22ff4cd3087e54f4c8",
+      true
+    ],
+    [
+      17900,
+      17970,
+      "100990b37430546e0cd9d18990b1a3618853e71a5079e4b94e772b504c28ee7a",
+      false
+    ],
+    [
+      18052,
+      18118,
+      "b4a6f38e5edba2bfafed08b557848d0139e71b8b2c58489881870598814484c1",
+      true
+    ],
+    [
+      114502,
+      114544,
+      "6dcc86989c646dc7f6b9148a14cebce389cfe70795ef89d3fe8d3120dc51ca86",
+      true
+    ],
+    [
+      114950,
+      114970,
+      "03aee28b2dacc405c75095c502eca43e8f3262f61b9975e95028978304a75ac7",
+      true
+    ],
+    [
+      114412,
+      114454,
+      "d40490a460d147d8f4b9e2ab89065dee001f46362862bd4c2917c9e1441ce9ac",
+      true
+    ],
+    [
+      114602,
+      114632,
+      "90a84bf82be3e7a4ee64caf951203c0fdc57e155716545b13928b437796c2a91",
+      true
+    ],
+    [
+      115756,
+      115830,
+      "8d26a2c8d215a5104fd15dfb4236c7b532fbb7d3770feaf6af8bf71df2ca7e1d",
+      true
+    ],
+    [
+      23462,
+      23506,
+      "b4c881535bfd920f1c1b93cac5704f5d51091eba4aa298fa75c3f1def7ba76e0",
+      true
+    ],
+    [
+      86506,
+      86518,
+      "741c6d16ab46f7c2c677413c1a78e51f1101f05c0455a3dfdc57fe30f6a32556",
+      true
+    ]
+  ],
+  "tested_paths": {
+    "prime": 1609,
+    "positive": 1160,
+    "balanced": 1711,
+    "negative": 351,
+    "zero": 169
+  },
+  "unique_instruction_offsets_executed": 275,
+  "example_change_E100_counts": 196
+}

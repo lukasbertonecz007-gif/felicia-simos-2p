@@ -1,0 +1,613 @@
+{
+  "source_sha256": {
+    "own_5WP4326": "67BAA02CFBE5416D2473581156769A3996FFBA78FBD8342ED33129A7C96A6D06",
+    "OK4326": "C852F0D413A6C8B5BDB2DDA33B7C1FD7010CE78A486FBEC67E8CA70BEC179FA7",
+    "AC4329": "5016EE83EE804A98D2BBA5FEAB3D0C9E0C6F65E5FAE411E61BFEB1291B278056",
+    "TUN_5WP4352": "268FF44E09C289ED3A6F39BA6A553B568F96AEF7EBBEE24053702D86D609B762"
+  },
+  "code_ranges_identical_all_four": {
+    "pressure_threshold_for_alternate_phase": {
+      "range_exclusive": [
+        "07604",
+        "07662"
+      ],
+      "sha256": "b99d94158e8eb5fae2fe447ee9f706bb536bdb5117053240f04c92102b4ab74b"
+    },
+    "request_for_alternate_phase_branch": {
+      "range_exclusive": [
+        "076FC",
+        "07774"
+      ],
+      "sha256": "becdb5b724a618781fd515b7097b17f053a7c0ca4e6235b4d66f02818ec75e34"
+    },
+    "throttle_opens_from_other_operating_state": {
+      "range_exclusive": [
+        "07820",
+        "07838"
+      ],
+      "sha256": "008667ad89a8c00379c42d5d2bd49ec33ccd88c58391b11f8f4cffef61636f85"
+    },
+    "biased_phase_times_weight": {
+      "range_exclusive": [
+        "08328",
+        "0833A"
+      ],
+      "sha256": "3621578acda2cf9b3f90a63e1846ae186d58b5419398b202d2c42152d7b248fc"
+    },
+    "fast_and_small_opening_phase_contributions": {
+      "range_exclusive": [
+        "084A8",
+        "086B6"
+      ],
+      "sha256": "f5cceaa053571d2b2af947fa1c710c7b1a19755e09ead50ed923a220747c473a"
+    },
+    "alternate_phase_table_and_base_clamps": {
+      "range_exclusive": [
+        "086B6",
+        "08756"
+      ],
+      "sha256": "4d6193d8c924c6b1f5b26673f4d0cd166962ff71a9c72e9d6eee7c14984c4614"
+    },
+    "publish_phase_and_call_consumers": {
+      "range_exclusive": [
+        "087D6",
+        "087E6"
+      ],
+      "sha256": "d6e4c0f0c247e7e58b364d1a6d2706f5630c68d68bf5898952dfb8fb98ce8946"
+    },
+    "pulse_helper_candidate": {
+      "range_exclusive": [
+        "087F2",
+        "08836"
+      ],
+      "sha256": "00d603eb2fdb15e16eb84f603b358773b7a94bd0883a7ac6e6dd7081a10dd0c2"
+    },
+    "phase_command_priority_gates": {
+      "range_exclusive": [
+        "08836",
+        "088E4"
+      ],
+      "sha256": "8157dc6b464b040c54c1d80f4c11905936f5d35f563395dd3f49d2977ebc8c73"
+    },
+    "phase_slew_and_output_limits": {
+      "range_exclusive": [
+        "088E4",
+        "08CB6"
+      ],
+      "sha256": "bc32f51766a318714e8041ee0e6cc6a8e2a0b1acaa89e4bf49770fa98325a85c"
+    },
+    "filtered_knock_coordinates_and_enable": {
+      "range_exclusive": [
+        "0A352",
+        "0A426"
+      ],
+      "sha256": "101a055c2391b9adde7f5cd9de7fc58ec854ef2cba6ff8550cb6f0bf974a618b"
+    },
+    "throttle_transient_knock_filter": {
+      "range_exclusive": [
+        "0A656",
+        "0A6FC"
+      ],
+      "sha256": "ac467011e88bb97662c6d855c8d811e58c7f28a113dcdaed07ade814a9cc6485"
+    },
+    "knock_threshold_comparison_and_decrement": {
+      "range_exclusive": [
+        "0A768",
+        "0A7DA"
+      ],
+      "sha256": "cb737955713c4d87957821290f43273b950c1b04b83a8d67d0df3d326c194a94"
+    },
+    "filtered_signal_use_in_knock_threshold": {
+      "range_exclusive": [
+        "0A806",
+        "0A86E"
+      ],
+      "sha256": "2ea000c08de78174d5aa5788b164269e501562bda474feecbec2eb67b9155249"
+    },
+    "dynamic_knock_flag_consumer": {
+      "range_exclusive": [
+        "0AAF0",
+        "0AB3E"
+      ],
+      "sha256": "acc190804c7c4f035694f4d9aa020dc6709a8d606b0ef7e8b731cfef8ec080f4"
+    },
+    "phase_applied_to_slots": {
+      "range_exclusive": [
+        "0AC0E",
+        "0AD9E"
+      ],
+      "sha256": "fbd18e3cf84d446b254af2cdb07731ea6cc89d23b70e1eb3eeca40b50bf0d8e6"
+    },
+    "throttle_and_difference_history_shift": {
+      "range_exclusive": [
+        "0C840",
+        "0C88E"
+      ],
+      "sha256": "6b1ffdafb00913e4ac55dd1c641493aa87c2cdf0abfc007ef56da6bcdf0f88d1"
+    },
+    "weighted_positive_throttle_change": {
+      "range_exclusive": [
+        "0C950",
+        "0C9EE"
+      ],
+      "sha256": "c98a03d80ca2ed10c8d28c2b3a67f55daa2f0ed13705bd42e9017d69592a2012"
+    },
+    "throttle_transient_flag_decision": {
+      "range_exclusive": [
+        "0CAB8",
+        "0CBFC"
+      ],
+      "sha256": "ac3caea5628912cd8d7707653d1ee5faabfda466aaf98aaf4f70499ff3c7f1bc"
+    },
+    "throttle_transient_flag_event_order": {
+      "range_exclusive": [
+        "15160",
+        "151E2"
+      ],
+      "sha256": "a08572e443bbe711af848c476a348b66591efc956d1d4df85ae03fda34678f6c"
+    },
+    "acceleration_signal_producer": {
+      "range_exclusive": [
+        "16F2A",
+        "1700E"
+      ],
+      "sha256": "b6d7201fad4f6e7726ce6b1511a051afa1df720855190b271b8eb2c736c9ab5c"
+    },
+    "timer_bank_decrement": {
+      "range_exclusive": [
+        "17848",
+        "17882"
+      ],
+      "sha256": "eed56d1c168409b0ec6bde2cdf19e815517e10a8cda90ffb519da65430d1bc74"
+    },
+    "fast_opening_timer_far_pointer": {
+      "range_exclusive": [
+        "185E8",
+        "185EC"
+      ],
+      "sha256": "f971f3c38b19aaa3929406d417742be6ee1e9d714296d7e0019c7bd8410bb960"
+    },
+    "phase_callback_event_pointer": {
+      "range_exclusive": [
+        "186AA",
+        "186B2"
+      ],
+      "sha256": "a1a31899132aa2e48554c516751e9a46af92335cff695af0a7f8a6485f57f627"
+    },
+    "throttle_sampling_event_pointer": {
+      "range_exclusive": [
+        "186CE",
+        "186D2"
+      ],
+      "sha256": "76f9baabb2deba4805d7cdb28d97a38f978b25cb340395952e7ecd3596cd60b8"
+    },
+    "unsigned_fractional_filter": {
+      "range_exclusive": [
+        "1C214",
+        "1C22E"
+      ],
+      "sha256": "31716866faa798f1d88a14343f3fa8e441eab487cd419f8484156ec971897f0e"
+    }
+  },
+  "instruction_and_pointer_anchors": {
+    "0763E": "DA01A8C3",
+    "07642": "43F819E0",
+    "07652": "3F0D",
+    "07764": "5F21",
+    "07830": "E6F40020",
+    "07834": "F6F414FD",
+    "08326": "DB00",
+    "0832C": "1BCD",
+    "084FE": "8A090230",
+    "08562": "9A191D60",
+    "08590": "DA01A8C3",
+    "0859C": "F6F4F0F6",
+    "085C0": "DA01DEC3",
+    "085D6": "DA0132C5",
+    "085F8": "DA0132C5",
+    "08610": "1E21",
+    "08632": "F6F4F0F6",
+    "08640": "DA002883",
+    "0864E": "0067",
+    "0868A": "DA0132C5",
+    "08698": "0064",
+    "086AE": "0A215800",
+    "08718": "DA01A8C3",
+    "087DA": "F6F4E4E1",
+    "087DE": "DA003688",
+    "087E2": "DA0052A3",
+    "0882C": "DA014AC5",
+    "089E2": "9A192470",
+    "08A06": "DA014AC5",
+    "08A20": "0A215810",
+    "08A6A": "DA013EC5",
+    "08AA4": "DA01C4C3",
+    "08ADC": "DA0110C0",
+    "08B1A": "DA013EC5",
+    "08C36": "F6F5EAE1",
+    "08C7C": "F6F9E8E1",
+    "0A688": "DA0132C5",
+    "0A6A8": "F7F8E3E2",
+    "0A6CE": "DA0114C2",
+    "0A6D8": "C445F0E1",
+    "0A78C": "8A212510",
+    "0A846": "9A0E0790",
+    "0AAF0": "8A0E2480",
+    "0C95E": "F7F87AE2",
+    "0C9BC": "F7F87EE2",
+    "0C9D4": "5C29",
+    "0CABE": "0A19E100",
+    "0CB72": "7F19",
+    "0CBA6": "DA0132C5",
+    "0CBB0": "6F19",
+    "0CBBE": "4F19",
+    "0CBE0": "DA0132C5",
+    "0CBEA": "5F19",
+    "0CBF0": "DA0132C5",
+    "0CBF4": "F7F8E3E2",
+    "151B8": "DA00B8CA",
+    "151DE": "4E11",
+    "1700A": "F7F84FE2",
+    "17864": "D44AC485",
+    "185E8": "26830000",
+    "186AA": "60510100",
+    "186AE": "90830000",
+    "186CE": "40C80000",
+    "1C218": "1BED",
+    "1C226": "22FC0CFE"
+  },
+  "rom_constants": {
+    "100B9": 4,
+    "100BA": 255,
+    "100C6": 39,
+    "100CA": 115,
+    "100CC": 11,
+    "100CD": 51,
+    "100F0": 2,
+    "10112": 117,
+    "10142": 117,
+    "1018F": 255,
+    "101DF": 3,
+    "103B6": 15,
+    "103B8": 30
+  },
+  "tables_promoted": [
+    "10D18",
+    "10D1C",
+    "10D20",
+    "10E54",
+    "110F2",
+    "1113E",
+    "11520",
+    "1191C",
+    "1194C",
+    "11AC8",
+    "11B02",
+    "11B0A",
+    "121CC"
+  ],
+  "tables": {
+    "10D18": {
+      "cells_identical_all_four": [
+        18,
+        19,
+        21,
+        255
+      ],
+      "axis_bytes_identical_all_four": {
+        "10642": "04 16 26 45 84"
+      }
+    },
+    "10D1C": {
+      "cells_identical_all_four": [
+        5,
+        7,
+        13,
+        21
+      ],
+      "axis_bytes_identical_all_four": {
+        "10647": "04 16 26 45 84"
+      }
+    },
+    "10D20": {
+      "cells_identical_all_four": [
+        36,
+        30,
+        24,
+        12
+      ],
+      "axis_bytes_identical_all_four": {
+        "10642": "04 16 26 45 84"
+      }
+    },
+    "10E54": {
+      "cells_identical_all_four": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13
+      ],
+      "axis_bytes_identical_all_four": {
+        "106EB": "10 10 1a 24 30 38 3f 45 4b 58 5e 62 70 77 89 93 a9"
+      }
+    },
+    "110F2": {
+      "cells_identical_all_four": [
+        255,
+        255,
+        255,
+        172
+      ],
+      "axis_bytes_identical_all_four": {
+        "107E8": "04 25 40 5b b1"
+      }
+    },
+    "1113E": {
+      "cells_identical_all_four": [
+        26,
+        77,
+        128,
+        236
+      ],
+      "axis_bytes_identical_all_four": {
+        "107ED": "04 25 5b 75 90"
+      }
+    },
+    "11520": {
+      "cells_identical_all_four": [
+        113,
+        108,
+        104,
+        88,
+        72,
+        35,
+        114,
+        107,
+        101,
+        75,
+        43,
+        21,
+        114,
+        107,
+        98,
+        64,
+        21,
+        0,
+        114,
+        107,
+        96,
+        51,
+        8,
+        0
+      ],
+      "axis_bytes_identical_all_four": {
+        "108CC": "04 2c 32 4b 7d",
+        "108D1": "06 18 33 40 5b 90 b1"
+      }
+    },
+    "1191C": {
+      "cells_identical_all_four": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        92,
+        86,
+        86,
+        28,
+        28,
+        28,
+        28,
+        28,
+        43,
+        51,
+        57,
+        9,
+        9,
+        9,
+        14,
+        6,
+        23,
+        43,
+        43,
+        0,
+        0,
+        0,
+        0,
+        0,
+        28,
+        43,
+        43,
+        28,
+        28,
+        28,
+        42,
+        37,
+        55,
+        65,
+        65,
+        28,
+        28,
+        28,
+        42,
+        34,
+        47,
+        59,
+        59
+      ],
+      "axis_bytes_identical_all_four": {
+        "10BDA": "06 00 00 03 80 05 60 08 a0 0d 60 11 60 14",
+        "10924": "08 28 41 5a 73 8c aa c8 f0"
+      }
+    },
+    "1194C": {
+      "cells_identical_all_four": [
+        255,
+        128,
+        102,
+        92
+      ],
+      "axis_bytes_identical_all_four": {
+        "1092D": "04 28 5a 8c c8"
+      }
+    },
+    "11AC8": {
+      "cells_identical_all_four": [
+        117,
+        117,
+        112,
+        112,
+        112,
+        112,
+        112,
+        112
+      ],
+      "axis_bytes_identical_all_four": {
+        "1098C": "08 50 64 78 8c a0 b4 c8 dc"
+      }
+    },
+    "11B02": {
+      "cells_identical_all_four": [
+        6827,
+        3413,
+        1366,
+        683
+      ],
+      "axis_bytes_identical_all_four": {
+        "1063D": "04 5b 67 70 77"
+      }
+    },
+    "11B0A": {
+      "cells_identical_all_four": [
+        341,
+        683,
+        683,
+        683
+      ],
+      "axis_bytes_identical_all_four": {
+        "10652": "04 26 4e 64 99"
+      }
+    },
+    "121CC": {
+      "cells_identical_all_four": [
+        4054,
+        2567,
+        1520,
+        1013,
+        676,
+        540
+      ],
+      "axis_bytes_identical_all_four": {
+        "107E1": "06 6d 72 77 7b 80 85"
+      }
+    },
+    "10FA8": {
+      "cells_identical_all_four": [
+        255,
+        255,
+        255,
+        255,
+        255,
+        255
+      ],
+      "axis_bytes_identical_all_four": {
+        "10762": "06 26 35 46 63 8d b5"
+      }
+    },
+    "11406": {
+      "cells_identical_all_four": [
+        14,
+        14,
+        14,
+        0
+      ],
+      "axis_bytes_identical_all_four": {
+        "10B18": "04 00 80 04 78 05 f0 0a a0 0f"
+      }
+    },
+    "11538": {
+      "cells_identical_all_four": [
+        44,
+        44,
+        44,
+        44,
+        44,
+        36,
+        53,
+        53,
+        53,
+        53,
+        44,
+        36,
+        62,
+        62,
+        62,
+        53,
+        53,
+        36,
+        71,
+        71,
+        62,
+        53,
+        53,
+        36,
+        62,
+        62,
+        53,
+        53,
+        53,
+        36,
+        53,
+        53,
+        51,
+        44,
+        44,
+        36,
+        44,
+        44,
+        44,
+        44,
+        44,
+        36,
+        44,
+        44,
+        44,
+        44,
+        44,
+        36
+      ],
+      "axis_bytes_identical_all_four": {
+        "10B6A": "08 00 00 0a 80 0c 80 16 01 27 01 31 7f 3a 00 58 80 7f",
+        "108D8": "06 11 18 1f 25 2c 33"
+      }
+    }
+  },
+  "model_cases": {
+    "biased_weight_pairs": 65536,
+    "opening_history_cases": 6,
+    "phase_slew_cases": 4,
+    "phase_sample_stages": [
+      28,
+      35,
+      81,
+      -47
+    ],
+    "knock_filter_word_steps_for_difference_25600": [
+      1100,
+      5100
+    ]
+  }
+}

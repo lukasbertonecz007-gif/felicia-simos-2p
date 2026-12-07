@@ -1,0 +1,286 @@
+AC4329 RAM-address descriptor scan
+===================================
+Read-only raw-byte scan; no BIN, Ghidra project, or existing report was modified.
+Input: 03_Analyzy\RE_2026-10-22\ghidra_final\inputs\AC4329.bin
+Input size: 131072 bytes; SHA-256: 5016ee83ee804a98d2bba5feab3d0c9e0c6f65e5fae411e61bfeb1291b278056
+Range: offsets 0x18000..0x1AFFF (end exclusive 0x1B000)
+Ghidra listing: 03_Analyzy\RE_2026-10-22\ghidra_final\AC4329\listing.tsv; DPP context remains unknown.
+
+Counts by RAM address:
+RAM address | Total | In decoded instruction | Listed byte data | Other/unlisted
+E002 | 1 | 0 | 1 | 0
+E0E6 | 46 | 1 | 45 | 0
+E0EA | 2 | 0 | 2 | 0
+E0EE | 0 | 0 | 0 | 0
+E0F0 | 0 | 0 | 0 | 0
+E252 | 2 | 0 | 2 | 0
+E253 | 7 | 0 | 7 | 0
+E254 | 2 | 0 | 2 | 0
+E258 | 11 | 0 | 11 | 0
+E2C4 | 0 | 0 | 0 | 0
+
+Nearby match clusters:
+Cluster 1: 0x19171..0x19172; 1 hits; 1 distinct addresses
+  Labels: E0E6
+  0x19171 E0E6 [listed-as-byte-data]: A6 E6 FC 42 82 E6 FD 77 E6 E0 3E DA 01 F2 A6 E7 F8 90
+    Listing row 0x019171: E6 .byte
+Cluster 2: 0x191B9..0x191C8; 2 hits; 1 distinct addresses
+  Labels: E0E6, E0E6
+  0x191B9 E0E6 [listed-as-byte-data]: 1A E6 FC 4B 82 E6 FD 77 E6 E0 FE DA 01 F2 A6 E6 FC 14
+    Listing row 0x0191B9: E6 .byte
+  0x191C7 E0E6 [listed-as-byte-data]: A6 E6 FC 14 80 E6 FD 7A E6 E0 BE DA 01 F2 A6 F3 F8 0A
+    Listing row 0x0191C7: E6 .byte
+Cluster 3: 0x191F5..0x19204; 2 hits; 1 distinct addresses
+  Labels: E0E6, E0E6
+  0x191F5 E0E6 [listed-as-byte-data]: 13 E6 FC 5A 82 E6 FD 77 E6 E0 3E DA 01 F2 A6 E6 FC 6C
+    Listing row 0x0191F5: E6 .byte
+  0x19203 E0E6 [listed-as-byte-data]: A6 E6 FC 6C 00 E6 FD 7A E6 E0 CE DA 01 F2 A6 E1 48 F7
+    Listing row 0x019203: E6 .byte
+Cluster 4: 0x19223..0x19240; 3 hits; 1 distinct addresses
+  Labels: E0E6, E0E6, E0E6
+  0x19223 E0E6 [listed-as-byte-data]: 3B E6 FC 5D 82 E6 FD 77 E6 E0 BE DA 01 F2 A6 E6 FC 78
+    Listing row 0x019223: E6 .byte
+  0x19231 E0E6 [listed-as-byte-data]: A6 E6 FC 78 00 E6 FD 7A E6 E0 7E DA 01 F2 A6 E6 FC 7F
+    Listing row 0x019231: E6 .byte
+  0x1923F E0E6 [listed-as-byte-data]: A6 E6 FC 7F 00 E6 FD 81 E6 E0 4E DA 01 F2 A6 F2 F4 12
+    Listing row 0x01923F: E6 .byte
+Cluster 5: 0x192A1..0x192A2; 1 hits; 1 distinct addresses
+  Labels: E0E6
+  0x192A1 E0E6 [listed-as-byte-data]: 12 E6 FC 68 82 E6 FD 77 E6 E0 8E DA 01 F2 A6 E0 4C DA
+    Listing row 0x0192A1: E6 .byte
+Cluster 6: 0x192D1..0x192D2; 1 hits; 1 distinct addresses
+  Labels: E0E6
+  0x192D1 E0E6 [listed-as-byte-data]: E4 E6 FC 42 82 E6 FD 77 E6 E0 3E DA 01 F2 A6 E0 0C DA
+    Listing row 0x0192D1: E6 .byte
+Cluster 7: 0x19318..0x19319; 1 hits; 1 distinct addresses
+  Labels: E0EA
+  0x19318 E0EA [listed-as-byte-data]: C2 F5 83 00 00 45 40 74 EA E0 FE 93 C2 F4 86 00 5C 84
+    Listing row 0x019318: EA .byte
+Cluster 8: 0x193DB..0x193EA; 2 hits; 1 distinct addresses
+  Labels: E0E6, E0E6
+  0x193DB E0E6 [listed-as-byte-data]: DE E6 FC 4B 82 E6 FD 77 E6 E0 FE DA 01 F2 A6 E6 FC 14
+    Listing row 0x0193DB: E6 .byte
+  0x193E9 E0E6 [listed-as-byte-data]: A6 E6 FC 14 80 E6 FD 7A E6 E0 BE DA 01 F2 A6 F7 8E 0A
+    Listing row 0x0193E9: E6 .byte
+Cluster 9: 0x19415..0x19416; 1 hits; 1 distinct addresses
+  Labels: E0E6
+  0x19415 E0E6 [listed-as-byte-data]: A6 E6 FC 70 82 E6 FD 77 E6 E0 6E DA 01 F2 A6 E6 FC 7A
+    Listing row 0x019415: E6 .byte
+Cluster 10: 0x19471..0x19472; 1 hits; 1 distinct addresses
+  Labels: E0E6
+  0x19471 E0E6 [listed-as-byte-data]: A9 E6 FC 42 82 E6 FD 77 E6 E0 3E DA 01 F2 A6 F3 F8 50
+    Listing row 0x019471: E6 .byte
+Cluster 11: 0x194B6..0x194CF; 4 hits; 4 distinct addresses
+  Labels: E254, E252, E253, E258
+  0x194B6 E254 [listed-as-byte-data]: F4 00 F7 FA 79 E6 F3 F6 54 E2 F7 F6 7A E6 F3 F4 52 E2
+    Listing row 0x0194B6: 54 .byte
+  0x194BE E252 [listed-as-byte-data]: 54 E2 F7 F6 7A E6 F3 F4 52 E2 F7 F4 7B E6 F3 F2 53 E2
+    Listing row 0x0194BE: 52 .byte
+  0x194C6 E253 [listed-as-byte-data]: 52 E2 F7 F4 7B E6 F3 F2 53 E2 F7 F2 7C E6 F3 F8 58 E2
+    Listing row 0x0194C6: 53 .byte
+  0x194CE E258 [listed-as-byte-data]: 53 E2 F7 F2 7C E6 F3 F8 58 E2 F7 F8 7D E6 F2 F4 AA F7
+    Listing row 0x0194CE: 58 .byte
+Cluster 12: 0x1960B..0x1960C; 1 hits; 1 distinct addresses
+  Labels: E0E6
+  0x1960B E0E6 [listed-as-byte-data]: 98 E6 FC D9 84 E6 FD 77 E6 E0 FE DA 01 F2 A6 EA 00 08
+    Listing row 0x01960B: E6 .byte
+Cluster 13: 0x19631..0x19632; 1 hits; 1 distinct addresses
+  Labels: E0E6
+  0x19631 E0E6 [listed-as-byte-data]: 98 E6 FC 8A 84 E6 FD 77 E6 E0 FE DA 01 F2 A6 EA 00 08
+    Listing row 0x019631: E6 .byte
+Cluster 14: 0x19643..0x19644; 1 hits; 1 distinct addresses
+  Labels: E0E6
+  0x19643 E0E6 [listed-as-byte-data]: 98 E6 FC 6C 84 E6 FD 77 E6 E0 FE DA 01 F2 A6 EA 00 08
+    Listing row 0x019643: E6 .byte
+Cluster 15: 0x19669..0x1966A; 1 hits; 1 distinct addresses
+  Labels: E0E6
+  0x19669 E0E6 [listed-as-byte-data]: 98 E6 FC 3D 84 E6 FD 77 E6 E0 FE DA 01 F2 A6 EA 00 08
+    Listing row 0x019669: E6 .byte
+Cluster 16: 0x1967B..0x1967C; 1 hits; 1 distinct addresses
+  Labels: E0E6
+  0x1967B E0E6 [listed-as-byte-data]: 98 E6 FC 2E 84 E6 FD 77 E6 E0 FE DA 01 F2 A6 EA 00 08
+    Listing row 0x01967B: E6 .byte
+Cluster 17: 0x1968D..0x1968E; 1 hits; 1 distinct addresses
+  Labels: E0E6
+  0x1968D E0E6 [listed-as-byte-data]: 98 E6 FC 1F 84 E6 FD 77 E6 E0 FE DA 01 F2 A6 EA 00 08
+    Listing row 0x01968D: E6 .byte
+Cluster 18: 0x1969F..0x196A0; 1 hits; 1 distinct addresses
+  Labels: E0E6
+  0x1969F E0E6 [listed-as-byte-data]: 98 E6 FC 10 84 E6 FD 77 E6 E0 FE DA 01 F2 A6 EA 00 08
+    Listing row 0x01969F: E6 .byte
+Cluster 19: 0x196B1..0x196B2; 1 hits; 1 distinct addresses
+  Labels: E0E6
+  0x196B1 E0E6 [listed-as-byte-data]: 98 E6 FC 01 84 E6 FD 77 E6 E0 FE DA 01 F2 A6 EA 00 08
+    Listing row 0x0196B1: E6 .byte
+Cluster 20: 0x196C3..0x196C4; 1 hits; 1 distinct addresses
+  Labels: E0E6
+  0x196C3 E0E6 [listed-as-byte-data]: 98 E6 FC F2 83 E6 FD 77 E6 E0 FE DA 01 F2 A6 EA 00 08
+    Listing row 0x0196C3: E6 .byte
+Cluster 21: 0x196D5..0x196D6; 1 hits; 1 distinct addresses
+  Labels: E0E6
+  0x196D5 E0E6 [listed-as-byte-data]: 98 E6 FC E3 83 E6 FD 77 E6 E0 FE DA 01 F2 A6 EA 00 08
+    Listing row 0x0196D5: E6 .byte
+Cluster 22: 0x196FB..0x196FC; 1 hits; 1 distinct addresses
+  Labels: E0E6
+  0x196FB E0E6 [listed-as-byte-data]: 98 E6 FC B4 83 E6 FD 77 E6 E0 FE DA 01 F2 A6 EA 00 08
+    Listing row 0x0196FB: E6 .byte
+Cluster 23: 0x19747..0x19758; 2 hits; 1 distinct addresses
+  Labels: E0E6, E0E6
+  0x19747 E0E6 [listed-as-byte-data]: 64 E6 FC 23 83 E6 FD 77 E6 E0 FE DA 01 F2 A6 0D 5C E6
+    Listing row 0x019747: E6 .byte
+  0x19757 E0E6 [listed-as-byte-data]: 5C E6 FC 14 83 E6 FD 77 E6 E0 FE DA 01 F2 A6 0D 54 E6
+    Listing row 0x019757: E6 .byte
+Cluster 24: 0x19779..0x1977A; 1 hits; 1 distinct addresses
+  Labels: E0E6
+  0x19779 E0E6 [listed-as-byte-data]: 4B E6 FC D4 82 E6 FD 77 E6 E0 FE DA 01 F2 A6 0D 43 E6
+    Listing row 0x019779: E6 .byte
+Cluster 25: 0x1979B..0x1979C; 1 hits; 1 distinct addresses
+  Labels: E0E6
+  0x1979B E0E6 [listed-as-byte-data]: 3A E6 FC A5 82 E6 FD 77 E6 E0 FE DA 01 F2 A6 0D 32 F4
+    Listing row 0x01979B: E6 .byte
+Cluster 26: 0x197C5..0x197C6; 1 hits; 1 distinct addresses
+  Labels: E0E6
+  0x197C5 E0E6 [listed-as-byte-data]: 07 E6 FC 99 84 E6 FD 77 E6 E0 FE DA 01 F2 A6 F3 F8 0A
+    Listing row 0x0197C5: E6 .byte
+Cluster 27: 0x19916..0x19917; 1 hits; 1 distinct addresses
+  Labels: E253
+  0x19916 E253 [listed-as-byte-data]: 4E E2 F7 F8 7A E6 F3 FA 53 E2 F7 FA 7B E6 F3 F6 AE E2
+    Listing row 0x019916: 53 .byte
+Cluster 28: 0x199D4..0x199DD; 2 hits; 2 distinct addresses
+  Labels: E258, E253
+  0x199D4 E258 [listed-as-byte-data]: 4E E2 F7 F8 7A E6 F3 FA 58 E2 F7 FA 7B E6 F3 F6 53 E2
+    Listing row 0x0199D4: 58 .byte
+  0x199DC E253 [listed-as-byte-data]: 58 E2 F7 FA 7B E6 F3 F6 53 E2 F7 F6 7C E6 DA 01 F0 A7
+    Listing row 0x0199DC: 53 .byte
+Cluster 29: 0x19A36..0x19A37; 1 hits; 1 distinct addresses
+  Labels: E258
+  0x19A36 E258 [listed-as-byte-data]: 4E E2 F7 F8 7A E6 F3 FA 58 E2 F7 FA 7B E6 F3 F6 A2 F6
+    Listing row 0x019A36: 58 .byte
+Cluster 30: 0x19AA6..0x19AA7; 1 hits; 1 distinct addresses
+  Labels: E258
+  0x19AA6 E258 [listed-as-byte-data]: 4E E2 F7 F8 7A E6 F3 FA 58 E2 F7 FA 7B E6 F3 F6 A3 F6
+    Listing row 0x019AA6: 58 .byte
+Cluster 31: 0x19ACA..0x19ACB; 1 hits; 1 distinct addresses
+  Labels: E258
+  0x19ACA E258 [listed-as-byte-data]: 4E E2 F7 F8 7A E6 F3 FA 58 E2 F7 FA 7B E6 F3 F6 A2 F6
+    Listing row 0x019ACA: 58 .byte
+Cluster 32: 0x19B12..0x19B13; 1 hits; 1 distinct addresses
+  Labels: E258
+  0x19B12 E258 [listed-as-byte-data]: 4E E2 F7 F8 7A E6 F3 FA 58 E2 F7 FA 7B E6 F3 F6 51 E2
+    Listing row 0x019B12: 58 .byte
+Cluster 33: 0x19B36..0x19B37; 1 hits; 1 distinct addresses
+  Labels: E258
+  0x19B36 E258 [listed-as-byte-data]: 4E E2 F7 F8 7A E6 F3 FA 58 E2 F7 FA 7B E6 F3 F6 AE E2
+    Listing row 0x019B36: 58 .byte
+Cluster 34: 0x19BE0..0x19BE1; 1 hits; 1 distinct addresses
+  Labels: E253
+  0x19BE0 E253 [listed-as-byte-data]: BE A7 F7 F8 7B E6 F3 FA 53 E2 F7 FA 7C E6 F3 F6 4E E2
+    Listing row 0x019BE0: 53 .byte
+Cluster 35: 0x19C5A..0x19C5B; 1 hits; 1 distinct addresses
+  Labels: E258
+  0x19C5A E258 [listed-as-byte-data]: 4E E2 F7 F8 7A E6 F3 FA 58 E2 F7 FA 7B E6 F3 F6 75 E2
+    Listing row 0x019C5A: 58 .byte
+Cluster 36: 0x19C7E..0x19C8F; 3 hits; 3 distinct addresses
+  Labels: E252, E253, E254
+  0x19C7E E252 [listed-as-byte-data]: 4E E2 F7 F8 7A E6 F3 FA 52 E2 F7 FA 7B E6 F3 F6 53 E2
+    Listing row 0x019C7E: 52 .byte
+  0x19C86 E253 [listed-as-byte-data]: 52 E2 F7 FA 7B E6 F3 F6 53 E2 F7 F6 7C E6 F3 F4 54 E2
+    Listing row 0x019C86: 53 .byte
+  0x19C8E E254 [listed-as-byte-data]: 53 E2 F7 F6 7C E6 F3 F4 54 E2 F7 F4 7D E6 EA 00 00 9E
+    Listing row 0x019C8E: 54 .byte
+Cluster 37: 0x19CA2..0x19CA3; 1 hits; 1 distinct addresses
+  Labels: E258
+  0x19CA2 E258 [listed-as-byte-data]: 4E E2 F7 F8 7A E6 F3 FA 58 E2 F7 FA 7B E6 DA 01 A8 B9
+    Listing row 0x019CA2: 58 .byte
+Cluster 38: 0x19CC8..0x19CC9; 1 hits; 1 distinct addresses
+  Labels: E258
+  0x19CC8 E258 [listed-as-byte-data]: 4E E2 F7 F8 7A E6 F3 FA 58 E2 F7 FA 7B E6 F3 F6 75 E2
+    Listing row 0x019CC8: 58 .byte
+Cluster 39: 0x19CF2..0x19CF3; 1 hits; 1 distinct addresses
+  Labels: E258
+  0x19CF2 E258 [listed-as-byte-data]: 4E E2 F7 F8 7A E6 F3 FA 58 E2 F7 FA 7B E6 F3 F6 51 E2
+    Listing row 0x019CF2: 58 .byte
+Cluster 40: 0x19D16..0x19D17; 1 hits; 1 distinct addresses
+  Labels: E253
+  0x19D16 E253 [listed-as-byte-data]: 4E E2 F7 F8 7A E6 F3 FA 53 E2 F7 FA 7B E6 F2 F4 AA F7
+    Listing row 0x019D16: 53 .byte
+Cluster 41: 0x19D30..0x19D31; 1 hits; 1 distinct addresses
+  Labels: E253
+  0x19D30 E253 [listed-as-byte-data]: 7C E6 F7 8E 7D E6 F3 F6 53 E2 47 F6 AB 00 9D 05 F3 F4
+    Listing row 0x019D30: 53 .byte
+Cluster 42: 0x19E19..0x19E1A; 1 hits; 1 distinct addresses
+  Labels: E0E6
+  0x19E19 E0E6 [listed-as-byte-data]: A6 E6 FC 42 82 E6 FD 77 E6 E0 3E DA 01 F2 A6 E7 F8 90
+    Listing row 0x019E19: E6 .byte
+Cluster 43: 0x19E37..0x19E38; 1 hits; 1 distinct addresses
+  Labels: E0E6
+  0x19E37 E0E6 [listed-as-byte-data]: A6 E6 FC 42 82 E6 FD 77 E6 E0 3E DA 01 F2 A6 E7 F8 90
+    Listing row 0x019E37: E6 .byte
+Cluster 44: 0x19F79..0x19F7A; 1 hits; 1 distinct addresses
+  Labels: E002
+  0x19F79 E002 [listed-as-byte-data]: 07 F3 F8 0B E4 49 87 3D 02 E0 14 0D 01 E0 04 F3 F8 0A
+    Listing row 0x019F79: 02 .byte
+Cluster 45: 0x1A0B1..0x1A0B2; 1 hits; 1 distinct addresses
+  Labels: E0E6
+  0x1A0B1 E0E6 [listed-as-byte-data]: A6 E6 FC 42 82 E6 FD 77 E6 E0 3E DA 01 F2 A6 E7 F8 90
+    Listing row 0x01A0B1: E6 .byte
+Cluster 46: 0x1A111..0x1A112; 1 hits; 1 distinct addresses
+  Labels: E0E6
+  0x1A111 E0E6 [listed-as-byte-data]: 03 E6 FC 82 82 E6 FD 77 E6 E0 3E DA 01 F2 A6 E6 F4 55
+    Listing row 0x01A111: E6 .byte
+Cluster 47: 0x1A1A1..0x1A1A2; 1 hits; 1 distinct addresses
+  Labels: E0E6
+  0x1A1A1 E0E6 [listed-as-byte-data]: 00 E6 FC 82 82 E6 FD 77 E6 E0 3E DA 01 F2 A6 F3 F8 12
+    Listing row 0x01A1A1: E6 .byte
+Cluster 48: 0x1A247..0x1A248; 1 hits; 1 distinct addresses
+  Labels: E0E6
+  0x1A247 E0E6 [listed-as-byte-data]: 00 E6 FC 7C 82 E6 FD 77 E6 E0 3E DA 01 F2 A6 F3 F8 52
+    Listing row 0x01A247: E6 .byte
+Cluster 49: 0x1A311..0x1A312; 1 hits; 1 distinct addresses
+  Labels: E0E6
+  0x1A311 E0E6 [listed-as-byte-data]: E3 E6 FC 7C 82 E6 FD 77 E6 E0 3E DA 01 F2 A6 F3 F8 52
+    Listing row 0x01A311: E6 .byte
+Cluster 50: 0x1A429..0x1A42A; 1 hits; 1 distinct addresses
+  Labels: E0E6
+  0x1A429 E0E6 [inside-decoded-instruction]: E4 E6 FC 42 82 E6 FD 77 E6 E0 3E DA 01 F2 A6 EA 00 76
+    Listing row 0x01A426: E6FD77E6 mov r13,#0xe677
+Cluster 51: 0x1A44B..0x1A44C; 1 hits; 1 distinct addresses
+  Labels: E0E6
+  0x1A44B E0E6 [listed-as-byte-data]: A6 E6 FC 42 82 E6 FD 77 E6 E0 3E DA 01 F2 A6 9A 04 02
+    Listing row 0x01A44B: E6 .byte
+Cluster 52: 0x1A4A7..0x1A4A8; 1 hits; 1 distinct addresses
+  Labels: E0E6
+  0x1A4A7 E0E6 [listed-as-byte-data]: DE E6 FC 7C 82 E6 FD 77 E6 E0 3E DA 01 F2 A6 F3 F8 52
+    Listing row 0x01A4A7: E6 .byte
+Cluster 53: 0x1A565..0x1A566; 1 hits; 1 distinct addresses
+  Labels: E0E6
+  0x1A565 E0E6 [listed-as-byte-data]: 12 E6 FC 7F 82 E6 FD 77 E6 E0 3E DA 01 F2 A6 F2 F4 1E
+    Listing row 0x01A565: E6 .byte
+Cluster 54: 0x1A589..0x1A58A; 1 hits; 1 distinct addresses
+  Labels: E0E6
+  0x1A589 E0E6 [listed-as-byte-data]: A6 E6 FC 48 82 E6 FD 77 E6 E0 3E DA 01 F2 A6 EA 00 76
+    Listing row 0x01A589: E6 .byte
+Cluster 55: 0x1A5A5..0x1A5A6; 1 hits; 1 distinct addresses
+  Labels: E0E6
+  0x1A5A5 E0E6 [listed-as-byte-data]: 08 E6 FC 42 82 E6 FD 77 E6 E0 3E DA 01 F2 A6 0D 64 F3
+    Listing row 0x01A5A5: E6 .byte
+Cluster 56: 0x1A5BF..0x1A5C0; 1 hits; 1 distinct addresses
+  Labels: E0E6
+  0x1A5BF E0E6 [listed-as-byte-data]: 5F E6 FC 48 82 E6 FD 77 E6 E0 3E DA 01 F2 A6 0D 57 DA
+    Listing row 0x01A5BF: E6 .byte
+Cluster 57: 0x1A6A1..0x1A6A2; 1 hits; 1 distinct addresses
+  Labels: E0E6
+  0x1A6A1 E0E6 [listed-as-byte-data]: 00 E6 FC 45 82 E6 FD 77 E6 E0 3E DA 01 F2 A6 F3 F8 50
+    Listing row 0x01A6A1: E6 .byte
+Cluster 58: 0x1A6D5..0x1A6D6; 1 hits; 1 distinct addresses
+  Labels: E0E6
+  0x1A6D5 E0E6 [listed-as-byte-data]: 00 E6 FC 42 82 E6 FD 77 E6 E0 3E DA 01 F2 A6 F3 F8 50
+    Listing row 0x01A6D5: E6 .byte
+Cluster 59: 0x1AA28..0x1AA29; 1 hits; 1 distinct addresses
+  Labels: E0EA
+  0x1AA28 E0EA [listed-as-byte-data]: F4 A4 30 E5 47 FA 27 00 EA E0 84 B8 C0 A5 5C 15 06 F5
+    Listing row 0x01AA28: EA .byte
+
+Interpretation boundary:
+A little-endian RAM address in ROM can be an instruction operand, pointer, constant, or accidental byte sequence. Clustering and .byte classification nominate regions for targeted review; they do not establish a measurement table. Ghidra may have decoded data as instructions or vice versa. This scan assigns no physical units or diagnostic group/cell meanings.
+Hit rows: 03_Analyzy\RE_2026-11-03\descriptor_scan\ram_descriptor_hits.csv

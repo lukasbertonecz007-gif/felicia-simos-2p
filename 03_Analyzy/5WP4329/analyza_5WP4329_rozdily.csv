@@ -1,0 +1,2525 @@
+﻿offset_hex;original_4326;OK_4326;AC_4329;TUN_4352;classification_OK_AC_TUN
+0x030C0;FF;F7;F7;F7;other combination / original read difference
+0x030C1;FF;F8;F8;F8;other combination / original read difference
+0x030C2;FF;77;77;77;other combination / original read difference
+0x030C3;FF;F8;F8;F8;other combination / original read difference
+0x030C4;FF;0A;0A;0A;other combination / original read difference
+0x030C5;FF;C0;C0;C0;other combination / original read difference
+0x030C6;FF;C0;C0;C0;other combination / original read difference
+0x030C7;FF;C0;C0;C0;other combination / original read difference
+0x030C8;FF;0D;0D;0D;other combination / original read difference
+0x030C9;FF;02;02;02;other combination / original read difference
+0x030CA;FF;E6;E6;E6;other combination / original read difference
+0x030CB;FF;F1;F1;F1;other combination / original read difference
+0x030CC;FF;D2;D2;D2;other combination / original read difference
+0x030CD;FF;30;30;30;other combination / original read difference
+0x030CE;FF;EA;EA;EA;other combination / original read difference
+0x030CF;FF;00;00;00;other combination / original read difference
+0x030D0;FF;6A;6A;6A;other combination / original read difference
+0x030D1;FF;35;35;35;other combination / original read difference
+0x030D2;FF;E6;E6;E6;other combination / original read difference
+0x030D3;FF;F1;F1;F1;other combination / original read difference
+0x030D4;FF;DA;DA;DA;other combination / original read difference
+0x030D5;FF;30;30;30;other combination / original read difference
+0x030D6;FF;EA;EA;EA;other combination / original read difference
+0x030D7;FF;00;00;00;other combination / original read difference
+0x030D8;FF;6A;6A;6A;other combination / original read difference
+0x030D9;FF;35;35;35;other combination / original read difference
+0x030DA;FF;F2;F2;F2;other combination / original read difference
+0x030DB;FF;F5;F5;F5;other combination / original read difference
+0x030DC;FF;C2;C2;C2;other combination / original read difference
+0x030DD;FF;F7;F7;F7;other combination / original read difference
+0x030DE;FF;48;48;48;other combination / original read difference
+0x030DF;FF;50;50;50;other combination / original read difference
+0x030E0;FF;8D;8D;8D;other combination / original read difference
+0x030E1;FF;06;06;06;other combination / original read difference
+0x030E2;FF;ED;ED;ED;other combination / original read difference
+0x030E3;FF;1D;1D;1D;other combination / original read difference
+0x030E4;FF;F2;F2;F2;other combination / original read difference
+0x030E5;FF;F4;F4;F4;other combination / original read difference
+0x030E6;FF;C0;C0;C0;other combination / original read difference
+0x030E7;FF;F7;F7;F7;other combination / original read difference
+0x030E8;FF;46;46;46;other combination / original read difference
+0x030E9;FF;F4;F4;F4;other combination / original read difference
+0x030EA;FF;24;24;24;other combination / original read difference
+0x030EB;FF;F4;F4;F4;other combination / original read difference
+0x030EC;FF;9D;9D;9D;other combination / original read difference
+0x030ED;FF;18;18;18;other combination / original read difference
+0x030EE;FF;E6;E6;E6;other combination / original read difference
+0x030EF;FF;F1;F1;F1;other combination / original read difference
+0x030F0;FF;BE;BE;BE;other combination / original read difference
+0x030F1;FF;32;32;32;other combination / original read difference
+0x030F2;FF;0A;0A;0A;other combination / original read difference
+0x030F3;FF;AA;AA;AA;other combination / original read difference
+0x030F4;FF;0F;0F;0F;other combination / original read difference
+0x030F5;FF;00;00;00;other combination / original read difference
+0x030F6;FF;0A;0A;0A;other combination / original read difference
+0x030F7;FF;C0;C0;C0;other combination / original read difference
+0x030F8;FF;80;80;80;other combination / original read difference
+0x030F9;FF;00;00;00;other combination / original read difference
+0x030FA;FF;4F;4F;4F;other combination / original read difference
+0x030FB;FF;E0;E0;E0;other combination / original read difference
+0x030FC;FF;7E;7E;7E;other combination / original read difference
+0x030FD;FF;27;27;27;other combination / original read difference
+0x030FE;FF;6E;6E;6E;other combination / original read difference
+0x030FF;FF;27;27;27;other combination / original read difference
+0x031C0;FF;E0;E0;E0;other combination / original read difference
+0x031C1;FF;F7;F7;F7;other combination / original read difference
+0x031C2;FF;22;22;22;other combination / original read difference
+0x031C3;FF;F4;F4;F4;other combination / original read difference
+0x031C4;FF;C0;C0;C0;other combination / original read difference
+0x031C5;FF;F7;F7;F7;other combination / original read difference
+0x031C6;FF;9D;9D;9D;other combination / original read difference
+0x031C7;FF;02;02;02;other combination / original read difference
+0x031C8;FF;E0;E0;E0;other combination / original read difference
+0x031C9;FF;04;04;04;other combination / original read difference
+0x031CA;FF;0D;0D;0D;other combination / original read difference
+0x031CB;FF;0C;0C;0C;other combination / original read difference
+0x031CC;FF;F2;F2;F2;other combination / original read difference
+0x031CD;FF;F5;F5;F5;other combination / original read difference
+0x031CE;FF;60;60;60;other combination / original read difference
+0x031CF;FF;F7;F7;F7;other combination / original read difference
+0x031D0;FF;1B;1B;1B;other combination / original read difference
+0x031D1;FF;45;45;45;other combination / original read difference
+0x031D2;FF;F2;F2;F2;other combination / original read difference
+0x031D3;FF;F4;F4;F4;other combination / original read difference
+0x031D4;FF;0C;0C;0C;other combination / original read difference
+0x031D5;FF;FE;FE;FE;other combination / original read difference
+0x031D6;FF;F2;F2;F2;other combination / original read difference
+0x031D7;FF;F5;F5;F5;other combination / original read difference
+0x031D8;FF;0E;0E;0E;other combination / original read difference
+0x031D9;FF;FE;FE;FE;other combination / original read difference
+0x031DA;FF;5C;5C;5C;other combination / original read difference
+0x031DB;FF;14;14;14;other combination / original read difference
+0x031DC;FF;5C;5C;5C;other combination / original read difference
+0x031DD;FF;15;15;15;other combination / original read difference
+0x031DE;FF;18;18;18;other combination / original read difference
+0x031DF;FF;40;40;40;other combination / original read difference
+0x031E0;FF;5C;5C;5C;other combination / original read difference
+0x031E1;FF;15;15;15;other combination / original read difference
+0x031E2;FF;18;18;18;other combination / original read difference
+0x031E3;FF;40;40;40;other combination / original read difference
+0x031E4;FF;02;02;02;other combination / original read difference
+0x031E5;FF;F4;F4;F4;other combination / original read difference
+0x031E6;FF;58;58;58;other combination / original read difference
+0x031E7;FF;F7;F7;F7;other combination / original read difference
+0x031E8;FF;9D;9D;9D;other combination / original read difference
+0x031E9;FF;02;02;02;other combination / original read difference
+0x031EA;FF;E6;E6;E6;other combination / original read difference
+0x031EB;FF;F4;F4;F4;other combination / original read difference
+0x031EE;FF;42;42;42;other combination / original read difference
+0x031EF;FF;F4;F4;F4;other combination / original read difference
+0x031F0;FF;5A;5A;5A;other combination / original read difference
+0x031F1;FF;F7;F7;F7;other combination / original read difference
+0x031F2;FF;9D;9D;9D;other combination / original read difference
+0x031F3;FF;02;02;02;other combination / original read difference
+0x031F4;FF;F2;F2;F2;other combination / original read difference
+0x031F5;FF;F4;F4;F4;other combination / original read difference
+0x031F6;FF;5A;5A;5A;other combination / original read difference
+0x031F7;FF;F7;F7;F7;other combination / original read difference
+0x031F8;FF;42;42;42;other combination / original read difference
+0x031F9;FF;F4;F4;F4;other combination / original read difference
+0x031FA;FF;5C;5C;5C;other combination / original read difference
+0x031FB;FF;F7;F7;F7;other combination / original read difference
+0x031FC;FF;FD;FD;FD;other combination / original read difference
+0x031FD;FF;02;02;02;other combination / original read difference
+0x031FE;FF;F2;F2;F2;other combination / original read difference
+0x031FF;FF;F4;F4;F4;other combination / original read difference
+0x032C0;FF;0C;0C;0C;other combination / original read difference
+0x032C1;FF;70;70;70;other combination / original read difference
+0x032C2;FF;F2;F2;F2;other combination / original read difference
+0x032C3;FF;F4;F4;F4;other combination / original read difference
+0x032C4;FF;5A;5A;5A;other combination / original read difference
+0x032C5;FF;F7;F7;F7;other combination / original read difference
+0x032C6;FF;F6;F6;F6;other combination / original read difference
+0x032C7;FF;F4;F4;F4;other combination / original read difference
+0x032C8;FF;70;70;70;other combination / original read difference
+0x032C9;FF;F7;F7;F7;other combination / original read difference
+0x032CA;FF;E0;E0;E0;other combination / original read difference
+0x032CB;FF;04;04;04;other combination / original read difference
+0x032CC;FF;F6;F6;F6;other combination / original read difference
+0x032CD;FF;F4;F4;F4;other combination / original read difference
+0x032CE;FF;74;74;74;other combination / original read difference
+0x032CF;FF;F7;F7;F7;other combination / original read difference
+0x032D0;FF;E1;E1;E1;other combination / original read difference
+0x032D1;FF;28;28;28;other combination / original read difference
+0x032D2;FF;F7;F7;F7;other combination / original read difference
+0x032D3;FF;F8;F8;F8;other combination / original read difference
+0x032D4;FF;77;77;77;other combination / original read difference
+0x032D5;FF;F8;F8;F8;other combination / original read difference
+0x032D6;FF;0A;0A;0A;other combination / original read difference
+0x032D7;FF;C0;C0;C0;other combination / original read difference
+0x032D8;FF;C0;C0;C0;other combination / original read difference
+0x032D9;FF;C0;C0;C0;other combination / original read difference
+0x032DA;FF;E6;E6;E6;other combination / original read difference
+0x032DB;FF;F1;F1;F1;other combination / original read difference
+0x032DC;FF;62;62;62;other combination / original read difference
+0x032DD;FF;31;31;31;other combination / original read difference
+0x032DE;FF;EA;EA;EA;other combination / original read difference
+0x032DF;FF;00;00;00;other combination / original read difference
+0x032E0;FF;6A;6A;6A;other combination / original read difference
+0x032E1;FF;35;35;35;other combination / original read difference
+0x032E2;FF;F2;F2;F2;other combination / original read difference
+0x032E3;FF;F4;F4;F4;other combination / original read difference
+0x032E4;FF;C2;C2;C2;other combination / original read difference
+0x032E5;FF;F7;F7;F7;other combination / original read difference
+0x032E6;FF;F2;F2;F2;other combination / original read difference
+0x032E7;FF;F5;F5;F5;other combination / original read difference
+0x032E8;FF;C0;C0;C0;other combination / original read difference
+0x032E9;FF;F7;F7;F7;other combination / original read difference
+0x032EA;FF;48;48;48;other combination / original read difference
+0x032EB;FF;40;40;40;other combination / original read difference
+0x032EC;FF;8D;8D;8D;other combination / original read difference
+0x032ED;FF;06;06;06;other combination / original read difference
+0x032EE;FF;EA;EA;EA;other combination / original read difference
+0x032EF;FF;E0;E0;E0;other combination / original read difference
+0x032F0;FF;F2;F2;F2;other combination / original read difference
+0x032F1;FF;33;33;33;other combination / original read difference
+0x032F2;FF;46;46;46;other combination / original read difference
+0x032F3;FF;F5;F5;F5;other combination / original read difference
+0x032F4;FF;24;24;24;other combination / original read difference
+0x032F5;FF;F4;F4;F4;other combination / original read difference
+0x032F6;FF;EA;EA;EA;other combination / original read difference
+0x032F7;FF;90;90;90;other combination / original read difference
+0x032F8;FF;F2;F2;F2;other combination / original read difference
+0x032F9;FF;33;33;33;other combination / original read difference
+0x032FA;FF;48;48;48;other combination / original read difference
+0x032FB;FF;40;40;40;other combination / original read difference
+0x032FC;FF;8D;8D;8D;other combination / original read difference
+0x032FD;FF;06;06;06;other combination / original read difference
+0x032FE;FF;EA;EA;EA;other combination / original read difference
+0x032FF;FF;E0;E0;E0;other combination / original read difference
+0x033C0;FF;7A;7A;7A;other combination / original read difference
+0x033C1;FF;F7;F7;F7;other combination / original read difference
+0x033C2;FF;20;20;20;other combination / original read difference
+0x033C3;FF;5A;5A;5A;other combination / original read difference
+0x033C4;FF;F6;F6;F6;other combination / original read difference
+0x033C5;FF;F5;F5;F5;other combination / original read difference
+0x033C6;FF;74;74;74;other combination / original read difference
+0x033C7;FF;F7;F7;F7;other combination / original read difference
+0x033C8;FF;20;20;20;other combination / original read difference
+0x033C9;FF;59;59;59;other combination / original read difference
+0x033CA;FF;9D;9D;9D;other combination / original read difference
+0x033CB;FF;01;01;01;other combination / original read difference
+0x033CC;FF;E0;E0;E0;other combination / original read difference
+0x033CD;FF;05;05;05;other combination / original read difference
+0x033CE;FF;F6;F6;F6;other combination / original read difference
+0x033CF;FF;F5;F5;F5;other combination / original read difference
+0x033D0;FF;72;72;72;other combination / original read difference
+0x033D1;FF;F7;F7;F7;other combination / original read difference
+0x033D2;FF;FC;FC;FC;other combination / original read difference
+0x033D3;FF;07;07;07;other combination / original read difference
+0x033D4;FF;FC;FC;FC;other combination / original read difference
+0x033D5;FF;06;06;06;other combination / original read difference
+0x033D6;FF;FC;FC;FC;other combination / original read difference
+0x033D7;FF;87;87;87;other combination / original read difference
+0x033D8;FF;42;42;42;other combination / original read difference
+0x033D9;FF;F5;F5;F5;other combination / original read difference
+0x033DA;FF;C0;C0;C0;other combination / original read difference
+0x033DB;FF;F7;F7;F7;other combination / original read difference
+0x033DC;FF;ED;ED;ED;other combination / original read difference
+0x033DD;FF;09;09;09;other combination / original read difference
+0x033DE;FF;F2;F2;F2;other combination / original read difference
+0x033DF;FF;F4;F4;F4;other combination / original read difference
+0x033E0;FF;5C;5C;5C;other combination / original read difference
+0x033E1;FF;F7;F7;F7;other combination / original read difference
+0x033E2;FF;F6;F6;F6;other combination / original read difference
+0x033E3;FF;F4;F4;F4;other combination / original read difference
+0x033E4;FF;70;70;70;other combination / original read difference
+0x033E5;FF;F7;F7;F7;other combination / original read difference
+0x033E6;FF;E1;E1;E1;other combination / original read difference
+0x033E7;FF;08;08;08;other combination / original read difference
+0x033E8;FF;F7;F7;F7;other combination / original read difference
+0x033E9;FF;F8;F8;F8;other combination / original read difference
+0x033EA;FF;77;77;77;other combination / original read difference
+0x033EB;FF;F8;F8;F8;other combination / original read difference
+0x033EC;FF;0A;0A;0A;other combination / original read difference
+0x033ED;FF;C0;C0;C0;other combination / original read difference
+0x033EE;FF;C0;C0;C0;other combination / original read difference
+0x033EF;FF;C0;C0;C0;other combination / original read difference
+0x033F0;FF;0D;0D;0D;other combination / original read difference
+0x033F1;FF;02;02;02;other combination / original read difference
+0x033F2;FF;E6;E6;E6;other combination / original read difference
+0x033F3;FF;F1;F1;F1;other combination / original read difference
+0x033F4;FF;FA;FA;FA;other combination / original read difference
+0x033F5;FF;33;33;33;other combination / original read difference
+0x033F6;FF;EA;EA;EA;other combination / original read difference
+0x033F7;FF;00;00;00;other combination / original read difference
+0x033F8;FF;6A;6A;6A;other combination / original read difference
+0x033F9;FF;35;35;35;other combination / original read difference
+0x033FA;FF;E6;E6;E6;other combination / original read difference
+0x033FB;FF;F1;F1;F1;other combination / original read difference
+0x033FC;FF;20;20;20;other combination / original read difference
+0x033FD;FF;35;35;35;other combination / original read difference
+0x033FE;FF;EA;EA;EA;other combination / original read difference
+0x033FF;FF;00;00;00;other combination / original read difference
+0x034C0;FF;F2;F2;F2;other combination / original read difference
+0x034C1;FF;F4;F4;F4;other combination / original read difference
+0x034C2;FF;C8;C8;C8;other combination / original read difference
+0x034C3;FF;F7;F7;F7;other combination / original read difference
+0x034C4;FF;E6;E6;E6;other combination / original read difference
+0x034C5;FF;F5;F5;F5;other combination / original read difference
+0x034C7;FF;00;00;00;other combination / original read difference
+0x034C8;FF;20;20;20;other combination / original read difference
+0x034C9;FF;57;57;57;other combination / original read difference
+0x034CA;FF;1B;1B;1B;other combination / original read difference
+0x034CB;FF;54;54;54;other combination / original read difference
+0x034CC;FF;F2;F2;F2;other combination / original read difference
+0x034CD;FF;FA;FA;FA;other combination / original read difference
+0x034CE;FF;0C;0C;0C;other combination / original read difference
+0x034CF;FF;FE;FE;FE;other combination / original read difference
+0x034D0;FF;F2;F2;F2;other combination / original read difference
+0x034D1;FF;F5;F5;F5;other combination / original read difference
+0x034D2;FF;0E;0E;0E;other combination / original read difference
+0x034D3;FF;FE;FE;FE;other combination / original read difference
+0x034D4;FF;E6;E6;E6;other combination / original read difference
+0x034D5;FF;F4;F4;F4;other combination / original read difference
+0x034D6;FF;F6;F6;F6;other combination / original read difference
+0x034D7;FF;01;01;01;other combination / original read difference
+0x034D8;FF;1B;1B;1B;other combination / original read difference
+0x034D9;FF;54;54;54;other combination / original read difference
+0x034DA;FF;EC;EC;EC;other combination / original read difference
+0x034DB;FF;06;06;06;other combination / original read difference
+0x034DC;FF;EC;EC;EC;other combination / original read difference
+0x034DD;FF;07;07;07;other combination / original read difference
+0x034DE;FF;1B;1B;1B;other combination / original read difference
+0x034DF;FF;A4;A4;A4;other combination / original read difference
+0x034E0;FF;FC;FC;FC;other combination / original read difference
+0x034E1;FF;F5;F5;F5;other combination / original read difference
+0x034E2;FF;FC;FC;FC;other combination / original read difference
+0x034E3;FF;FA;FA;FA;other combination / original read difference
+0x034E4;FF;5C;5C;5C;other combination / original read difference
+0x034E5;FF;15;15;15;other combination / original read difference
+0x034E6;FF;12;12;12;other combination / original read difference
+0x034E7;FF;FA;FA;FA;other combination / original read difference
+0x034E8;FF;0E;0E;0E;other combination / original read difference
+0x034E9;FF;FE;FE;FE;other combination / original read difference
+0x034EA;FF;F2;F2;F2;other combination / original read difference
+0x034EB;FF;F5;F5;F5;other combination / original read difference
+0x034EC;FF;7A;7A;7A;other combination / original read difference
+0x034ED;FF;F7;F7;F7;other combination / original read difference
+0x034EE;FF;20;20;20;other combination / original read difference
+0x034EF;FF;5A;5A;5A;other combination / original read difference
+0x034F0;FF;F6;F6;F6;other combination / original read difference
+0x034F1;FF;F5;F5;F5;other combination / original read difference
+0x034F2;FF;74;74;74;other combination / original read difference
+0x034F3;FF;F7;F7;F7;other combination / original read difference
+0x034F4;FF;20;20;20;other combination / original read difference
+0x034F5;FF;59;59;59;other combination / original read difference
+0x034F6;FF;9D;9D;9D;other combination / original read difference
+0x034F7;FF;01;01;01;other combination / original read difference
+0x034F8;FF;E0;E0;E0;other combination / original read difference
+0x034F9;FF;05;05;05;other combination / original read difference
+0x034FA;FF;F6;F6;F6;other combination / original read difference
+0x034FB;FF;F5;F5;F5;other combination / original read difference
+0x034FC;FF;72;72;72;other combination / original read difference
+0x034FD;FF;F7;F7;F7;other combination / original read difference
+0x034FE;FF;FC;FC;FC;other combination / original read difference
+0x034FF;FF;07;07;07;other combination / original read difference
+0x035C0;FF;EA;EA;EA;other combination / original read difference
+0x035C1;FF;00;00;00;other combination / original read difference
+0x035C2;FF;B8;B8;B8;other combination / original read difference
+0x035C3;FF;36;36;36;other combination / original read difference
+0x035C4;FF;8A;8A;8A;other combination / original read difference
+0x035C5;FF;E0;E0;E0;other combination / original read difference
+0x035C6;FF;1F;1F;1F;other combination / original read difference
+0x035C7;FF;50;50;50;other combination / original read difference
+0x035C8;FF;F2;F2;F2;other combination / original read difference
+0x035C9;FF;F3;F3;F3;other combination / original read difference
+0x035CA;FF;6E;6E;6E;other combination / original read difference
+0x035CB;FF;F7;F7;F7;other combination / original read difference
+0x035CC;FF;02;02;02;other combination / original read difference
+0x035CD;FF;F3;F3;F3;other combination / original read difference
+0x035CE;FF;7E;7E;7E;other combination / original read difference
+0x035CF;FF;F7;F7;F7;other combination / original read difference
+0x035D0;FF;F0;F0;F0;other combination / original read difference
+0x035D1;FF;23;23;23;other combination / original read difference
+0x035D2;FF;20;20;20;other combination / original read difference
+0x035D3;FF;35;35;35;other combination / original read difference
+0x035D4;FF;42;42;42;other combination / original read difference
+0x035D5;FF;F3;F3;F3;other combination / original read difference
+0x035D6;FF;6A;6A;6A;other combination / original read difference
+0x035D7;FF;F7;F7;F7;other combination / original read difference
+0x035D8;FF;9D;9D;9D;other combination / original read difference
+0x035D9;FF;03;03;03;other combination / original read difference
+0x035DA;FF;F0;F0;F0;other combination / original read difference
+0x035DB;FF;25;25;25;other combination / original read difference
+0x035DC;FF;02;02;02;other combination / original read difference
+0x035DD;FF;F2;F2;F2;other combination / original read difference
+0x035DE;FF;6A;6A;6A;other combination / original read difference
+0x035DF;FF;F7;F7;F7;other combination / original read difference
+0x035E0;FF;F6;F6;F6;other combination / original read difference
+0x035E1;FF;F2;F2;F2;other combination / original read difference
+0x035E2;FF;8A;8A;8A;other combination / original read difference
+0x035E3;FF;FE;FE;FE;other combination / original read difference
+0x035E4;FF;0A;0A;0A;other combination / original read difference
+0x035E5;FF;AA;AA;AA;other combination / original read difference
+0x035E6;FF;F0;F0;F0;other combination / original read difference
+0x035E7;FF;D0;D0;D0;other combination / original read difference
+0x035E8;FF;F2;F2;F2;other combination / original read difference
+0x035E9;FF;F7;F7;F7;other combination / original read difference
+0x035EA;FF;8A;8A;8A;other combination / original read difference
+0x035EB;FF;FE;FE;FE;other combination / original read difference
+0x035EC;FF;20;20;20;other combination / original read difference
+0x035ED;FF;25;25;25;other combination / original read difference
+0x035EE;FF;F2;F2;F2;other combination / original read difference
+0x035EF;FF;F3;F3;F3;other combination / original read difference
+0x035F0;FF;52;52;52;other combination / original read difference
+0x035F1;FF;FE;FE;FE;other combination / original read difference
+0x035F2;FF;20;20;20;other combination / original read difference
+0x035F3;FF;35;35;35;other combination / original read difference
+0x035F4;FF;40;40;40;other combination / original read difference
+0x035F5;FF;32;32;32;other combination / original read difference
+0x035F6;FF;8D;8D;8D;other combination / original read difference
+0x035F7;FF;06;06;06;other combination / original read difference
+0x035F8;FF;5F;5F;5F;other combination / original read difference
+0x035F9;FF;E0;E0;E0;other combination / original read difference
+0x035FA;FF;F2;F2;F2;other combination / original read difference
+0x035FB;FF;F7;F7;F7;other combination / original read difference
+0x035FC;FF;8A;8A;8A;other combination / original read difference
+0x035FD;FF;FE;FE;FE;other combination / original read difference
+0x035FE;FF;4F;4F;4F;other combination / original read difference
+0x035FF;FF;27;27;27;other combination / original read difference
+0x036C0;FF;0A;0A;0A;other combination / original read difference
+0x036C1;FF;AA;AA;AA;other combination / original read difference
+0x036C2;FF;0F;0F;0F;other combination / original read difference
+0x036C3;FF;00;00;00;other combination / original read difference
+0x036C4;FF;C2;C2;C2;other combination / original read difference
+0x036C5;FF;F1;F1;F1;other combination / original read difference
+0x036C6;FF;77;77;77;other combination / original read difference
+0x036C7;FF;F8;F8;F8;other combination / original read difference
+0x036C8;FF;06;06;06;other combination / original read difference
+0x036C9;FF;F1;F1;F1;other combination / original read difference
+0x036CA;FF;C2;C2;C2;other combination / original read difference
+0x036CB;FF;80;80;80;other combination / original read difference
+0x036CC;FF;A8;A8;A8;other combination / original read difference
+0x036CD;FF;11;11;11;other combination / original read difference
+0x036CE;FF;9C;9C;9C;other combination / original read difference
+0x036CF;FF;01;01;01;other combination / original read difference
+0x036D0;FF;9A;9A;9A;other combination / original read difference
+0x036D1;FF;E0;E0;E0;other combination / original read difference
+0x036D2;FF;19;19;19;other combination / original read difference
+0x036D3;FF;40;40;40;other combination / original read difference
+0x036D4;FF;8A;8A;8A;other combination / original read difference
+0x036D5;FF;27;27;27;other combination / original read difference
+0x036D6;FF;14;14;14;other combination / original read difference
+0x036D7;FF;60;60;60;other combination / original read difference
+0x036D8;FF;F2;F2;F2;other combination / original read difference
+0x036D9;FF;F2;F2;F2;other combination / original read difference
+0x036DA;FF;72;72;72;other combination / original read difference
+0x036DB;FF;F7;F7;F7;other combination / original read difference
+0x036DC;FF;02;02;02;other combination / original read difference
+0x036DD;FF;F2;F2;F2;other combination / original read difference
+0x036DE;FF;7E;7E;7E;other combination / original read difference
+0x036DF;FF;F7;F7;F7;other combination / original read difference
+0x036E0;FF;F6;F6;F6;other combination / original read difference
+0x036E1;FF;F2;F2;F2;other combination / original read difference
+0x036E2;FF;88;88;88;other combination / original read difference
+0x036E3;FF;FE;FE;FE;other combination / original read difference
+0x036E4;FF;0A;0A;0A;other combination / original read difference
+0x036E5;FF;AA;AA;AA;other combination / original read difference
+0x036E6;FF;0F;0F;0F;other combination / original read difference
+0x036E7;FF;0D;0D;0D;other combination / original read difference
+0x036E8;FF;F0;F0;F0;other combination / original read difference
+0x036E9;FF;62;62;62;other combination / original read difference
+0x036EA;FF;22;22;22;other combination / original read difference
+0x036EB;FF;F2;F2;F2;other combination / original read difference
+0x036EC;FF;52;52;52;other combination / original read difference
+0x036ED;FF;FE;FE;FE;other combination / original read difference
+0x036EE;FF;48;48;48;other combination / original read difference
+0x036EF;FF;20;20;20;other combination / original read difference
+0x036F0;FF;AD;AD;AD;other combination / original read difference
+0x036F1;FF;06;06;06;other combination / original read difference
+0x036F2;FF;4E;4E;4E;other combination / original read difference
+0x036F3;FF;E0;E0;E0;other combination / original read difference
+0x036F4;FF;F2;F2;F2;other combination / original read difference
+0x036F5;FF;F6;F6;F6;other combination / original read difference
+0x036F6;FF;7E;7E;7E;other combination / original read difference
+0x036F7;FF;F7;F7;F7;other combination / original read difference
+0x036F8;FF;6F;6F;6F;other combination / original read difference
+0x036F9;FF;27;27;27;other combination / original read difference
+0x036FA;FF;0A;0A;0A;other combination / original read difference
+0x036FB;FF;C0;C0;C0;other combination / original read difference
+0x036FC;FF;C0;C0;C0;other combination / original read difference
+0x036FD;FF;C0;C0;C0;other combination / original read difference
+0x036FE;FF;0D;0D;0D;other combination / original read difference
+0x036FF;FF;02;02;02;other combination / original read difference
+0x037C0;FF;E6;E6;E6;other combination / original read difference
+0x037C1;FF;F2;F2;F2;other combination / original read difference
+0x037C2;FF;E1;E1;E1;other combination / original read difference
+0x037C3;FF;01;01;01;other combination / original read difference
+0x037C4;FF;1B;1B;1B;other combination / original read difference
+0x037C5;FF;32;32;32;other combination / original read difference
+0x037C6;FF;EC;EC;EC;other combination / original read difference
+0x037C7;FF;06;06;06;other combination / original read difference
+0x037C8;FF;EC;EC;EC;other combination / original read difference
+0x037C9;FF;07;07;07;other combination / original read difference
+0x037CA;FF;1B;1B;1B;other combination / original read difference
+0x037CB;FF;42;42;42;other combination / original read difference
+0x037CC;FF;FC;FC;FC;other combination / original read difference
+0x037CD;FF;F3;F3;F3;other combination / original read difference
+0x037CE;FF;FC;FC;FC;other combination / original read difference
+0x037CF;FF;F4;F4;F4;other combination / original read difference
+0x037D0;FF;5C;5C;5C;other combination / original read difference
+0x037D1;FF;13;13;13;other combination / original read difference
+0x037D2;FF;12;12;12;other combination / original read difference
+0x037D3;FF;F4;F4;F4;other combination / original read difference
+0x037D4;FF;0E;0E;0E;other combination / original read difference
+0x037D5;FF;FE;FE;FE;other combination / original read difference
+0x037D6;FF;FC;FC;FC;other combination / original read difference
+0x037D7;FF;07;07;07;other combination / original read difference
+0x037D8;FF;FC;FC;FC;other combination / original read difference
+0x037D9;FF;06;06;06;other combination / original read difference
+0x037DA;FF;FC;FC;FC;other combination / original read difference
+0x037DB;FF;87;87;87;other combination / original read difference
+0x037DC;FF;F2;F2;F2;other combination / original read difference
+0x037DD;FF;F2;F2;F2;other combination / original read difference
+0x037DE;FF;88;88;88;other combination / original read difference
+0x037DF;FF;FE;FE;FE;other combination / original read difference
+0x037E0;FF;20;20;20;other combination / original read difference
+0x037E1;FF;28;28;28;other combination / original read difference
+0x037E2;FF;40;40;40;other combination / original read difference
+0x037E3;FF;24;24;24;other combination / original read difference
+0x037E4;FF;9D;9D;9D;other combination / original read difference
+0x037E5;FF;0E;0E;0E;other combination / original read difference
+0x037E6;FF;02;02;02;other combination / original read difference
+0x037E7;FF;44;44;44;other combination / original read difference
+0x037E8;FF;62;62;62;other combination / original read difference
+0x037E9;FF;F7;F7;F7;other combination / original read difference
+0x037EA;FF;8F;8F;8F;other combination / original read difference
+0x037EB;FF;27;27;27;other combination / original read difference
+0x037EC;FF;0A;0A;0A;other combination / original read difference
+0x037ED;FF;AA;AA;AA;other combination / original read difference
+0x037EE;FF;0F;0F;0F;other combination / original read difference
+0x037EF;FF;0D;0D;0D;other combination / original read difference
+0x037F0;FF;F2;F2;F2;other combination / original read difference
+0x037F1;FF;F2;F2;F2;other combination / original read difference
+0x037F2;FF;88;88;88;other combination / original read difference
+0x037F3;FF;FE;FE;FE;other combination / original read difference
+0x037F4;FF;22;22;22;other combination / original read difference
+0x037F5;FF;F2;F2;F2;other combination / original read difference
+0x037F6;FF;52;52;52;other combination / original read difference
+0x037F7;FF;FE;FE;FE;other combination / original read difference
+0x037F8;FF;48;48;48;other combination / original read difference
+0x037F9;FF;20;20;20;other combination / original read difference
+0x037FA;FF;AD;AD;AD;other combination / original read difference
+0x037FB;FF;03;03;03;other combination / original read difference
+0x037FC;FF;4E;4E;4E;other combination / original read difference
+0x037FD;FF;E0;E0;E0;other combination / original read difference
+0x037FE;FF;0A;0A;0A;other combination / original read difference
+0x037FF;FF;C0;C0;C0;other combination / original read difference
+0x038C0;FF;9E;9E;9E;other combination / original read difference
+0x038C1;FF;26;26;26;other combination / original read difference
+0x038C2;FF;E6;E6;E6;other combination / original read difference
+0x038C3;FF;F0;F0;F0;other combination / original read difference
+0x038C4;FF;61;61;61;other combination / original read difference
+0x038C5;FF;F8;F8;F8;other combination / original read difference
+0x038C6;FF;E6;E6;E6;other combination / original read difference
+0x038C7;FF;F1;F1;F1;other combination / original read difference
+0x038C8;FF;F8;F8;F8;other combination / original read difference
+0x038C9;FF;80;80;80;other combination / original read difference
+0x038CA;FF;6E;6E;6E;other combination / original read difference
+0x038CB;FF;BB;BB;BB;other combination / original read difference
+0x038CC;FF;8A;8A;8A;other combination / original read difference
+0x038CD;FF;26;26;26;other combination / original read difference
+0x038CE;FF;02;02;02;other combination / original read difference
+0x038CF;FF;E0;E0;E0;other combination / original read difference
+0x038D0;FF;DF;DF;DF;other combination / original read difference
+0x038D1;FF;E2;E2;E2;other combination / original read difference
+0x038D2;FF;0D;0D;0D;other combination / original read difference
+0x038D3;FF;01;01;01;other combination / original read difference
+0x038D4;FF;DE;DE;DE;other combination / original read difference
+0x038D5;FF;E2;E2;E2;other combination / original read difference
+0x038D6;FF;FE;FE;FE;other combination / original read difference
+0x038D7;FF;D9;D9;D9;other combination / original read difference
+0x038D8;FF;D1;D1;D1;other combination / original read difference
+0x038D9;FF;80;80;80;other combination / original read difference
+0x038DA;FF;E6;E6;E6;other combination / original read difference
+0x038DB;FF;5A;5A;5A;other combination / original read difference
+0x038DC;FF;0F;0F;0F;other combination / original read difference
+0x038DD;FF;00;00;00;other combination / original read difference
+0x038DE;FF;0A;0A;0A;other combination / original read difference
+0x038DF;FF;D9;D9;D9;other combination / original read difference
+0x038E0;FF;7F;7F;7F;other combination / original read difference
+0x038E1;FF;57;57;57;other combination / original read difference
+0x038E2;FF;1A;1A;1A;other combination / original read difference
+0x038E3;FF;D9;D9;D9;other combination / original read difference
+0x038E4;FF;50;50;50;other combination / original read difference
+0x038E5;FF;2F;2F;2F;other combination / original read difference
+0x038E6;FF;3A;3A;3A;other combination / original read difference
+0x038E7;FF;D9;D9;D9;other combination / original read difference
+0x038E8;FF;26;26;26;other combination / original read difference
+0x038E9;FF;6E;6E;6E;other combination / original read difference
+0x038EB;FF;D9;D9;D9;other combination / original read difference
+0x038EC;FF;DF;DF;DF;other combination / original read difference
+0x038ED;FF;E2;E2;E2;other combination / original read difference
+0x038EE;FF;6F;6F;6F;other combination / original read difference
+0x038EF;FF;BB;BB;BB;other combination / original read difference
+0x038F0;FF;DF;DF;DF;other combination / original read difference
+0x038F1;FF;26;26;26;other combination / original read difference
+0x038F2;FF;3E;3E;3E;other combination / original read difference
+0x038F3;FF;E6;E6;E6;other combination / original read difference
+0x038F4;FF;A9;A9;A9;other combination / original read difference
+0x038F5;FF;40;40;40;other combination / original read difference
+0x038F6;FF;A8;A8;A8;other combination / original read difference
+0x038F7;FF;31;31;31;other combination / original read difference
+0x038F8;FF;61;61;61;other combination / original read difference
+0x038F9;FF;47;47;47;other combination / original read difference
+0x038FA;FF;71;71;71;other combination / original read difference
+0x038FB;FF;46;46;46;other combination / original read difference
+0x038FC;FF;D1;D1;D1;other combination / original read difference
+0x038FD;FF;80;80;80;other combination / original read difference
+0x038FE;FF;C5;C5;C5;other combination / original read difference
+0x038FF;FF;F4;F4;F4;other combination / original read difference
+0x039C0;FF;CC;CC;CC;other combination / original read difference
+0x039C1;FF;00;00;00;other combination / original read difference
+0x039C2;FF;CC;CC;CC;other combination / original read difference
+0x039C3;FF;00;00;00;other combination / original read difference
+0x039C4;FF;CC;CC;CC;other combination / original read difference
+0x039C5;FF;00;00;00;other combination / original read difference
+0x039C6;FF;CC;CC;CC;other combination / original read difference
+0x039C7;FF;00;00;00;other combination / original read difference
+0x039C8;FF;CC;CC;CC;other combination / original read difference
+0x039C9;FF;00;00;00;other combination / original read difference
+0x039CA;FF;CC;CC;CC;other combination / original read difference
+0x039CB;FF;00;00;00;other combination / original read difference
+0x039CC;FF;CC;CC;CC;other combination / original read difference
+0x039CD;FF;00;00;00;other combination / original read difference
+0x039CE;FF;CC;CC;CC;other combination / original read difference
+0x039CF;FF;00;00;00;other combination / original read difference
+0x039D0;FF;CC;CC;CC;other combination / original read difference
+0x039D1;FF;00;00;00;other combination / original read difference
+0x039D2;FF;CC;CC;CC;other combination / original read difference
+0x039D3;FF;00;00;00;other combination / original read difference
+0x039D4;FF;CC;CC;CC;other combination / original read difference
+0x039D5;FF;00;00;00;other combination / original read difference
+0x039D6;FF;CC;CC;CC;other combination / original read difference
+0x039D7;FF;00;00;00;other combination / original read difference
+0x039D8;FF;8A;8A;8A;other combination / original read difference
+0x039D9;FF;E2;E2;E2;other combination / original read difference
+0x039DA;FF;05;05;05;other combination / original read difference
+0x039DB;FF;80;80;80;other combination / original read difference
+0x039DC;FF;8E;8E;8E;other combination / original read difference
+0x039DD;FF;30;30;30;other combination / original read difference
+0x039DE;FF;0F;0F;0F;other combination / original read difference
+0x039DF;FF;30;30;30;other combination / original read difference
+0x039E0;FF;7E;7E;7E;other combination / original read difference
+0x039E1;FF;E6;E6;E6;other combination / original read difference
+0x039E2;FF;DE;DE;DE;other combination / original read difference
+0x039E3;FF;26;26;26;other combination / original read difference
+0x039E4;FF;0D;0D;0D;other combination / original read difference
+0x039E5;FF;03;03;03;other combination / original read difference
+0x039E6;FF;D1;D1;D1;other combination / original read difference
+0x039E7;FF;80;80;80;other combination / original read difference
+0x039E8;FF;F2;F2;F2;other combination / original read difference
+0x039E9;FF;58;58;58;other combination / original read difference
+0x039EA;FF;3A;3A;3A;other combination / original read difference
+0x039EB;FF;F7;F7;F7;other combination / original read difference
+0x039EC;FF;CB;CB;CB;other combination / original read difference
+0x039ED;FF;00;00;00;other combination / original read difference
+0x039EE;FF;D1;D1;D1;other combination / original read difference
+0x039EF;FF;80;80;80;other combination / original read difference
+0x039F0;FF;F6;F6;F6;other combination / original read difference
+0x039F1;FF;59;59;59;other combination / original read difference
+0x039F2;FF;38;38;38;other combination / original read difference
+0x039F3;FF;F7;F7;F7;other combination / original read difference
+0x039F4;FF;9A;9A;9A;other combination / original read difference
+0x039F5;FF;26;26;26;other combination / original read difference
+0x039F6;FF;1B;1B;1B;other combination / original read difference
+0x039F7;FF;C0;C0;C0;other combination / original read difference
+0x039F8;FF;CE;CE;CE;other combination / original read difference
+0x039F9;FF;26;26;26;other combination / original read difference
+0x039FA;FF;9A;9A;9A;other combination / original read difference
+0x039FB;FF;26;26;26;other combination / original read difference
+0x039FC;FF;14;14;14;other combination / original read difference
+0x039FD;FF;B0;B0;B0;other combination / original read difference
+0x039FE;FF;BE;BE;BE;other combination / original read difference
+0x039FF;FF;26;26;26;other combination / original read difference
+0x03AC0;FF;10;10;10;other combination / original read difference
+0x03AC1;FF;00;00;00;other combination / original read difference
+0x03AC2;FF;46;46;46;other combination / original read difference
+0x03AC3;FF;F0;F0;F0;other combination / original read difference
+0x03AC4;FF;B1;B1;B1;other combination / original read difference
+0x03AC5;FF;00;00;00;other combination / original read difference
+0x03AC6;FF;8D;8D;8D;other combination / original read difference
+0x03AC7;FF;0A;0A;0A;other combination / original read difference
+0x03AC8;FF;25;25;25;other combination / original read difference
+0x03AC9;FF;8F;8F;8F;other combination / original read difference
+0x03ACA;FF;66;66;66;other combination / original read difference
+0x03ACB;FF;F8;F8;F8;other combination / original read difference
+0x03ACC;FF;F3;F3;F3;other combination / original read difference
+0x03ACD;FF;F2;F2;F2;other combination / original read difference
+0x03ACE;FF;66;66;66;other combination / original read difference
+0x03ACF;FF;F8;F8;F8;other combination / original read difference
+0x03AD0;FF;49;49;49;other combination / original read difference
+0x03AD1;FF;26;26;26;other combination / original read difference
+0x03AD2;FF;3D;3D;3D;other combination / original read difference
+0x03AD3;FF;06;06;06;other combination / original read difference
+0x03AD4;FF;0E;0E;0E;other combination / original read difference
+0x03AD5;FF;27;27;27;other combination / original read difference
+0x03AD6;FF;F7;F7;F7;other combination / original read difference
+0x03AD7;FF;8E;8E;8E;other combination / original read difference
+0x03AD8;FF;66;66;66;other combination / original read difference
+0x03AD9;FF;F8;F8;F8;other combination / original read difference
+0x03ADA;FF;0D;0D;0D;other combination / original read difference
+0x03ADB;FF;02;02;02;other combination / original read difference
+0x03ADC;FF;F7;F7;F7;other combination / original read difference
+0x03ADD;FF;8E;8E;8E;other combination / original read difference
+0x03ADE;FF;66;66;66;other combination / original read difference
+0x03ADF;FF;F8;F8;F8;other combination / original read difference
+0x03AE0;FF;0D;0D;0D;other combination / original read difference
+0x03AE1;FF;0F;0F;0F;other combination / original read difference
+0x03AE2;FF;46;46;46;other combination / original read difference
+0x03AE3;FF;F0;F0;F0;other combination / original read difference
+0x03AE4;FF;B1;B1;B1;other combination / original read difference
+0x03AE5;FF;00;00;00;other combination / original read difference
+0x03AE6;FF;9D;9D;9D;other combination / original read difference
+0x03AE7;FF;0A;0A;0A;other combination / original read difference
+0x03AE8;FF;25;25;25;other combination / original read difference
+0x03AE9;FF;8F;8F;8F;other combination / original read difference
+0x03AEA;FF;66;66;66;other combination / original read difference
+0x03AEB;FF;F8;F8;F8;other combination / original read difference
+0x03AEC;FF;F3;F3;F3;other combination / original read difference
+0x03AED;FF;F2;F2;F2;other combination / original read difference
+0x03AEE;FF;66;66;66;other combination / original read difference
+0x03AEF;FF;F8;F8;F8;other combination / original read difference
+0x03AF0;FF;49;49;49;other combination / original read difference
+0x03AF1;FF;23;23;23;other combination / original read difference
+0x03AF2;FF;3D;3D;3D;other combination / original read difference
+0x03AF3;FF;06;06;06;other combination / original read difference
+0x03AF4;FF;0F;0F;0F;other combination / original read difference
+0x03AF5;FF;27;27;27;other combination / original read difference
+0x03AF6;FF;F7;F7;F7;other combination / original read difference
+0x03AF7;FF;8E;8E;8E;other combination / original read difference
+0x03AF8;FF;66;66;66;other combination / original read difference
+0x03AF9;FF;F8;F8;F8;other combination / original read difference
+0x03AFA;FF;0D;0D;0D;other combination / original read difference
+0x03AFB;FF;02;02;02;other combination / original read difference
+0x03AFC;FF;F7;F7;F7;other combination / original read difference
+0x03AFD;FF;8E;8E;8E;other combination / original read difference
+0x03AFE;FF;66;66;66;other combination / original read difference
+0x03AFF;FF;F8;F8;F8;other combination / original read difference
+0x03BC0;FF;7E;7E;7E;other combination / original read difference
+0x03BC1;FF;30;30;30;other combination / original read difference
+0x03BC3;FF;30;30;30;other combination / original read difference
+0x03BC4;FF;8A;8A;8A;other combination / original read difference
+0x03BC5;FF;26;26;26;other combination / original read difference
+0x03BC6;FF;02;02;02;other combination / original read difference
+0x03BC7;FF;D0;D0;D0;other combination / original read difference
+0x03BC8;FF;0A;0A;0A;other combination / original read difference
+0x03BC9;FF;B9;B9;B9;other combination / original read difference
+0x03BCA;FF;C0;C0;C0;other combination / original read difference
+0x03BCB;FF;C0;C0;C0;other combination / original read difference
+0x03BCC;FF;E6;E6;E6;other combination / original read difference
+0x03BCD;FF;F1;F1;F1;other combination / original read difference
+0x03BCE;FF;00;00;00;other combination / original read difference
+0x03BCF;FF;20;20;20;other combination / original read difference
+0x03BD0;FF;74;74;74;other combination / original read difference
+0x03BD1;FF;F1;F1;F1;other combination / original read difference
+0x03BD2;FF;B8;B8;B8;other combination / original read difference
+0x03BD3;FF;F7;F7;F7;other combination / original read difference
+0x03BD4;FF;D1;D1;D1;other combination / original read difference
+0x03BD5;FF;20;20;20;other combination / original read difference
+0x03BD6;FF;8A;8A;8A;other combination / original read difference
+0x03BD7;FF;27;27;27;other combination / original read difference
+0x03BD8;FF;02;02;02;other combination / original read difference
+0x03BD9;FF;A0;A0;A0;other combination / original read difference
+0x03BDA;FF;AF;AF;AF;other combination / original read difference
+0x03BDB;FF;27;27;27;other combination / original read difference
+0x03BDC;FF;7F;7F;7F;other combination / original read difference
+0x03BDD;FF;CD;CD;CD;other combination / original read difference
+0x03BDE;FF;F2;F2;F2;other combination / original read difference
+0x03BDF;FF;F7;F7;F7;other combination / original read difference
+0x03BE0;FF;04;04;04;other combination / original read difference
+0x03BE1;FF;81;81;81;other combination / original read difference
+0x03BE2;FF;EA;EA;EA;other combination / original read difference
+0x03BE3;FF;00;00;00;other combination / original read difference
+0x03BE4;FF;FE;FE;FE;other combination / original read difference
+0x03BE5;FF;3E;3E;3E;other combination / original read difference
+0x03BE6;FF;9A;9A;9A;other combination / original read difference
+0x03BE7;FF;E0;E0;E0;other combination / original read difference
+0x03BE8;FF;08;08;08;other combination / original read difference
+0x03BE9;FF;C0;C0;C0;other combination / original read difference
+0x03BEA;FF;F2;F2;F2;other combination / original read difference
+0x03BEB;FF;F1;F1;F1;other combination / original read difference
+0x03BEC;FF;B8;B8;B8;other combination / original read difference
+0x03BED;FF;F6;F6;F6;other combination / original read difference
+0x03BEE;FF;7C;7C;7C;other combination / original read difference
+0x03BEF;FF;21;21;21;other combination / original read difference
+0x03BF0;FF;F7;F7;F7;other combination / original read difference
+0x03BF1;FF;F2;F2;F2;other combination / original read difference
+0x03BF2;FF;22;22;22;other combination / original read difference
+0x03BF3;FF;F8;F8;F8;other combination / original read difference
+0x03BF4;FF;04;04;04;other combination / original read difference
+0x03BF5;FF;F3;F3;F3;other combination / original read difference
+0x03BF6;FF;98;98;98;other combination / original read difference
+0x03BF7;FF;FE;FE;FE;other combination / original read difference
+0x03BF8;FF;0D;0D;0D;other combination / original read difference
+0x03BF9;FF;2B;2B;2B;other combination / original read difference
+0x03BFA;FF;F3;F3;F3;other combination / original read difference
+0x03BFB;FF;F4;F4;F4;other combination / original read difference
+0x03BFC;FF;04;04;04;other combination / original read difference
+0x03BFD;FF;F8;F8;F8;other combination / original read difference
+0x03BFE;FF;E1;E1;E1;other combination / original read difference
+0x03BFF;FF;05;05;05;other combination / original read difference
+0x03CC0;FF;7F;7F;7F;other combination / original read difference
+0x03CC1;FF;CD;CD;CD;other combination / original read difference
+0x03CC2;FF;F2;F2;F2;other combination / original read difference
+0x03CC3;FF;F7;F7;F7;other combination / original read difference
+0x03CC4;FF;08;08;08;other combination / original read difference
+0x03CC5;FF;81;81;81;other combination / original read difference
+0x03CC6;FF;EA;EA;EA;other combination / original read difference
+0x03CC7;FF;00;00;00;other combination / original read difference
+0x03CC8;FF;FE;FE;FE;other combination / original read difference
+0x03CC9;FF;3E;3E;3E;other combination / original read difference
+0x03CCA;FF;9A;9A;9A;other combination / original read difference
+0x03CCB;FF;E0;E0;E0;other combination / original read difference
+0x03CCC;FF;08;08;08;other combination / original read difference
+0x03CCD;FF;C0;C0;C0;other combination / original read difference
+0x03CCE;FF;F2;F2;F2;other combination / original read difference
+0x03CCF;FF;F1;F1;F1;other combination / original read difference
+0x03CD0;FF;B8;B8;B8;other combination / original read difference
+0x03CD1;FF;F6;F6;F6;other combination / original read difference
+0x03CD2;FF;7C;7C;7C;other combination / original read difference
+0x03CD3;FF;21;21;21;other combination / original read difference
+0x03CD4;FF;F7;F7;F7;other combination / original read difference
+0x03CD5;FF;F2;F2;F2;other combination / original read difference
+0x03CD6;FF;1F;1F;1F;other combination / original read difference
+0x03CD7;FF;F8;F8;F8;other combination / original read difference
+0x03CD8;FF;04;04;04;other combination / original read difference
+0x03CD9;FF;F3;F3;F3;other combination / original read difference
+0x03CDA;FF;98;98;98;other combination / original read difference
+0x03CDB;FF;FE;FE;FE;other combination / original read difference
+0x03CDC;FF;0D;0D;0D;other combination / original read difference
+0x03CDD;FF;2B;2B;2B;other combination / original read difference
+0x03CDE;FF;F3;F3;F3;other combination / original read difference
+0x03CDF;FF;F4;F4;F4;other combination / original read difference
+0x03CE0;FF;05;05;05;other combination / original read difference
+0x03CE1;FF;F8;F8;F8;other combination / original read difference
+0x03CE2;FF;E1;E1;E1;other combination / original read difference
+0x03CE3;FF;05;05;05;other combination / original read difference
+0x03CE4;FF;F3;F3;F3;other combination / original read difference
+0x03CE5;FF;F6;F6;F6;other combination / original read difference
+0x03CE6;FF;09;09;09;other combination / original read difference
+0x03CE7;FF;F8;F8;F8;other combination / original read difference
+0x03CE8;FF;21;21;21;other combination / original read difference
+0x03CE9;FF;64;64;64;other combination / original read difference
+0x03CEA;FF;E1;E1;E1;other combination / original read difference
+0x03CEB;FF;07;07;07;other combination / original read difference
+0x03CEC;FF;F3;F3;F3;other combination / original read difference
+0x03CED;FF;F2;F2;F2;other combination / original read difference
+0x03CEE;FF;0D;0D;0D;other combination / original read difference
+0x03CEF;FF;F8;F8;F8;other combination / original read difference
+0x03CF0;FF;F7;F7;F7;other combination / original read difference
+0x03CF1;FF;F2;F2;F2;other combination / original read difference
+0x03CF2;FF;61;61;61;other combination / original read difference
+0x03CF3;FF;F8;F8;F8;other combination / original read difference
+0x03CF4;FF;F3;F3;F3;other combination / original read difference
+0x03CF5;FF;F2;F2;F2;other combination / original read difference
+0x03CF6;FF;11;11;11;other combination / original read difference
+0x03CF7;FF;F8;F8;F8;other combination / original read difference
+0x03CF8;FF;F7;F7;F7;other combination / original read difference
+0x03CF9;FF;F2;F2;F2;other combination / original read difference
+0x03CFA;FF;62;62;62;other combination / original read difference
+0x03CFB;FF;F8;F8;F8;other combination / original read difference
+0x03CFC;FF;F3;F3;F3;other combination / original read difference
+0x03CFD;FF;F2;F2;F2;other combination / original read difference
+0x03CFE;FF;15;15;15;other combination / original read difference
+0x03CFF;FF;F8;F8;F8;other combination / original read difference
+0x03DC0;FF;0D;0D;0D;other combination / original read difference
+0x03DC1;FF;2B;2B;2B;other combination / original read difference
+0x03DC2;FF;F3;F3;F3;other combination / original read difference
+0x03DC3;FF;F4;F4;F4;other combination / original read difference
+0x03DC4;FF;06;06;06;other combination / original read difference
+0x03DC5;FF;F8;F8;F8;other combination / original read difference
+0x03DC6;FF;E1;E1;E1;other combination / original read difference
+0x03DC7;FF;05;05;05;other combination / original read difference
+0x03DC8;FF;F3;F3;F3;other combination / original read difference
+0x03DC9;FF;F6;F6;F6;other combination / original read difference
+0x03DCA;FF;0A;0A;0A;other combination / original read difference
+0x03DCB;FF;F8;F8;F8;other combination / original read difference
+0x03DCC;FF;21;21;21;other combination / original read difference
+0x03DCD;FF;64;64;64;other combination / original read difference
+0x03DCE;FF;E1;E1;E1;other combination / original read difference
+0x03DCF;FF;07;07;07;other combination / original read difference
+0x03DD0;FF;F3;F3;F3;other combination / original read difference
+0x03DD1;FF;F2;F2;F2;other combination / original read difference
+0x03DD2;FF;0E;0E;0E;other combination / original read difference
+0x03DD3;FF;F8;F8;F8;other combination / original read difference
+0x03DD4;FF;F7;F7;F7;other combination / original read difference
+0x03DD5;FF;F2;F2;F2;other combination / original read difference
+0x03DD6;FF;61;61;61;other combination / original read difference
+0x03DD7;FF;F8;F8;F8;other combination / original read difference
+0x03DD8;FF;F3;F3;F3;other combination / original read difference
+0x03DD9;FF;F2;F2;F2;other combination / original read difference
+0x03DDA;FF;12;12;12;other combination / original read difference
+0x03DDB;FF;F8;F8;F8;other combination / original read difference
+0x03DDC;FF;F7;F7;F7;other combination / original read difference
+0x03DDD;FF;F2;F2;F2;other combination / original read difference
+0x03DDE;FF;62;62;62;other combination / original read difference
+0x03DDF;FF;F8;F8;F8;other combination / original read difference
+0x03DE0;FF;F3;F3;F3;other combination / original read difference
+0x03DE1;FF;F2;F2;F2;other combination / original read difference
+0x03DE2;FF;16;16;16;other combination / original read difference
+0x03DE3;FF;F8;F8;F8;other combination / original read difference
+0x03DE4;FF;F7;F7;F7;other combination / original read difference
+0x03DE5;FF;F2;F2;F2;other combination / original read difference
+0x03DE6;FF;63;63;63;other combination / original read difference
+0x03DE7;FF;F8;F8;F8;other combination / original read difference
+0x03DE8;FF;F3;F3;F3;other combination / original read difference
+0x03DE9;FF;F2;F2;F2;other combination / original read difference
+0x03DEA;FF;1A;1A;1A;other combination / original read difference
+0x03DEB;FF;F8;F8;F8;other combination / original read difference
+0x03DEC;FF;F7;F7;F7;other combination / original read difference
+0x03DED;FF;F2;F2;F2;other combination / original read difference
+0x03DEE;FF;64;64;64;other combination / original read difference
+0x03DEF;FF;F8;F8;F8;other combination / original read difference
+0x03DF0;FF;F3;F3;F3;other combination / original read difference
+0x03DF1;FF;F2;F2;F2;other combination / original read difference
+0x03DF2;FF;1E;1E;1E;other combination / original read difference
+0x03DF3;FF;F8;F8;F8;other combination / original read difference
+0x03DF4;FF;F7;F7;F7;other combination / original read difference
+0x03DF5;FF;F2;F2;F2;other combination / original read difference
+0x03DF6;FF;65;65;65;other combination / original read difference
+0x03DF7;FF;F8;F8;F8;other combination / original read difference
+0x03DF8;FF;9F;9F;9F;other combination / original read difference
+0x03DF9;FF;26;26;26;other combination / original read difference
+0x03DFA;FF;7E;7E;7E;other combination / original read difference
+0x03DFB;FF;30;30;30;other combination / original read difference
+0x03DFD;FF;30;30;30;other combination / original read difference
+0x03DFE;FF;8A;8A;8A;other combination / original read difference
+0x03DFF;FF;26;26;26;other combination / original read difference
+0x03EC0;FF;F3;F3;F3;other combination / original read difference
+0x03EC1;FF;F2;F2;F2;other combination / original read difference
+0x03EC2;FF;13;13;13;other combination / original read difference
+0x03EC3;FF;F8;F8;F8;other combination / original read difference
+0x03EC4;FF;F7;F7;F7;other combination / original read difference
+0x03EC5;FF;F2;F2;F2;other combination / original read difference
+0x03EC6;FF;63;63;63;other combination / original read difference
+0x03EC7;FF;F8;F8;F8;other combination / original read difference
+0x03EC8;FF;F3;F3;F3;other combination / original read difference
+0x03EC9;FF;F2;F2;F2;other combination / original read difference
+0x03ECA;FF;17;17;17;other combination / original read difference
+0x03ECB;FF;F8;F8;F8;other combination / original read difference
+0x03ECC;FF;F7;F7;F7;other combination / original read difference
+0x03ECD;FF;F2;F2;F2;other combination / original read difference
+0x03ECE;FF;64;64;64;other combination / original read difference
+0x03ECF;FF;F8;F8;F8;other combination / original read difference
+0x03ED0;FF;F3;F3;F3;other combination / original read difference
+0x03ED1;FF;F2;F2;F2;other combination / original read difference
+0x03ED2;FF;1B;1B;1B;other combination / original read difference
+0x03ED3;FF;F8;F8;F8;other combination / original read difference
+0x03ED4;FF;F7;F7;F7;other combination / original read difference
+0x03ED5;FF;F2;F2;F2;other combination / original read difference
+0x03ED6;FF;65;65;65;other combination / original read difference
+0x03ED7;FF;F8;F8;F8;other combination / original read difference
+0x03ED8;FF;9F;9F;9F;other combination / original read difference
+0x03ED9;FF;26;26;26;other combination / original read difference
+0x03EDA;FF;7E;7E;7E;other combination / original read difference
+0x03EDB;FF;30;30;30;other combination / original read difference
+0x03EDD;FF;30;30;30;other combination / original read difference
+0x03EDE;FF;8A;8A;8A;other combination / original read difference
+0x03EDF;FF;26;26;26;other combination / original read difference
+0x03EE0;FF;02;02;02;other combination / original read difference
+0x03EE1;FF;D0;D0;D0;other combination / original read difference
+0x03EE2;FF;0A;0A;0A;other combination / original read difference
+0x03EE3;FF;B9;B9;B9;other combination / original read difference
+0x03EE4;FF;C0;C0;C0;other combination / original read difference
+0x03EE5;FF;C0;C0;C0;other combination / original read difference
+0x03EE6;FF;E6;E6;E6;other combination / original read difference
+0x03EE7;FF;F1;F1;F1;other combination / original read difference
+0x03EE8;FF;00;00;00;other combination / original read difference
+0x03EE9;FF;20;20;20;other combination / original read difference
+0x03EEA;FF;74;74;74;other combination / original read difference
+0x03EEB;FF;F1;F1;F1;other combination / original read difference
+0x03EEC;FF;B8;B8;B8;other combination / original read difference
+0x03EED;FF;F7;F7;F7;other combination / original read difference
+0x03EEE;FF;D1;D1;D1;other combination / original read difference
+0x03EEF;FF;20;20;20;other combination / original read difference
+0x03EF0;FF;8A;8A;8A;other combination / original read difference
+0x03EF1;FF;27;27;27;other combination / original read difference
+0x03EF2;FF;02;02;02;other combination / original read difference
+0x03EF3;FF;A0;A0;A0;other combination / original read difference
+0x03EF4;FF;AF;AF;AF;other combination / original read difference
+0x03EF5;FF;27;27;27;other combination / original read difference
+0x03EF6;FF;7F;7F;7F;other combination / original read difference
+0x03EF7;FF;CD;CD;CD;other combination / original read difference
+0x03EF8;FF;F2;F2;F2;other combination / original read difference
+0x03EF9;FF;F7;F7;F7;other combination / original read difference
+0x03EFA;FF;02;02;02;other combination / original read difference
+0x03EFB;FF;81;81;81;other combination / original read difference
+0x03EFC;FF;0D;0D;0D;other combination / original read difference
+0x03EFD;FF;00;00;00;other combination / original read difference
+0x03EFE;FF;FC;FC;FC;other combination / original read difference
+0x03EFF;FF;08;08;08;other combination / original read difference
+0x03FC0;FF;1F;1F;1F;other combination / original read difference
+0x03FC1;FF;E0;E0;E0;other combination / original read difference
+0x03FC2;FF;0A;0A;0A;other combination / original read difference
+0x03FC3;FF;BD;BD;BD;other combination / original read difference
+0x03FC4;FF;80;80;80;other combination / original read difference
+0x03FC5;FF;80;80;80;other combination / original read difference
+0x03FC6;FF;0D;0D;0D;other combination / original read difference
+0x03FC7;FF;0F;0F;0F;other combination / original read difference
+0x03FC8;FF;81;81;81;other combination / original read difference
+0x03FC9;FF;10;10;10;other combination / original read difference
+0x03FCA;FF;06;06;06;other combination / original read difference
+0x03FCB;FF;F1;F1;F1;other combination / original read difference
+0x03FCC;FF;D4;D4;D4;other combination / original read difference
+0x03FCD;FF;30;30;30;other combination / original read difference
+0x03FCE;FF;F2;F2;F2;other combination / original read difference
+0x03FCF;FF;F0;F0;F0;other combination / original read difference
+0x03FD0;FF;82;82;82;other combination / original read difference
+0x03FD1;FF;FE;FE;FE;other combination / original read difference
+0x03FD2;FF;04;04;04;other combination / original read difference
+0x03FD3;FF;F1;F1;F1;other combination / original read difference
+0x03FD4;FF;82;82;82;other combination / original read difference
+0x03FD5;FF;FE;FE;FE;other combination / original read difference
+0x03FD6;FF;81;81;81;other combination / original read difference
+0x03FD7;FF;00;00;00;other combination / original read difference
+0x03FD8;FF;02;02;02;other combination / original read difference
+0x03FD9;FF;F0;F0;F0;other combination / original read difference
+0x03FDA;FF;52;52;52;other combination / original read difference
+0x03FDB;FF;FE;FE;FE;other combination / original read difference
+0x03FDC;FF;40;40;40;other combination / original read difference
+0x03FDD;FF;01;01;01;other combination / original read difference
+0x03FDE;FF;8D;8D;8D;other combination / original read difference
+0x03FDF;FF;03;03;03;other combination / original read difference
+0x03FE0;FF;1E;1E;1E;other combination / original read difference
+0x03FE1;FF;E0;E0;E0;other combination / original read difference
+0x03FE2;FF;0A;0A;0A;other combination / original read difference
+0x03FE3;FF;BD;BD;BD;other combination / original read difference
+0x03FE4;FF;80;80;80;other combination / original read difference
+0x03FE5;FF;80;80;80;other combination / original read difference
+0x03FE6;FF;FC;FC;FC;other combination / original read difference
+0x03FE7;FF;08;08;08;other combination / original read difference
+0x03FE8;FF;FB;FB;FB;other combination / original read difference
+0x03FE9;FF;88;88;88;other combination / original read difference
+0x03FEA;FF;C6;C6;C6;other combination / original read difference
+0x03FEB;FF;08;08;08;other combination / original read difference
+0x03FEC;FF;34;34;34;other combination / original read difference
+0x03FED;FF;F9;F9;F9;other combination / original read difference
+0x03FEE;FF;CC;CC;CC;other combination / original read difference
+0x03FEF;FF;00;00;00;other combination / original read difference
+0x03FF0;FF;F3;F3;F3;other combination / original read difference
+0x03FF1;FF;F0;F0;F0;other combination / original read difference
+0x03FF2;FF;B2;B2;B2;other combination / original read difference
+0x03FF3;FF;FE;FE;FE;other combination / original read difference
+0x03FF4;FF;9A;9A;9A;other combination / original read difference
+0x03FF5;FF;26;26;26;other combination / original read difference
+0x03FF6;FF;0A;0A;0A;other combination / original read difference
+0x03FF7;FF;00;00;00;other combination / original read difference
+0x03FF8;FF;C2;C2;C2;other combination / original read difference
+0x03FF9;FF;F1;F1;F1;other combination / original read difference
+0x03FFA;FF;AF;AF;AF;other combination / original read difference
+0x03FFB;FF;E6;E6;E6;other combination / original read difference
+0x03FFC;FF;48;48;48;other combination / original read difference
+0x03FFD;FF;13;13;13;other combination / original read difference
+0x03FFE;FF;9D;9D;9D;other combination / original read difference
+0x03FFF;FF;58;58;58;other combination / original read difference
+0x04000;FF;E4;E4;E4;other combination / original read difference
+0x04001;FF;01;01;01;other combination / original read difference
+0x04002;FF;4F;4F;4F;other combination / original read difference
+0x04003;FF;E6;E6;E6;other combination / original read difference
+0x04004;FF;09;09;09;other combination / original read difference
+0x04005;FF;21;21;21;other combination / original read difference
+0x04006;FF;F7;F7;F7;other combination / original read difference
+0x04007;FF;F2;F2;F2;other combination / original read difference
+0x04008;FF;AF;AF;AF;other combination / original read difference
+0x04009;FF;E6;E6;E6;other combination / original read difference
+0x0400A;FF;0D;0D;0D;other combination / original read difference
+0x0400B;FF;52;52;52;other combination / original read difference
+0x0400C;FF;AA;AA;AA;other combination / original read difference
+0x0400D;FF;D8;D8;D8;other combination / original read difference
+0x0400E;FF;47;47;47;other combination / original read difference
+0x0400F;FF;A0;A0;A0;other combination / original read difference
+0x04010;FF;AA;AA;AA;other combination / original read difference
+0x04011;FF;D8;D8;D8;other combination / original read difference
+0x04012;FF;45;45;45;other combination / original read difference
+0x04013;FF;90;90;90;other combination / original read difference
+0x04014;FF;AA;AA;AA;other combination / original read difference
+0x04015;FF;28;28;28;other combination / original read difference
+0x04016;FF;38;38;38;other combination / original read difference
+0x04017;FF;00;00;00;other combination / original read difference
+0x04018;FF;8A;8A;8A;other combination / original read difference
+0x04019;FF;28;28;28;other combination / original read difference
+0x0401A;FF;21;21;21;other combination / original read difference
+0x0401B;FF;30;30;30;other combination / original read difference
+0x0401C;FF;C2;C2;C2;other combination / original read difference
+0x0401D;FF;F1;F1;F1;other combination / original read difference
+0x0401E;FF;AF;AF;AF;other combination / original read difference
+0x0401F;FF;E6;E6;E6;other combination / original read difference
+0x04020;FF;AA;AA;AA;other combination / original read difference
+0x04021;FF;28;28;28;other combination / original read difference
+0x04022;FF;0C;0C;0C;other combination / original read difference
+0x04023;FF;60;60;60;other combination / original read difference
+0x04024;FF;43;43;43;other combination / original read difference
+0x04025;FF;F2;F2;F2;other combination / original read difference
+0x04026;FF;4F;4F;4F;other combination / original read difference
+0x04027;FF;E6;E6;E6;other combination / original read difference
+0x04028;FF;8D;8D;8D;other combination / original read difference
+0x04029;FF;12;12;12;other combination / original read difference
+0x0402A;FF;49;49;49;other combination / original read difference
+0x0402B;FF;03;03;03;other combination / original read difference
+0x0402C;FF;2D;2D;2D;other combination / original read difference
+0x0402D;FF;10;10;10;other combination / original read difference
+0x0402E;FF;F2;F2;F2;other combination / original read difference
+0x0402F;FF;F2;F2;F2;other combination / original read difference
+0x04030;FF;B2;B2;B2;other combination / original read difference
+0x04031;FF;E6;E6;E6;other combination / original read difference
+0x04032;FF;76;76;76;other combination / original read difference
+0x04033;FF;F2;F2;F2;other combination / original read difference
+0x04034;FF;08;08;08;other combination / original read difference
+0x04035;FF;00;00;00;other combination / original read difference
+0x04036;FF;F6;F6;F6;other combination / original read difference
+0x04037;FF;F2;F2;F2;other combination / original read difference
+0x04038;FF;B2;B2;B2;other combination / original read difference
+0x04039;FF;E6;E6;E6;other combination / original read difference
+0x0403A;FF;0D;0D;0D;other combination / original read difference
+0x0403B;FF;09;09;09;other combination / original read difference
+0x0403C;FF;47;47;47;other combination / original read difference
+0x0403D;FF;F0;F0;F0;other combination / original read difference
+0x0403E;FF;28;28;28;other combination / original read difference
+0x0403F;FF;00;00;00;other combination / original read difference
+0x04101;FF;00;00;00;other combination / original read difference
+0x04102;FF;02;02;02;other combination / original read difference
+0x04103;FF;06;06;06;other combination / original read difference
+0x04104;FF;1E;1E;1E;other combination / original read difference
+0x04106;FF;3D;3D;3D;other combination / original read difference
+0x04107;FF;FD;FD;FD;other combination / original read difference
+0x04108;FF;B7;B7;B7;other combination / original read difference
+0x04109;FF;48;48;48;other combination / original read difference
+0x0410A;FF;B7;B7;B7;other combination / original read difference
+0x0410B;FF;B7;B7;B7;other combination / original read difference
+0x0410C;FF;CB;CB;CB;other combination / original read difference
+0x0410D;FF;00;00;00;other combination / original read difference
+0x0410E;FF;FB;FB;FB;other combination / original read difference
+0x0410F;FF;88;88;88;other combination / original read difference
+0x04110;FF;88;88;88;other combination / original read difference
+0x04111;FF;60;60;60;other combination / original read difference
+0x04112;FF;88;88;88;other combination / original read difference
+0x04113;FF;70;70;70;other combination / original read difference
+0x04114;FF;88;88;88;other combination / original read difference
+0x04115;FF;80;80;80;other combination / original read difference
+0x04116;FF;88;88;88;other combination / original read difference
+0x04117;FF;90;90;90;other combination / original read difference
+0x04118;FF;8A;8A;8A;other combination / original read difference
+0x04119;FF;1B;1B;1B;other combination / original read difference
+0x0411A;FF;02;02;02;other combination / original read difference
+0x0411B;FF;00;00;00;other combination / original read difference
+0x0411C;FF;8A;8A;8A;other combination / original read difference
+0x0411D;FF;09;09;09;other combination / original read difference
+0x0411E;FF;66;66;66;other combination / original read difference
+0x0411F;FF;10;10;10;other combination / original read difference
+0x04120;FF;0E;0E;0E;other combination / original read difference
+0x04121;FF;1B;1B;1B;other combination / original read difference
+0x04122;FF;F2;F2;F2;other combination / original read difference
+0x04123;FF;FC;FC;FC;other combination / original read difference
+0x04124;FF;F0;F0;F0;other combination / original read difference
+0x04125;FF;E0;E0;E0;other combination / original read difference
+0x04126;FF;C2;C2;C2;other combination / original read difference
+0x04127;FF;FD;FD;FD;other combination / original read difference
+0x04128;FF;4E;4E;4E;other combination / original read difference
+0x04129;FF;E2;E2;E2;other combination / original read difference
+0x0412A;FF;DA;DA;DA;other combination / original read difference
+0x0412B;FF;01;01;01;other combination / original read difference
+0x0412C;FF;06;06;06;other combination / original read difference
+0x0412D;FF;C1;C1;C1;other combination / original read difference
+0x0412E;FF;F6;F6;F6;other combination / original read difference
+0x0412F;FF;F4;F4;F4;other combination / original read difference
+0x04130;FF;EE;EE;EE;other combination / original read difference
+0x04131;FF;E1;E1;E1;other combination / original read difference
+0x04132;FF;E6;E6;E6;other combination / original read difference
+0x04133;FF;FC;FC;FC;other combination / original read difference
+0x04134;FF;B2;B2;B2;other combination / original read difference
+0x04135;FF;07;07;07;other combination / original read difference
+0x04136;FF;C2;C2;C2;other combination / original read difference
+0x04137;FF;FD;FD;FD;other combination / original read difference
+0x04138;FF;54;54;54;other combination / original read difference
+0x04139;FF;E2;E2;E2;other combination / original read difference
+0x0413A;FF;DA;DA;DA;other combination / original read difference
+0x0413B;FF;01;01;01;other combination / original read difference
+0x0413C;FF;64;64;64;other combination / original read difference
+0x0413D;FF;C2;C2;C2;other combination / original read difference
+0x0413E;FF;E6;E6;E6;other combination / original read difference
+0x0413F;FF;FC;FC;FC;other combination / original read difference
+0x04200;FF;F2;F2;F2;other combination / original read difference
+0x04201;FF;FD;FD;FD;other combination / original read difference
+0x04202;FF;02;02;02;other combination / original read difference
+0x04203;FF;E0;E0;E0;other combination / original read difference
+0x04204;FF;DA;DA;DA;other combination / original read difference
+0x04205;FF;01;01;01;other combination / original read difference
+0x04206;FF;B4;B4;B4;other combination / original read difference
+0x04207;FF;C2;C2;C2;other combination / original read difference
+0x04208;FF;E6;E6;E6;other combination / original read difference
+0x04209;FF;FC;FC;FC;other combination / original read difference
+0x0420A;FF;75;75;75;other combination / original read difference
+0x0420B;FF;07;07;07;other combination / original read difference
+0x0420C;FF;C2;C2;C2;other combination / original read difference
+0x0420D;FF;FD;FD;FD;other combination / original read difference
+0x0420E;FF;53;53;53;other combination / original read difference
+0x0420F;FF;E2;E2;E2;other combination / original read difference
+0x04210;FF;DA;DA;DA;other combination / original read difference
+0x04211;FF;01;01;01;other combination / original read difference
+0x04212;FF;54;54;54;other combination / original read difference
+0x04213;FF;C3;C3;C3;other combination / original read difference
+0x04214;FF;E6;E6;E6;other combination / original read difference
+0x04215;FF;FC;FC;FC;other combination / original read difference
+0x04216;FF;BE;BE;BE;other combination / original read difference
+0x04217;FF;0F;0F;0F;other combination / original read difference
+0x04218;FF;DA;DA;DA;other combination / original read difference
+0x04219;FF;01;01;01;other combination / original read difference
+0x0421A;FF;DE;DE;DE;other combination / original read difference
+0x0421B;FF;C3;C3;C3;other combination / original read difference
+0x0421C;FF;C0;C0;C0;other combination / original read difference
+0x0421D;FF;86;86;86;other combination / original read difference
+0x0421E;FF;0D;0D;0D;other combination / original read difference
+0x0421F;FF;59;59;59;other combination / original read difference
+0x04220;FF;E6;E6;E6;other combination / original read difference
+0x04221;FF;FC;FC;FC;other combination / original read difference
+0x04222;FF;98;98;98;other combination / original read difference
+0x04223;FF;0A;0A;0A;other combination / original read difference
+0x04224;FF;F2;F2;F2;other combination / original read difference
+0x04225;FF;FD;FD;FD;other combination / original read difference
+0x04226;FF;02;02;02;other combination / original read difference
+0x04227;FF;E0;E0;E0;other combination / original read difference
+0x04228;FF;DA;DA;DA;other combination / original read difference
+0x04229;FF;01;01;01;other combination / original read difference
+0x0422A;FF;B4;B4;B4;other combination / original read difference
+0x0422B;FF;C2;C2;C2;other combination / original read difference
+0x0422C;FF;E6;E6;E6;other combination / original read difference
+0x0422D;FF;FC;FC;FC;other combination / original read difference
+0x0422E;FF;72;72;72;other combination / original read difference
+0x0422F;FF;07;07;07;other combination / original read difference
+0x04230;FF;C2;C2;C2;other combination / original read difference
+0x04231;FF;FD;FD;FD;other combination / original read difference
+0x04232;FF;53;53;53;other combination / original read difference
+0x04233;FF;E2;E2;E2;other combination / original read difference
+0x04234;FF;DA;DA;DA;other combination / original read difference
+0x04235;FF;01;01;01;other combination / original read difference
+0x04236;FF;54;54;54;other combination / original read difference
+0x04237;FF;C3;C3;C3;other combination / original read difference
+0x04238;FF;E6;E6;E6;other combination / original read difference
+0x04239;FF;FC;FC;FC;other combination / original read difference
+0x0423A;FF;B6;B6;B6;other combination / original read difference
+0x0423B;FF;0F;0F;0F;other combination / original read difference
+0x0423C;FF;DA;DA;DA;other combination / original read difference
+0x0423D;FF;01;01;01;other combination / original read difference
+0x0423E;FF;DE;DE;DE;other combination / original read difference
+0x0423F;FF;C3;C3;C3;other combination / original read difference
+0x04300;FF;F6;F6;F6;other combination / original read difference
+0x04301;FF;8E;8E;8E;other combination / original read difference
+0x04302;FF;0A;0A;0A;other combination / original read difference
+0x04303;FF;E1;E1;E1;other combination / original read difference
+0x04304;FF;DB;DB;DB;other combination / original read difference
+0x04305;FF;00;00;00;other combination / original read difference
+0x04306;FF;E6;E6;E6;other combination / original read difference
+0x04307;FF;F4;F4;F4;other combination / original read difference
+0x04308;FF;00;00;00;other combination / original read difference
+0x04309;FF;08;08;08;other combination / original read difference
+0x0430A;FF;F6;F6;F6;other combination / original read difference
+0x0430B;FF;F4;F4;F4;other combination / original read difference
+0x0430C;FF;FC;FC;FC;other combination / original read difference
+0x0430D;FF;E0;E0;E0;other combination / original read difference
+0x0430E;FF;F6;F6;F6;other combination / original read difference
+0x0430F;FF;8E;8E;8E;other combination / original read difference
+0x04310;FF;0A;0A;0A;other combination / original read difference
+0x04311;FF;E1;E1;E1;other combination / original read difference
+0x04312;FF;F6;F6;F6;other combination / original read difference
+0x04313;FF;8E;8E;8E;other combination / original read difference
+0x04314;FF;F2;F2;F2;other combination / original read difference
+0x04315;FF;E0;E0;E0;other combination / original read difference
+0x04316;FF;F6;F6;F6;other combination / original read difference
+0x04317;FF;8E;8E;8E;other combination / original read difference
+0x04318;FF;FA;FA;FA;other combination / original read difference
+0x04319;FF;E0;E0;E0;other combination / original read difference
+0x0431A;FF;F6;F6;F6;other combination / original read difference
+0x0431B;FF;8E;8E;8E;other combination / original read difference
+0x0431C;FF;FE;FE;FE;other combination / original read difference
+0x0431D;FF;E0;E0;E0;other combination / original read difference
+0x0431E;FF;F7;F7;F7;other combination / original read difference
+0x0431F;FF;8E;8E;8E;other combination / original read difference
+0x04320;FF;8E;8E;8E;other combination / original read difference
+0x04321;FF;E2;E2;E2;other combination / original read difference
+0x04322;FF;F6;F6;F6;other combination / original read difference
+0x04323;FF;8E;8E;8E;other combination / original read difference
+0x04324;FF;EC;EC;EC;other combination / original read difference
+0x04325;FF;E0;E0;E0;other combination / original read difference
+0x04326;FF;F6;F6;F6;other combination / original read difference
+0x04327;FF;8E;8E;8E;other combination / original read difference
+0x04328;FF;44;44;44;other combination / original read difference
+0x04329;FF;F7;F7;F7;other combination / original read difference
+0x0432A;FF;F6;F6;F6;other combination / original read difference
+0x0432B;FF;8E;8E;8E;other combination / original read difference
+0x0432C;FF;40;40;40;other combination / original read difference
+0x0432D;FF;F7;F7;F7;other combination / original read difference
+0x0432E;FF;F6;F6;F6;other combination / original read difference
+0x0432F;FF;8E;8E;8E;other combination / original read difference
+0x04330;FF;42;42;42;other combination / original read difference
+0x04331;FF;F7;F7;F7;other combination / original read difference
+0x04332;FF;F6;F6;F6;other combination / original read difference
+0x04333;FF;8E;8E;8E;other combination / original read difference
+0x04334;FF;00;00;00;other combination / original read difference
+0x04335;FF;E1;E1;E1;other combination / original read difference
+0x04336;FF;F6;F6;F6;other combination / original read difference
+0x04337;FF;8E;8E;8E;other combination / original read difference
+0x04338;FF;02;02;02;other combination / original read difference
+0x04339;FF;E1;E1;E1;other combination / original read difference
+0x0433A;FF;F6;F6;F6;other combination / original read difference
+0x0433B;FF;8E;8E;8E;other combination / original read difference
+0x0433C;FF;04;04;04;other combination / original read difference
+0x0433D;FF;E1;E1;E1;other combination / original read difference
+0x0433E;FF;F6;F6;F6;other combination / original read difference
+0x0433F;FF;8E;8E;8E;other combination / original read difference
+0x04400;FF;DA;DA;DA;other combination / original read difference
+0x04401;FF;01;01;01;other combination / original read difference
+0x04402;FF;6A;6A;6A;other combination / original read difference
+0x04403;FF;BF;BF;BF;other combination / original read difference
+0x04404;FF;F6;F6;F6;other combination / original read difference
+0x04405;FF;F4;F4;F4;other combination / original read difference
+0x04406;FF;3E;3E;3E;other combination / original read difference
+0x04407;FF;F7;F7;F7;other combination / original read difference
+0x04408;FF;DB;DB;DB;other combination / original read difference
+0x04409;FF;00;00;00;other combination / original read difference
+0x0440A;FF;E7;E7;E7;other combination / original read difference
+0x0440B;FF;F8;F8;F8;other combination / original read difference
+0x0440C;FF;18;18;18;other combination / original read difference
+0x0440D;FF;00;00;00;other combination / original read difference
+0x0440E;FF;C2;C2;C2;other combination / original read difference
+0x0440F;FF;F5;F5;F5;other combination / original read difference
+0x04410;FF;2C;2C;2C;other combination / original read difference
+0x04411;FF;F8;F8;F8;other combination / original read difference
+0x04412;FF;E4;E4;E4;other combination / original read difference
+0x04413;FF;85;85;85;other combination / original read difference
+0x04414;FF;3F;3F;3F;other combination / original read difference
+0x04415;FF;F8;F8;F8;other combination / original read difference
+0x04416;FF;F3;F3;F3;other combination / original read difference
+0x04417;FF;F8;F8;F8;other combination / original read difference
+0x04418;FF;2C;2C;2C;other combination / original read difference
+0x04419;FF;F8;F8;F8;other combination / original read difference
+0x0441A;FF;09;09;09;other combination / original read difference
+0x0441B;FF;81;81;81;other combination / original read difference
+0x0441C;FF;67;67;67;other combination / original read difference
+0x0441D;FF;F8;F8;F8;other combination / original read difference
+0x0441E;FF;0F;0F;0F;other combination / original read difference
+0x0441F;FF;00;00;00;other combination / original read difference
+0x04420;FF;F7;F7;F7;other combination / original read difference
+0x04421;FF;F8;F8;F8;other combination / original read difference
+0x04422;FF;2C;2C;2C;other combination / original read difference
+0x04423;FF;F8;F8;F8;other combination / original read difference
+0x04424;FF;43;43;43;other combination / original read difference
+0x04425;FF;F8;F8;F8;other combination / original read difference
+0x04426;FF;2B;2B;2B;other combination / original read difference
+0x04427;FF;F8;F8;F8;other combination / original read difference
+0x04428;FF;3D;3D;3D;other combination / original read difference
+0x04429;FF;08;08;08;other combination / original read difference
+0x0442A;FF;7F;7F;7F;other combination / original read difference
+0x0442B;FF;26;26;26;other combination / original read difference
+0x0442C;FF;F3;F3;F3;other combination / original read difference
+0x0442D;FF;FA;FA;FA;other combination / original read difference
+0x0442E;FF;2B;2B;2B;other combination / original read difference
+0x0442F;FF;F8;F8;F8;other combination / original read difference
+0x04430;FF;09;09;09;other combination / original read difference
+0x04431;FF;A1;A1;A1;other combination / original read difference
+0x04432;FF;67;67;67;other combination / original read difference
+0x04433;FF;FA;FA;FA;other combination / original read difference
+0x04434;FF;0F;0F;0F;other combination / original read difference
+0x04435;FF;00;00;00;other combination / original read difference
+0x04436;FF;F7;F7;F7;other combination / original read difference
+0x04437;FF;FA;FA;FA;other combination / original read difference
+0x04438;FF;2B;2B;2B;other combination / original read difference
+0x04439;FF;F8;F8;F8;other combination / original read difference
+0x0443A;FF;E0;E0;E0;other combination / original read difference
+0x0443B;FF;24;24;24;other combination / original read difference
+0x0443C;FF;F6;F6;F6;other combination / original read difference
+0x0443D;FF;F4;F4;F4;other combination / original read difference
+0x0443E;FF;06;06;06;other combination / original read difference
+0x0443F;FF;F7;F7;F7;other combination / original read difference
+0x04500;FF;F6;F6;F6;other combination / original read difference
+0x04501;FF;F5;F5;F5;other combination / original read difference
+0x04502;FF;F4;F4;F4;other combination / original read difference
+0x04503;FF;E0;E0;E0;other combination / original read difference
+0x04504;FF;EA;EA;EA;other combination / original read difference
+0x04505;FF;00;00;00;other combination / original read difference
+0x04506;FF;1A;1A;1A;other combination / original read difference
+0x04507;FF;46;46;46;other combination / original read difference
+0x04508;FF;E6;E6;E6;other combination / original read difference
+0x04509;FF;FC;FC;FC;other combination / original read difference
+0x0450A;FF;A8;A8;A8;other combination / original read difference
+0x0450B;FF;08;08;08;other combination / original read difference
+0x0450C;FF;C2;C2;C2;other combination / original read difference
+0x0450D;FF;FD;FD;FD;other combination / original read difference
+0x0450E;FF;5A;5A;5A;other combination / original read difference
+0x0450F;FF;E2;E2;E2;other combination / original read difference
+0x04510;FF;DA;DA;DA;other combination / original read difference
+0x04511;FF;01;01;01;other combination / original read difference
+0x04512;FF;64;64;64;other combination / original read difference
+0x04513;FF;C2;C2;C2;other combination / original read difference
+0x04514;FF;E6;E6;E6;other combination / original read difference
+0x04515;FF;FC;FC;FC;other combination / original read difference
+0x04516;FF;B1;B1;B1;other combination / original read difference
+0x04517;FF;08;08;08;other combination / original read difference
+0x04518;FF;C2;C2;C2;other combination / original read difference
+0x04519;FF;FD;FD;FD;other combination / original read difference
+0x0451A;FF;58;58;58;other combination / original read difference
+0x0451B;FF;E2;E2;E2;other combination / original read difference
+0x0451C;FF;DA;DA;DA;other combination / original read difference
+0x0451D;FF;01;01;01;other combination / original read difference
+0x0451E;FF;54;54;54;other combination / original read difference
+0x0451F;FF;C3;C3;C3;other combination / original read difference
+0x04520;FF;E6;E6;E6;other combination / original read difference
+0x04521;FF;FC;FC;FC;other combination / original read difference
+0x04522;FF;48;48;48;other combination / original read difference
+0x04523;FF;14;14;14;other combination / original read difference
+0x04524;FF;DA;DA;DA;other combination / original read difference
+0x04525;FF;01;01;01;other combination / original read difference
+0x04526;FF;DE;DE;DE;other combination / original read difference
+0x04527;FF;C3;C3;C3;other combination / original read difference
+0x04528;FF;F7;F7;F7;other combination / original read difference
+0x04529;FF;F8;F8;F8;other combination / original read difference
+0x0452A;FF;8E;8E;8E;other combination / original read difference
+0x0452B;FF;E2;E2;E2;other combination / original read difference
+0x0452C;FF;E6;E6;E6;other combination / original read difference
+0x0452D;FF;FC;FC;FC;other combination / original read difference
+0x0452E;FF;2E;2E;2E;other combination / original read difference
+0x0452F;FF;08;08;08;other combination / original read difference
+0x04530;FF;C2;C2;C2;other combination / original read difference
+0x04531;FF;FD;FD;FD;other combination / original read difference
+0x04532;FF;4E;4E;4E;other combination / original read difference
+0x04533;FF;E2;E2;E2;other combination / original read difference
+0x04534;FF;DA;DA;DA;other combination / original read difference
+0x04535;FF;01;01;01;other combination / original read difference
+0x04536;FF;64;64;64;other combination / original read difference
+0x04537;FF;C2;C2;C2;other combination / original read difference
+0x04538;FF;E6;E6;E6;other combination / original read difference
+0x04539;FF;FC;FC;FC;other combination / original read difference
+0x0453A;FF;BA;BA;BA;other combination / original read difference
+0x0453B;FF;12;12;12;other combination / original read difference
+0x0453C;FF;DA;DA;DA;other combination / original read difference
+0x0453D;FF;01;01;01;other combination / original read difference
+0x0453E;FF;A8;A8;A8;other combination / original read difference
+0x0453F;FF;C3;C3;C3;other combination / original read difference
+0x04600;FF;E6;E6;E6;other combination / original read difference
+0x04601;FF;E0;E0;E0;other combination / original read difference
+0x04602;FF;DA;DA;DA;other combination / original read difference
+0x04603;FF;01;01;01;other combination / original read difference
+0x04604;FF;46;46;46;other combination / original read difference
+0x04605;FF;BF;BF;BF;other combination / original read difference
+0x04606;FF;F6;F6;F6;other combination / original read difference
+0x04607;FF;F4;F4;F4;other combination / original read difference
+0x04608;FF;E6;E6;E6;other combination / original read difference
+0x04609;FF;E0;E0;E0;other combination / original read difference
+0x0460A;FF;F0;F0;F0;other combination / original read difference
+0x0460B;FF;C4;C4;C4;other combination / original read difference
+0x0460C;FF;C2;C2;C2;other combination / original read difference
+0x0460D;FF;FD;FD;FD;other combination / original read difference
+0x0460E;FF;9C;9C;9C;other combination / original read difference
+0x0460F;FF;F6;F6;F6;other combination / original read difference
+0x04610;FF;5C;5C;5C;other combination / original read difference
+0x04611;FF;8D;8D;8D;other combination / original read difference
+0x04612;FF;DA;DA;DA;other combination / original read difference
+0x04613;FF;01;01;01;other combination / original read difference
+0x04614;FF;DE;DE;DE;other combination / original read difference
+0x04615;FF;C0;C0;C0;other combination / original read difference
+0x04616;FF;F6;F6;F6;other combination / original read difference
+0x04617;FF;F4;F4;F4;other combination / original read difference
+0x04618;FF;E6;E6;E6;other combination / original read difference
+0x04619;FF;E0;E0;E0;other combination / original read difference
+0x0461A;FF;F2;F2;F2;other combination / original read difference
+0x0461B;FF;F4;F4;F4;other combination / original read difference
+0x0461C;FF;E6;E6;E6;other combination / original read difference
+0x0461D;FF;E0;E0;E0;other combination / original read difference
+0x0461E;FF;42;42;42;other combination / original read difference
+0x0461F;FF;F4;F4;F4;other combination / original read difference
+0x04620;FF;26;26;26;other combination / original read difference
+0x04621;FF;02;02;02;other combination / original read difference
+0x04622;FF;9D;9D;9D;other combination / original read difference
+0x04623;FF;06;06;06;other combination / original read difference
+0x04624;FF;F2;F2;F2;other combination / original read difference
+0x04625;FF;F5;F5;F5;other combination / original read difference
+0x04626;FF;26;26;26;other combination / original read difference
+0x04627;FF;02;02;02;other combination / original read difference
+0x04628;FF;F6;F6;F6;other combination / original read difference
+0x04629;FF;F5;F5;F5;other combination / original read difference
+0x0462A;FF;E6;E6;E6;other combination / original read difference
+0x0462B;FF;E0;E0;E0;other combination / original read difference
+0x0462C;FF;8F;8F;8F;other combination / original read difference
+0x0462D;FF;1B;1B;1B;other combination / original read difference
+0x0462E;FF;0D;0D;0D;other combination / original read difference
+0x0462F;FF;01;01;01;other combination / original read difference
+0x04630;FF;8E;8E;8E;other combination / original read difference
+0x04631;FF;1B;1B;1B;other combination / original read difference
+0x04632;FF;8A;8A;8A;other combination / original read difference
+0x04633;FF;26;26;26;other combination / original read difference
+0x04634;FF;1C;1C;1C;other combination / original read difference
+0x04635;FF;30;30;30;other combination / original read difference
+0x04636;FF;F2;F2;F2;other combination / original read difference
+0x04637;FF;F4;F4;F4;other combination / original read difference
+0x04638;FF;12;12;12;other combination / original read difference
+0x04639;FF;E1;E1;E1;other combination / original read difference
+0x0463A;FF;46;46;46;other combination / original read difference
+0x0463B;FF;F4;F4;F4;other combination / original read difference
+0x0463E;FF;9D;9D;9D;other combination / original read difference
+0x0463F;FF;08;08;08;other combination / original read difference
+0x04700;FF;F2;F2;F2;other combination / original read difference
+0x04701;FF;FD;FD;FD;other combination / original read difference
+0x04702;FF;26;26;26;other combination / original read difference
+0x04703;FF;E1;E1;E1;other combination / original read difference
+0x04704;FF;DA;DA;DA;other combination / original read difference
+0x04705;FF;01;01;01;other combination / original read difference
+0x04706;FF;10;10;10;other combination / original read difference
+0x04707;FF;C0;C0;C0;other combination / original read difference
+0x04708;FF;F6;F6;F6;other combination / original read difference
+0x04709;FF;F4;F4;F4;other combination / original read difference
+0x0470A;FF;24;24;24;other combination / original read difference
+0x0470B;FF;E1;E1;E1;other combination / original read difference
+0x0470C;FF;42;42;42;other combination / original read difference
+0x0470D;FF;F4;F4;F4;other combination / original read difference
+0x0470E;FF;42;42;42;other combination / original read difference
+0x0470F;FF;F7;F7;F7;other combination / original read difference
+0x04710;FF;9D;9D;9D;other combination / original read difference
+0x04711;FF;03;03;03;other combination / original read difference
+0x04712;FF;F6;F6;F6;other combination / original read difference
+0x04713;FF;8E;8E;8E;other combination / original read difference
+0x04714;FF;24;24;24;other combination / original read difference
+0x04715;FF;E1;E1;E1;other combination / original read difference
+0x04716;FF;0D;0D;0D;other combination / original read difference
+0x04717;FF;1D;1D;1D;other combination / original read difference
+0x04718;FF;F2;F2;F2;other combination / original read difference
+0x04719;FF;F4;F4;F4;other combination / original read difference
+0x0471A;FF;24;24;24;other combination / original read difference
+0x0471B;FF;E1;E1;E1;other combination / original read difference
+0x0471C;FF;F6;F6;F6;other combination / original read difference
+0x0471D;FF;F4;F4;F4;other combination / original read difference
+0x0471E;FF;42;42;42;other combination / original read difference
+0x0471F;FF;F7;F7;F7;other combination / original read difference
+0x04720;FF;0D;0D;0D;other combination / original read difference
+0x04721;FF;18;18;18;other combination / original read difference
+0x04722;FF;F2;F2;F2;other combination / original read difference
+0x04723;FF;FC;FC;FC;other combination / original read difference
+0x04724;FF;24;24;24;other combination / original read difference
+0x04725;FF;E1;E1;E1;other combination / original read difference
+0x04726;FF;F2;F2;F2;other combination / original read difference
+0x04727;FF;FD;FD;FD;other combination / original read difference
+0x04728;FF;26;26;26;other combination / original read difference
+0x04729;FF;E1;E1;E1;other combination / original read difference
+0x0472A;FF;DA;DA;DA;other combination / original read difference
+0x0472B;FF;01;01;01;other combination / original read difference
+0x0472C;FF;6A;6A;6A;other combination / original read difference
+0x0472D;FF;BF;BF;BF;other combination / original read difference
+0x0472E;FF;F6;F6;F6;other combination / original read difference
+0x0472F;FF;F4;F4;F4;other combination / original read difference
+0x04730;FF;24;24;24;other combination / original read difference
+0x04731;FF;E1;E1;E1;other combination / original read difference
+0x04732;FF;42;42;42;other combination / original read difference
+0x04733;FF;F4;F4;F4;other combination / original read difference
+0x04734;FF;42;42;42;other combination / original read difference
+0x04735;FF;F7;F7;F7;other combination / original read difference
+0x04736;FF;FD;FD;FD;other combination / original read difference
+0x04737;FF;03;03;03;other combination / original read difference
+0x04738;FF;F6;F6;F6;other combination / original read difference
+0x04739;FF;8E;8E;8E;other combination / original read difference
+0x0473A;FF;24;24;24;other combination / original read difference
+0x0473B;FF;E1;E1;E1;other combination / original read difference
+0x0473C;FF;0D;0D;0D;other combination / original read difference
+0x0473D;FF;0A;0A;0A;other combination / original read difference
+0x0473E;FF;F2;F2;F2;other combination / original read difference
+0x0473F;FF;F4;F4;F4;other combination / original read difference
+0x04800;FF;C0;C0;C0;other combination / original read difference
+0x04801;FF;CC;CC;CC;other combination / original read difference
+0x04802;FF;D2;D2;D2;other combination / original read difference
+0x04803;FF;FD;FD;FD;other combination / original read difference
+0x04804;FF;97;97;97;other combination / original read difference
+0x04805;FF;F6;F6;F6;other combination / original read difference
+0x04806;FF;DA;DA;DA;other combination / original read difference
+0x04807;FF;01;01;01;other combination / original read difference
+0x04808;FF;26;26;26;other combination / original read difference
+0x04809;FF;BF;BF;BF;other combination / original read difference
+0x0480A;FF;F1;F1;F1;other combination / original read difference
+0x0480B;FF;C8;C8;C8;other combination / original read difference
+0x0480C;FF;C0;C0;C0;other combination / original read difference
+0x0480D;FF;C4;C4;C4;other combination / original read difference
+0x0480E;FF;46;46;46;other combination / original read difference
+0x0480F;FF;F4;F4;F4;other combination / original read difference
+0x04810;FF;1E;1E;1E;other combination / original read difference
+0x04811;FF;00;00;00;other combination / original read difference
+0x04812;FF;BD;BD;BD;other combination / original read difference
+0x04813;FF;05;05;05;other combination / original read difference
+0x04814;FF;E7;E7;E7;other combination / original read difference
+0x04815;FF;F8;F8;F8;other combination / original read difference
+0x04816;FF;1E;1E;1E;other combination / original read difference
+0x04817;FF;00;00;00;other combination / original read difference
+0x04818;FF;F7;F7;F7;other combination / original read difference
+0x04819;FF;F8;F8;F8;other combination / original read difference
+0x0481A;FF;67;67;67;other combination / original read difference
+0x0481B;FF;F8;F8;F8;other combination / original read difference
+0x0481C;FF;0D;0D;0D;other combination / original read difference
+0x0481D;FF;02;02;02;other combination / original read difference
+0x0481E;FF;F7;F7;F7;other combination / original read difference
+0x0481F;FF;FC;FC;FC;other combination / original read difference
+0x04820;FF;67;67;67;other combination / original read difference
+0x04821;FF;F8;F8;F8;other combination / original read difference
+0x04822;FF;98;98;98;other combination / original read difference
+0x04823;FF;90;90;90;other combination / original read difference
+0x04824;FF;98;98;98;other combination / original read difference
+0x04825;FF;80;80;80;other combination / original read difference
+0x04826;FF;98;98;98;other combination / original read difference
+0x04827;FF;70;70;70;other combination / original read difference
+0x04828;FF;98;98;98;other combination / original read difference
+0x04829;FF;60;60;60;other combination / original read difference
+0x0482A;FF;DB;DB;DB;other combination / original read difference
+0x0482B;FF;00;00;00;other combination / original read difference
+0x0482C;FF;88;88;88;other combination / original read difference
+0x0482D;FF;90;90;90;other combination / original read difference
+0x0482E;FF;9A;9A;9A;other combination / original read difference
+0x0482F;FF;1B;1B;1B;other combination / original read difference
+0x04830;FF;03;03;03;other combination / original read difference
+0x04831;FF;10;10;10;other combination / original read difference
+0x04832;FF;DA;DA;DA;other combination / original read difference
+0x04833;FF;00;00;00;other combination / original read difference
+0x04834;FF;88;88;88;other combination / original read difference
+0x04835;FF;4B;4B;4B;other combination / original read difference
+0x04836;FF;0D;0D;0D;other combination / original read difference
+0x04837;FF;09;09;09;other combination / original read difference
+0x04838;FF;8A;8A;8A;other combination / original read difference
+0x04839;FF;0A;0A;0A;other combination / original read difference
+0x0483A;FF;02;02;02;other combination / original read difference
+0x0483B;FF;20;20;20;other combination / original read difference
+0x0483C;FF;9A;9A;9A;other combination / original read difference
+0x0483D;FF;0A;0A;0A;other combination / original read difference
+0x0483E;FF;05;05;05;other combination / original read difference
+0x0483F;FF;00;00;00;other combination / original read difference
+0x04900;FF;CA;CA;CA;other combination / original read difference
+0x04901;FF;25;25;25;other combination / original read difference
+0x04902;FF;DA;DA;DA;other combination / original read difference
+0x04903;FF;01;01;01;other combination / original read difference
+0x04904;FF;3E;3E;3E;other combination / original read difference
+0x04905;FF;C5;C5;C5;other combination / original read difference
+0x04906;FF;F0;F0;F0;other combination / original read difference
+0x04907;FF;D4;D4;D4;other combination / original read difference
+0x04908;FF;F2;F2;F2;other combination / original read difference
+0x04909;FF;FC;FC;FC;other combination / original read difference
+0x0490A;FF;0C;0C;0C;other combination / original read difference
+0x0490B;FF;E1;E1;E1;other combination / original read difference
+0x0490C;FF;DA;DA;DA;other combination / original read difference
+0x0490D;FF;01;01;01;other combination / original read difference
+0x0490E;FF;EC;EC;EC;other combination / original read difference
+0x0490F;FF;BE;BE;BE;other combination / original read difference
+0x04910;FF;F6;F6;F6;other combination / original read difference
+0x04911;FF;F4;F4;F4;other combination / original read difference
+0x04912;FF;0C;0C;0C;other combination / original read difference
+0x04913;FF;E1;E1;E1;other combination / original read difference
+0x04914;FF;F0;F0;F0;other combination / original read difference
+0x04915;FF;C4;C4;C4;other combination / original read difference
+0x04916;FF;F2;F2;F2;other combination / original read difference
+0x04917;FF;FD;FD;FD;other combination / original read difference
+0x04918;FF;0E;0E;0E;other combination / original read difference
+0x04919;FF;E1;E1;E1;other combination / original read difference
+0x0491A;FF;81;81;81;other combination / original read difference
+0x0491B;FF;D0;D0;D0;other combination / original read difference
+0x0491C;FF;DA;DA;DA;other combination / original read difference
+0x0491D;FF;01;01;01;other combination / original read difference
+0x0491E;FF;EC;EC;EC;other combination / original read difference
+0x0491F;FF;BE;BE;BE;other combination / original read difference
+0x04920;FF;F6;F6;F6;other combination / original read difference
+0x04921;FF;F4;F4;F4;other combination / original read difference
+0x04922;FF;0C;0C;0C;other combination / original read difference
+0x04923;FF;E1;E1;E1;other combination / original read difference
+0x04924;FF;4E;4E;4E;other combination / original read difference
+0x04925;FF;1B;1B;1B;other combination / original read difference
+0x04926;FF;F6;F6;F6;other combination / original read difference
+0x04927;FF;8E;8E;8E;other combination / original read difference
+0x04928;FF;10;10;10;other combination / original read difference
+0x04929;FF;E1;E1;E1;other combination / original read difference
+0x0492A;FF;0D;0D;0D;other combination / original read difference
+0x0492B;FF;18;18;18;other combination / original read difference
+0x0492C;FF;9A;9A;9A;other combination / original read difference
+0x0492D;FF;09;09;09;other combination / original read difference
+0x0492E;FF;16;16;16;other combination / original read difference
+0x0492F;FF;30;30;30;other combination / original read difference
+0x04930;FF;E6;E6;E6;other combination / original read difference
+0x04931;FF;FC;FC;FC;other combination / original read difference
+0x04932;FF;AA;AA;AA;other combination / original read difference
+0x04933;FF;25;25;25;other combination / original read difference
+0x04934;FF;DA;DA;DA;other combination / original read difference
+0x04935;FF;01;01;01;other combination / original read difference
+0x04936;FF;3E;3E;3E;other combination / original read difference
+0x04937;FF;C5;C5;C5;other combination / original read difference
+0x04938;FF;F0;F0;F0;other combination / original read difference
+0x04939;FF;D4;D4;D4;other combination / original read difference
+0x0493A;FF;F2;F2;F2;other combination / original read difference
+0x0493B;FF;FC;FC;FC;other combination / original read difference
+0x0493C;FF;0C;0C;0C;other combination / original read difference
+0x0493D;FF;E1;E1;E1;other combination / original read difference
+0x0493E;FF;DA;DA;DA;other combination / original read difference
+0x0493F;FF;01;01;01;other combination / original read difference
+0x04A00;FF;0C;0C;0C;other combination / original read difference
+0x04A01;FF;E1;E1;E1;other combination / original read difference
+0x04A02;FF;4E;4E;4E;other combination / original read difference
+0x04A03;FF;1B;1B;1B;other combination / original read difference
+0x04A04;FF;0D;0D;0D;other combination / original read difference
+0x04A05;FF;1D;1D;1D;other combination / original read difference
+0x04A06;FF;9A;9A;9A;other combination / original read difference
+0x04A07;FF;09;09;09;other combination / original read difference
+0x04A08;FF;0D;0D;0D;other combination / original read difference
+0x04A09;FF;30;30;30;other combination / original read difference
+0x04A0A;FF;E6;E6;E6;other combination / original read difference
+0x04A0B;FF;FC;FC;FC;other combination / original read difference
+0x04A0C;FF;AA;AA;AA;other combination / original read difference
+0x04A0D;FF;25;25;25;other combination / original read difference
+0x04A0E;FF;DA;DA;DA;other combination / original read difference
+0x04A0F;FF;01;01;01;other combination / original read difference
+0x04A10;FF;3E;3E;3E;other combination / original read difference
+0x04A11;FF;C5;C5;C5;other combination / original read difference
+0x04A12;FF;F0;F0;F0;other combination / original read difference
+0x04A13;FF;D4;D4;D4;other combination / original read difference
+0x04A14;FF;F2;F2;F2;other combination / original read difference
+0x04A15;FF;FC;FC;FC;other combination / original read difference
+0x04A16;FF;08;08;08;other combination / original read difference
+0x04A17;FF;E1;E1;E1;other combination / original read difference
+0x04A18;FF;DA;DA;DA;other combination / original read difference
+0x04A19;FF;01;01;01;other combination / original read difference
+0x04A1A;FF;16;16;16;other combination / original read difference
+0x04A1B;FF;BF;BF;BF;other combination / original read difference
+0x04A1C;FF;F6;F6;F6;other combination / original read difference
+0x04A1D;FF;F4;F4;F4;other combination / original read difference
+0x04A1E;FF;0C;0C;0C;other combination / original read difference
+0x04A1F;FF;E1;E1;E1;other combination / original read difference
+0x04A20;FF;4E;4E;4E;other combination / original read difference
+0x04A21;FF;1B;1B;1B;other combination / original read difference
+0x04A22;FF;0D;0D;0D;other combination / original read difference
+0x04A23;FF;0E;0E;0E;other combination / original read difference
+0x04A24;FF;E6;E6;E6;other combination / original read difference
+0x04A25;FF;FC;FC;FC;other combination / original read difference
+0x04A26;FF;BA;BA;BA;other combination / original read difference
+0x04A27;FF;25;25;25;other combination / original read difference
+0x04A28;FF;DA;DA;DA;other combination / original read difference
+0x04A29;FF;01;01;01;other combination / original read difference
+0x04A2A;FF;3E;3E;3E;other combination / original read difference
+0x04A2B;FF;C5;C5;C5;other combination / original read difference
+0x04A2C;FF;F6;F6;F6;other combination / original read difference
+0x04A2D;FF;F4;F4;F4;other combination / original read difference
+0x04A2E;FF;0E;0E;0E;other combination / original read difference
+0x04A2F;FF;E1;E1;E1;other combination / original read difference
+0x04A30;FF;F2;F2;F2;other combination / original read difference
+0x04A31;FF;FC;FC;FC;other combination / original read difference
+0x04A32;FF;08;08;08;other combination / original read difference
+0x04A33;FF;E1;E1;E1;other combination / original read difference
+0x04A34;FF;F0;F0;F0;other combination / original read difference
+0x04A35;FF;D4;D4;D4;other combination / original read difference
+0x04A36;FF;DA;DA;DA;other combination / original read difference
+0x04A37;FF;01;01;01;other combination / original read difference
+0x04A38;FF;16;16;16;other combination / original read difference
+0x04A39;FF;BF;BF;BF;other combination / original read difference
+0x04A3A;FF;F6;F6;F6;other combination / original read difference
+0x04A3B;FF;F4;F4;F4;other combination / original read difference
+0x04A3C;FF;0C;0C;0C;other combination / original read difference
+0x04A3D;FF;E1;E1;E1;other combination / original read difference
+0x04A3E;FF;4F;4F;4F;other combination / original read difference
+0x04A3F;FF;1B;1B;1B;other combination / original read difference
+0x04B00;FF;ED;ED;ED;other combination / original read difference
+0x04B01;FF;03;03;03;other combination / original read difference
+0x04B02;FF;F6;F6;F6;other combination / original read difference
+0x04B03;FF;F9;F9;F9;other combination / original read difference
+0x04B04;FF;1E;1E;1E;other combination / original read difference
+0x04B05;FF;E1;E1;E1;other combination / original read difference
+0x04B06;FF;0D;0D;0D;other combination / original read difference
+0x04B07;FF;04;04;04;other combination / original read difference
+0x04B08;FF;E6;E6;E6;other combination / original read difference
+0x04B09;FF;F4;F4;F4;other combination / original read difference
+0x04B0A;FF;00;00;00;other combination / original read difference
+0x04B0B;FF;14;14;14;other combination / original read difference
+0x04B0C;FF;F6;F6;F6;other combination / original read difference
+0x04B0D;FF;F4;F4;F4;other combination / original read difference
+0x04B0E;FF;1E;1E;1E;other combination / original read difference
+0x04B0F;FF;E1;E1;E1;other combination / original read difference
+0x04B10;FF;98;98;98;other combination / original read difference
+0x04B11;FF;90;90;90;other combination / original read difference
+0x04B12;FF;DB;DB;DB;other combination / original read difference
+0x04B13;FF;00;00;00;other combination / original read difference
+0x04B14;FF;88;88;88;other combination / original read difference
+0x04B15;FF;60;60;60;other combination / original read difference
+0x04B16;FF;88;88;88;other combination / original read difference
+0x04B17;FF;70;70;70;other combination / original read difference
+0x04B18;FF;E6;E6;E6;other combination / original read difference
+0x04B19;FF;FC;FC;FC;other combination / original read difference
+0x04B1A;FF;9A;9A;9A;other combination / original read difference
+0x04B1B;FF;08;08;08;other combination / original read difference
+0x04B1C;FF;C2;C2;C2;other combination / original read difference
+0x04B1D;FF;FD;FD;FD;other combination / original read difference
+0x04B1E;FF;7E;7E;7E;other combination / original read difference
+0x04B1F;FF;E2;E2;E2;other combination / original read difference
+0x04B20;FF;DA;DA;DA;other combination / original read difference
+0x04B21;FF;01;01;01;other combination / original read difference
+0x04B22;FF;BA;BA;BA;other combination / original read difference
+0x04B23;FF;C4;C4;C4;other combination / original read difference
+0x04B24;FF;E6;E6;E6;other combination / original read difference
+0x04B25;FF;FC;FC;FC;other combination / original read difference
+0x04B26;FF;44;44;44;other combination / original read difference
+0x04B27;FF;14;14;14;other combination / original read difference
+0x04B28;FF;DA;DA;DA;other combination / original read difference
+0x04B29;FF;01;01;01;other combination / original read difference
+0x04B2A;FF;32;32;32;other combination / original read difference
+0x04B2B;FF;C5;C5;C5;other combination / original read difference
+0x04B2C;FF;F1;F1;F1;other combination / original read difference
+0x04B2D;FF;E8;E8;E8;other combination / original read difference
+0x04B2E;FF;E6;E6;E6;other combination / original read difference
+0x04B2F;FF;FC;FC;FC;other combination / original read difference
+0x04B30;FF;CF;CF;CF;other combination / original read difference
+0x04B31;FF;07;07;07;other combination / original read difference
+0x04B32;FF;C2;C2;C2;other combination / original read difference
+0x04B33;FF;FD;FD;FD;other combination / original read difference
+0x04B34;FF;4E;4E;4E;other combination / original read difference
+0x04B35;FF;E2;E2;E2;other combination / original read difference
+0x04B36;FF;DA;DA;DA;other combination / original read difference
+0x04B37;FF;01;01;01;other combination / original read difference
+0x04B38;FF;BA;BA;BA;other combination / original read difference
+0x04B39;FF;C4;C4;C4;other combination / original read difference
+0x04B3A;FF;E6;E6;E6;other combination / original read difference
+0x04B3B;FF;FC;FC;FC;other combination / original read difference
+0x04B3C;FF;D8;D8;D8;other combination / original read difference
+0x04B3D;FF;07;07;07;other combination / original read difference
+0x04B3E;FF;C2;C2;C2;other combination / original read difference
+0x04B3F;FF;FD;FD;FD;other combination / original read difference
+0x04C00;FF;F2;F2;F2;other combination / original read difference
+0x04C01;FF;FD;FD;FD;other combination / original read difference
+0x04C02;FF;12;12;12;other combination / original read difference
+0x04C03;FF;E1;E1;E1;other combination / original read difference
+0x04C04;FF;DA;DA;DA;other combination / original read difference
+0x04C05;FF;01;01;01;other combination / original read difference
+0x04C06;FF;B4;B4;B4;other combination / original read difference
+0x04C07;FF;C2;C2;C2;other combination / original read difference
+0x04C08;FF;E6;E6;E6;other combination / original read difference
+0x04C09;FF;FC;FC;FC;other combination / original read difference
+0x04C0A;FF;6A;6A;6A;other combination / original read difference
+0x04C0B;FF;10;10;10;other combination / original read difference
+0x04C0C;FF;DA;DA;DA;other combination / original read difference
+0x04C0D;FF;01;01;01;other combination / original read difference
+0x04C0E;FF;A8;A8;A8;other combination / original read difference
+0x04C0F;FF;C3;C3;C3;other combination / original read difference
+0x04C10;FF;C0;C0;C0;other combination / original read difference
+0x04C11;FF;8D;8D;8D;other combination / original read difference
+0x04C12;FF;C0;C0;C0;other combination / original read difference
+0x04C13;FF;C4;C4;C4;other combination / original read difference
+0x04C14;FF;0B;0B;0B;other combination / original read difference
+0x04C15;FF;D4;D4;D4;other combination / original read difference
+0x04C16;FF;F2;F2;F2;other combination / original read difference
+0x04C17;FF;FD;FD;FD;other combination / original read difference
+0x04C18;FF;0E;0E;0E;other combination / original read difference
+0x04C19;FF;FE;FE;FE;other combination / original read difference
+0x04C1A;FF;A9;A9;A9;other combination / original read difference
+0x04C1B;FF;80;80;80;other combination / original read difference
+0x04C1C;FF;C0;C0;C0;other combination / original read difference
+0x04C1D;FF;8C;8C;8C;other combination / original read difference
+0x04C1E;FF;5C;5C;5C;other combination / original read difference
+0x04C1F;FF;3C;3C;3C;other combination / original read difference
+0x04C20;FF;DA;DA;DA;other combination / original read difference
+0x04C21;FF;01;01;01;other combination / original read difference
+0x04C22;FF;BC;BC;BC;other combination / original read difference
+0x04C23;FF;C0;C0;C0;other combination / original read difference
+0x04C24;FF;F0;F0;F0;other combination / original read difference
+0x04C25;FF;84;84;84;other combination / original read difference
+0x04C26;FF;9A;9A;9A;other combination / original read difference
+0x04C27;FF;14;14;14;other combination / original read difference
+0x04C28;FF;10;10;10;other combination / original read difference
+0x04C29;FF;30;30;30;other combination / original read difference
+0x04C2A;FF;F0;F0;F0;other combination / original read difference
+0x04C2B;FF;C7;C7;C7;other combination / original read difference
+0x04C2C;FF;F0;F0;F0;other combination / original read difference
+0x04C2D;FF;D9;D9;D9;other combination / original read difference
+0x04C2E;FF;DA;DA;DA;other combination / original read difference
+0x04C2F;FF;01;01;01;other combination / original read difference
+0x04C30;FF;DE;DE;DE;other combination / original read difference
+0x04C31;FF;C0;C0;C0;other combination / original read difference
+0x04C32;FF;F0;F0;F0;other combination / original read difference
+0x04C33;FF;C4;C4;C4;other combination / original read difference
+0x04C34;FF;C2;C2;C2;other combination / original read difference
+0x04C35;FF;FD;FD;FD;other combination / original read difference
+0x04C36;FF;85;85;85;other combination / original read difference
+0x04C37;FF;E2;E2;E2;other combination / original read difference
+0x04C38;FF;DA;DA;DA;other combination / original read difference
+0x04C39;FF;01;01;01;other combination / original read difference
+0x04C3A;FF;06;06;06;other combination / original read difference
+0x04C3B;FF;C1;C1;C1;other combination / original read difference
+0x04C3C;FF;F0;F0;F0;other combination / original read difference
+0x04C3D;FF;C4;C4;C4;other combination / original read difference
+0x04C3E;FF;F0;F0;F0;other combination / original read difference
+0x04C3F;FF;D8;D8;D8;other combination / original read difference
+0x04D00;FF;C2;C2;C2;other combination / original read difference
+0x04D01;FF;FD;FD;FD;other combination / original read difference
+0x04D02;FF;4E;4E;4E;other combination / original read difference
+0x04D03;FF;E2;E2;E2;other combination / original read difference
+0x04D04;FF;DA;DA;DA;other combination / original read difference
+0x04D05;FF;01;01;01;other combination / original read difference
+0x04D06;FF;64;64;64;other combination / original read difference
+0x04D07;FF;C2;C2;C2;other combination / original read difference
+0x04D08;FF;E6;E6;E6;other combination / original read difference
+0x04D09;FF;FC;FC;FC;other combination / original read difference
+0x04D0A;FF;D8;D8;D8;other combination / original read difference
+0x04D0B;FF;07;07;07;other combination / original read difference
+0x04D0C;FF;C2;C2;C2;other combination / original read difference
+0x04D0D;FF;FD;FD;FD;other combination / original read difference
+0x04D0E;FF;58;58;58;other combination / original read difference
+0x04D0F;FF;E2;E2;E2;other combination / original read difference
+0x04D10;FF;DA;DA;DA;other combination / original read difference
+0x04D11;FF;01;01;01;other combination / original read difference
+0x04D12;FF;54;54;54;other combination / original read difference
+0x04D13;FF;C3;C3;C3;other combination / original read difference
+0x04D14;FF;F2;F2;F2;other combination / original read difference
+0x04D15;FF;F4;F4;F4;other combination / original read difference
+0x04D16;FF;FC;FC;FC;other combination / original read difference
+0x04D17;FF;E0;E0;E0;other combination / original read difference
+0x04D18;FF;F6;F6;F6;other combination / original read difference
+0x04D19;FF;F4;F4;F4;other combination / original read difference
+0x04D1A;FF;0A;0A;0A;other combination / original read difference
+0x04D1B;FF;E1;E1;E1;other combination / original read difference
+0x04D1C;FF;8A;8A;8A;other combination / original read difference
+0x04D1D;FF;09;09;09;other combination / original read difference
+0x04D1E;FF;1E;1E;1E;other combination / original read difference
+0x04D1F;FF;20;20;20;other combination / original read difference
+0x04D20;FF;9A;9A;9A;other combination / original read difference
+0x04D21;FF;0C;0C;0C;other combination / original read difference
+0x04D22;FF;0E;0E;0E;other combination / original read difference
+0x04D23;FF;F0;F0;F0;other combination / original read difference
+0x04D24;FF;E6;E6;E6;other combination / original read difference
+0x04D25;FF;FC;FC;FC;other combination / original read difference
+0x04D26;FF;C2;C2;C2;other combination / original read difference
+0x04D27;FF;12;12;12;other combination / original read difference
+0x04D28;FF;DA;DA;DA;other combination / original read difference
+0x04D29;FF;01;01;01;other combination / original read difference
+0x04D2A;FF;DE;DE;DE;other combination / original read difference
+0x04D2B;FF;C3;C3;C3;other combination / original read difference
+0x04D2C;FF;C0;C0;C0;other combination / original read difference
+0x04D2D;FF;84;84;84;other combination / original read difference
+0x04D2E;FF;C2;C2;C2;other combination / original read difference
+0x04D2F;FF;F5;F5;F5;other combination / original read difference
+0x04D30;FF;88;88;88;other combination / original read difference
+0x04D31;FF;E2;E2;E2;other combination / original read difference
+0x04D32;FF;0B;0B;0B;other combination / original read difference
+0x04D33;FF;45;45;45;other combination / original read difference
+0x04D34;FF;F2;F2;F2;other combination / original read difference
+0x04D35;FF;F4;F4;F4;other combination / original read difference
+0x04D36;FF;0E;0E;0E;other combination / original read difference
+0x04D37;FF;FE;FE;FE;other combination / original read difference
+0x04D38;FF;7C;7C;7C;other combination / original read difference
+0x04D39;FF;34;34;34;other combination / original read difference
+0x04D3A;FF;04;04;04;other combination / original read difference
+0x04D3B;FF;F4;F4;F4;other combination / original read difference
+0x04D3C;FF;0A;0A;0A;other combination / original read difference
+0x04D3D;FF;E1;E1;E1;other combination / original read difference
+0x04D3E;FF;DB;DB;DB;other combination / original read difference
+0x04D3F;FF;00;00;00;other combination / original read difference
+0x04E00;FF;02;02;02;other combination / original read difference
+0x04E01;FF;E1;E1;E1;other combination / original read difference
+0x04E02;FF;8A;8A;8A;other combination / original read difference
+0x04E03;FF;00;00;00;other combination / original read difference
+0x04E04;FF;02;02;02;other combination / original read difference
+0x04E05;FF;60;60;60;other combination / original read difference
+0x04E06;FF;EA;EA;EA;other combination / original read difference
+0x04E07;FF;00;00;00;other combination / original read difference
+0x04E08;FF;CE;CE;CE;other combination / original read difference
+0x04E09;FF;50;50;50;other combination / original read difference
+0x04E0A;FF;8A;8A;8A;other combination / original read difference
+0x04E0B;FF;24;24;24;other combination / original read difference
+0x04E0C;FF;02;02;02;other combination / original read difference
+0x04E0D;FF;20;20;20;other combination / original read difference
+0x04E0E;FF;8A;8A;8A;other combination / original read difference
+0x04E0F;FF;1A;1A;1A;other combination / original read difference
+0x04E10;FF;04;04;04;other combination / original read difference
+0x04E11;FF;10;10;10;other combination / original read difference
+0x04E12;FF;9A;9A;9A;other combination / original read difference
+0x04E13;FF;24;24;24;other combination / original read difference
+0x04E14;FF;69;69;69;other combination / original read difference
+0x04E15;FF;20;20;20;other combination / original read difference
+0x04E16;FF;9A;9A;9A;other combination / original read difference
+0x04E17;FF;1A;1A;1A;other combination / original read difference
+0x04E18;FF;67;67;67;other combination / original read difference
+0x04E19;FF;00;00;00;other combination / original read difference
+0x04E1A;FF;E6;E6;E6;other combination / original read difference
+0x04E1B;FF;FC;FC;FC;other combination / original read difference
+0x04E1C;FF;03;03;03;other combination / original read difference
+0x04E1D;FF;08;08;08;other combination / original read difference
+0x04E1E;FF;C2;C2;C2;other combination / original read difference
+0x04E1F;FF;FD;FD;FD;other combination / original read difference
+0x04E20;FF;4E;4E;4E;other combination / original read difference
+0x04E21;FF;E2;E2;E2;other combination / original read difference
+0x04E22;FF;DA;DA;DA;other combination / original read difference
+0x04E23;FF;01;01;01;other combination / original read difference
+0x04E24;FF;BA;BA;BA;other combination / original read difference
+0x04E25;FF;C4;C4;C4;other combination / original read difference
+0x04E26;FF;F2;F2;F2;other combination / original read difference
+0x04E27;FF;F4;F4;F4;other combination / original read difference
+0x04E28;FF;04;04;04;other combination / original read difference
+0x04E29;FF;E1;E1;E1;other combination / original read difference
+0x04E2A;FF;48;48;48;other combination / original read difference
+0x04E2B;FF;40;40;40;other combination / original read difference
+0x04E2C;FF;CD;CD;CD;other combination / original read difference
+0x04E2D;FF;0B;0B;0B;other combination / original read difference
+0x04E2E;FF;E6;E6;E6;other combination / original read difference
+0x04E2F;FF;FC;FC;FC;other combination / original read difference
+0x04E30;FF;42;42;42;other combination / original read difference
+0x04E31;FF;11;11;11;other combination / original read difference
+0x04E32;FF;DA;DA;DA;other combination / original read difference
+0x04E33;FF;01;01;01;other combination / original read difference
+0x04E34;FF;32;32;32;other combination / original read difference
+0x04E35;FF;C5;C5;C5;other combination / original read difference
+0x04E36;FF;F1;F1;F1;other combination / original read difference
+0x04E37;FF;E8;E8;E8;other combination / original read difference
+0x04E38;FF;E6;E6;E6;other combination / original read difference
+0x04E39;FF;FC;FC;FC;other combination / original read difference
+0x04E3A;FF;72;72;72;other combination / original read difference
+0x04E3B;FF;11;11;11;other combination / original read difference
+0x04E3C;FF;DA;DA;DA;other combination / original read difference
+0x04E3D;FF;01;01;01;other combination / original read difference
+0x04E3E;FF;32;32;32;other combination / original read difference
+0x04E3F;FF;C5;C5;C5;other combination / original read difference
+0x04F00;FF;C2;C2;C2;other combination / original read difference
+0x04F01;FF;FD;FD;FD;other combination / original read difference
+0x04F02;FF;4E;4E;4E;other combination / original read difference
+0x04F03;FF;E2;E2;E2;other combination / original read difference
+0x04F04;FF;DA;DA;DA;other combination / original read difference
+0x04F05;FF;01;01;01;other combination / original read difference
+0x04F06;FF;BA;BA;BA;other combination / original read difference
+0x04F07;FF;C4;C4;C4;other combination / original read difference
+0x04F08;FF;E6;E6;E6;other combination / original read difference
+0x04F09;FF;FC;FC;FC;other combination / original read difference
+0x04F0A;FF;42;42;42;other combination / original read difference
+0x04F0B;FF;11;11;11;other combination / original read difference
+0x04F0C;FF;DA;DA;DA;other combination / original read difference
+0x04F0D;FF;01;01;01;other combination / original read difference
+0x04F0E;FF;32;32;32;other combination / original read difference
+0x04F0F;FF;C5;C5;C5;other combination / original read difference
+0x04F10;FF;F1;F1;F1;other combination / original read difference
+0x04F11;FF;E8;E8;E8;other combination / original read difference
+0x04F12;FF;F2;F2;F2;other combination / original read difference
+0x04F13;FF;F4;F4;F4;other combination / original read difference
+0x04F14;FF;72;72;72;other combination / original read difference
+0x04F15;FF;E0;E0;E0;other combination / original read difference
+0x04F16;FF;42;42;42;other combination / original read difference
+0x04F17;FF;F4;F4;F4;other combination / original read difference
+0x04F18;FF;F6;F6;F6;other combination / original read difference
+0x04F19;FF;03;03;03;other combination / original read difference
+0x04F1A;FF;BD;BD;BD;other combination / original read difference
+0x04F1B;FF;0E;0E;0E;other combination / original read difference
+0x04F1C;FF;F2;F2;F2;other combination / original read difference
+0x04F1D;FF;F5;F5;F5;other combination / original read difference
+0x04F1E;FF;04;04;04;other combination / original read difference
+0x04F1F;FF;E1;E1;E1;other combination / original read difference
+0x04F20;FF;48;48;48;other combination / original read difference
+0x04F21;FF;50;50;50;other combination / original read difference
+0x04F22;FF;AD;AD;AD;other combination / original read difference
+0x04F23;FF;0A;0A;0A;other combination / original read difference
+0x04F24;FF;F6;F6;F6;other combination / original read difference
+0x04F25;FF;8E;8E;8E;other combination / original read difference
+0x04F26;FF;04;04;04;other combination / original read difference
+0x04F27;FF;E1;E1;E1;other combination / original read difference
+0x04F28;FF;F2;F2;F2;other combination / original read difference
+0x04F29;FF;FC;FC;FC;other combination / original read difference
+0x04F2A;FF;02;02;02;other combination / original read difference
+0x04F2B;FF;E1;E1;E1;other combination / original read difference
+0x04F2C;FF;C0;C0;C0;other combination / original read difference
+0x04F2D;FF;ED;ED;ED;other combination / original read difference
+0x04F2E;FF;5C;5C;5C;other combination / original read difference
+0x04F2F;FF;8D;8D;8D;other combination / original read difference
+0x04F30;FF;DA;DA;DA;other combination / original read difference
+0x04F31;FF;01;01;01;other combination / original read difference
+0x04F32;FF;1E;1E;1E;other combination / original read difference
+0x04F33;FF;C0;C0;C0;other combination / original read difference
+0x04F34;FF;B8;B8;B8;other combination / original read difference
+0x04F35;FF;40;40;40;other combination / original read difference
+0x04F36;FF;0D;0D;0D;other combination / original read difference
+0x04F37;FF;18;18;18;other combination / original read difference
+0x04F38;FF;E6;E6;E6;other combination / original read difference
+0x04F39;FF;FC;FC;FC;other combination / original read difference
+0x04F3A;FF;72;72;72;other combination / original read difference
+0x04F3B;FF;11;11;11;other combination / original read difference
+0x04F3C;FF;DA;DA;DA;other combination / original read difference
+0x04F3D;FF;01;01;01;other combination / original read difference
+0x04F3E;FF;32;32;32;other combination / original read difference
+0x04F3F;FF;C5;C5;C5;other combination / original read difference
+0x10007;36;36;62;35;OK, AC and TUN all different
+0x10060;20;20;20;30;TUN unique vs stock files (tuning candidate)
+0x10061;20;20;20;34;TUN unique vs stock files (tuning candidate)
+0x10062;20;20;20;37;TUN unique vs stock files (tuning candidate)
+0x10063;20;20;20;39;TUN unique vs stock files (tuning candidate)
+0x10064;20;20;20;30;TUN unique vs stock files (tuning candidate)
+0x10065;20;20;20;36;TUN unique vs stock files (tuning candidate)
+0x10066;20;20;20;30;TUN unique vs stock files (tuning candidate)
+0x10067;20;20;20;33;TUN unique vs stock files (tuning candidate)
+0x10068;20;20;20;30;TUN unique vs stock files (tuning candidate)
+0x10069;20;20;20;4E;TUN unique vs stock files (tuning candidate)
+0x10082;34;34;36;34;AC unique vs OK+TUN (4329/7016/AC candidate)
+0x100DB;BC;BC;BC;C5;TUN unique vs stock files (tuning candidate)
+0x100E1;C2;C2;C2;C6;TUN unique vs stock files (tuning candidate)
+0x100E7;3C;3C;64;3C;AC unique vs OK+TUN (4329/7016/AC candidate)
+0x10131;50;50;3C;50;AC unique vs OK+TUN (4329/7016/AC candidate)
+0x10153;54;54;54;FB;TUN unique vs stock files (tuning candidate)
+0x1020E;14;14;28;14;AC unique vs OK+TUN (4329/7016/AC candidate)
+0x10216;CD;CD;9A;CD;AC unique vs OK+TUN (4329/7016/AC candidate)
+0x10217;0C;0C;19;0C;AC unique vs OK+TUN (4329/7016/AC candidate)
+0x10296;14;14;00;14;AC unique vs OK+TUN (4329/7016/AC candidate)
+0x10298;32;32;47;32;AC unique vs OK+TUN (4329/7016/AC candidate)
+0x1029A;BB;BB;D0;BB;AC unique vs OK+TUN (4329/7016/AC candidate)
+0x1029C;CC;CC;B8;CC;AC unique vs OK+TUN (4329/7016/AC candidate)
+0x1029E;7A;7A;66;7A;AC unique vs OK+TUN (4329/7016/AC candidate)
+0x102A0;EB;EB;FF;EB;AC unique vs OK+TUN (4329/7016/AC candidate)
+0x102A2;2D;2D;18;2D;AC unique vs OK+TUN (4329/7016/AC candidate)
+0x102A4;FB;FB;10;FB;AC unique vs OK+TUN (4329/7016/AC candidate)
+0x102A5;02;02;03;02;AC unique vs OK+TUN (4329/7016/AC candidate)
+0x102A6;8A;8A;A3;8A;AC unique vs OK+TUN (4329/7016/AC candidate)
+0x102A8;87;87;72;87;AC unique vs OK+TUN (4329/7016/AC candidate)
+0x102B2;00;00;06;06;AC=TUN vs OK (firmware/version infrastructure)
+0x102B3;00;00;F6;F6;AC=TUN vs OK (firmware/version infrastructure)
+0x102B4;00;00;07;07;AC=TUN vs OK (firmware/version infrastructure)
+0x102B5;00;00;F6;F6;AC=TUN vs OK (firmware/version infrastructure)
+0x102B6;00;00;F0;F0;AC=TUN vs OK (firmware/version infrastructure)
+0x102B7;00;00;FD;FD;AC=TUN vs OK (firmware/version infrastructure)
+0x102B8;00;00;F1;F1;AC=TUN vs OK (firmware/version infrastructure)
+0x102B9;00;00;FD;FD;AC=TUN vs OK (firmware/version infrastructure)
+0x102BA;00;00;04;04;AC=TUN vs OK (firmware/version infrastructure)
+0x102BB;00;00;F6;F6;AC=TUN vs OK (firmware/version infrastructure)
+0x102BC;00;00;05;05;AC=TUN vs OK (firmware/version infrastructure)
+0x102BD;00;00;F6;F6;AC=TUN vs OK (firmware/version infrastructure)
+0x102BE;00;00;91;91;AC=TUN vs OK (firmware/version infrastructure)
+0x102BF;00;00;F6;F6;AC=TUN vs OK (firmware/version infrastructure)
+0x102C0;00;00;26;26;AC=TUN vs OK (firmware/version infrastructure)
+0x102C1;00;00;FD;FD;AC=TUN vs OK (firmware/version infrastructure)
+0x102C2;00;00;27;27;AC=TUN vs OK (firmware/version infrastructure)
+0x102C3;00;00;FD;FD;AC=TUN vs OK (firmware/version infrastructure)
+0x103CC;32;32;78;32;AC unique vs OK+TUN (4329/7016/AC candidate)
+0x103DD;E8;E8;E5;E8;AC unique vs OK+TUN (4329/7016/AC candidate)
+0x103DF;F5;F5;F2;F5;AC unique vs OK+TUN (4329/7016/AC candidate)
+0x103E6;C3;C3;7E;C3;AC unique vs OK+TUN (4329/7016/AC candidate)
+0x103E7;F5;F5;E8;F5;AC unique vs OK+TUN (4329/7016/AC candidate)
+0x103E8;C3;C3;85;C3;AC unique vs OK+TUN (4329/7016/AC candidate)
+0x103E9;F5;F5;EB;F5;AC unique vs OK+TUN (4329/7016/AC candidate)
+0x103EA;C3;C3;7E;C3;AC unique vs OK+TUN (4329/7016/AC candidate)
+0x103EB;F5;F5;E8;F5;AC unique vs OK+TUN (4329/7016/AC candidate)
+0x10404;00;00;26;26;AC=TUN vs OK (firmware/version infrastructure)
+0x10406;00;00;10;10;AC=TUN vs OK (firmware/version infrastructure)
+0x10407;00;00;E0;E0;AC=TUN vs OK (firmware/version infrastructure)
+0x10408;00;00;11;11;AC=TUN vs OK (firmware/version infrastructure)
+0x10409;00;00;E0;E0;AC=TUN vs OK (firmware/version infrastructure)
+0x1040A;00;00;75;75;AC=TUN vs OK (firmware/version infrastructure)
+0x1040B;00;00;E2;E2;AC=TUN vs OK (firmware/version infrastructure)
+0x1040C;00;00;22;22;AC=TUN vs OK (firmware/version infrastructure)
+0x1040D;00;00;E0;E0;AC=TUN vs OK (firmware/version infrastructure)
+0x1040E;00;00;23;23;AC=TUN vs OK (firmware/version infrastructure)
+0x1040F;00;00;E0;E0;AC=TUN vs OK (firmware/version infrastructure)
+0x10410;00;00;E8;E8;AC=TUN vs OK (firmware/version infrastructure)
+0x10411;00;00;E0;E0;AC=TUN vs OK (firmware/version infrastructure)
+0x10412;00;00;E9;E9;AC=TUN vs OK (firmware/version infrastructure)
+0x10413;00;00;E0;E0;AC=TUN vs OK (firmware/version infrastructure)
+0x10414;00;00;4F;4F;AC=TUN vs OK (firmware/version infrastructure)
+0x10415;00;00;E2;E2;AC=TUN vs OK (firmware/version infrastructure)
+0x10416;00;00;54;54;AC=TUN vs OK (firmware/version infrastructure)
+0x10417;00;00;E2;E2;AC=TUN vs OK (firmware/version infrastructure)
+0x10418;00;00;53;53;AC=TUN vs OK (firmware/version infrastructure)
+0x10419;00;00;E2;E2;AC=TUN vs OK (firmware/version infrastructure)
+0x1041A;00;00;C5;C5;AC=TUN vs OK (firmware/version infrastructure)
+0x1041B;00;00;E2;E2;AC=TUN vs OK (firmware/version infrastructure)
+0x1041C;00;00;02;02;AC=TUN vs OK (firmware/version infrastructure)
+0x1041D;00;00;E0;E0;AC=TUN vs OK (firmware/version infrastructure)
+0x1041E;00;00;03;03;AC=TUN vs OK (firmware/version infrastructure)
+0x1041F;00;00;E0;E0;AC=TUN vs OK (firmware/version infrastructure)
+0x10420;00;00;34;34;AC=TUN vs OK (firmware/version infrastructure)
+0x10421;00;00;FD;FD;AC=TUN vs OK (firmware/version infrastructure)
+0x10422;00;00;35;35;AC=TUN vs OK (firmware/version infrastructure)
+0x10423;00;00;FD;FD;AC=TUN vs OK (firmware/version infrastructure)
+0x10424;00;00;4E;4E;AC=TUN vs OK (firmware/version infrastructure)
+0x10425;00;00;E2;E2;AC=TUN vs OK (firmware/version infrastructure)
+0x10426;00;00;2E;2E;AC=TUN vs OK (firmware/version infrastructure)
+0x10427;00;00;FD;FD;AC=TUN vs OK (firmware/version infrastructure)
+0x10428;00;00;2F;2F;AC=TUN vs OK (firmware/version infrastructure)
+0x10429;00;00;FD;FD;AC=TUN vs OK (firmware/version infrastructure)
+0x1042A;00;00;30;30;AC=TUN vs OK (firmware/version infrastructure)
+0x1042B;00;00;E4;E4;AC=TUN vs OK (firmware/version infrastructure)
+0x1042C;00;00;31;31;AC=TUN vs OK (firmware/version infrastructure)
+0x1042D;00;00;E4;E4;AC=TUN vs OK (firmware/version infrastructure)
+0x1042E;00;00;58;58;AC=TUN vs OK (firmware/version infrastructure)
+0x1042F;00;00;E2;E2;AC=TUN vs OK (firmware/version infrastructure)
+0x10430;00;00;16;16;AC=TUN vs OK (firmware/version infrastructure)
+0x10431;00;00;FD;FD;AC=TUN vs OK (firmware/version infrastructure)
+0x10432;00;00;17;17;AC=TUN vs OK (firmware/version infrastructure)
+0x10433;00;00;FD;FD;AC=TUN vs OK (firmware/version infrastructure)
+0x10434;00;00;06;06;AC=TUN vs OK (firmware/version infrastructure)
+0x10435;00;00;F6;F6;AC=TUN vs OK (firmware/version infrastructure)
+0x10436;00;00;07;07;AC=TUN vs OK (firmware/version infrastructure)
+0x10437;00;00;F6;F6;AC=TUN vs OK (firmware/version infrastructure)
+0x10438;00;00;F0;F0;AC=TUN vs OK (firmware/version infrastructure)
+0x10439;00;00;FD;FD;AC=TUN vs OK (firmware/version infrastructure)
+0x1043A;00;00;F1;F1;AC=TUN vs OK (firmware/version infrastructure)
+0x1043B;00;00;FD;FD;AC=TUN vs OK (firmware/version infrastructure)
+0x1043C;00;00;04;04;AC=TUN vs OK (firmware/version infrastructure)
+0x1043D;00;00;F6;F6;AC=TUN vs OK (firmware/version infrastructure)
+0x1043E;00;00;05;05;AC=TUN vs OK (firmware/version infrastructure)
+0x1043F;00;00;F6;F6;AC=TUN vs OK (firmware/version infrastructure)
+0x10440;00;00;18;18;AC=TUN vs OK (firmware/version infrastructure)
+0x10441;00;00;FD;FD;AC=TUN vs OK (firmware/version infrastructure)
+0x10442;00;00;1A;1A;AC=TUN vs OK (firmware/version infrastructure)
+0x10443;00;00;FD;FD;AC=TUN vs OK (firmware/version infrastructure)
+0x10444;00;00;1B;1B;AC=TUN vs OK (firmware/version infrastructure)
+0x10445;00;00;FD;FD;AC=TUN vs OK (firmware/version infrastructure)
+0x10446;00;00;51;51;AC=TUN vs OK (firmware/version infrastructure)
+0x10447;00;00;E2;E2;AC=TUN vs OK (firmware/version infrastructure)
+0x10448;00;00;91;91;AC=TUN vs OK (firmware/version infrastructure)
+0x10449;00;00;F6;F6;AC=TUN vs OK (firmware/version infrastructure)
+0x1044A;00;00;0E;0E;AC=TUN vs OK (firmware/version infrastructure)
+0x1044B;00;00;FD;FD;AC=TUN vs OK (firmware/version infrastructure)
+0x1044C;00;00;0F;0F;AC=TUN vs OK (firmware/version infrastructure)
+0x1044D;00;00;FD;FD;AC=TUN vs OK (firmware/version infrastructure)
+0x1044E;00;00;26;26;AC=TUN vs OK (firmware/version infrastructure)
+0x1044F;00;00;FD;FD;AC=TUN vs OK (firmware/version infrastructure)
+0x10450;00;00;27;27;AC=TUN vs OK (firmware/version infrastructure)
+0x10451;00;00;FD;FD;AC=TUN vs OK (firmware/version infrastructure)
+0x1047C;00;00;25;25;AC=TUN vs OK (firmware/version infrastructure)
+0x1047E;00;00;10;10;AC=TUN vs OK (firmware/version infrastructure)
+0x1047F;00;00;E0;E0;AC=TUN vs OK (firmware/version infrastructure)
+0x10480;00;00;11;11;AC=TUN vs OK (firmware/version infrastructure)
+0x10481;00;00;E0;E0;AC=TUN vs OK (firmware/version infrastructure)
+0x10482;00;00;75;75;AC=TUN vs OK (firmware/version infrastructure)
+0x10483;00;00;E2;E2;AC=TUN vs OK (firmware/version infrastructure)
+0x10484;00;00;22;22;AC=TUN vs OK (firmware/version infrastructure)
+0x10485;00;00;E0;E0;AC=TUN vs OK (firmware/version infrastructure)
+0x10486;00;00;23;23;AC=TUN vs OK (firmware/version infrastructure)
+0x10487;00;00;E0;E0;AC=TUN vs OK (firmware/version infrastructure)
+0x10488;00;00;E8;E8;AC=TUN vs OK (firmware/version infrastructure)
+0x10489;00;00;E0;E0;AC=TUN vs OK (firmware/version infrastructure)
+0x1048A;00;00;E9;E9;AC=TUN vs OK (firmware/version infrastructure)
+0x1048B;00;00;E0;E0;AC=TUN vs OK (firmware/version infrastructure)
+0x1048C;00;00;4F;4F;AC=TUN vs OK (firmware/version infrastructure)
+0x1048D;00;00;E2;E2;AC=TUN vs OK (firmware/version infrastructure)
+0x1048E;00;00;C5;C5;AC=TUN vs OK (firmware/version infrastructure)
+0x1048F;00;00;E2;E2;AC=TUN vs OK (firmware/version infrastructure)
+0x10490;00;00;02;02;AC=TUN vs OK (firmware/version infrastructure)
+0x10491;00;00;E0;E0;AC=TUN vs OK (firmware/version infrastructure)
+0x10492;00;00;03;03;AC=TUN vs OK (firmware/version infrastructure)
+0x10493;00;00;E0;E0;AC=TUN vs OK (firmware/version infrastructure)
+0x10494;00;00;34;34;AC=TUN vs OK (firmware/version infrastructure)
+0x10495;00;00;FD;FD;AC=TUN vs OK (firmware/version infrastructure)
+0x10496;00;00;35;35;AC=TUN vs OK (firmware/version infrastructure)
+0x10497;00;00;FD;FD;AC=TUN vs OK (firmware/version infrastructure)
+0x10498;00;00;4E;4E;AC=TUN vs OK (firmware/version infrastructure)
+0x10499;00;00;E2;E2;AC=TUN vs OK (firmware/version infrastructure)
+0x1049A;00;00;2E;2E;AC=TUN vs OK (firmware/version infrastructure)
+0x1049B;00;00;FD;FD;AC=TUN vs OK (firmware/version infrastructure)
+0x1049C;00;00;2F;2F;AC=TUN vs OK (firmware/version infrastructure)
+0x1049D;00;00;FD;FD;AC=TUN vs OK (firmware/version infrastructure)
+0x1049E;00;00;36;36;AC=TUN vs OK (firmware/version infrastructure)
+0x1049F;00;00;E2;E2;AC=TUN vs OK (firmware/version infrastructure)
+0x104A0;00;00;37;37;AC=TUN vs OK (firmware/version infrastructure)
+0x104A1;00;00;E2;E2;AC=TUN vs OK (firmware/version infrastructure)
+0x104A2;00;00;30;30;AC=TUN vs OK (firmware/version infrastructure)
+0x104A3;00;00;E4;E4;AC=TUN vs OK (firmware/version infrastructure)
+0x104A4;00;00;31;31;AC=TUN vs OK (firmware/version infrastructure)
+0x104A5;00;00;E4;E4;AC=TUN vs OK (firmware/version infrastructure)
+0x104A6;00;00;58;58;AC=TUN vs OK (firmware/version infrastructure)
+0x104A7;00;00;E2;E2;AC=TUN vs OK (firmware/version infrastructure)
+0x104A8;00;00;16;16;AC=TUN vs OK (firmware/version infrastructure)
+0x104A9;00;00;FD;FD;AC=TUN vs OK (firmware/version infrastructure)
+0x104AA;00;00;17;17;AC=TUN vs OK (firmware/version infrastructure)
+0x104AB;00;00;FD;FD;AC=TUN vs OK (firmware/version infrastructure)
+0x104AC;00;00;06;06;AC=TUN vs OK (firmware/version infrastructure)
+0x104AD;00;00;F6;F6;AC=TUN vs OK (firmware/version infrastructure)
+0x104AE;00;00;07;07;AC=TUN vs OK (firmware/version infrastructure)
+0x104AF;00;00;F6;F6;AC=TUN vs OK (firmware/version infrastructure)
+0x104B0;00;00;F0;F0;AC=TUN vs OK (firmware/version infrastructure)
+0x104B1;00;00;FD;FD;AC=TUN vs OK (firmware/version infrastructure)
+0x104B2;00;00;F1;F1;AC=TUN vs OK (firmware/version infrastructure)
+0x104B3;00;00;FD;FD;AC=TUN vs OK (firmware/version infrastructure)
+0x104B4;00;00;04;04;AC=TUN vs OK (firmware/version infrastructure)
+0x104B5;00;00;F6;F6;AC=TUN vs OK (firmware/version infrastructure)
+0x104B6;00;00;05;05;AC=TUN vs OK (firmware/version infrastructure)
+0x104B7;00;00;F6;F6;AC=TUN vs OK (firmware/version infrastructure)
+0x104B8;00;00;18;18;AC=TUN vs OK (firmware/version infrastructure)
+0x104B9;00;00;FD;FD;AC=TUN vs OK (firmware/version infrastructure)
+0x104BA;00;00;1A;1A;AC=TUN vs OK (firmware/version infrastructure)
+0x104BB;00;00;FD;FD;AC=TUN vs OK (firmware/version infrastructure)
+0x104BC;00;00;1B;1B;AC=TUN vs OK (firmware/version infrastructure)
+0x104BD;00;00;FD;FD;AC=TUN vs OK (firmware/version infrastructure)
+0x104BE;00;00;91;91;AC=TUN vs OK (firmware/version infrastructure)
+0x104BF;00;00;F6;F6;AC=TUN vs OK (firmware/version infrastructure)
+0x104C0;00;00;0E;0E;AC=TUN vs OK (firmware/version infrastructure)
+0x104C1;00;00;FD;FD;AC=TUN vs OK (firmware/version infrastructure)
+0x104C2;00;00;0F;0F;AC=TUN vs OK (firmware/version infrastructure)
+0x104C3;00;00;FD;FD;AC=TUN vs OK (firmware/version infrastructure)
+0x104C4;00;00;26;26;AC=TUN vs OK (firmware/version infrastructure)
+0x104C5;00;00;FD;FD;AC=TUN vs OK (firmware/version infrastructure)
+0x104C6;00;00;27;27;AC=TUN vs OK (firmware/version infrastructure)
+0x104C7;00;00;FD;FD;AC=TUN vs OK (firmware/version infrastructure)
+0x104F4;00;00;23;23;AC=TUN vs OK (firmware/version infrastructure)
+0x104F6;00;00;10;10;AC=TUN vs OK (firmware/version infrastructure)
+0x104F7;00;00;E0;E0;AC=TUN vs OK (firmware/version infrastructure)
+0x104F8;00;00;11;11;AC=TUN vs OK (firmware/version infrastructure)
+0x104F9;00;00;E0;E0;AC=TUN vs OK (firmware/version infrastructure)
+0x104FA;00;00;75;75;AC=TUN vs OK (firmware/version infrastructure)
+0x104FB;00;00;E2;E2;AC=TUN vs OK (firmware/version infrastructure)
+0x104FC;00;00;22;22;AC=TUN vs OK (firmware/version infrastructure)
+0x104FD;00;00;E0;E0;AC=TUN vs OK (firmware/version infrastructure)
+0x104FE;00;00;23;23;AC=TUN vs OK (firmware/version infrastructure)
+0x104FF;00;00;E0;E0;AC=TUN vs OK (firmware/version infrastructure)
+0x10500;00;00;E8;E8;AC=TUN vs OK (firmware/version infrastructure)
+0x10501;00;00;E0;E0;AC=TUN vs OK (firmware/version infrastructure)
+0x10502;00;00;E9;E9;AC=TUN vs OK (firmware/version infrastructure)
+0x10503;00;00;E0;E0;AC=TUN vs OK (firmware/version infrastructure)
+0x10504;00;00;4F;4F;AC=TUN vs OK (firmware/version infrastructure)
+0x10505;00;00;E2;E2;AC=TUN vs OK (firmware/version infrastructure)
+0x10506;00;00;C5;C5;AC=TUN vs OK (firmware/version infrastructure)
+0x10507;00;00;E2;E2;AC=TUN vs OK (firmware/version infrastructure)
+0x10508;00;00;02;02;AC=TUN vs OK (firmware/version infrastructure)
+0x10509;00;00;E0;E0;AC=TUN vs OK (firmware/version infrastructure)
+0x1050A;00;00;03;03;AC=TUN vs OK (firmware/version infrastructure)
+0x1050B;00;00;E0;E0;AC=TUN vs OK (firmware/version infrastructure)
+0x1050C;00;00;34;34;AC=TUN vs OK (firmware/version infrastructure)
+0x1050D;00;00;FD;FD;AC=TUN vs OK (firmware/version infrastructure)
+0x1050E;00;00;35;35;AC=TUN vs OK (firmware/version infrastructure)
+0x1050F;00;00;FD;FD;AC=TUN vs OK (firmware/version infrastructure)
+0x10510;00;00;4E;4E;AC=TUN vs OK (firmware/version infrastructure)
+0x10511;00;00;E2;E2;AC=TUN vs OK (firmware/version infrastructure)
+0x10512;00;00;2E;2E;AC=TUN vs OK (firmware/version infrastructure)
+0x10513;00;00;FD;FD;AC=TUN vs OK (firmware/version infrastructure)
+0x10514;00;00;2F;2F;AC=TUN vs OK (firmware/version infrastructure)
+0x10515;00;00;FD;FD;AC=TUN vs OK (firmware/version infrastructure)
+0x10516;00;00;30;30;AC=TUN vs OK (firmware/version infrastructure)
+0x10517;00;00;E4;E4;AC=TUN vs OK (firmware/version infrastructure)
+0x10518;00;00;31;31;AC=TUN vs OK (firmware/version infrastructure)
+0x10519;00;00;E4;E4;AC=TUN vs OK (firmware/version infrastructure)
+0x1051A;00;00;58;58;AC=TUN vs OK (firmware/version infrastructure)
+0x1051B;00;00;E2;E2;AC=TUN vs OK (firmware/version infrastructure)
+0x1051C;00;00;16;16;AC=TUN vs OK (firmware/version infrastructure)
+0x1051D;00;00;FD;FD;AC=TUN vs OK (firmware/version infrastructure)
+0x1051E;00;00;17;17;AC=TUN vs OK (firmware/version infrastructure)
+0x1051F;00;00;FD;FD;AC=TUN vs OK (firmware/version infrastructure)
+0x10520;00;00;06;06;AC=TUN vs OK (firmware/version infrastructure)
+0x10521;00;00;F6;F6;AC=TUN vs OK (firmware/version infrastructure)
+0x10522;00;00;07;07;AC=TUN vs OK (firmware/version infrastructure)
+0x10523;00;00;F6;F6;AC=TUN vs OK (firmware/version infrastructure)
+0x10524;00;00;F0;F0;AC=TUN vs OK (firmware/version infrastructure)
+0x10525;00;00;FD;FD;AC=TUN vs OK (firmware/version infrastructure)
+0x10526;00;00;F1;F1;AC=TUN vs OK (firmware/version infrastructure)
+0x10527;00;00;FD;FD;AC=TUN vs OK (firmware/version infrastructure)
+0x10528;00;00;04;04;AC=TUN vs OK (firmware/version infrastructure)
+0x10529;00;00;F6;F6;AC=TUN vs OK (firmware/version infrastructure)
+0x1052A;00;00;05;05;AC=TUN vs OK (firmware/version infrastructure)
+0x1052B;00;00;F6;F6;AC=TUN vs OK (firmware/version infrastructure)
+0x1052C;00;00;18;18;AC=TUN vs OK (firmware/version infrastructure)
+0x1052D;00;00;FD;FD;AC=TUN vs OK (firmware/version infrastructure)
+0x1052E;00;00;1A;1A;AC=TUN vs OK (firmware/version infrastructure)
+0x1052F;00;00;FD;FD;AC=TUN vs OK (firmware/version infrastructure)
+0x10530;00;00;1B;1B;AC=TUN vs OK (firmware/version infrastructure)
+0x10531;00;00;FD;FD;AC=TUN vs OK (firmware/version infrastructure)
+0x10532;00;00;91;91;AC=TUN vs OK (firmware/version infrastructure)
+0x10533;00;00;F6;F6;AC=TUN vs OK (firmware/version infrastructure)
+0x10534;00;00;0E;0E;AC=TUN vs OK (firmware/version infrastructure)
+0x10535;00;00;FD;FD;AC=TUN vs OK (firmware/version infrastructure)
+0x10536;00;00;0F;0F;AC=TUN vs OK (firmware/version infrastructure)
+0x10537;00;00;FD;FD;AC=TUN vs OK (firmware/version infrastructure)
+0x10538;00;00;26;26;AC=TUN vs OK (firmware/version infrastructure)
+0x10539;00;00;FD;FD;AC=TUN vs OK (firmware/version infrastructure)
+0x1053A;00;00;27;27;AC=TUN vs OK (firmware/version infrastructure)
+0x1053B;00;00;FD;FD;AC=TUN vs OK (firmware/version infrastructure)
+0x1056C;00;00;25;25;AC=TUN vs OK (firmware/version infrastructure)
+0x1056E;00;00;10;10;AC=TUN vs OK (firmware/version infrastructure)
+0x1056F;00;00;E0;E0;AC=TUN vs OK (firmware/version infrastructure)
+0x10570;00;00;11;11;AC=TUN vs OK (firmware/version infrastructure)
+0x10571;00;00;E0;E0;AC=TUN vs OK (firmware/version infrastructure)
+0x10572;00;00;75;75;AC=TUN vs OK (firmware/version infrastructure)
+0x10573;00;00;E2;E2;AC=TUN vs OK (firmware/version infrastructure)
+0x10574;00;00;22;22;AC=TUN vs OK (firmware/version infrastructure)
+0x10575;00;00;E0;E0;AC=TUN vs OK (firmware/version infrastructure)
+0x10576;00;00;23;23;AC=TUN vs OK (firmware/version infrastructure)
+0x10577;00;00;E0;E0;AC=TUN vs OK (firmware/version infrastructure)
+0x10578;00;00;E8;E8;AC=TUN vs OK (firmware/version infrastructure)
+0x10579;00;00;E0;E0;AC=TUN vs OK (firmware/version infrastructure)
+0x1057A;00;00;E9;E9;AC=TUN vs OK (firmware/version infrastructure)
+0x1057B;00;00;E0;E0;AC=TUN vs OK (firmware/version infrastructure)
+0x1057C;00;00;38;38;AC=TUN vs OK (firmware/version infrastructure)
+0x1057D;00;00;E2;E2;AC=TUN vs OK (firmware/version infrastructure)
+0x1057E;00;00;39;39;AC=TUN vs OK (firmware/version infrastructure)
+0x1057F;00;00;E2;E2;AC=TUN vs OK (firmware/version infrastructure)
+0x10580;00;00;4F;4F;AC=TUN vs OK (firmware/version infrastructure)
+0x10581;00;00;E2;E2;AC=TUN vs OK (firmware/version infrastructure)
+0x10582;00;00;C5;C5;AC=TUN vs OK (firmware/version infrastructure)
+0x10583;00;00;E2;E2;AC=TUN vs OK (firmware/version infrastructure)
+0x10584;00;00;02;02;AC=TUN vs OK (firmware/version infrastructure)
+0x10585;00;00;E0;E0;AC=TUN vs OK (firmware/version infrastructure)
+0x10586;00;00;03;03;AC=TUN vs OK (firmware/version infrastructure)
+0x10587;00;00;E0;E0;AC=TUN vs OK (firmware/version infrastructure)
+0x10588;00;00;34;34;AC=TUN vs OK (firmware/version infrastructure)
+0x10589;00;00;FD;FD;AC=TUN vs OK (firmware/version infrastructure)
+0x1058A;00;00;35;35;AC=TUN vs OK (firmware/version infrastructure)
+0x1058B;00;00;FD;FD;AC=TUN vs OK (firmware/version infrastructure)
+0x1058C;00;00;4E;4E;AC=TUN vs OK (firmware/version infrastructure)
+0x1058D;00;00;E2;E2;AC=TUN vs OK (firmware/version infrastructure)
+0x1058E;00;00;2E;2E;AC=TUN vs OK (firmware/version infrastructure)
+0x1058F;00;00;FD;FD;AC=TUN vs OK (firmware/version infrastructure)
+0x10590;00;00;2F;2F;AC=TUN vs OK (firmware/version infrastructure)
+0x10591;00;00;FD;FD;AC=TUN vs OK (firmware/version infrastructure)
+0x10592;00;00;30;30;AC=TUN vs OK (firmware/version infrastructure)
+0x10593;00;00;E4;E4;AC=TUN vs OK (firmware/version infrastructure)
+0x10594;00;00;31;31;AC=TUN vs OK (firmware/version infrastructure)
+0x10595;00;00;E4;E4;AC=TUN vs OK (firmware/version infrastructure)
+0x10596;00;00;58;58;AC=TUN vs OK (firmware/version infrastructure)
+0x10597;00;00;E2;E2;AC=TUN vs OK (firmware/version infrastructure)
+0x10598;00;00;16;16;AC=TUN vs OK (firmware/version infrastructure)
+0x10599;00;00;FD;FD;AC=TUN vs OK (firmware/version infrastructure)
+0x1059A;00;00;17;17;AC=TUN vs OK (firmware/version infrastructure)
+0x1059B;00;00;FD;FD;AC=TUN vs OK (firmware/version infrastructure)
+0x1059C;00;00;06;06;AC=TUN vs OK (firmware/version infrastructure)
+0x1059D;00;00;F6;F6;AC=TUN vs OK (firmware/version infrastructure)
+0x1059E;00;00;07;07;AC=TUN vs OK (firmware/version infrastructure)
+0x1059F;00;00;F6;F6;AC=TUN vs OK (firmware/version infrastructure)
+0x105A0;00;00;F0;F0;AC=TUN vs OK (firmware/version infrastructure)
+0x105A1;00;00;FD;FD;AC=TUN vs OK (firmware/version infrastructure)
+0x105A2;00;00;F1;F1;AC=TUN vs OK (firmware/version infrastructure)
+0x105A3;00;00;FD;FD;AC=TUN vs OK (firmware/version infrastructure)
+0x105A4;00;00;04;04;AC=TUN vs OK (firmware/version infrastructure)
+0x105A5;00;00;F6;F6;AC=TUN vs OK (firmware/version infrastructure)
+0x105A6;00;00;05;05;AC=TUN vs OK (firmware/version infrastructure)
+0x105A7;00;00;F6;F6;AC=TUN vs OK (firmware/version infrastructure)
+0x105A8;00;00;18;18;AC=TUN vs OK (firmware/version infrastructure)
+0x105A9;00;00;FD;FD;AC=TUN vs OK (firmware/version infrastructure)
+0x105AA;00;00;1A;1A;AC=TUN vs OK (firmware/version infrastructure)
+0x105AB;00;00;FD;FD;AC=TUN vs OK (firmware/version infrastructure)
+0x105AC;00;00;1B;1B;AC=TUN vs OK (firmware/version infrastructure)
+0x105AD;00;00;FD;FD;AC=TUN vs OK (firmware/version infrastructure)
+0x105AE;00;00;91;91;AC=TUN vs OK (firmware/version infrastructure)
+0x105AF;00;00;F6;F6;AC=TUN vs OK (firmware/version infrastructure)
+0x105B0;00;00;0E;0E;AC=TUN vs OK (firmware/version infrastructure)
+0x105B1;00;00;FD;FD;AC=TUN vs OK (firmware/version infrastructure)
+0x105B2;00;00;0F;0F;AC=TUN vs OK (firmware/version infrastructure)
+0x105B3;00;00;FD;FD;AC=TUN vs OK (firmware/version infrastructure)
+0x105B4;00;00;26;26;AC=TUN vs OK (firmware/version infrastructure)
+0x105B5;00;00;FD;FD;AC=TUN vs OK (firmware/version infrastructure)
+0x105B6;00;00;27;27;AC=TUN vs OK (firmware/version infrastructure)
+0x105B7;00;00;FD;FD;AC=TUN vs OK (firmware/version infrastructure)
+0x10B90;0D;0D;14;0D;AC unique vs OK+TUN (4329/7016/AC candidate)
+0x10C57;17;17;17;18;TUN unique vs stock files (tuning candidate)
+0x10C58;17;17;17;19;TUN unique vs stock files (tuning candidate)
+0x10C59;17;17;17;1A;TUN unique vs stock files (tuning candidate)
+0x10C5A;17;17;17;1B;TUN unique vs stock files (tuning candidate)
+0x10C5B;17;17;17;1C;TUN unique vs stock files (tuning candidate)
+0x10C5C;17;17;17;1D;TUN unique vs stock files (tuning candidate)
+0x10C5D;17;17;17;1E;TUN unique vs stock files (tuning candidate)
+0x10C5E;17;17;17;1F;TUN unique vs stock files (tuning candidate)
+0x10C5F;17;17;17;1F;TUN unique vs stock files (tuning candidate)
+0x10D31;80;80;58;80;AC unique vs OK+TUN (4329/7016/AC candidate)
+0x10D32;80;80;60;80;AC unique vs OK+TUN (4329/7016/AC candidate)
+0x10D33;A0;A0;78;A0;AC unique vs OK+TUN (4329/7016/AC candidate)
+0x10D34;B4;B4;87;B4;AC unique vs OK+TUN (4329/7016/AC candidate)
+0x10D38;C0;C0;FF;C0;AC unique vs OK+TUN (4329/7016/AC candidate)
+0x10D39;C0;C0;FF;C0;AC unique vs OK+TUN (4329/7016/AC candidate)
+0x10D3A;A0;A0;FF;A0;AC unique vs OK+TUN (4329/7016/AC candidate)
+0x10D3B;B3;B3;E0;B3;AC unique vs OK+TUN (4329/7016/AC candidate)
+0x10D40;C0;C0;ED;C0;AC unique vs OK+TUN (4329/7016/AC candidate)
+0x10D41;C0;C0;DA;C0;AC unique vs OK+TUN (4329/7016/AC candidate)
+0x10D42;6D;6D;C0;6D;AC unique vs OK+TUN (4329/7016/AC candidate)
+0x10D43;7A;7A;8D;7A;AC unique vs OK+TUN (4329/7016/AC candidate)
+0x10D48;6D;6D;A0;6D;AC unique vs OK+TUN (4329/7016/AC candidate)
+0x10D49;61;61;73;61;AC unique vs OK+TUN (4329/7016/AC candidate)
+0x10D4A;51;51;5A;51;AC unique vs OK+TUN (4329/7016/AC candidate)
+0x10D58;16;16;11;16;AC unique vs OK+TUN (4329/7016/AC candidate)
+0x10DCB;0A;0A;0A;04;TUN unique vs stock files (tuning candidate)
+0x10DCD;0A;0A;0A;04;TUN unique vs stock files (tuning candidate)
+0x10DCE;0A;0A;0A;04;TUN unique vs stock files (tuning candidate)
+0x10DCF;0A;0A;0A;04;TUN unique vs stock files (tuning candidate)
+0x10DD0;0A;0A;0A;04;TUN unique vs stock files (tuning candidate)
+0x10DDD;0B;0B;0B;08;TUN unique vs stock files (tuning candidate)
+0x10DDE;0C;0C;0C;08;TUN unique vs stock files (tuning candidate)
+0x10DDF;0C;0C;0C;08;TUN unique vs stock files (tuning candidate)
+0x10DE0;0D;0D;0D;08;TUN unique vs stock files (tuning candidate)
+0x10E66;40;40;36;40;AC unique vs OK+TUN (4329/7016/AC candidate)
+0x10E67;60;60;59;60;AC unique vs OK+TUN (4329/7016/AC candidate)
+0x1151C;31;31;30;31;AC unique vs OK+TUN (4329/7016/AC candidate)
+0x1151D;1B;1B;19;1B;AC unique vs OK+TUN (4329/7016/AC candidate)
+0x1151E;11;11;0E;11;AC unique vs OK+TUN (4329/7016/AC candidate)
+0x11571;80;80;7D;80;AC unique vs OK+TUN (4329/7016/AC candidate)
+0x11572;7E;7E;75;7E;AC unique vs OK+TUN (4329/7016/AC candidate)
+0x11573;6C;6C;67;6C;AC unique vs OK+TUN (4329/7016/AC candidate)
+0x11574;6A;6A;68;6A;AC unique vs OK+TUN (4329/7016/AC candidate)
+0x11575;6A;6A;64;6A;AC unique vs OK+TUN (4329/7016/AC candidate)
+0x11576;66;66;5A;66;AC unique vs OK+TUN (4329/7016/AC candidate)
+0x11577;55;55;49;55;AC unique vs OK+TUN (4329/7016/AC candidate)
+0x1157A;55;55;4D;55;AC unique vs OK+TUN (4329/7016/AC candidate)
+0x1157B;30;30;2E;30;AC unique vs OK+TUN (4329/7016/AC candidate)
+0x11988;38;38;38;3A;TUN unique vs stock files (tuning candidate)
+0x11989;37;37;37;39;TUN unique vs stock files (tuning candidate)
+0x1198A;37;37;37;39;TUN unique vs stock files (tuning candidate)
+0x1198B;39;39;39;3B;TUN unique vs stock files (tuning candidate)
+0x1198C;38;38;38;3B;TUN unique vs stock files (tuning candidate)
+0x1198D;37;37;37;3A;TUN unique vs stock files (tuning candidate)
+0x1198E;37;37;37;3A;TUN unique vs stock files (tuning candidate)
+0x1198F;38;38;38;3B;TUN unique vs stock files (tuning candidate)
+0x119C8;3E;3E;3E;40;TUN unique vs stock files (tuning candidate)
+0x119C9;3C;3C;3C;3E;TUN unique vs stock files (tuning candidate)
+0x119CA;3E;3E;3E;40;TUN unique vs stock files (tuning candidate)
+0x119CB;3C;3C;3C;3E;TUN unique vs stock files (tuning candidate)
+0x119CC;3E;3E;3E;41;TUN unique vs stock files (tuning candidate)
+0x119CD;3C;3C;3C;3F;TUN unique vs stock files (tuning candidate)
+0x119CE;3D;3D;3D;40;TUN unique vs stock files (tuning candidate)
+0x119CF;3B;3B;3B;3E;TUN unique vs stock files (tuning candidate)
+0x11DBC;3C;3C;3C;38;TUN unique vs stock files (tuning candidate)
+0x11DBE;3C;3C;3C;46;TUN unique vs stock files (tuning candidate)
+0x11DC0;3C;3C;3C;4E;TUN unique vs stock files (tuning candidate)
+0x11DC2;3C;3C;3C;69;TUN unique vs stock files (tuning candidate)
+0x11DC4;3C;3C;3C;89;TUN unique vs stock files (tuning candidate)
+0x11DC6;32;32;32;89;TUN unique vs stock files (tuning candidate)
+0x12000;A2;A2;A2;BF;TUN unique vs stock files (tuning candidate)
+0x12002;23;23;23;42;TUN unique vs stock files (tuning candidate)
+0x12004;AE;AE;AE;D0;TUN unique vs stock files (tuning candidate)
+0x12006;1E;1E;1E;42;TUN unique vs stock files (tuning candidate)
+0x12008;A7;A7;A7;CE;TUN unique vs stock files (tuning candidate)
+0x1200A;2C;2C;2C;56;TUN unique vs stock files (tuning candidate)
+0x12020;C8;C8;C8;E6;TUN unique vs stock files (tuning candidate)
+0x12022;45;45;45;86;TUN unique vs stock files (tuning candidate)
+0x12024;A9;A9;A9;EE;TUN unique vs stock files (tuning candidate)
+0x12026;32;32;32;7D;TUN unique vs stock files (tuning candidate)
+0x12028;B5;B5;B5;04;TUN unique vs stock files (tuning candidate)
+0x12029;07;07;07;08;TUN unique vs stock files (tuning candidate)
+0x1202A;4F;4F;4F;A5;TUN unique vs stock files (tuning candidate)
+0x12040;F7;F7;F7;16;TUN unique vs stock files (tuning candidate)
+0x12041;05;05;05;06;TUN unique vs stock files (tuning candidate)
+0x12042;72;72;72;B5;TUN unique vs stock files (tuning candidate)
+0x12044;FF;FF;FF;6D;TUN unique vs stock files (tuning candidate)
+0x12045;06;06;06;07;TUN unique vs stock files (tuning candidate)
+0x12046;6A;6A;6A;DF;TUN unique vs stock files (tuning candidate)
+0x12048;2D;2D;2D;AE;TUN unique vs stock files (tuning candidate)
+0x1204A;B9;B9;B9;42;TUN unique vs stock files (tuning candidate)
+0x1204B;08;08;08;09;TUN unique vs stock files (tuning candidate)
+0x12060;12;12;12;31;TUN unique vs stock files (tuning candidate)
+0x12062;91;91;91;D5;TUN unique vs stock files (tuning candidate)
+0x12064;20;20;20;8F;TUN unique vs stock files (tuning candidate)
+0x12066;CC;CC;CC;71;TUN unique vs stock files (tuning candidate)
+0x12067;07;07;07;08;TUN unique vs stock files (tuning candidate)
+0x12068;5A;5A;5A;0B;TUN unique vs stock files (tuning candidate)
+0x12069;08;08;08;09;TUN unique vs stock files (tuning candidate)
+0x1206A;AD;AD;AD;63;TUN unique vs stock files (tuning candidate)
+0x1206B;08;08;08;09;TUN unique vs stock files (tuning candidate)
+0x12080;B3;B3;B3;D0;TUN unique vs stock files (tuning candidate)
+0x12082;37;37;37;77;TUN unique vs stock files (tuning candidate)
+0x12084;B6;B6;B6;1F;TUN unique vs stock files (tuning candidate)
+0x12085;06;06;06;07;TUN unique vs stock files (tuning candidate)
+0x12086;53;53;53;EE;TUN unique vs stock files (tuning candidate)
+0x12088;F6;F6;F6;CA;TUN unique vs stock files (tuning candidate)
+0x12089;07;07;07;08;TUN unique vs stock files (tuning candidate)
+0x1208A;5A;5A;5A;39;TUN unique vs stock files (tuning candidate)
+0x1208B;08;08;08;09;TUN unique vs stock files (tuning candidate)
+0x120A0;14;14;14;2E;TUN unique vs stock files (tuning candidate)
+0x120A2;8A;8A;8A;C3;TUN unique vs stock files (tuning candidate)
+0x120A4;08;08;08;67;TUN unique vs stock files (tuning candidate)
+0x120A6;84;84;84;0D;TUN unique vs stock files (tuning candidate)
+0x120A7;06;06;06;07;TUN unique vs stock files (tuning candidate)
+0x120A8;F2;F2;F2;D2;TUN unique vs stock files (tuning candidate)
+0x120A9;06;06;06;07;TUN unique vs stock files (tuning candidate)
+0x120AA;61;61;61;50;TUN unique vs stock files (tuning candidate)
+0x120AB;07;07;07;08;TUN unique vs stock files (tuning candidate)
+0x12558;6A;6A;00;6A;AC unique vs OK+TUN (4329/7016/AC candidate)
+0x12559;07;07;06;07;AC unique vs OK+TUN (4329/7016/AC candidate)
+0x1255A;A3;A3;0A;A3;AC unique vs OK+TUN (4329/7016/AC candidate)
+0x1255B;04;04;03;04;AC unique vs OK+TUN (4329/7016/AC candidate)
+0x1255C;BA;BA;66;BA;AC unique vs OK+TUN (4329/7016/AC candidate)
+0x1255E;BA;BA;66;BA;AC unique vs OK+TUN (4329/7016/AC candidate)
+0x125EA;CB;CB;06;4B;OK, AC and TUN all different
+0x125EB;A3;A3;60;D5;OK, AC and TUN all different
+0x18005;32;32;32;35;TUN unique vs stock files (tuning candidate)
+0x18006;36;36;39;32;OK, AC and TUN all different
+0x18043;35;35;35;39;TUN unique vs stock files (tuning candidate)

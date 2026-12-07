@@ -1,0 +1,3224 @@
+Servis Ci)
+.
+Dílenská pøíruèka
+FELICIA
+Vstøikovací a zapalovací zaøízení
+Simos 2P
+.
+/~
+(
+.
+.
+Servisní služby. Technické informace
+500.5216.00.15 Vydáni 10.96 , j
+..
+.
+.
+...
+.
+Dílenská pøíruèka je urèena výhradnì pro potøebu v rámcí servisní sítì AKODA.
+Její pøedání tøetím osobám nebo rozmnožování není povoleno. Printed in Czech Republic
+@ 1996 ~KODA, automobilová a.s.
+--
+Servis f)
+.Pøehled dodatkù
+Dílenská pøíruèka FELICIA Vydání: 11.99
+Vstøikovací a zapalovací zaøízení Simos 2P
+Nahrazuje Pøehled dodatkù -Vydání: 05.99
+Doda- Vydání Název Objednací èíslo
+tek
+.10.96 Základní vydání Dílenské pøíruèky 500.5216.00.15
+1 05.97 Zmìny v Základním vydání 500.5216.01.15
+2 11.97 Zmìny ve skupinách 01 a 28 500.5216.02.15
+3 05.99 Zmìny ve skupinách 01, 24 a 28 500.5216.03.15
+4 11.99 Zmìny ve skupinách 01 a 24 500.5216.04.15
+5
+6
+7
+8
+9
+10
+11
+12
+.13
+14
+15
+16 .
+17
+18
+19
+20
+Obsah => následující strana.
+.
+Dílenská pøíruèka je urèena výhradnì pro potøebu
+v rámci servisní sítì Škoda. Její pøedání tøetím
+osobám nebo rozmnožování není povoleno. Printed ín CR
+@ 1999 ŠKODA AUTO a.s. SOO.5216.04.15
+-
+.
+.
+.
+FELICIA Servis
+.Obsah
+01 Vlastní diagnostika strana
+Vlastní diagnostika 01-1
+-Funkce 01-1
+-Technická data vlastní diagnostiky 01-2
+-Pøipojení diagnostického pøístroje V.A.G 1552 a zadání elektroniky motoru. 01-2
+-Dotaznapamìtzávad 01-4
+-Tabulkazdrojùzávad 01-6
+-Mazání pamìti závad. 01-15
+-Diagnostika akèních èlenù "., " , " ,..",., 01-16
+-Naètení bloku namìøených hodnot. 01-19
+-Pøehled zobrazovaných skupin. 01-20
+24 Pøíprava smìsi/vstøikování strana
+VstøikovacíazapalovacízaøízeníSimos2P 24-1
+. -Pøehledrozv~ístìn!!~d~otlivýchèástísoustavy 24-1
+-Opravyvstrlkovaclcastl 24-4
+-Demontáž a montáž sacího potrubí. 24-9
+-Demontáž a montáž rozdìlovaèe paliva. 24-11
+-Demontáž a montáž vzduchového filtru. 24-12
+-Bezpeènostníopatøení 24-13
+-Zásady èistoty 24-14
+-Výmìna øídicí jednotky motoru-J361 24-14
+-Pøizpùsobení øídicí jednotky motoru jednotce ovládání škrticí klapky. 24-15
+-Pøizpùsobení øídicí jednotky motoru elektronickému imobilizéru 24-17
+-Kontrolaotáèekvolnobìhu 24-18
+-Kontrola lambda-sondy a lambda-regulace. 24-19
+-Kontrola vyhøívání lambda-sondy. 24-22
+-Kontrola signálního vedení k lambda sondì a aktivace. 24-23
+-Kontrola provozních stavù motoru. 24-24
+-Kontrolajednotkyovládáníškrticíklapky 24-26
+-Kontrola snímaèe teploty chladicí kapaliny (G62) 24-32
+-Kontrola kombinovaného snímaèe teploty (G42) a tlaku nasávaného vzduchu (G71) 24-34
+-Kontrola vstøikovacích ventilù 24-39
+.-Kontrolafunkce~tìsnostivstøikovacíchventilù 24-40
+-Kontrola relé palivového èerpadla (J17) 24-41
+-Kontrola regulátoru tlaku paliva a tlaku v systému 24-44
+-Kontrola provozního stavu regulátoru tlaku paliva 24-46
+-Kontrola utìsnìní sacího systému (pøisávaný vzduch) 24-47
+-Kontrola napájení øídicí jednotky. 24-48
+28 Zapalování strana
+Opravy zapalovací èásti. 28-1
+-Bezpeènostníopatøení 28-1
+-Seøizovacíhodnotyzapalovacísvíèky 28-1
+-Demontážamontážzapalovacísoustavy 28-2
+-Kontrola vedení zapalovací lišty. 28-4
+-Kontrola snímaèe otáèek 28-5
+-Kontrola snímaèe klepání 28-6
+.
+Vydání 05.99 -I -
+SOO.5216.03.15
+~-
+.
+.
+.
+1
+FELlCIA Vlastní diagnostika 01
+Vlastní diagnostika
+.Upozornìní: I
+Vlastní diagnostika kontroluje jen èást vstøiko-
+vacího a zapalovacího zaøízení.
+Funkce
+Øídicí jednotka pro vstøikovací a zapalovací
+zaøízení Simos 2P je vybavena tzv. pamìtí
+závad, do které se ukládají záznamy o závadách.
+Vyskytnou-Ii se v kontrolovaných snímaèích
+nebo dílech závady, budou tyto, spolu s údaji o
+druhu závady uloženy do chybové pamìti.
+Uložené údaje o závadách lze vyvolat podle
+návodu ~ strana 01-4.
+. Obsah pamìti musí být po odstranìní závad vy-
+mazán ~ strana 01-15.
+Údaje o závadì týkající se lambda-regulace je
+možno vyvolat jen po nejménì 1 O-ti minutové
+zkušební jízdì.
+Do pamìti se ukládají i závady zpùsobené
+pøechodným pøerušením vedení nebo
+uvolnìným kontaktem. Tyto tzv. krátkodobé
+(sporadické) závady jsou oznaèovány ,,/SP"
+a nevyskytnou-Ii se po ètyøicet startù, jsou auto-
+maticky z pamìti vymazány.
+Upozornìní:
+Následující popis se vztahuje pouze na diagno-
+stický pøístroj VA. G 1552 s použitím progra-
+mové karty 5.0.
+. Použití pøístroje VA.G 1551 (s programovou
+kartou 8. O) je obdobné s ohledem na specifické
+odlišnosti (napø. jiné zobrazení displeje,
+možnost použít vestavìnou tiskárnu, apod.).
+Pøi ukonèení diagnostiky nebo pøi pøechodu do
+jiné adresy nutno použít funkci 06 "Ukonèení
+výstupu ".
+V pøípadì, že bude odpojována baterie, provést
+po ukonèení montážních a opravárenských
+prací a opìtném zapojení baterie pøizpùsobení
+jednotky ovládání škrticí klapky~ strana 24-15.
+.
+Vydání 05.99 -01-1-
+500.5216.03.15
+-I
+01 Vlastní diagnostika FELlCIA I
+I
+I
+i
+Technická data vlastní diagnostiky ~
+-
+Vybavení
+.Pamì závad
+Identifikace øídicích jednotek
+~ strana 01-2; Pøipojení diagnostického
+pøístroje V.A.G 1552 a zadání elektroniky mo-
+toru; nebo funkcí 01 "Výzva k výpisu verze øídicí
+jednotky".
+Použitelné funkce
+Funkce Zapa- Motor na
+lování volnobìh
+zapnuté
+01 Výzva k výpisu x x .
+verze øídicí jednotky
+02 Výzva k výpisu x 1) x
+pamìti závad
+03 Diagnóza akèních x -
+èlenù
+04 Uvedení do základního x -
+nastavení
+05 Mazání pamìti závad x x
+06 Ukonèení výstupu x x
+08 Naètení bloku x x
+namìøených hodnot
+1) Pouze když motor nenaskoèí (spouštìè
+musí být v chodu min. 6 sec)
+Pøipojení diagnostického pøístroje .
+V.A.G 1552 a zadání elektroniky mo-
+toru
+Potøebné speciální náøadí, pøístroje a
+pomùcky
+.Diagnostický pøístroj V.A.G 1552 s vedením
+V.A.G 1551/3
+Podmínky kontroly
+.Napìtí akumulátoru nejménì 11, 5 V.
+.Pojistky È. 1,4 a 20 v poøádku.
+.Ukostøení na motor a karoserii v poøádku.
+.
+-01-2- Vydání 05.99
+SOO.5216.03.15
+FELlCIA Vlastní diagnostika 01
+~
+.Pracovní postup
+Pøipojit diagnostický pøístroj V.A.G 1552
+s vedením V.A.G 1551/3.
+Upozornìní:
+.Svorkovnice pro pøipojení diagnostického
+pøístroje se nachází ve vnitøním prostoru vo-
+zidla pod pøístrojovou deskou na stranì spo-
+lujezdce vpravo vedle reléového a pojist-
+kového panelu.
+.Reléový a pojistkový panel není tøeba
+..odklápìt. -'"
+-Podle požadované funkce:
+zapnout zapalování nebo nastartovat motor
+=> strana 01-2, tabulka "Použitelné
+funkce".
+.Upozornìní:
+.Nezobrazí-Ii se na displeji údaje uvedené
+v pracovním postupu:
+=> Návod k použití diagnostického pøístroje.
+.Zobrazí-Ii se v dùsledku chybného zadání
+"Chyba v datovém pøenosu", odpojit ve-
+dení od diagnostického pøístroje, opìtovnì
+je pøipojit a znovu provést všechny pracovní
+úkony.
+-Diagnostický pøístroj obsluhovat s ohledem
+na zobrazovaná hlášení na displeji:
+-Zadat 01 pro adresu "Elektronika motoru"
+a potvrdit stisknutím tlaèítka O.
+047906030N SIMOS 2P 7014 ~ ...Na displeji V.A.G 1552 se zobrazí identifikace
+Kódování 00000 WSC 00000 øídicí jednotky, napø.:
+..047906030N = oznaèení øídicí jednotky
+.SI MOS 2P = typ øídicí jednotky
+.7014 = èíslo programu
+.Kódování = varianta kódování
+.WSC = kód servisu
+.
+~Óg.~~í1~~Ï;~15 -01-3- I
+500.5216.03.15 I
+01 Vlastní díagnostika FElICIA
+Pøehled øídicích jednotek 1) ~
+-
+Typ Oznaèení ØJ Èíslo pro- Výroba
+gramu
+135M 047906030 B 7003 >- 08.96 >- 07.97
+047906030 M 7013 >- 08.97 >- 09.97
+~ 7015 10.97 >-
+136M 047906030 C 7002 >- 08.96 >- 07.97
+047906030 N 7006 >- 08.97 >- 09.97
+7014 10.97 >-
+1) Aktuální stav -viz. Katalog ND
+Test systemu vozidla HELP ...Zobrazí-Ii se na displeji:
+.Ridici jednotka neodpovida
+-Vyvolat stisknutím tlaèítka HELP seznam
+možných príèin závad.
+-U vozidel s imobilizérem se pri chybném
+kódu nebo chybìjícím spojení zablokuje
+funkce rídicí jednotky.
+=> Dílenská príruèka "Elektrická zarízení".
+-Po odstranìní možných príèin závad
+opìtovnì zadat adresu 01 pro "Elektronika
+motoru" a potvrdit stisknutím tlaèítka O.
+-Stisknout tlaèítko -+.
+Test systemu vozidla HELP ...Na displeji se zobrazí:
+Zvolte funkci XX
+-Další postup viz postupy oprav.
+.
+Dotaz na pamì závad
+Potøebné speciální náøadí, pøístroje a
+pomùcky
+.Diagnostický prístroj V.A.G 1552 s vedením
+V.A.G 1551/3
+Pracovní postup
+-pripojit diagnostický prístroj V.A.G 1552
+a zadat elektroniku motoru (adresa 01); mo-
+tor na volnobìh => strana 01-2.
+.
+-01-4- Vydání 05.99
+$00.5216.03.15
+1
+FELlCIA Vlastní diagnostika 01
+.Jen nelze-Ii motor nastartovat:
+-Ponechat spouštìè asi 6 s v èinnosti a po-
+tom nevypínat zapalování.
+Test systemu vozidla HELP ...Na displeji se zobrazí:
+Zvolte funkci XX
+-Obsluhovat diagnostický pfístroj s ohledem
+na zobrazovaná hlášení na displeji:
+-Zadat 02 pro funkci "Výzva k výpisu pamìti
+závad" a potvrdit stisknutím tlaèítka O.
+I x Zjistena chyba ~ I... Na displeji se objeví celkový poèet zjištìných
+I I chyb uložených v pamìti resp. "Nezjištìna
+žádná závada".
+Není-Ii zjištìna žádná závada:
+.-Stisknout tlaèítko ~.
+-Zadat 06 pro funkci "Ukonèení výstupu".
+Je-Ii v pamìti jedna èi více chyb:
+-Stisknout tlaèítko ~.
+1 Zdroj poruchy: 00262 -., I'" Zobrazení zdroje poruchy na displeji napf.:
+-Stisknout tlaèítko ~.
+Ovladac skrtici klapky -V60 /SP ~ ...Zobrazení zdroje závady druhem poruchy
+Zkrat na kostru na displeji napø.:
+-Stisknout tlaèítko ~.
+-Zadat 06 pro funkci "Ukonèení výstupu".
+. -Vyhledat závadu podle tabulky zdrojù závad
+a odstranit => strana 01-6.
+Upozornìní:
+Tabulka zdrojù závad je setøídìna podle
+pìtimístných èísel závad.
+-Vymazat pamì závad => strana 01-15.
+.
+Vydání 05.99 -01-5-
+SOO.5216.03.15
+01 Vlastní diagnostika FELlCIA
+Tabulka zdrojù závad ~
+Upozornìní: .V tabulce uvedené názvy zdrojù závad neznamenají -
+.Tabulka zdrojù závad je setøídìna podle vlevo au~orr;ati,?k~ p!íkaz k výmìn~ tohoto dí/~. ~~, platí
+umístìných pìtimístných èísel závad. zejme.na j~-" zava,da oznaèena jako "sporadlckav, (SP).,
+Vzdy je treba nejprve zkontrolovat všechny pnvodm
+.Vysvìtlivky k druhùm závad (napø.: "pøerušený vodiè, vodièe a svorkovnice (elektrická prùchodnost, dobrý
+zkrat na kostru ff): kontakt).
+=> Návod k obsluze diagnostického pøístroje
+Displej V.A.G 1552 Možná pøíèina závady Odstranìní závady
+Jestliže se pøesto závada vyskytuje:
+Nezjištìna žádná závada Zdroj závady nelze vlastní diagnostikou
+zjistit
+00282
+Ovladaè škrticí klapky -V60 .vadný V60 -zkontrolovat V60 => strana 24-26, .
+Kontrola jednotky ovládání škrticí
+klapky
+zkrat .zkrat -zkontrolovat vedení podle el.
+.vadná ØJ schématu
+=> Elektrická schémata, Hledání
+závad, Montážnímísta
+-zkontrolovat popø. vymìnit øídicí
+jednotku motoru -J361
+spojení pøes konektor .chybnì osazená svorkovnice -zkontrolovat svorkovnici
+=> Elektrická schémata, Hledání
+závad, Montážní místa
+blokováno nebo bez napìtí. uvolnìná svorkovnice V60 -zkontrolovat V60 => strana 24-26,
+.zaseklá škrticí klapka Kontrola jednotky ovládání škrticí
+klapky
+hodnota horního dorazu .vadný nastavovaè polohy
+signál mimo toleranci .
+regulaèní odchylka
+00513
+Snímaè otáèek -G28
+nesmyslný signál .vadný G28 -zkontrolovat G28 => strana 28-5
+.pøíliš velká nebo pøíliš malá vzdále-
+nost snímaèe
+žádný signál .pøerušený vodiè
+.zkrat na kostru
+.vadný G28
+.
+-01-6 -Vydání 05.99
+SOO.5216.03.15
+IFELlCIA Vlastní díagnostika 01 '
+.Dísplej V.A.G 1552 Možná pøíèina závady Odstranìní závady I
+00516 I
+Volnobìžný spínaè -F60
+zkrat na kostru + vadný F60 -zkontrolovat F60 => strana 24-26
++ vodiè má zkrat na kostru
+výstup otevøen + vadný F60
++ pøerušený vodiè
+00518
+Potenciometr
+škrticí klapky -G69
+pøerušení/zkrat na plus + vadný G69 -zkontrolovat G69 => strana 24-26
++ chybnéosazenísvorkovnice
++ zkrat ve svazku vodièù
+.pøerušení/zkrat na kostru + vodiè resp. G69 mají zkrat na kos-
+tru
++ pøerušený vodiè
++ vadný G69
++ vadný snímaè otáèek G28 -vymìnit G28
+spojení pøes konektor + chybné osazení svorkovnice -zkontrolovat svorkovnici
+=> Elektrická schémata, Hledání
+závad, Montážní místa
+nesmyslný signál + vadné ukostøení tìlesa škrticí -zkontrolovat G69 => strana 24-26
+klapky
++ krátkodobì pøerušený vodiè nebo, zkrat
++ vadný G69
+00519
+. Snímaè tlaku v sacím
+potrubí -G71
+pøerušení/zkrat na kostru + vadný G71 -zkontrolovat G71 => strana 24-34
++ pøerušený vodiè
++ vodiè má zkrat na kostru
++ vadný snímaè otáèek G28 -vymìnit G28
+pøerušení/zkrat na plus + vadný G71 -zkontrolovat G71 => strana 24-34
++ pøerušený vodiè
++ zkrat ve svazku vodièù
+.
+Vydání 05.99 -01-7 -
+500.5216.03.15
+I01 Vlastní diagnostika FELlCIA
+~Displej V.A.G 1552 Možná pøíèina závady Odstranìní závady --
+00522
+Snímaè teploty chladicí ka-
+paliny- G62
+zkrat na kostru + vadný G62 -zkontrolovat G62 ~ strana 24-32
++ vodiè má zkrat na kostru
+pøerušení/zkrat na plus + pøerušený vodiè
++ vadný G62
++ zkrat ve svazku vodièù
+00523
+Snímaè teploty nasávaného
+vzduchu -G42
+zkrat na kostru + vadný G42 -zkontrolovat G42 ~ strana 24-34
+.+ vodiè má zkrat na kostru
++ pøerušený vodiè
+pøerušení/zkrat na plus + pøerušený vodiè, zkrat na plus
++ vadný G42
++ zkrat ve svazku vodièù
+vadný + vadný G42
+00524
+Snímaè klepání 1 -G61
+vadný + vadný G61 -zkontrolovat G61 ~ strana 28-6
+, + pøerušený vodiè
+nesmyslný signál + vadný G61
++ uvolnìný kontakt
++ špatnéupevnìníG61
+.
+.
+-01-8 -Vydání 05.99
+SOO.5216.03.15
+FELlCIA Vlastní díagnostika 01
+.Displej V.A.G 1552 Možná pøíèina závady Odstranìní závady
+00525
+lambda-sonda -G39
+zkrat na plus + vadný G39 -zkontrolovat lambda-sondu
++ vodiè má zkrat na plus a lambda-regulaci ~ strana 24-19
++ voda ve svorkovnici -vyèistit kontakty svorkovnice, pøíp.
+svorkovnici vymìnit
+zkrat na kostru + vadný G39 -zkontrolovat lambda-sondu
++ vodiè má zkrat na kostru a lambda-regulaci ~ strana 24-19
++ voda ve svorkovnici -vyèistit kontakty svorkovnice, pøíp.
+svorkovnici vymìnit
+signál mimo toleranci + nesmyslný zdroj signálu -zkontrolovat lambda-sondu
++ vadný G39 a lambda-regulaci ~ strana 24-19
+.+ otrávená lambda sonda 1)
++ voda ve svorkovnici -vyèistit kontakty svorkovnice, pøíp.
+svorkovnici vymìnit
+výstup otevøen + lambda -sonda nepøipravena na -zkontrolovat lambda-sondu
+provoz a lambda-regulaci ~ strana 24-19
++ rozpojená svorkovnice
+nesmyslný signál + nesmyslný signál pøi deceleraci
++ vadný G39
++ pøerušený vodiè
++ lambda -sonda nepøipravena na -zkontrolovat vyhøívání lambda-son-
+provoz (studená) dy ~ strana 24-22
+00530
+Ovladaè škrticí klapky! Po-
+tencíometr -G88
+. pøerušení/zkrat na plus + vadný G88 -zkontrolovat G88 ~ strana 24-26,
++ pøerušený vodiè ukostøení Kontrola jednotky ovládání škrticí
++ vodiè má zkrat na plus klapky
+pøerušení/zkrat na kostru + závada ve svorkovnici
++ pøerušený vodiè, resp. zkrat na kos-
+tru
++ vadný G88
+spojení pøes konektor + pøerušený vodiè
++ vadný G88
++ rozpojená svorkovnice
++ vadná svorkovnice
+nesmyslný signál + vadný G88
++ uvolnìný kontakt
+1) lambda sonda zasažena splodinami z olovnatého benzínu
+.
+Vydání 05.99 -01-9-
+SOO.5216.03.15
+I
+I
+01 Vlastní diagnostika FELlCIA
+~
+Dísplej V.A.G 1552 Možná pøíèina závady Odstranìní závady -
+00533
+Regulace volnobìhu
+hodnota spodního dorazu + nastavovaè zùstává pøíliš dlouho na -zkontrolovat G88 ::} strana 24-26,
+hodnotì dorazu Kontrola jednotky ovládání škrticí
+klapky
++ netìsný systém sání vzduchu -zkontrolovat tìsnost sacího
+systému
++ vadný el.mag. ventil nádobky s ak- -zkontrolovat N80 ::} strana 01-16,
+tivním uhlím (N80) -nezavírá Diagnostika akèních èlenù
+hodnota horního dorazu + nastavovaè zùstává pøíliš dlouho na -zkontrolovat G88 ::} strana 24-26,
+hodnotì dorazu Kontrola jednotky ovládání škrticí
+klapky
++ pøíliš velký tlakový spád v èistièi -zkontrolovat prùchodnost sací sou-
+.vzduchu stavy, resp. vymìnit vložku èistièe
+vzduchu
+00537
+Regulace lambda 1)
+hodnota spodního dorazu + nastavovaè zùstává pøíliš dlouho na -zkontrolovat lambda-sondu
+hodnotì dorazu a lambda-regulaci::} strana 24-19
++ vadné vyhøívání lambda sondy -zkontrolovat vyhøívání lambda
+sondy::} strana 24-22
++ netìsný výfukový systém mezi hla- -zkontrolovat utìsnìní výfukového
+vou válcù a katalyzátorem systému
++ vynechává zapalování -zkontrolovat zapalovací soustavu
+::} strana 28-1
++ pøíliš nízký tlak paliva -zkontrolovat regulátor tlaku paliva
+::} strana 24-44 .
++ vadná lambda sonda G39 -vymìnit lambda sondu
+hodnota horního dorazu + nastavovaè zùstává pøíliš dlouho na -zkontrolovat lambda-sondu
+hodnotì dorazu a lambda-regulaci::} strana 24-19
++ pøíliš vysoký tlak paliva -zkontrolovat regulátor tlaku paliva
+, I ::} strana 24-44
++ netìsný výfukový systém pøed -zkontrolovat utìsnìní výfukového
+lambda sondou systému
++ elektromagnetický ventil nádobky s -zkontrolovat N80 ::} strana 01-16,
+aktivním uhlím N80 je netìsný Diagnostika akèních èlenù
+nebo zablokovaný
++ vadná lambda sonda G39 -vymìnit lambda sondu
+1) Provést pøizpùsobení jednotky ovládání škrticí klapky
+.
+-01-10- Vydání 05.99
+$00.5216.03.15
+FELlCIA Vlastní diagnostika 01
+.Displej V.A.G 1552 Možná pøíèina závady Odstranìní závady
+00609
+výstup zapalování 1
+zkrat na plus + zapalovací lišta (1. nebo 4. válec) -zkontrolovat vedení zapalovací lišty
+=} strana 28-4
++ vadný výstup ØJ -zkontrolovat pøíp. vymìnit ØJ mo-
+toru -J361
+00610
+výstup zapalování 2
+zkrat na plus + zapalovací lišta (2. nebo 3. válec) -zkontrolovat vedení zapalovací lišty
+=} strana 28-4
++ vadný výstup ØJ -zkontrolovat pøíp. vymìnit ØJ mo-
+.toru -J361
+00624
+Zábìr kompresoru klimati-
+zace
+zkrat na plus + vadný výstup ØJ -zkontrolovat pøíp. vymìnit ØJ mo-
+toru -J361
++ zkrat na plus -zkontrolovat vedení podle el.
+schématu
+=} Elektrická schémata, Hledání
+závad, Montážní místa
++ vadná jednotka øízení klimatizace -zkontrolovat J301
+J301 =} Elektrická schémata, Hledání
+závad, Montážní místa
+00635
+. Vyhøívání sondy lambda
+pøed katalyzat.
+zkrat na plus + vadný výstup ØJ -zkontrolovat pøíp. vymìnit ØJ mo-
+toru -J361
++ zkrat na plus -zkontrolovat vyhøívání lambda
+sondy =} strana 24-22
++ vadná lambda sonda -vymìnit lambda sondu
+pøerušení/zkrat na kostru + pøerušený vodiè nebo zkrat na kos- -zkontrolovat vyhøívání lambda
+tru sondy =} strana 24-22
++ vadná lambda sonda -tìleso -vymìnit lambda sondu
+vyhøívání
+vadný + vadná lambda sonda
+.
+Vydání 05.99 -01-11-
+$00.5216.03.15
+01 Vlastní diagnostika FELlCIA
+~
+Displej V.A.G 1552 Možná pøíèína závady Odstranìní závady -
+01087
+Základní nastavení nebylo
+provedeno
+nesmyslný signál .nastavovaè škrticí klapky -zkontrolovat V6O ~ strana 24-26,
+Kontrola jednotky ovládání škrticí
+klapky
+.potenciometr škrticí klapky -zkontrolovat G69 ~ strana 24-26
+.G88 vadný -zkontrolovat G88 ~ strana 24-26,
+.pøerušený vodiè Kontrola jednotky ovládání škrticí
+.zkrat v obvodech klapky
+.chybnì osazená svorkovnice
+.pøizpùsobení neprobìhlo nebo bylo -provést zpøizpùsobení ØJ motoru
+pøerušeno jednotce ovládání škrticí klapky ~
+.strana 24-15
+01126
+Signál otáèek motoru
+zkrat na plus .zkrat na plus -zkontrolovat vedení podle el.
+schématu
+~ Elektrická schémata, Hledání
+závad, Montážní místa
+.vadný výstup ØJ -zkontrolovat pøíp. vymìnit ØJ mo-
+toru -J361
+.vadný panel pøístrojù -zkontrolovat panel pøístrojù
+~ Elektrická schémata, Hledání
+závad, Montážní místa
+01177
+Øídicí jednotka motoru
+.vadný .vadná ØJ -zkontrolovat pøíp. vymìnit ØJ mo-
+.zmìna v obsahu EPROM toru -J361
+01242
+Koncové stupnì v øídicí jed-
+notce
+nesmyslný signál .rozpoznáno pøekroèení teploty v ØJ -zkontrolovat pøíp. vymìnit ØJ mo-
+toru -J361
+.
+-01-12 -Vydání 05.99
+SOO.5216.03.15
+FELlCIA Vlastní diagnostika 01 I
+.Displej V.A.G 1552 Možná pøíèina závady Odstranìní závady !
+01247 I
+Magnetický ventil 1 odvìtrá-
+vacího systému -N80
+zkrat na plus + pøerušený vodiè, resp. zkrat na plus -zkontrolovat vedení podle el.
+schématu
+=> Elektrická schémata, Hledání
+závad, Montážní místa
++ vadný N80 -zkontrolovat N80 => strana 01-16,
+Diagnostika akèních èlenù
++ vadný výstup AJ -zkontrolovat pøíp. vymìnit AJ mo-
+toru -J361
+zkrat na kostru + vodiè má zkrat na kostru -zkontrolovat vedení podle el.
+schématu
+. => Elektrická schémata, Hledání
+závad, Montážní místa
++ vadný výstup AJ -zkontrolovat pøíp. vymìnit AJ mo-
+toru -J361
+výstup otevøen + pøerušené vedení -zkontrolovat vedení podle el.
+schématu
+=> Elektrická schémata, Hledání
+závad, Montážní místa
++ vadný N80 -zkontrolovat N80 => strana 01-16,
+Diagnostika akèních èlenù
+01249
+Vstøikovací ventil
+1. válce -N30
+zkrat na plus + zkrat na plus -zkontrolovat vedení podle el.
+schématu
+. => Elektrická schémata, Hledání
+závad, Montážní místa
++ vadný vstøikovací ventil 1. válce -Zkontrolovat N30 a N33 => strana
+(N30) nebo 4. válce (N33) 24-39, Kontrola vstøikovacích ven-
+tilù
+zkrat na kostru
++ zkrat na kostru -zkontrolovat vedení podle el.
+.schématu
+=> Elektrická schémata, Hledání
+závad, Montážní místa
+výstup otevøen + vadný vstøikovací ventil 1. válce -Zkontrolovat N30 a N33 => strana
+(N30) nebo 4. válce (N33) 24-39, Kontrola vstøikovacích ven-
+tilù
++ pøerušené vedení -zkontrolovat vedení podle el.
+schématu
+=> Elektrická schémata, Hledání
+závad, Montážní místa
+.
+Vydání 05.99 -01-13-
+SOO.5216.03.15
+01 Vlastní diagnostika FELlCIA
+Displej V.A.G 1552 Možná pøíèina závady Odstranìní závady ~ i
+01250 -I
+Vstøikovací ventil
+2. válce -N31
+zkrat na plus + zkrat na plus -zkontrolovat vedení podle el.
+schématu
+~ Elektrická schémata, Hledání
+závad, Montážní místa
++ vadný vstøikovací ventil 2. válce -zkontrolovat N31 a N32 ~ strana
+(N31) nebo 3. válce (N32) 24-39, Kontrola vstøikovacích ven-
+tilù
+zkrat na kostru
++ zkrat na kostru -zkontrolovat vedení podle el.
+schématu
+~ Elektrická schémata, Hledání
+závad, Montážní místa .
+výstup otevøen + vadný vstøikovací ventil 2. válce -zkontrolovat N31 a N32 ~ strana
+(N31) nebo 3. válce (N32) 24-39, Kontrola vstøikovacích ven-
+tilù
++ pøerušený vodiè -zkontrolovat vedení podle el.
+schématu
+~ Elektrická schémata, Hledání
+závad, Montážní místa
+01259
+Relé palivového èerpadla -
+J17
+zkrat na plus + vadnýJ17 -zkontrolovatJ17~stranaO1-16,
++ zkrat na plus Diagnostika akèních èlenù
+17978
+Øídicí jednotka motoru za-
+.blokována
++ vadná ØJ -zkontrolovat ØJ motoru -J361
++ neprobìhlo pøizpùsobení ØJ -provést pøizpùsobení ØJ motoru
+jednotce ovládání škrticí klapky
+~ strana 24-15
++ vadné spojení s imobilizérem -provést pøizpùsobení ØJ motoru
+, elektronicékmu imobilizéru
+~ strana 24-17
+-zkontrolovat imobilizér
+~ Elektrická schémata, Hledání
+závad, Montážní místa
+.
+-01-14- Vydání 05.99
+SOO.5216.03.15
+FELlCIA Vlastní diagnostika 01
+.Mazání pamìti závad
+Potøebné speciální náøadí, pøístroje a
+pomùcky
+.Diagnostický pøístroj V.A.G 1552 s vedením
+V.A.G 1551/3
+Podmínka kontroly
+.Provedená oprava
+Pracovní postup
+-Pøipojit diagnostický pøístroj V.A.G 1552
+a zadat elektroniku motoru (adresa 01); mo-
+tor na volnobìh ~ strana 01-2.
+. Test systemu vozidla HELP ...Na displeji se zobrazí:
+Zvolte funkci XX
+-Zadat 02 pro funkci" Výzva k výpisu pamìti
+závad" a potvrdit stisknutím tlaèítka O.
+-Tlaèítko ~ tisknout tak dlouho, dokud se ne-
+zobrazí všechny závady uložené v pamìti.
+Test systemu vozidla HELP ...Na displeji se zobrazí:
+Zvolte funkci XX
+-Zadat 05 pro funkci" Mazání pamìti závad"
+a potvrdit stisknutím tlaèítka O.
+V pøípadì, že opravou nebyly odstranìny
+všechny závady:
+Test systemu vozidla ~ ...Na displeji se zobrazí:
+Chybova pamet nebyla vymazana
+-Stisknout tlaèítko ~.
+.-Zadat 06 pro funkci "Ukonèení výstupu"
+a potvrdit stisknutím tlaèítka O.
+-Odstranit závadu.
+-Znovu uèinit dotaz na pamì závad a vyma-
+zat ji ~ strana 01-4.
+V pøípadì, že opravou byly odstranìny všechny
+závady:
+Test systemu vozidla ~ ...Na dipleji se zobrazí:
+Chybova pamet vymazana
+-Stisknout tlaèítko ~.
+-Zadat 06 pro funkci "Ukonèení výstupu"
+a potvrdit stisknutím tlaèítka O.
+.
+Vydání 05.99 -01-15-
+$00.5216.03.15 I
+01 Vlastní diagnostika FELlCIA
+-Provést alespoò desetiminutovou zkušební
+jízdu. ..
+Pøi ní musí: -
+.teplota chladicí kapaliny dosáhnout
+nejménì 80 °C,
+.otáèky musí být zvýšeny alespoò na
+3000 1/min,
+.být krátkodobì plnì prošlápnut pedál ak-
+celerace.
+-Znovu uèinit dotaz na pamì závad a vyma-
+zat ji => strana 01-4.
+Diagnostika akèních èlenù
+Diagnostikou akèních èlenù budou aktivovány
+jednotlivé èásti systému v následujícím poøadí: .
+1. relé palivového èerpadla (J17)
+2. elektromagnetický ventil nádobky s aktivním
+uhlím (N80)
+Upozornìní:
+Pokud by mìla být diagnostika akèních èlenù
+opakována, aniž by byl mezitím nastartován
+motor, vypnout asi na 20 s zapalování.
+Potøebné speciální náøadí, pøístroje a
+pomùcky
+.Diagnostický pøístroj V.A.G 1552 s vedením
+..V.A.G 1551/3
+k dalšímu vyhledávání závad na akèních èlenech .
+.Zkušební box V.A.G 1598/22
+.Multimetr, napø. V.A.G 1526 A
+.Zkoušeèka napìtí napø. V.A.G 1527
+.Mìøicí vodièe napø. V.A.G 1594A
+.Schéma elektrického zapojení
+Podmínky pro kontrolu
+.Pojistka È. 4 v poøádku.
+Pracovní postup
+-Pøipojit diagnostický pøístroj V.A.G 1552
+a zadat elektroniku motoru (adresa 01), za-
+.palování zapnuté => strana 01-2.
+-01-16- Vydání 11.99
+SOO.5216.04.15
+IFELlCIA Vlastní diagnostika 01 i
+. Test systému vozidla HELP ...Na displeji se zobrazí: I
+Zvolte funkci xx
+-Obsluhovat diagnostický pYístroj s ohledem
+Ina zobrazovaná hlášení na displeji.
+-Zadat 03 pro funkci "Diagnóza akèních
+èlenù" a potvrdit stisknutím tlaèítka O.
+Diagnoza akèních èlenù ~ ...Na displeji se zobrazí:
+Rele palivového èerpadla -J17
+Relépalivového èerpadla (v reléovém a po-
+jistkovém bloku, relé 5) musí tak dlouho
+spínat, dokud nebude nastavena diagno-
+stika dalšího èlenu.
+Po dobu aktivace relé palivového èerpadla mu-
+sejí být také v intervalech slyšitelné rozbìhy pa-
+livového èerpadla.
+.Jestliže relé nespíná:
+Diagnóza akèních èlenù ~ ...Na displeji se zobrazí:
+01003 (info v literatuYe)
+nebo
+1 pnj.t neznám,! blokový titulek I'" Na displeji $e zobrazí:
+-Zkontrolovat relé palivového èerpadla:
+~ strana 24-41 .
+-Stisknout tlaèítko ~.
+Aktivace elektromagnetického ventilu nádobky
+s aktivním uhlím (N80):
+Diagnóza akèních èlenù ~ ...Na displeji se zobrazí:
+.Magneticky ventil 1 odvìtravacího systému -N80
+...Vyjmout relé palivového èerpadla -R5- a pomocí
+propojovacích kabelù propojit na reléové desce
+kontakty 30 a 87.
+Elektromagnetický ventil (v motorovém pro-
+storu, vlevo vedle nádobky s aktivním uhlím)
+musí slyšitelnì spínat.
+Jestliže elektromagnetický ventil spíná, stis-
+knout tlaèítko ~ a zadáním 06 ukonèit diagno-
+stiku akèních èlenù.
+Jestliže elektromagnetický ventil nespíná:
+.
+Vydání 11.99 -01-17-
+500.5216.04.15
+01 Vlastní diagnostika FELlCIA I
+,
+,
+Stáhnout z ventilu -2- dvoup61ovou svorkov- ..I
+'" '" nici -1- a pøipojit na ní zkoušeèku napìtí. -
+ISvìtelná dioda musí blikat.
+Bliká-Ii svìtelná dioda:
+-Stisknout tlaèítko ~ a zadáním 06 ukonèit
+diagnostiku akèních èlenù.
+-Vypnout zapalování.
+-Vymìnit elektromagnetický ventil nádobky
+s aktivním uhlím ~ strana 24-2, pozice 10.
+I 824-0072 I
+Nebliká-Ii svìtelná dioda:
+-Stisknout tlaèítko ~ a zadáním 06 ukonèit
+diagnostiku akèních èlenù. .
+-Vypnout zapalování.
+Pøipojit zkušební box V.A.G 1598/22 na svor-
+kovnici øídicí jednotky.
+Upozornìní:
+Èíselná oznaèení kontaktù svorkovnice fídicí
+jednotky a zdífek zkušebního boxu si vzájemnì
+odpovídají.
+Zkontrolovat podle el. schématu vedení
+mezi zdíøkou 58 zkušebního boxu a kontak-
+tem 1 dvoup61ové svorkovnice na pøerušení;
+.pøípadnou závadu odstranit.
+Odpor vedení: max. 1,5 Q.
+-Zkontrolovat vedení na zkrat na plus aku-
+mulátoru a na kostru.
+Požadovaná hodnota: 00 Q.
+2 -Zkontrolovat podle el. schématu vedení
+mezi kontaktem 2 dvoup61ové svorkovnice
+I 824-0328 I a pojistkovým boxem (pojistka è.4) naI "'"..-v""'o I pøerušení a na zkrat; pøípadnou závadu od-
+stranit.
+Není-Ii ve vedení zjištìna žádná chyba:
+-Vymìnit øídicí jednotku motoru ~ strana
+24-14. .
+-01-18- Vydání 11.99
+$00.5216.04.15
+IFELlCIA Vlastní diagnostika 01 '
+.Naètení bloku namìøených hodnot
+Potøebné speciální náøadí, pøístroje a
+pomùcky
+.Diagnostický pøístroj V.A.G 1552 s vedením
+V.A.G 1551/3
+Pracovní postup
+-Pøipojit diagnostický pøístroj V.A.G 1552
+a zadat elektroniku motoru (adresa 01)
+~ strana 01-2; motor bìží ve volnobìhu.
+Test systemu vozidla HELP ...Na displeji se zobrazí:
+Zvolte funkci XX
+-Zadat 08 pro funkci "Naètení bloku
+namìøených hodnot" a potvrdit stisknutím
+.tlaèítka O.
+Nacteni bloku namerenych hodnot HELP... Na dispjeji se zobrazí:
+Zadejte cislo zobrazovane skupiny XXX
+Zadat èíslo požadované skupiny a potvrdit stis-
+knutím tlaèítka O.
+Upozornìní:
+Pro pøechod do jiné skupiny ( s vy jímkou pfechodu ze sku-
+piny 021 do skupiny 097, kde je nutno èíslo zobrazované
+skupiny zadat ~ pøedchozí pracovní postup) postupovat
+dle následující tabulky:
+Pøechod do skupiny V.A.G 1551 V.A.G 1552
+vyšší stisknout tlaèítko 3 stisknout tlaèítko i
+nižší stisknout tlaèítko 1 stisknout tlaèítko J,
+.pøeskoèit stisknout tlaèítko C stisknout tlaèítko C
+.
+Vydání 05.99 -01-19-
+SOO.5216.03.15
+I
+01 Vlastní diagnostika FELlCIA
+!,
+Pøehled zobrazovaných skupin ..I
+-I
+Upozornìní:
+.Skupiny bloku namìøených hodnot O 13, O 14 a O 18 nej-
+sou pro opravy podstatné a proto nejsou v následu-
+jicím pfehledu uvedeny.
+Skupina 000 (zobrazované hodnoty decimální)
+Motor ve volnobìhu
+Zobrazované pole Zobrazovaná Tomu odpovídajicí
+požadovaná hodnoty
+hodnota
+1 2 3 4 5 6 7 8 9 10 otáèky motoru 24 -26 760 -820 1/min
+doba vstøiku 1 -3 1,02 -3,06 ms .
+úhel škrticí klapky 6 -14 3 -7Lo
+stav Jambda regulace
+aditivní hodnota pøizpùsobení doby trvání vstøiku 0-63 :t 0,5 ms
+napeY t ', na lambda ..sonde' O _ 500 - 1V.., "Co" ~
+cc
+absolutní tlak v sacím potrubí 60 -110 2) 0,030 -0,055 MPa
+teplota chladicí kapaliny 170 -218 80 -11
+napìtí akumulátoru 128 -144 12,8 -14,4 V
+teplota nasávaného vzduchu 84 -144 15 -60°C
+1) Pøi správné funkci lambda regulace musí být zobrazeny následující hodnoty:
+6 nebo 7 -regulace lambdy pracuje v celém rozsahu
+22 nebo 23 -regulace lambdy pracuje v dynamicky omezeném rozsahu
+.128 a vyšší ukazují, že v chybové pamìti je zanesena závada (tato závada nemusí mít vliv na funkci lambda regulace).
+Hodnoty na displeji se musí neustále mìnit. Sudé hodnoty ukazují, že smìs je bohatá, liché hodnoty, že smìs je
+chudá.
+Údaje jsou porovnatelné s blokem namìøených hodnot 099 ~ strana 01-24.
+2) U zcela nového motoru mùže hodnota dosáhnout až 120 t.j. 0,06 MPa.
+.
+-01-20- Vydání 11.99
+SOO.5216.04.15
+FELlCIA Vlastní diagnostika 01 I
+.Zobrazovaná pole !
+1 2 3 4 I
+Zobrazovaná skupina 00.1 -základní hodnoty
+Displej 760 -820 l/min 80 -115 °C 0-1 V xxxxxxxx 1)
+Zobra- volnobìžné otáèky mo- teplota chladicí kapaliny napìtí na lambda-sondì podmínky seøízení
+zení toru
+1) Význam pozic v osmimístném stavovém slovì =} strana 01-24.
+Zobrazovaná sk~pi~~.l:QQ~E~ákladní hodn:~t~.l:::l:::::: ::: ::::m:m:: i::
+Displej xxx l/min 2) xxxx mg/H xx km/h xxxx 1)
+Zobra- volnobìžné otáèky mo- neuvažovat neuvažovat provozní stav
+zení toru
+.1) Význam pozic v ètyømístném stavovém slovì =} strana 01-25.
+Zobrazovaná skupinamOO3m-základní hodnotyccc ccccccccC c c
+Displej xxx l/min 2) xxxx mg/H 3 -7 Lo 0- 100%
+Zobra- volnobìžné otáèky mo- neuvažovat úhel škrticí klapky støída øídicího signálu
+zení toru nastavovaèe škrticí
+klapky
+Zobrazovaná skupina 004 -základní hodnotycc.lcc.l.l':c,',/.lcc """'c'c"""",,,:c,'c',,'c'c, """""
+Displej xxx 1/min 2) xxxx mg/H 1,02 -3,06 ms x,x q/s
+Zobra- volnobìžné otáèky mo- neuvažovat doba vstøiku neuvažovat
+zení toru
+,~~~~~:~ovaná skup,iQac,99~';c~ákladní hodn~~~:::::::"cmjmm:j:m!m:mm:j:m'c:" .l".l :!'!.lc~c_m%c%%%c%C cc !::':m::!
+.Displej xxx1/min2) 12,8-14,4 V 80-115°C 15-60°C
+Zobra- volnobìžné otáèky mo- napìtí akumulátoru teplota chladicí kapaliny teplota nasávaného
+zení toru vzduchu
+,Zobrazovaná skupina".c~:základní hodn~1~mccc:!::J:c"cccl
+Displej xxx l/min 2) xxxx mg/H 3 -7 Lo xxxx
+Zobra- volnobìžné otáèky mo- neuvažovat úhel škrticí klapky korekèní koeficient na
+zení toru nadmoøskou výšku
+2) viz zobrazovaná skupina 001
+.
+Vydání 05.99 -01-21 -
+500.5216:03.15
+I
+01 Vlastní diagnostika FELlCIA
+I
+I
+~ IZobrazovaná pole
+1 2 3 4 -I
+Zobrazovaná skupina 007 -základní hodnoty
+Displej 3 -7 LG X,XX X,XX xxxx1)
+Zobra- úhel škrticí klapky neuvažovat neuvažovat provozní stav
+zení
+1) Význam pozic v ètyømístném stavovém slovì =} strana 01-25.
+(Zob(razoyaná skupina(QQ~i-~tabilizace vo!no~~~~(( JJ:VJJiJV:J;J:JiJJiJ:
+Displej xxx 1/min 2) 7601/min x % x,x q/s
+Zobra- volnobìžné otáèky mo- požadované volnobìžné regulátor volnobìhu neuvažovat
+zení toru otáèky
+Zobrazovaná skupina 009- spotøeba vzduchu:pøivolnobìhu :;::::::::llll((ll((llllllllll(.(( II llll:J.l::ll llllllllll((ll(:(:J.l(J.lJ.lJ.lllll,
+Displej x % xxxx1) 80 -115 DC xxx 1/min 2)
+Zobra- regulátor volnobìhu stav jednotky ovládání teplota chladicí kapaliny volnobìžné otáèky mo-
+zení škrticí klapky toru
+1) Význam pozic v ètyømístném stavovém slovì =} strana 01-25.
+Zobrazovaná skupin~Q10ll- lambda regulacea,systém odvìtrání nád(~bkVs aktivním uhlím (AKF)
+Displej x %1) 0-1 V x % x %
+Zobra- lambda regulace napìtí lambda sondy støída øídicího signálu korekèní koeficient
+zení ventilu AKF lambda pøi èinném ven-
+tilu AKF
+1)po pøekroèení dolní meze zobrazuje 0%.
+Zobrazovaná skupina011- hodnoty získané z lambdy .
+Displej 1,02 -3,06 ms x,xx ms X,XX XXXXXXXX 1)
+Zobra- doba vstøiku volnobìžná hodnota hodnota získaná z stav elektromagne-
+zení získaná z lambdy lambdy pøi èásteèném tického ventilu nádobky
+zatížení s aktivním uhlím
+1) Význam pozic v osmimístném stavovém slovì =} strana 01-24.
+Zgb:.!:azovaná skupin~QJ,Z-hodnoty získané~)ambdyllcccc cc
+Displej xxx 1/min 2) xxxx mg/H x % 1) 0-1 V
+Zobra- volnobìžné otáèky mo- neuvažovat lambda regulace napìtí lambda sondy
+zení toru
+1) Po pøekroèení dolní meze zobrazuje 0%
+2) viz zobrazovaná skupina 001
+.
+-01-22 -Vydání 05.99
+SOO.5216.03.15
+IFELlCIA Vlastní diagnostika 01 .
+.Zobrazovaná pole !
+1 2 3 4 I
+Zobrazovaná skupina 015- regulace klepání motoru
+Displej xxx 1/min 2) xxxx mg/H x,xo na klikovém høídeli x,XO na klikovém høídeli
+Zobra- otáèky motoru neuvažovat snížení úhlu zážehu re- snížení úhlu zážehu re-
+zení gulací klepání na 1. gulací klepání na 2.
+nebo 4. válci 1) nebo 3. válci 1)
+Zobrazovaná skupina 016- regulace klepání motoru
+ccccccc c
+Displej xxx 1/min 2) xxxx mg/H x,XO na klikovém høídeli x,XO na klikovém høídeli
+Zobra- volnobìžné otáèky mo- neuvažovat snížení úhlu zážehu re- snížení úhlu zážehu re-
+zení toru gulací klepání na 2. gulací klepání na 1.
+nebo 3. válci 1) nebo 4. válci 1)
+.Z?~~~zovaná skupina917- regulace klepánícmotoru ",J"
+Displej x,xxx Vss x,xxx Vss x,xxx Vss x,xxx Vss
+Zobra- signál snímaèe klepání signál snímaèe klepání signál snímaèe klepání signál snímaèe klepání
+zení z1.nebo4.válce1) z2.nebo3.válce1) z1.nebo4.válce1) z2.nebo3.válce1)
+1) Diagnostika neumožòuje urèit o který z obou válcù se jedná
+Zobrazovaná skupina' 01,9,.. provozní stav',""c
+Displej xxx 1/min 2) x xl) x1)
+Zobra- volnobìžné otáèky mo- neuvažovat klimatizace kompresor NC
+zení toru
+1) x = O vypnuto
+x = 1 zapnuto
+.,Z,obrazovaná skup,i~~g~9-,cprovozní stav"re,9,yl~C~,lambda ",'"!!,,!'i!!,li!I!,J,rJ,,mmw! ,llll!?!!
+Displej xxx 1/min 2 xxxx mg/H 80 -115 °C xxxxxxxx 1)
+Zobra- volnobìžné otáèky mo- neuvažovat teplota chladicí kapaliny stav lambda regulace
+zení toru
+1) Význam pozic v osmimístném stavovém slovì => strana 01-25.
+2) viz zobrazovaná skupina 001
+Zobrazovaná skupinacO21c- seøízení nasta~?~~~~cškrticí klapky
+Displej xxxx 1) xx% xx% xx%
+Zobra- stav jednotky ovládání minimální poloha nasta- nouzová poloha na sta- maximální poloha nasta-
+zení škrticí klapky vovaèe škrticí klapky vovaèe škrticí klapky vovaèe škrticí klapky
+1) Význam pozic ve ètyømístném stavovém slovì => strana 01-25.
+.
+Vydání 05.99 -01-23-
+500.5216.03.15
+---I
+01 Vlastní diagnostika FELlCIA I
+IZobrazovaná pole i
+1 2 3 4 ~ I
+Zobrazovaná skupína 097 --
+IJJJJ'" ,,',"
+Displej X,xx V X,XX V1) x,xx V x,xx V
+Zobra- napìtí potenciometru napìtí potenciometru napìtí potenciometru napìtí potenciometru
+zení škrticí klapky je-Ii nastavovaèe škrticí škrticí klapky je-Ii klapka nastavovaèe škrticí
+klapka v dolní mezi klapky v dolní mezi v horní mezi klapky v horní mezi
+1) Je-Ii napìtí 5V zobrazuje displej O V.
++9,brazovaná skupina 098 -základní nastaveni,nastavovaèe škrticí klapky", JJJ JJJJ"
+JJ'JJJ J , 'J"JJ'
+Displej x,xx V x,xx V XXXX 1) xx2)
+Zobra- napìtí potenciometru napìtí potenciometru stav jednotky ovládání stav seøízení jednotky
+zení škrticí klapky nastavovaèe škrticí škrticí klapky ovládání škrticí klapky
+klapky
+1) Význam pozic ve ètyømístném stavovém slovì => strana 01-25.
+.2) Význam pozic ve dvoumístném stavovém slovì => strana 01-25.
+Zobrazovaná skupina,099~ lambda regulaceJ"""""'"
+JJ'-' 'J'JJ'" ""
+Displej xxx l/min 2) 80 -115 °C xx% xxxxxxxx1)
+Zobra- volnobìžné otáèky mo- teplota chladicí kapaliny lambda regulace stav lambda regulace
+zení toru
+1) Význam pozic v osmimístném stavovém slovì => strana 01-25.
+2) viz zobrazovaná skupina 001
+Význam pozic v osmimístném stavovém slovì
+Význam, je-Ii na daném místì 1
+x x x x x x x x skupina 001 skupina 011
+kódování podmínek seøízení kódování stavu elektromagnetickéhO.
+ventilu nádobky s aktivním uhlím
+1 diagnostická chyba 1) -
+1 -pøechod na stanovení míry nasycení
+nádobky s aktivním uhlím
+1 kompresor NC zapnut pøechod na mimimální provoz ventilu
+1 uzavøen koncový spínaè vol no bìžných otáèek pøechod na uzavøený ventil
+1 chyba lambda regulace stanovení míry nasycení nádobky s aktivním
+uhlím
+1 ovladaè škrticí klapky není uzavøen normální provoz ventilu
+1 motor není v klidu 2) min. provoz ventilu
+1 teplota chladicí smìsi < 80 °C ventil nádobky s aktivním uhlím uzavøen
+1) Jednièka na odpovídajícím místì se ukazuje jen u diagnostických chyb majících vliv na na pozici nastavovaèe škrticí
+.klapky.
+2) Jednièka na odpovídajícím místì ukazuje, že adaptace nastavovaèe škrticí klapky nebude provedena.
+-01-24 -Vydání 05.99
+SOO.5216.03.15
+FELlCIA Vlastní diagnostika 01
+.Význam, je-Ii na daném místì 1
+x x x x x x x x skupina 020 ~ Q~9
+kódování stavu lambda regulace
+1 v pamìti závad uložena diagnostická chyba
+1 -
+1 -
+1 lambda regulace -omezená dynamika akti-
+vována
+1 lambda regulace na mezní hodnotì
+1 lambda regulace probíhá
+1 lambda sonda pøipravena
+.G stav smìsi: G = O -chudá. G = 1 -bohatá
+Význam pozic ve ètyømístném stavovém slovì
+Význam, je-Ii na daném místì 1
+x x x x skupina 002 a 007 skupina 009.,02.1 a 098
+kódování podmínek seøízení kódování stavu jednotky ovládání škrticí
+klapky
+1 provoz v deceleraci chyba vzniklá bìhem pøizpùsobování jednotky
+ovládání škrticí klapky
+1 volnobìh pohon škrticí klapky bez napìtí
+1 èásteèné zatížení pøizpùsobování zrušeno kvùli nízkému napìtí aku-
+.mulátoru 1 plné zatížení rozpojený koncový spínaè volnobìžných otáèek
+Význam pozic ve dvoumístném stavovém slovì
+Význam, je-Ii na daném místì 1
+x x skupina 098
+stav seøízení jednotky ovládání škrticí klapky
+1 bìhem pøizpùsobování došlo k chybì
+1 bìží pøizpùsobování jednotky ovládání škrticí klapky
+.
+Vydání 11.99 -01-25-
+SOO.5216.04.15
+I
+!
+!
+.-.I
+-I
+.
+.
+.
+---
+IFELlCIA Pøíprava smìsi, vstøikování 24 .
+Vstøikovací a zapalovací zaøízení Simos 2P
+.Pøehled rozmístìní jednotlivých èástí soustavy I
+123 45 6 7 8
+O
+.1
+2
+.
+21 20 19 18 17 16 15 14 13 I 824-0166 I
+1 -Kombinovaný snímaè teploty 4 -2-pólová svorkovnice
+nasávaného vzduchu (G42) a tlaku + snímaèe klepání
+nasávaného vzduchu (G71)
++ kontrola => strana 24-34 5 -Snímaè klepání (G61)
++ kontrola => strana 28-6
+2 -7-pólová svorkovnice
++ jednotky ovládání škrticí klapky 6 -Snímaè otáèek motoru (G28)
++ kontrola => strana 28-5
+3 -Jednotka ovládání škrticí klapky
+. (J338)
++ => strana 24-9, pozice 3
+Vydání 05.99 -24-1 -
+500.5216.03.15
+24 Pøíprava smìsi, vstøikování FELlCIA I
+I123 45 6 7 I
+~ Ii
+-I
+\
+9
+10
+11
+012
+.
+.
+21 20 19 18 17 16 15 14 13 I 824-0166 I
+7 -3-pólc;»vávsvor~f}vnice 10 -Elektromagnetický ventil nádobky
++ snlmace otacek motoru s aktivním uhlím (N80)
++ pøipojení elektromagnetického ven-
+8 -lambda -sonda (G39) tilu nádobky s aktivním uhlím
++ strana 24-7, pozice 16 => Motor 1,3 I -mechanická èást; skupina
+oprav 20; Demontáž a montáž nádobky s
+9 -Nádobka s aktivním uhlím aktivním uhlím
++ pøipojení elektromagnetického ven- -
+tilu nádobky s aktivním uhlím 11 -Rídicí jednotka Simos 2P (J361)
+=> Motor 1,3 I -mechanická èást; skupina + výmìna => strana 24-14
+oprav 20; Demontáž a montáž nádobky s
+aktivním uhlím 12 -4-pólová svorkovnice
++ lambda-sondy (G39)
+.
+-24-2 -Vydání 05.99
+SOO.5216.03.15
+IFELlCIA Pøíprava smìsi, vstøikování 24
+.123 45 6 7 8 I
+I
+O
+1
+2
+.
+.
+21 20 19 18 17 16 15 14 13 I 824-0166 I
+13 -Sdružený snímaè teploty chladicí ka- 18 -Sací potrubí
+paliny (G62) a ukazatele teploty chla- + demontáž a montáž~ strana 24-9
+dicí kapaliny (G2)
++ kontrola ~ strana 24-32 19 -Kryt
+14 -4-pólová svorkovnice 20 -Hadice sání
++ sdruženého snímaèe teploty chladicí + strana 24-8
+kapaliny
+W' ..21 -Vzduchový filtr
+15 -Vstnkovacl ventily (N30-33) + demontáž a montáž ~ strana 24-12
++ kontrola ~ strana 24-39
+22 -Hadice sání teplého vzduchu
+16 -Zapalovací lišta (N152)
+. 23 -Ukostøení motoru
+17 -Zapalovací svíèka
+~Ó~~~;~~O;~15 -"~O- IYdání05,99 -24-3-
+500.5216.03.15
+24 Pøíprava smìsi, vstøikování FELlCIA
+Opravy vstøikovací èásti ~
+-
+Opravy zapalovací èásti ~ opravárenská sku-
+pina 28.
+Upozornìní:
+.Øídicí jednotka vstøikovacího a zapalovacího
+zaøízení je vybavena chybovou pamìt( Pøed
+provádìním oprava vyhledáváním závad
+pøeèíst chybovou pamì a zkontrolovat
+pøívody podtlaku (pøisávaný vzduch).
+.Díly oznaèené * se kontrolují vlastní diagno-
+stikou ~ strana O 1-4, Dotaz na pamì
+závad.
+.Díly oznaèené * * se kontrolují diagnostikou
+akèních èlenù ~ strana 01-16.
+.Pro správnou funkci elektrických èástí je
+nutné napìtí nejménì 11,5 V
+..Pøi nìkterých kontrolách se mùže stát, že
+øídicí jednotka zaznamená závadu a uloží ji
+do pamìti. Proto je nutno po ukonèení
+všech kontrol a oprav pøeèíst a pøípadnì vy-
+mazat chybovou pamì ~ strana O 1-4, Do-
+taz na pamì závad.
+Bezpeènostní opatøení ~ strana 24-13.
+Zásady èistoty ~ strana 24-14
+Kontrola sacího systému s ohledem na tìsnost
+(pøisávaný vzduch) ~ strana 24-47
+.
+.
+.-24-4 -Vydání 05.99
+SOO.5216.03.15
+IFELlCIA Pøíprava smìsí, vstøíkování 24 '
+.1 2 3 4 5 6 7
+25 -GJ 8
+24 9
+O
+1
+.2
+3
+4
+'1 5
+.1 9 ::~~ 8 1 7 1 6
+~ I 824-0294 I
+1 -2-pólová svorkovnice 4 -od nádobky s aktivním uhlím
++ elektromagnetického ventilu nádob- + pøipojení elektromagnetického ven-
+ky s aktivním uhlím (N80) tilu nádobky s aktivním uhlím
+~ Motor 1,3 I -mechanická èást; skupina
+2 -Elektromagnetický ventil nádobky oprav 20; Demontáž a montáž nádobky s
+s aktivním uhlím (N80)** aktivním uhlím
++ pøipojení elektromagnetického ven-
+tilu nádobky s aktivním uhlím 5 -10 Nm
+~ Motor 1,3 I -mechanická èást; skupina
+opr.av,20; D?montáž a montáž nádobky s 6 -Svorkovnice 52-pólová
+aktlvnlm uhllm + øídicí jednotky motoru
++ svorkovnici odpojovat nebo pøipojo-
+3 -Pryžový držák vat pøi vypnutém zapalování
+.+ pøed odpojením odjistit
+Vydání 05.99 -24-5 -
+SOO.5216.03.15
+-.J
+I
+24 Pøíprava smìsi, vstøikování FELlCIA I
+i
+~ I
+1 2 3 45 67 -I
+25 ---OJ 8
+24 9
+O
+1
+2 .
+3
+4
+'I 5
+1 9 ::~~ 8 1 7 1 6 .
+~ I 824-0294 I
+7 -Svorkovnice 28-pólová 9 -4-pólová svorkovnice
+.øídicí jednotky motoru .kombinovaného snímaèe teploty a
+.svorkovnici odpojovat nebo pøipojo- tlaku nasávaného vzduchu
+vat pøi vypnutém zapalování
+.pøed odpojením odjistit 10 -7-pólová svorkovnice
+.ovládání škrticí klapky
+8 -Øídicí jednotka motoru (J361)*
+.umístìní: v motorovém prostoru 11 -Jednotka ovládáni škrticí klapky
+vlevo na krytu tlumièe .po vymìnì pøizpùsobit øídicí jednotce
+.kontrola napájení =:) strana 24-48 motoru =:) strana 24-15
+.výmìna =:) strana 24-14
+.po vymìnì ØJ pøizpùsobit jednotce
+ovládání škrticí klapky =:) strana 24-15
+.po vymìnì ØJ pøizpùsobit elektro-
+nickému imobilizéru =:) strana 24-17 .
+-24-6 -Vydání 05.99
+SOO.5216.03.15
+IFELlCIA Pøíprava smìsi, vstøikování 24 -
+I
+.1 2 3 45 67 I
+25 -GJ 8
+24 9
+O
+1
+.2
+3
+4
+'I 5
+.19 18 16
+::::~~~~ I 824-0294 I
+12 -k podtlakovému posilovaèi brzd 16 -lambda-sonda (639)*,60 Nm
++ umístìní: v pøedním díle výfukového
+3 k ' d b k " hl ' potrubí1 -na o ce s a tlvnlm u lm , . t . t k G5 " + zavlty maza jen u em " ;
+tuk" G5" se nesmí dostat do štìrbiny14 -4-pólová svorkovnice tìlesa sondy
++ sdruženého snímaèe teploty chladicí + kontrola lambda-sondy a lambda-re-
+kapaliny gulace ::} strana 24-19
++ kontrola vyhøívání sondy::} strana
+15 -Snímaè teploty chladicí kapaliny (662) 24-22
++ se snímaèem ukazatele teploty chla- + kontrola napájení prùchodnosti ve-
+dicí kapaliny (G2) dení vyhøívání sondy::} strana 24-22
++ pøed demontáží vyrovnat pøípadný
+tlak v chladicím systému 17 -4-pólová svorkovnice
+. + kontrola::} strana 24-32 + lambda-sondy (G39)
++ hodnoty odporù::} strana 24-12
+Vydání 05.99 -24-7-
+SOO.5216.03.15
+I
+24 Pøíprava smìsi, vstøikování FELlCIA I
+I
+~ I
+1 2 3 45 67 -I
+~l
+25 -I:JJ 8
+24 9
+O
+1
+2 .
+3
+4
+rr 5
+1 9 :~~~ 8 1 7 1 6 .
+~ I 824-0294 I
+18 -Spojovací hadice 23 -Spojovací hadice
++ od regulátoru tlaku paliva k sacímu + vzduchového filtru a sacího hrdla
+potrubí
+24 -Kryt motoru
+19 -Sací hrdlo
+25 -Relé palivového èerpadla (J17)**
+20 -Vzduchový filtr + umístìní: pozice è. 5 na reléovém
++ demontáž a montáž ~ strana 24-12 a pojistkovém panelu ve vnitøním pro-
+storu vozidla pod pøístrojovou deskou
+21 -Hadicová spona na stranì spolujezdce
++ kontrola ~ strana 24-41
+22 -Spojovací hadice
++ pøívodu teplého vzduchu od
+pøedehøívaèe ke vzduchovému filtru .
+-24-8 -Vydání 05.99
+$00.5216.03.15
+IFELlCIA Pøíprava smìsi, vstøikování 24 i
+Demontáž a montáž sacího potrubí
+.8 i
+1
+2' \\ L 2 \ 1 .t 1 : ! \
+, , " , ' \
+7 \ '!!! .
+\ " I I I \ 3
+.
+\.
+\.
+.\ .
+\
+\ \t2~-: \ '- -l. ' \, 4
+\ v --"\ \! \
+'Il'-Jr \\ , ~ .
+\
+6 \ ,
+, '
+5\ ---
+\
+\,
+\
+\
+.4 ~ ~::9 b {-- 4
+\ 1824-0314 I
+1 -Rozdìlovaè paliva .pøi závadì jednotku ovládání škrticí
+.demontáž a montáž ~ strana 24-11 klapky vymìnit
+.po Vymìnì pøizpùsobit rídicí jednotce
+2 -10 Nm motoru ~ strana 24-15
+3 -Jednotka ovládání škrticí klapky Upozornìní:
+(J338)* Skøíò jednotky ovládání škrticí klapky se nesmí
+.kontrola ~ strana 24-26 otevøít. Potenciometr ani spínaè není nastavi-
+.nastavení lanka akcelerace telný.
+~ Motor 1,3 I -mechanická èást; skupina
+oprav 20; Nastavení ovládání akcelerace
+.
+Vydání 05.99 _ "4-" -124-9 -!
+$00.5216.03.15
+24 Pøíprava smìsi, vstøikování FELlCIA I
+I
+I
+8 ~:-~;~:~: ~~ ,:~ ~ i
+1
+~ , , 2
+2 \ L J \
+\ \
+\'~ '.--'1 ,,! ! J \
+, I I '7 \ ' "! ! ! ...~
+\ " I I \
+\ \ 3
+.'\ \
+.'\ \
+.., \, .
+\ 1
+.. ., \
+\ ' I--b: ; 4
+i DV \
+I I ~ l \
+, w .
+6 ~ \~ ' 5
+\
+\
+\
+-'
+\
+4 ~ ~~ U : 4 .
+" I 824-0314 I
+4 -Tìsnìní 6 -25 Nm
++ vymìnit
+Un o -'. 7 -Kombinovaný snímaè teploty (G42) a,.. zornenl. ti k (G71) , , ha u nasavane o vzduchu*
+Pøi montáži sacího potrubí na hlavu válcù se + kontrola =} strana 24-34
+nesmí po~kodit tìsnicí plochy. Kromì toho je + hodnoty odporu =} strana 24-12
+bezpodmlneènì nutné zabránit poškození
+sedla vstøikovacího ventilu. 8 -20 Nm
+5 -Sací potrubí
+.
+-24-10- Vydání 05.99
+500.5216.03.15
+IFELlCIA Pøíprava smìsí, vstøíkování 24 '
+.Demontáž a montáž rozdìlovaèe paliva
+1
+.
+2 8 7 6 2 3 2
+.
+I 824-01681
+1 -Rozdìlovaè paliva 5 -4 Nm
+2 -,,0" -kroužek 6 -Podložka
++ je-Ii poškozen -vymìnit
+7 -Pøídržná spona
+3 -Vstøikovací ventil (N30 až N33) + pøezkoušet na pevnost a pøesnost
++ kontrola ~ strana 24-39 usazení
++ odpor 15 až 20 .Q
+8 -Regulátor tlaku paliva
+4 -Pøídržná spona + kontrola ~ strana 24-44
+. + pøezko~šet na pevnost a pøesnost
+usazeni
+Vydání 05.99 -24-11 -
+SOO.5216.03.15 I
+24 Pøíprava smìsí, vstøikování FELlCIA I
+Demontáž a montáž vzduchového filtru ~
+-
+1 2 3
+~~::::;::~:D) ~ ,:::;:::;:;:;::::"-< 1 -Pryžová prùchodka
+2 -Vložka filtru
+~~~~I~lllmrr 3 -Horní èást filtru
+~ --4 .Spodní èást filtru
+~ .Pøed demontáží vyšroubovat šroub"""' ' -7- ze sacího hrdla a uvolnit boèní
+-západky na hrdle. Spodní èást filtru
+stáhnout ze sacího hrdla -8-. Montáž
+4 provádìt v opaèném poøadí.
+9 5 -Pružné lùžko
+~- 5 6 -Regulátor teploty nasávaného
+8 vzduchu
+.~ / ~ ' .Pøezkoušení: teplý vzduch (napø. z fé-
+\,. " nu) nechat proudit na snímaè, re-
+r§ gulaèní klapka se musí otevøít a po
+'6 ochlazení pomalu zavøít.
+,~ .Demontáž: vyšroubovat šroub -7- a
+L~ I "nA "n.n I regulaèní zaøízení vyjmout. Montáž se
+~-~-7 I 524-0313 I provádí v opaèném poøadí.
+7 -2 Nm
+8 -Sací hrdlo
+9 -Trubka sání
+O; O; .
+900 ~ Obr. 1 Hodnoty odporu snímaèe teploty
+800 chladicí kapaliny (G62) a snímaèe
+teploty nasávaného vzduchu (G42)
+7000 700
+6000 600 V oblasti A jsou zobrazeny hodnoty pro rozsah
+5000 500 teplot O až 50 DC, v oblasti B jsou zobrazeny hod-
+noty pro rozsah teplot 50 až 100 DC.
+4000 400
+3000 300 Pøíklady odeèítání:
+2000 200
+1000 100 .30 DC odpovídá odporu 1500 ...2000.0.
+5 .80 DC odpovídá odporu 275 ...375 .o.24-0061
+.
+-24-12- Vydání 05.99
+SOO.5216.03.15
+FELlCIA Pøíprava smìsi, vstøikování 24
+. Hodnoty odporu snímaèe ukazatele teploty
+chladicí kapaliny (G2)
+Teplota Hodnota odporu
+-20 °C 5,4...7,3 kn
+-10 °C 3,3...4,3 k.Q
+-5°C 2,7...3,4k.Q
+O °C 2,13...2,77 k.Q
++20 °C 0,922..1,158 k.Q
++60 °C 225...265.Q
++90 °C 96...108.Q
++120°C 44,5...50,5.Q
+.
+Bezpeènostní opatøení
+Pozor!
+.Palivový systém je pod tlakem! Pøed rozpo-
+jením hadic podložit místo spoje hadrem. Pak
+opatrným stahováním hadice tlak postupnì
+snižovat.
+.Chladicí systém je u zahøátého motoru pod tla-
+kem! Pøed rozpojením hadic nebo demontáží
+snímaèe teploty chladicí kapaliny opatrnì
+otevøít víèko vyrovnávací nádržky (vyrovnat
+tlak).
+Aby se zabránilo poranìní osob a nebo poško-
+zení vstøikovacího èi zapalovacího zaøízení, je
+.tøeba vìnovat pozornost následujícímu:
+.Svorkovnice vstøikovacího a zapalovacího
+zaøízení -stejnì tak jako mìøicích pøístrojù -
+je možné spojovat resp. rozpojovat jen pøi
+vypnutém zapalování.
+.Pokud má být motor startován, aniž by mìl
+naskoèit, napø. pøi kontrole kompresního
+tlaku, odpojit svorkovnici snímaèe otáèek
+motoru.
+.
+Vydání 05.99 -24-13-
+SOO.5216.03.15
+I24 Pøíprava smìsi, vstøikování FELlCIA
+Zásady èistoty ~
+-
+Pøi pracích na palivové soustavì nebo na
+vstøikování paliva je nutno dodržovat násle-
+dujících pìt pravidel týkajících se èistoty a
+poøádku:
+.Místa spojù a jejich okolí pøed rozpojením
+dùkladnì oèistit.
+.Demontované díly pokládat na èistou
+podložku a pøikrývat je. Neužívat tkanin, ze
+kterých se uvolòují vlákna!
+.V pøípadì, že oprava nebude ihned
+provádìna, je potøeba otevøené díly peèlivì
+pøikrýt resp. uzavøít.
+.Pro montáž používat jen èisté díly: náhradní
+.díly vyjímat z obalù teprve tìsnì pøed
+montáží; nepoužívat díly, které nebyly zaba-
+leny, napø. díly volnì položené v regálech.
+.Pøi otevøeném zaøízení:
+nepoužívat pokud možno stlaèený vzduch
+a s vozidlem pokud možno nepohybovat.
+Výmìna øídicí jednotky motoru -
+J361
+Upozornìní:
+.Øídicí jednotka motoru -J361 se nachází v
+motorovém prostoru vlevo na krytu tlumièe.
+.Odpojením svorkovnic od øídicí jednotky
+motoru jsou naètené hodnoty vymazán~
+.obsah pamìti zùstává zachován.
+Demontáž
+-Vypnout zapalování.
+004 -Tahem ve smìru šipek uvolnit zajištìní svor-
+kovnic a odpojit je z øídicí jednotky motoru
+-J361.
+.
+-24-14 -Vydání 05.99
+SOO.5216.03.15
+IFELlCIA Pøíprava smìsi, vstøikování 24 '
+Uvolnit pomocí šroubováku zajistìní øidicí !
+jednotky a vyjmout øídicí jednotku motoru -
+J361 z držáku.
+Montáž
+Montáž probíhá v obráceném poøadí.
+Upozornìní:
+Po montáži nové øídicí jednotky musí být pro-
+vedeny následujicí pracovní kroky:
+-Pøizpùsobit øídicí jednotku motoru jednotce
+ovládání škrticí klapky (J388) => strana
+24-15.
+-Pøizpùsobit øídicí jednotku motoru elektro-
+nickému imobilizéru => strana 24-17.
+.1 ~ ~~ -Po montáži zkontrolovat identifikaci
+.;. oooooo~ooo~ m- 26 => strana 01-2; Pøipojení diagnostického
+00000000000711 111 prístroj V.A.G 1552 a zadání elektroniky mo-
+,;,00000000000~1I o
+~ ~~~~~~~~ JlJ"""--- 4 oto r u .
+[ ...Rozložení kontaktù na svorkovnici øídicí jed-
+~_~ 66 41 notky
+53 -li~~~~~~U Pøizpùsobení øídicí jednotky motoru
+60 ~ III :. '0000000000 jednotce ovládání škrticí klapky
+1I~~~0000~67 J~~ ~ Prizpùsobením se uvede øídicí jednotka motoru
+74 80 73 I 824-0204 I pri zapnutém zapalování do souladu s jednot-
+kou ovládání škrticí klapky.
+Upozornìní:
+.Pøizpùsobení je nutno provést:
+-po výmìnì øídicí jednotky motoru
+-po odpojení svorkovnice øídicí jednotky mo-
+toru
+-po výmìnì nebo demontáži jednotky
+ovládání škrticí klapky
+Prizpùsobení lze též provést zapnutím klíèku za-
+palování do polohy 1 na dobu 10 sekund. (v této
+dobì dojde k prizpùsobení ~J motoru jednotce
+ovládání škrticí klapky).
+Potøebné speciální náøadí, pøístroje a
+pomùcky
+.Diagnostický prístroj V.A.G 1552 s vedením
+.V.A.G 1551/3
+Vydání 05.99 -24-15-
+SOO.5216.03.15
+I
+24 Pøíprava smìsi, vstøikování FELlCIA'
+I
+i
+Podmínka kontroly ~ I
+.Ládná chyba v pamìti závad => strana 01-4, --I
+Výzva k výpisu pamìti závad.
+Pracovní postup
+-Pøipojit diagnostický pøístroj a zadat elektro-
+niku motoru (adresa 01); zapnuté zapalování
+=> strana 01-2.
+Test systemu vozidla HELP ...Na displeji se zobrazí:
+Zvolte funkci XX
+-Zadat 04 pro funkci "Uvedení do základního
+nastavení" a potvrdit stisknutím tlaèítka O.
+Uvedeni do zakladniho nastaveni HELP... Na displeji se zobrazí:
+Zadejte cislo zobrazovane skupiny XXX
+-Zadat 098 a potvrdit stisknutím tlaèítka O. .
+System v zakladnim nastaveni 098 ~ ...Na displeji se zobrazí napø.:
+4,29 V 3,98 V 0100 00
+-V poli 1 a 2 (napìtí potenciometrù) se musí
+hodnoty bìhem pøizpùsobovacího procesu
+mìnit.
+-V poli 4 se na displeji pøechodnì objeví hod-
+nota: 01 (bìží proces pøizpùsobení).
+-Po ukonèení pøizpùsobovacího procesu
+musí být v poli 3 (ètyømístné èíslo) hodnota:
+0100.
+-V poli 4 na displeji musí být hodnota: 00
+Upozornìní:
+Pokud je na displeji zobrazeno nìco jiného =>
+strana 01-25; Význam pozic ve ètyømístném a
+.dvoumístném stavovém slovì.
+Po stisknutí tlaèítka O se nastavovaè škrticí
+klapky nastaví do minima, maxima a tøí mezipo-
+loh a øídicí jednotka si uloží do trvalé pamìti
+údaje o pøíslušných úhlech nastavení škrticí
+klapky. Toto trvá asi 10 sekund. Skrticí klapka
+pak zùstane stát v poloze pro start.
+Upozornìní:
+Jestliže bude proces uvádìní do základního na-
+stavení øídicí jednotkou pøerušen, mùže to být
+tím, že se škrticí klapka nedostane do pohybu
+napl': z dùvodu pøerušení obvodu nastavovaèe
+škrticí klapky; potenciometru škrticí klapky; po-
+tenciometru škrticí klapky pro øízení volnobìhu
+nebo zkratu v tìchto obvodech. To zpùsob~ že
+se do chybové pamìti uloží chyba "Základní na-
+stavení nebylo provedeno". Pøi dalším zapnutí
+zapalování se základní nastavení provede auto-
+.maticky znovu.
+-24-16 -Vydání 05.99
+SOO.5216.03.15
+FELlCIA Pøíprava smìsi, vstøikování 24
+. -Základní nastavení motoru ukonèit stis-
+knutím tlaèítka --+.
+-Vypnout zapalování a èekat do té doby, než
+zaène tester V.A.G. 1552 vysílat adresu 01
+(dobìh rídicí jednotky je ukonèen a hodnoty
+prizpùsobení jsou uloženy).
+Pøizpùsobení øídicí jednotky motoru
+elektronickému imobilizéru
+Upozornìní:
+Øídicí jednotka motoru je pøizpùsobena øídicí
+jednotce imobi/izéru. Po Výmìnì øídicí jednotky
+motoru se musí provést pøizpùsobení.
+Potøebné speciální náøadí, zkušební pøístroje
+a pomùcky
+..Diagnostický prístroj V.A.G 1552 s vedením
+V.A.G 1551/3
+Podmínka kontroly
+.Existuje oprávnìný klíèek k vozidlu.
+.Na prístroji V.A.G 1552 je navoleno èíslo ser-
+VISU
+~ Návod kobsluze V.A.G 1552
+Kontrolní postup
+-pripojit diagnostický prístroj V.A.G 1552 a
+zapnout zapalování.
+-Zadat 25 pro adresu" Rozjezdová pojistka"
+a potvrdit O.
+.1 H0953257 B 1M MO VWZOW9223981 VOO --+ ...Zobrazení na displeji, napr.:
+Kodovani 09600 WSC12345 S . k I È. k-tiS no ut ta It 0--+.
+Test systemu vozidla HELP ...Zobrazení na displeji:
+Zvolte funkci XX Z f k ." pv. . b ." -adat 10 pro un CI rlzpuso enl a potvr-
+dit O.
+Prizpusobeni ...Zobrazení na displeji:
+Zadejte cislo kanalu XX ...
+-Zadat 00 pro "L:lslo kanalu O" a potvrdit O.
+Prizpusobeni O ...Zobrazení na displeji:
+Vymazat adaptacni hodnoty? P . O-otvrdlt .
+.
+Vydání 05.99 -24-17-
+500.5216.03.15
+I
+24 Pøíprava smìsi, vstøikování FELlCIA
+I
+i
+Prizpusobeni -? Zobrazení na displeji: ~ I
+Adaptacni hodnoty vymazany -
+I-Ukonèit pøizpùsobení stisknutím tlaèítka -?
+-Zadat funkci 06 "U konèení výstupu" a potvr-
+ditO.
+-Vypnout zapalování.
+Upozornìní:
+Pøi následujícím zapnutí zapalování se oznaèení
+øídicí jednotky motoru naète do øídicí jednotky
+imobilizéru.
+Kontrola otáèek volnobìhu
+Upozornìní: .
+.Otáèky volnobìhu nelze nastavovat.
+.Obsah CO je udržován na požadované hod-
+notì lambda-regulací. Poruchy v lambda-re-
+gulaci zjišuje vlastní diagnostika a údaje
+o nich ukládá do chybové pamìti.
+Potøebné speciální náøadí, pøístroje a
+pomùcky
+.Diagnostický pøístroj V.A.G 1552 s vedením
+V.A.G 1551/3
+Podmínky kontroly
+.Správnì nastavené lanko akcelerace
+=> Motor 1,3 I -mechanická èást; skupina
+oprav 20; Nastavení ovládání akcelerace.
+.Vypnuté elektrické spotøebièe (ventilátor .
+chlazení nesmí pøi kontrole bìžet).
+.Teplota chladicí kapaliny min. 80 °C
+Pracovní postup
+-Nastartovat motor a nechat ho bìžet na vol-
+nobìh.
+-Pøeèíst pamì závad, odstranit pøípadné
+závady a pamì vymazat
+=> strana 01-4, Dotaz na pamì závad.
+.Ponechat pøipojený V.A.G 1552.
+.Motor nechat dále bìžet na volnobìh.
+Test systemu vozidla HELP Na displeji se zobrazí:
+.Zvolte funkci XX
+-24-18 -Vydání 05.99
+SOO.5216.03.15
+IFELlCIA Pøíprava smìsi, vstøikování 24 ;
+. -Zadat 08 pro funkci "Naètení bloku namì-
+øených hodnot" a zobrazovanou skupinu
+001.
+Nacteni bloku namerenych hodnot 1 --'?... Na displeji se zobrazí:
+780/min 85°C 0,75V 00010010
+-Zkontrolovat stavové slovo v poli 4.
+Požadovaná hodnota: 00010010
+-Není-Ii požadované hodnoty dosaženo ::}
+strana 01-24, Význam pozic v osmimístném
+stavovém slovì
+-Sledovat volnobìžné otáèky v poli 1 :
+Požadovaná hodnota: 760...820 l/min
+.-Stisknout tlaèítko--'?
+-Zadat 06 pro funkci "Ukonèení výstupu" a
+potvrdit stisknutím tlaèítka O.
+Není-Ii požadované hodnoty dosaženo:
+-Zkontrolovat sací systém s ohledem na
+tìsnost (pøisávaný vzduch) ::} strana 24-47.
+-Zkontrolovat jednotku ovládání škrticí klapky
+::} strana 24-26.
+-Provést pøizpùsobení øídicí jednotky motoru
+jednotce ovládání škrticí klapky::} strana
+24-15.
+Kontrola lambda-sondy a lambda-
+regulace
+.Lambda-sonda vzájemnì porovnává obsah
+kyslíku ve vzduchu se zbytkovým kyslíkem ve
+výfukových plynech a do fídicí jednotky motoru
+dodává napìový signál.
+Napìový signál "bohatá smìs" (málo zbyt-
+kového kyslíku) má hodnotu asi 0,7 až 1,0 V
+(vztaženo k referenèní hodnotì).
+Napìový signál "chudá smìs" (hodnì zbyt-
+kového kyslíku) má hodnotu asi 0,0 až 0,3 V
+(vztaženo k referenèní hodnotì).
+Pti pfechodu z "bohatá smìs"na "chudá
+smìs" a naopak dochází k napìovému skoku
+z hodnoty 0,7 až 1 V na hodnotu 0,0 až 0,3 V
+resp. naopak.
+Z dùvodu strmého napìového skoku nemùže
+lambda-regulace udržovat ideální složení
+smìsi, které odpovídá hodnotì A. = 1,0.
+.
+Vydání 05.99 -24-19-
+SOO.5216.03.15
+I
+24 Pøíprava smìsi, vstøikování FELlCIA
+I
+i
+V øídicí jednotce motoru je pro vyhodnocování ~
+signálu z lambda sondy pøedprogramováno tzv.
+referenèní napìtí asi 0,4 až 0,5 V Regulace se -
+neustále pohybuje mezi stavy" chudší smìs" a
+"bohatší smìs".
+Pøi volnobìhu a motoru zahøátém na provozní
+teplotu musí regulace probìhnout minimálnì
+30krát za minutu.
+Pokud ke zmìnì napìtí nedochází, nebo
+jsou zmìny pomalé, mohly nastat násle-
+dující závady:
+.Štìrbiny nebo otvory v hlavì lambda-sondy
+jsou ucpané.
+.Odvìtrávací otvor na sondì -v oblasti pøipo-
+jení kabelu- je uzavøen.
+.Sonda byla tepelnì pøetížena.
+.Lambda-sonda je poškozena palivem obsa-
+hujícím olovo.
+..Pøechodový odpor v signálovém veden{
+.Sonda je pøíliš studená, vyhøívání lambda-
+sondy je nefunkèn{
+.Lambda-regulace je vypnutá (øídicí jednotka
+motoru zjistila závadu na vstøikovacím
+zaøízení ~ pøeèíst pamì závad).
+.Sonda je poškozena sprejem na kontakty
+nebo podobným prostøedkem (sprej na kon-
+takty se v dùsledku kolísání teploty a pùso-
+bením kapilární elevace dostal vláseèni-
+covými otvory v elektrických vodièích do
+sondy).
+.Sonda je poškozena silikonovými parami.
+(Použitím tìsnicích prostøedkù s obsahem
+silikonu došlo k nasátí stop silikonových
+složek motorem. Nasáté silikonové složky
+se nespálí a poškozují lambda-sondu.)
+.Sonda je poškozena komponenty z oleje,
+.který unikl pøes odvìtrávání klikové skøínì
+nebo netìsnostmi motoru.
+Potøebné speciální náøadí, pøístroje a
+pomùcky
+.Diagnostický pøístroj V.A.G 1552 s vedením
+V.A.G 1551/3
+.Zkušební box V.A.G 1598/22
+.Multimetr napø. V.A.G 1526 A
+.Pomocná mìøicí souprava napø.
+V.A.G 1594 A
+.Schéma elektrického zapojení
+.
+-24-20 -Vydání 05.99
+SOO.5216.03.15
+FELlCIA Pøíprava smìsi, vstøikování 24
+.Podmínky pro kontrolu
+.Základní nastavení v poøádku.
+.Ládné netìsnosti ve výfukovém systému
+mezi katalyzátorem a hlavou válcù.
+Kontrola lambda regulace
+-Pøipojit diagnostický pøístroj V.A.G 1552 a
+zadat elektroniku motoru (adresa 01); motor
+pøitom musí bìžet na volnobìh.
+(Pøipojení diagnostického pøístroje a zadání
+elektroniky motoru::} strana 01-2.)
+Test systemu vozidla HELP ...Zobrazení na displeji:
+Zvolte funkci XX
+-Zadat 08 pro funkci "Naètení bloku
+namìøených hodnot" a potvrdit stisknutím
+.tlaèítka O.
+Nacteni bloku namerenych hodnot HELP... Zobrazení na displeji:
+Zadejte cislo zobrazovane skupiny XXX
+-Zadat 001 a potvrdit stisknutím tlaèítka O.
+Nacteni bloku namerenych hodnot 1 ~... Zobrazení na displeji:
+780/min 85 °C 0,75 V 00000000
+Ve zkoušce pokraèovat teprve když:
+.je teplota chladicí kapaliny vyšší než 80 °C
+-2. pole na displeji-
+.motor bìžel min. 2 minuty na volnobìh
+-Sledovat hodnotu v poli 3 (hodnota napìtí na
+lambda-sondì). Napìtí musí nejménì
+30krát za minutu kolísat v rozsahu
+O až 1,0 V.
+.Není-Ii dosaženo požadovaných hodnot:
+-Zkontrolovat vyhøívání lambda-sondy
+::} strana 24-22.
+-Zkontrolovat signální vedení a aktivaci
+::} strana 24-23.
+Kolísá-Ii napìtí pomaleji než 30x za minutu, je
+potøeba zjistit závadu::} strana 24-20, pøíp.
+vymìnit lambda-sondu.
+.
+Vydání 05.99 -24-21 -
+500.5216.03.15
+I
+24 Pøíprava smìsi, vstøikování FELlCIA
+-Stisknout tlaèítko ~. ~
+-
+-Zadat 06 pro funkci "Ukonèení výstupu"
+a potvrdit stisknutím tlaèítka O.
+-Vypnout zapalování.
+Kontrola vyhøívání lambda-sondy
+Potøebné speciální náøadí, kontrolní
+pøístroje a pomùcky
+.Zkušební box V.A.G 1598/22
+.Ruèní multimetr, napø. V.A.G 1526 A
+.Pomocná mìøicí souprava napø.
+.V.A.G 1594 A
+.Zkoušeèka napìtí, napø. V.A.G 1527
+.Schéma elektrického zapojení
+Podmínky pro kontrolu
+.Pojistka è. 20 v poøádku.
+Kontrola prùchodnosti
+-Odpojit ètyøpólovou svorkovnici k lambda-
+sondì -G39-.
+PYipojit multimetr a provést kontrolu
+prùchodnosti (mìYení odporu) mezi kon-
+takty 1 a 2 svorkovnice.
+.Požadovaná hodnota 2,7 až 3 .0..
+Upozornìní:
+Mìøení je nutno provádìt pfi pokojové teplotì.
+Již pøi nepatrném zvýšení teploty odpor silnì
+stoupá.
+-Je-Ii zjištìno pYerušení, vymìnit lambda-
+1 sondu.
+Je-Ii topný prvek prùchodný, zkontrolovat elek-
+trické napájení vyhøívání lambda-sondy násle-
+dujícím zpùsobem:
+.
+-24-22 -Vydání 05.99
+500.5216.03.15
+IFELlCIA Pøíprava smìsi, vstøikování 24 i
+Pøipojit multimetr pomocí pomocných I
+vodièù na kontakty 1 a 2 svorkovnice na ka-
+belovém svazku.
+-Krátce nastartovat motor.
+Požadovaná hodnota: cca napìtí akumulátoru.
+-Není-Ii požadované hodnoty dosaženo,
+pøipojit multimetr mezi kontakt 1 na svorkov-
+nici kabelového svazku a kostru vozidla.
+-Nastartovat motor.
+Požadovaná hodnota: cca napìtí akumulátoru.
+-Není-Ii požadované hodnoty dosaženo:
+zkontrolovat vedení od kontaktu 1 k pojistce,
+.na pøerušení resp. zkrat na kostru.
+Je-Ii vedení k pojistce a pojistka v poøádku,
+zkontrolovat relé palivového èerpadla => strana
+01-16, Diagnostika akèních èlenù.
+-Není-Ii závada ve vedení, pojistce nebo relé:
+zmìøit odpor mezi kontaktem 2 svorkovnice
+na kabelovém svazku a kostrou vozidla.
+Požadovaná hodnota: max. 1.0..
+Kontrola signálního vedení 1<
+lambda sondì a aktivace
+Upozornìní:
+Signál lambda-sondy je sledován vlastní dia-
+gnostikou.
+.-Provést dotaz na pamìt závad => strana
+01-4.
+-Je-Ii zobrazena závada lambda sondy, a
+vyhøívání sondy je v poøádku, rozpojit svor-
+kovnici lambda sondy.
+-Zapnout zapalování.
+Zmìøit napìtí multimetrem mezi kontakty 3
+a 4 svorkovnice na kabelovém svazku.
+Požadovaná hodnota: min 450 mV.
+-Vypnout zapalování.
+.
+Vydání 05.99 -24-23 -I
+$00.5216.03.15 I
+I
+i
+I
+I
+24 Pøíprava smìsi, vstøikování FELlCIA!
+I!
+Je-Ii dosaženo požadované hodnoty: ~ I
+-Vymìnit lambda sondu. -I
+Pokud není požadovaná hodnota dosažena:
+Pøipojit zkušební box V.A.G 1598/22 na ka-
+belový svazek øídicí jednotky motoru.
+-Zkontrolovat následující vedení podle el.
+schématu na pøerušení, zkrat na plus nebo
+kostru, pøíp. opravit:
+Svorkovnice na kabe- Zkušební box V.A.G
+lovém svazku, kontakt 1598/22
+3 25
+4 26.
+-Je-Ii vedení v poøádku, vymìnit øídicí jed-
+notku motoru => strana 24-14.
+Kontrola provozních stavù motoru
+Upozornìní:
+Kontroluje se, zda tídicí jednotka (J361) roz-
+pozná provozní stavy motoru (volnobìh,
+èásteèné zatížen~ obohacení pti zrychlení
+a plném zrychlen~ plné zatížení a deceleraci).
+Potøebné speciální náøadí, pøístroje a
+pomùcky
+.Diagnostický pøístroj V.A.G 1552 s vedením .
+V.A.G 1551/3
+Podmínka kontroly
+.Teplota chladicí kapaliny nejménì 80 °C
+Pracovní postup
+-Pøipojit diagnostický pøístroj V.A.G 1552
+a zadat elektroniku motoru (adresa 01); mo-
+tor na volnobìh => strana 01-2.
+Test systemu vozidla HELP ...Na displeji se zobrazí:
+Zvolte funkci XX
+-Zadat 08 pro funkci "Naètení bloku
+namìøených hodnot" a potvrdit stisknutím
+tlaèítka O.
+.
+-24-24 -Vydání 05.99
+SOO.5216.03.15
+1FELlCIA Pøíprava smìsi, vstøikování 24 '
+. Nacteni bloku namerenych hodnot HELP ~ Na displeji se zobrazí: !
+Zadejte cislo zobrazovane skupiny XXX
+-Zadat 007 a potvrdit stisknutím tlaèítka O. I
+Nacteni bloku namerenych hodnot 7 ~ ~ Na displeji se zobrazí napø.:
+6,0 LO 1,05 1,00 0100
+-Sledovat pole 4: -ètyømístné èíslo -.
+Zobrazení v provozním stavu
+Volnobìh:
+Na druhém místì z leva musí být jednièka.
+Na displeji: 0100.
+Èásteèné zatížení:
+-Plynule pøidávat plyn.
+.Na tøetím místì zleva musí být jednièka.
+Na displeji: 0010.
+Plné zatížení:
+-Dát plný plyn (prudce sešlápnout plynový
+pedál až na podlahu).
+Na ètvrtém místì zleva se musí na okamžik
+zobrazit jednièka.
+Na displeji: 0001.
+Decelerace:
+-Zvýšit otáèky nad 3000 1/min.
+-Prudce ubrat plyn.
+. Na prvním místì zleva musí být jednièka, a
+to tak dlouho, dokud jsou otáèky vyšší než
+1500 1/min.
+Na displeji: 1000.
+Upozornìní:
+Pøi otáèkách menších než 1500 1/min je opìt
+indikován volnobìh.
+-Stisknout tlaèítko~.
+-Zadat 06 pro funkci "Ukonèení výstupu" a
+potvrdit stisknutím tlaèítka O.
+V pøípadì, že nebylo dosaženo požadovaných
+hodnot:
+-Pøeèíst pamì závad, pøípadné závady od-
+stranit => strana 01-4.
+.-Zkontrolovat jednotku ovládání škrticí klapky
+=> strana 24-26.
+~óg.~;í1~~Ï;~15 -24-25 -I
+SOO.5216.03.15 I
+I
+24 Pøíprava smìsi, vstøikování FELlCIA'
+Ii
+~ I
+Kontrola jednotky ovládání škrticí -
+Iklapky
+Upozornìní:
+Musí-Ii být jednotka ovládání škrticí klapky
+(J338) vymìnìna, musí se provést pøizpùso-
+bení fídicí jednotky motoru jednotce ovládání
+škrticí klapky => strana 24-15.
+Potøebné speciální náøadí, pøístroje a
+pomùcky
+.Diagnostický pøístroj V.A.G 1552 s vedením
+V.A.G 1551/3
+.Zkušební box V.A.G 1598/22
+.Multimetr napø. V.A.G 1526 A .
+.Pomocná mìøicí souprava napø.
+V.A.G 1594 A
+.Schéma elektrického zapojení
+Kontrola koncového spínaèe volnobìžných
+otáèek (F60)
+-Pøipojit diagnostický pøístroj V.A.G 1552
+a zadat elektroniku motoru (adresa 01);
+zadávat pøi zapnutém zapalování
+=> strana 01-2.
+Test systemu vozidla HELP ...Na displeji se zobrazí:
+Zvolte funkci XX
+-Zadat 08 pro funkci .., Naètení bloku
+namìøených hodnot" a potvrdit stisknutím
+tlaèítka o. .
+Nacteni bloku namerenych hodnot HELP... Na displeji se zobrazí:
+Zadejte cislo zobrazovane skupiny XXX
+-Zadat 001 a potvrdit stisknutím tlaèítka O.
+Nacteni bloku namerenych hodnot 1 ~... Na displeji se zobrazí napø.:
+O/min 20 °C 0,61 V 00010001 .
+-Sledovat pole 4: osmimístné èíslo.
+Na ètvrtém místì zleva se musí zobrazit
+jednièka.
+Na displeji: 00010001.
+-Pomalu otevøít škrtící klapku.
+Na ètvrtém místì zleva se musí zobrazit
+nula.
+Na displeji: 000.Q0001.
+.
+-24-26 -Vydání 05.99
+500.5216.03.15
+FELlCIA Pøíprava smìsi, vstøikování 24
+.-Uvolnit škrticí klapku.
+-Stisknout~.
+-Zadat 06 pro funkci "Ukonèení výstupu"
+a potvrdit stisknutím tlaèítka O.
+-Vypnout zapalování.
+Není-Ii dosaženo požadovaných hodnot:
+Pøipojit zkušební box V.A.G 1598/22 na svor-
+kovnici øídicí jednotky.
+-Pøipojit multimetr na zdíøky 69 a 67
+zkušebního boxu a pøi zavøené škrticí klapce
+zmìøit odpor
+požadovaná hodnota: max. 1,5.0..
+.-Pomalu otevøít škrticí klapku
+požadovaná hodnota: 00.0..
+Není-Ii dosaženo požadovaných hodnot:
+Rozpojit sedmipólovou svorkovnici -1- k jed-
+notce ovládání škrticí klapky.
+I
+-Zkontrolovat podle schématu elektrického
+zapojení vedení mezi zkušebním boxem a
+sedmipólovou svorkovnicí s ohledem na
+pøerušení
+odpor vedení: max. 1,5 .0..
+A B
+Svorkovnice na kabe- Zkušební box V.A.G
+lovém svazku, kontakt 1598/22
+. O 67
+E 69
+-Zkontrolovat vodièe na sedmipólové svor-
+kovnici podle el. schématu na zkrat na kos-
+tru, zkrat na plus a na zkrat mezi sebou
+požadovaná hodnota: 00.0..
+Není-Ii ve vedení zjištìna žádná závada:
+-Vymìnit jednotku ovládání škrticí klapky
+(J338).
+Není-Ii zjištìna závada v koncovém spínaèi vol-
+nobìžných otáèek (F60):
+-Vymìnit øídicí jednotku motoru => strana
+.24-14.
+Vydání 11.99 -24-27 -
+500.5216.04.15
+24 Pøíprava smìsi, vstøikování FELlCIA
+Kontrola ovladaèe (V60) a potenciometru .-
+ovladaèe škrticí klapky (G88) -
+Podmínka kontroly
+.Teplota chladicí kapaliny nejménì 80 °C
+Pracovní postup
+-Pøipojit diagnostický pøístroj V.A.G 1552
+a zadat elektroniku motoru (adresa 01);
+zadávat pøi volnobìhu ~ strana 01-2.
+Test systemu vozidla HELP ...Na displeji se zobrazí:
+Zvolte funkci XX
+-Zadat 08 pro funkci "Naètení bloku
+namìøených hodnot" a potvrdit stisknutím
+tlaèítka o.
+Nacteni bloku namerenych hodnot HELP... Na displeji se zobrazí: .
+Zadejte cislo zobrazovane skupiny XXX
+-Zadat 003 a potvrdit stisknutím tlaèítka O.
+Nacteni bloku namerenych hodnot 3 ~... Na displeji se zobrazí napø.:
+800/min 428 mg/H 6,0 Lo 20%
+Upozornìní:
+Zobrazí-Ii se na displeji nìco jiného:
+~ Návod k použití diagnostického pøístroje.
+-Prošlápnout plynový pedál a sledovat
+uzavírání klapky v poli zobrazení 3 na dis-
+pleji. Souèasnì sledovat, zda se se zmìnou
+úhlu mìní støída ovládacího signálu nasta-
+vovaèe škrticí klapky v poli 4. Musí dojít k
+pozvolnému poklesu polohy škrticí klapky.
+Zda je sepnutý koncový spínaè ukazuje sta-
+vové slovo ve skupinì 001 ~ strana 01-21. .
+-Stisknout tlaèítko ~.
+-Zadat 06 pro funkci "Ukonèení výstupu"
+a potvrdit stisknutím tlaèítka O.
+Není-Ii požadované hodnoty dosaženo:
+Odpojit sedmipólovou svorkovnici -1- k jed-
+notce ovládání škrticí klapky.
+A B
+-Zapnout zapalování.
+-Pøipojit multimetr pro mìøení napìtí na kon-
+takty A a B svorkovnice
+Požadovaná hodnota min. 4,5 V.
+-Pøipojit multimetr na kontakty B a D svorkov-
+nice
+.Požadovaná hodnota min. 4,5 V.
+-24-28 -Vydání 05.99
+SOO.5216.03.15
+FELlCIA Pøíprava smìsi, vstøikování 24
+.-Vypnout zapalování
+Není-Ii dosaženo požadovaných hodnot:
+Pøipojit zkušební box V.A. G 1598/22 na svor-
+kovnici øídicí jednotky.
+-Zkontrolovat podle schématu elektrického
+zapojení vedení mezi zkušebním boxem
+a sedmip61ovou svorkovnicí s ohledem
+na pøerušení
+odpor vedení: max. 1,5 .0..
+. Svorkovnice na kabe- Zkušební box V.A.G
+lovém svazku, kontakt 1598/22
+A 74
+B 62
+D 67
+F 66
+A B G 59
+-Vodièe na sedmip61ové svorkovnici mezi se-
+bou zkontrolovat s ohledem na zkrat
+Požadovaná hodnota: 00.0..
+Není-Ii ve vedení zjištìna žádná závada:
+. -Vymìnit Yídicí jednotku motoru ~ strana
+24-14.
+-Pøipojit multimetr na zdíøky 59 a 66 zkušeb-
+ního boxu a PYj zavYené škrticí klapce zmìøit
+odpor
+požadovaná hodnota: 3 až 200 .0..
+Není-Ii požadované hodnoty dosaženo:
+-Vymìnit jednotku ovládání škrticí klapky
+(J338).
+Kontrola potenciometru škrticí klapky(G69)
+-Pøipojit diagnostický pYístroj V.A.G 1552
+a zadat elektroniku motoru (adresa 01);
+zadávat PYj zapnutém zapalování
+~ strana 01-2.
+.
+Vydání 05.99 -24-29 -
+500.5216.03.15
+I
+24 Pøíprava smìsi, vstøikování FELlCIA
+Test systemu vozidla HELP ...Na displeji se zobrazí: ~
+Zvolte funkci XX -
+-Zadat 08 pro funkci "Naètení bloku
+namìøených hodnot" a potvrdit stisknutím
+tlaèítka o.
+Nacteni bloku namerenych hodnot HELP' ...Na displeji se zobrazí:
+Zadejte cislo zobrazovane skupiny XXX
+-Zadat 003 a potvrdit stisknutím tlaèítka O.
+Nacteni bloku namerenych hodnot 3 -t'" Na displeji se zobrazí napø.:
+O/min 1074 mg/H 5,0 Lo 0%
+Upozornìní:
+Zobrazí-Ii se na displeji nìco jiného:
+=> Návod k použití diagnostického pøístroje.
+-Odeèíst z pole 3 úhel škrticí klapky
+požadovaná hodnota: 3 ...7 LO.
+-Skrticí klapku pomalu úplnì otevøít a pøitom .
+sledovat hodnotu úhlu v poli 3.
+Èíselná hodnota musí v celém rozsahu stou-
+pat stejnomìrnì.
+-Uvolnit škrticí klapku.
+-Stisknout tlaèítko -to
+-Zadat 06 pro funkci "Ukonèení výstupu" a
+potvrdit stisknutím tlaèítka O.
+-Vypnout zapalování.
+Upozornìní:
+Zobrazovaná hodnota je závislá na toleranci po-
+tenciometru škrticí klapky a neodpovídá tudíž
+skuteènému úhlu otevfení.. Maximální pfípust-
+.ná hodnota, která se mùže zobrazit je 94 LO.
+Není-Ii požadované hodnoty dosaženo nebo je
+zobrazena konstantní hodnota:
+Odpojit sedmipólovou svorkovnici -1- k jed-
+notce ovládání škrticí klapky.
+A B ,
+-Zapnout zapalováni.
+-Pøipojit multimetr pro mìøení napìtí na kon-
+takty B a C svorkovnice
+Požadovaná hodnota min. 4,5 V.
+-Vypnout zapalování
+.
+-24-30 -Vydání 05.99
+SOO.5216.03.15
+IFELlCIA Pøíprava smìsi, vstøikování 24 ;
+.Není-Ii dosaženo požadovaných hodnot: I
+PøipojitzkušebníboxV.A.G 1598/22nasvor-
+kovnici øídicí jednotky.
+-Zkontrolovat podle schématu elektrického
+zapojení vedení mezi zkušebním boxem
+a sedmip61ovou svorkovnicí s ohledem
+na pøerušen
+odpor vedení: max. 1.5 .0..
+Svorkovnice na kabe- Zkušební box V.A.G
+lovém svazku, kontakt 1598/22
+B 62
+C 75
+D 67
+.
+-Vodièe na sedmipólové svorkovnici mezi se-
+bou zkontrolovat s ohledem na zkrat
+Požadovaná hodnota: 00 .0..
+Není-Ii ve vedení zjištìna žádná závada: I
+-Vymìnit øídicí jednotku motoru ~ strana
+24-14.
+Nestoupá-Ii èíselná hodnota stejnomìrnì:
+-Vymìnit jednotku ovládání škrticí klapky
+(J338).
+.
+.
+Vydání 05.99 -24-31 -
+500.5216.03.15
+I
+24 Pøíprava smìsi, vstøikování FELlCIA
+Kontrola snímaèe teploty chladicí ~
+kapaliny (G62) -
+Potøebné speciální náøadí, pøístroje a
+pomùcky
+.Diagnostický pøístroj V.A.G 1552 s vedením
+V.A.G 1551/3
+.Zkušební box V.A.G 1598/22
+.Ruèní multimetr napø. V.A.G 1526A
+.Pomocná mìøící souprava napø.
+V.A.G 1594 A
+.Elektrické schéma
+Upozornìní: .
+.Ke kontrole funkce snímaèe teploty chladicí
+kapaliny viz také Naètení bloku namìøených
+hodnot, zobrazovaná skupina 001, pole zo-
+brazení 2, strana 01-21.
+~ -Odpojit svorkovnici -1- na snímaèi teploty
+chladicí kapaliny -2-.
+Pozor!
+Aby se zabránilo znièení elektronických souèástí,
+je nutné pøed pøípojením mìøících vedení zapnout
+pøíslušný mìøící rozsah a dodržet zkušební
+podmínky.
+(2 (2
+900 -Zkontrolovat odpor mezi kontaktem 1
+800 a 3 snímaèe.
+7000 700 ~ Rozsah A znázoròuje hodnoty odporu pro roz- .
+6000 600 sah teplot 0...50 DC, rozsah B hodnoty pro roz-
+5000 500 sah teplot 50...100 DC.
+4000 400 Pv' kl d d È't ' , rl a yo e I ani:
+3000 300
+2000 200 .30 DC odpovídá odporu 1500...2000.0.
+1000 100
+.80 DC odpovídá odporu 275...375.0.
+824-0061
+-Pokud není požadovaná hodnota dosažena,
+snímaè vymìnit.
+.
+-24-32 -Vydání 05.99
+SOO.5216.03.15
+I
+FELlCIA Pøíprava smìsi, vstøikování 24
+.Je-Ii požadovaná hodnota dosažena, zkontrolo- I
+vat vedení od snímaèe k øídicí jednotce motoru
+následovnì:
+Pøipojit zkušební box V.A.G 1598/22 na svor-
+kovnici øídicí jednotky.
+. Zkontrolovat podle schématu elektrického
+zapojení vedení mezi zkušebním boxem a
+èyøpólovou svorkovnicí s ohledem na
+pøerušení
+kontakt 1 a zdíøka 67
+kontakt 3 a zdíøka 53
+odpor vedení: max. 1,5 .0..
+-Zkontrolovat podle schématu elektrického
+vedení mezi svorkovnicí øídicí jednotky a
+kontakty na ètyøpólové svorkovnici na zkrat
+na kostru nebo plus a zkrat mezi sebou
+Požadovaná hodnota: 00.0..
+-Odstranit pøíp. pøerušení vedení nebo zkrat.
+Není-Ii na vedení zjištìna žádná závada:
+-Pokud nenastal ani zkrat ani pøerušení ve-
+dení a snímaè teploty chladicí kapaliny je v
+. poøádku, vymìnit øídicí jednotku motoru ~
+strana 24-14.
+.
+Vydání 05.99 -24-33 -
+500.5216.03.15
+24 Pøíprava smìsi, vstøikování FELlCIA
+Kontrola kombinovaného snímaèe ~
+teploty (G42) a tlaku nasávaného -
+vzduchu (G71)
+Potøebné speciální náøadí, pøístroje a
+pomùcky
+.Diagnostický pøístroj V.A.G 1552 s vedením
+V.A.G 1551/3
+.Zkušební box V.A.G 1598/22
+.Ruèní multimetr napø. V.A.G 1526 A
+.Pomocná mìøicí souprava napø.
+V.A. G 1 594A
+.Schéma elektrického zapojení
+.Chladicí sprej .
+Upozornìní:
+Hodnoty odporu snímaèe teploty nasávaného
+vzduchu ~ strana 24-12.
+Kontrola snímaèe teploty (G42)
+-Pøipojit diagnostický pøístroj V.A.G 1552
+a zadat elektroniku motoru (adresa 01);
+zadávat pøi zapnutém zapalování
+~ strana 01-2.
+Test systemu vozidla HELP ...Na displeji se zobrazí:
+Zvolte funkci XX
+-Zadat 08 pro funkci "Naètení bloku
+.namìøených hodnot" a potvrdit stisknutím
+tlaèítka o.
+Nacteni bloku namerenych hodnot HELP... Na displeji se zobrazí:
+Zadat cislo zobrazovane skupiny XXX
+-Zadat 005 a potvrdit stisknutím tlaèítka O.
+Nacteni bloku namerenych hodnot 5 ~... Na displeji se zobrazí napø.:
+O/min 11,27 V 28°C 27°C
+-Odeèíst z pole 4 hodnotu teploty
+nasávaného vzduchu.
+.
+-24-34 -Vydání 05.99
+SOO.5216.03.15
+IFELlCIA Pøíprava smìsi, vstøikování 24 '
+.Displej Pøíèina Pokraèovat !
+dále I
+cca -40 °C pøerušený vodiè => strana 24-35
+nebo zkrat na plus
+cca 130 °C zkrat na kostru => strana 24-36
+cca okolní -=> strana 24-37
+teplota 1)
+1) Pokud se zobrazuje teplota velmi odlišná od
+teploty okolí snímaèe, zkontrolovat vedení
+k snímaèi na pøechodový odpor.
+Pokraèování kontroly, je-Ii hodnota asi
+.-40 °c:
+-Stisknout tlaèítko~.
+-Zadat 06 pro funkci "Ukonèení výstupu"
+a potvrdit stisknutím tlaèítka O.
+-Vypnout zapalování.
+Pøipojit zkušební box V.A.G 1598/22 na svor-
+kovnici øídicí jednotky.
+. Rozpojit ètyøpólovou svorkovnici -1- kombi-
+novaného snímaèe teploty a tlaku
+nasávaného vzduchu -2-.
+-Zkontrolovat podle schématu elektrického
+zapojení vedení mezi zkušebním boxem a
+èyøpólovou svorkovnicí s ohledem na
+pøerušení
+kontakt A a zdíøka 12
+kontakt B a zdíøka 54
+odpor vedení: max. 1,5 .0..
+-Zkontrolovat na zkrat podle schématu elek-
+trického zapojení vedení mezi svorkovnicí
+øídicí jednotky a kontakty na ètyøpólové svor-
+kovnici.
+Požadovaná hodnota: 00 .0..
+-Zkontrolovat navíc vedení na zkrat na plus.
+Požadovaná hodnota: 00.0..
+.
+Vydání 05.99 -24-35 -
+SOO.5216.03.15
+I
+24 Pøíprava smìsi, vstøíkování FELlCIA
+I
+i
+Není-Ii na vedení zjištìna žádná závada: ~ I
+-Zmìøit odpor na snímaèi teploty nasávaného -
+Ivzduchu, kontakty A a B.
+Hodnoty odporu => strana 24-12.
+Není-Ii dosaženo požadovaných hodnot:
+-Vymìnit kombinovaný snímaè teploty a
+tlaku nasávaného vzduchu.
+Pokraèování kontroly, je-Ii hodnota asi
+130 °c:
+Rozpojit svorkovnici -1- kombinovaného
+snímaèe teploty a tlaku nasávaného vzdu-
+chu -2-. .
+Hodnota na displeji pøeskoèí asi na -40 °c:
+-Vymìnit kombinovaný snímaè teploty a
+tlaku nasávaného vzduchu -2-.
+Hodnota na displeji zùstane na asi 130 °c:
+-Stisknout tlaèítko ~.
+-Zadat 06 pro funkci ..Ukonèení výstupu"
+a potvrdit stisknutím tlaèítka O.
+-Vypnout zapalování.
+-Odpojit svorkovnici øídicí jednotky.
+-Zkontrolovat ve ètyøpólové svorkovnici
+pøívod ke kontaktu A s ohledem na zkrat na
+.pøívod kontaktu B, jakož i na kostru, pøípadné
+závady odstranit podle schématu elek-
+trického zapojení
+požadovaná hodnota: 00.Q.
+Není-Ii na vedení zjištìna žádná závada:
+-Vymìnit øídicí jednotku motoru (J361)
+=> strana 24-14.
+.
+-24-36 -Vydání 05.99
+SOO.5216.03.15
+IFELlCIA Pøíprava smìsi, vstøikování 24 ;
+. Pokraèování kontroly, odpovídá-Ii údaj na
+displeji teplotì okolí:
+Demontovat kombinovaný snímaè teploty a
+tlaku nasávaného vzduchu -šipka- (svorkov-
+nice zùstává zapojená).
+-Sledovat údaj o teplotì nasávaného vzdu-
+chu na displeji v poli 4.
+-Støíknout na snímaè teploty chladicí sprej a
+pozorovat hodnotu teploty. Hodnota musí
+klesnout.
+-Stisknout tlaèítko ~.
+-Zadat 06 pro funkci "Ukonèení výstupu"
+a potvrdit stisknutím tlaèítka O.
+.Neklesne-Ii teplota:
+-Vymìnit kombinovaný snímaè teploty a
+tlaku nasávaného vzduchu.
+Kontrola snímaèe tlaku (G71)
+-Pøipojit diagnostický pøístroj V.A.G 1552
+a zadat elektroniku motoru (adresa 01); mo-
+tor bìží na volnobìh ~ strana 01-2.
+Test systemu vozidla HELP ...Na displeji se zobrazí:
+Zvolte funkci XX
+-Zadat 08 pro funkci "Naètení bloku
+namìøených hodnot" a potvrdit stisknutím
+tlaèítka O.
+.Nacteni bloku namerenych hodnot HELP... Na displeji se zobrazí:
+Zadejte cislo zobrazovane skupiny XXX
+-Zadat 000 a potvrdit stisknutím tlaèítka O.
+Nacteni bloku namerenych hodnot O ~... Na displeji se zobrazí:
+O 1 2 3 4 5 6 7 8 9 10
+-Odeèíst z pole 4 hodnotu tlaku nasávaného
+vzduchu
+Požadovaná hodnota: 60...110.
+.
+Vydání 05.99 -24-37 -
+SOO.5216.03.15
+-
+I
+24 Pøíprava smìsi, vstøikování FELlCIA
+I
+I
+~
+Není-Ii požadované hodnoty dosaženo: --
+Rozpojit ètyøpólovou svorkovnici -1- kombi-
+novaného snímaèe teploty a tlaku
+nasávaného vzduchu -2-.
+-Pøipojit multimetr na kontakty CaD svorkov-
+nice -1-.
+-Zapnout zapalování
+požadovaná hodnota: min. 5 V.
+Je-Ii požadované hodnoty dosaženo, ale hod-
+.nota tlaku v zobrazovaném poli 4 je mimo tole-
+ranci:
+-Vymìnit kombinovaný snímaè teploty a
+tlaku nasávaného vzduchu.
+Není-Ii požadovaná hodnota dosažena:
+-Vypnout zapalování.
+Pøipojit zkušební box V.A.G 1598/22 na svor-
+kovnici øídicí jednotky.
+.
+Zkontrolovat podle schématu elektrického
+zapojení vedení mezi zkušebním boxem a
+èyøpólovou svorkovnicí s ohledem na
+pøerušení
+kontakt C a zdíøka 62
+kontakt D a zdíøka 13
+odpor vedení: max. 1,5.0..
+-Zkontrolovat podle schématu elektrického
+zapojení vedení mezi svorkovnicí øídicí jed-
+notkya kontakty na ètyøpólové svorkovnici.
+nazkrat na kostru nebo plus, resp zkrat mezi
+sebou
+Požadovaná hodnota: 00 .0..
+Není-Ii na vedení zjištìna žádná závada:
+-Vymìnit øídicí jednotku motoru (J361)
+.=> strana 24-14.
+-24-38 -Vydání 05.99
+500.5216.03.15
+FELlCIA Pøíprava smìsi, vstøikování 24
+.Kontrola vstøikovacích ventilù !
+Kontrola ovládání I
+Potøebné speciální náøadí, pøístroje a
+pomùcky
+.Zkušební box V.A.G 1598/22
+.Ruèní multimetr napø. V.A.G 1526 A
+.Zkoušeèka napìtí napø. V.A.G 1527
+.Pomocná mìøicí souprava V.A.G 1594 A
+.Schéma elektrického zapojení
+Podmínky kontroly
+..Snímaè otáèek motoru v poøádku.
+.Relé palivového èerpadla v poøádku.
+Pracovní postup
+Odpojit svorkovnici -1- od zásuvky -2- a
+pøipojit na kontakty svorkovnice zkoušeèku
+napìtí.
+-Zastartovat a kontrolovat pøitom napìtí pro
+vstøikovací ventil.
+Svìtelná dioda musí problikávat.
+-Kontrolu opakovat postupnì na ventilech
+2 až4.
+.
+Jestliže svìtelná dioda neproblikává:
+-Vypnout zapalování.
+Pøipojit zkušební box V.A.G 1598/22 na svor-
+kovnici øídicí jednotky.
+.
+Vydání 05.99 -24-39 -
+SOO.5216.03.15
+I
+24 Pøíprava smìsi, vstøikování FELlCIA:
+;
+!
+!
+Zkontrolovat s ohledem na pøerušení vedení ~ I
+mezi zkušebním boxem a svorkovnicí podle --
+Ischématu elektrického zapojení
+vstøikovací ventil 1 : kontakt 1 a zdíøka 73
+vstøikovací ventil 2: kontakt 1 a zdíøka 80
+vstøikovací ventil 3: kontakt 1 a zdíøka 80
+vstøikovací ventil 4: kontakt 1 a zdíøka 73
+odpor vedení: max. 1,5 .0..
+-Zkontrolovat s ohledem na pøerušení podle
+schématu elektrického zapojení propojení
+ze svorkovnice vstøikovacího ventilu, kon-
+takt 2, do reléového a pojistkového panelu
+odpor vedení: max. 1,5.0..
+-Zkontrolovat navíc vedení na zkrat mezi se-
+bou
+požadovaná hodnota: 00.0..
+Kontrola odporù vstøikovacích ventilù .
+Zkontrolovat odpory jednotlivých vstøiko-
+vacích ventilù
+požadovaná hodnota: 15 až 20 .0..
+Jestliže není požadované hodnoty dosaženo,
+vymìnit ventil, pøípadnì ventily.
+Kontrola funkce a tìsnosti vstøiko-
+vacích ventilù
+Pozor!
+Palivový systém je pod tlakem! Pøed rozpojenim
+hadic nebo otevøením zkušebních pøípojek pod-
+ložit místo spoje hadrem. Pak opatrným stahová-
+.ním hadice tlak postupnì snižovat.
+Potøebné speciální náøadí, pøístroje a
+pomùcky
+.Zkušební pøístroj pro vstøikované množství
+V.A.G 1602
+Pracovní postup
+-Demontovat rozdìlovaè paliva (hadice
+pøívodù smìsi zùstávají napojeny).
+Držet vstøikovací ventily v mìøicím pøípravku
+V.A.G 1602.
+2 -Zastartovat (je zapotøebí ještì jedné osoby).
+2 Vstøikovací ventily musejí v souladu s poøa-
+.dím zapalování pulznì odstøikovat.
+-24-40 -Vydání 05.99
+500.5216.03.15
+IFELlCIA Pøíprava smìsi, vstøikování 24 i
+. -Zapnout zapalování a zkontrolovat utìsnìní I
+vstøikovacích ventilù. Nesmí se objevit více
+než 2 kapky za minutu.
+Upozornìní:
+Pøi montáži ventilù se pøesvìdète, že nejsou
+poškozeny" O" -kroužky.
+Kontrola relé palivového èerpadla
+(J 17)
+Potøebné speciální náøadí, pøístroje a
+pomùcky
+.Zkušební box V.A.G 1598/22
+.Multimetr napø. V.A.G 1526 A
+..Zkoušeèka napìtí napø. V.A.G 1527
+.Pomocné mìøicí vedení napø. V.A.G 1594 A
+.Schéma elektrického zapojení
+~ ~~~~~~~~~~o~~~~~~~~~~~ Podmínky kontroly
+.Pojistky è. 1 a 20 v poøádku.b"'---~~ EI '=' u _,
+pozornenl:
+...Relé palivového èerpadla -1- je umístìno na po-
+zici 5 v reléovém a pojistkovém panelu, který
+se nachází ve vnitøním prostoru vozidla pod
+I 824-0065 I pøístrojovou deskou na stranì spolujezdce.
+Kontrola
+.-Vyjmout z reléového a pojistkového panelu
+pojistku è. 4.
+Pøipojit pomocí mìøicího vedení zkoušeèku
+napìtí na konektor pojistky è. 4 a na kostru.
+o -Zapnout zapalování.
+~ R ~ Relé palivového èerpadla musí sepnout
+I;J I;J I;J ~ ~ ~ ~ ~ ~ ~ ~o~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ (~Iyšitelné a p~i dotyku ho,lze i cí!i~); svìtelná
+dioda zkoušecky se musl rozsvltlt.
+EI ~ Upozornìní:'='
+Jestli-že je nutné zkoušku opakovat z dùvodu
+krátkého okamžiku sepnutí relé, je tøeba vyèkat
+cca. 2 minuty (po této dobì je øídicí jednotka
+1 "". """" 1 motoru opìt pøipravena k sepnutí relé).
+1 824-00661
+.
+Vydání 05.99 -24-41 -
+$00.5216.03.15
+I
+I
+24 Pøíprava smìsi, vstøikování FELlCIA
+I
+i
+Jestliže relé palivového èerpadla nesepne: ~ I
+-Zkontrolovat napájení a ovládání relé pali- -
+Ivového èerpadla => strana 24-42.
+V pøípadì, že se svìtelná dioda nerozsvítí:
+-Zkontrolovat prùchodnost vedení od po-
+jistky è. 4 ke konektoru 87 relé è. 5, pøípadné
+závady odstranit podle schématu elek-
+trického zapojení
+odpor vedení: max. 1,5.0..
+V pøípadì, že je zjištìn pøerušený vodiè:
+-Vymìnit reléový a pojiskový panel:
+=> Elektrická zaøízení; opravárenská sku-
+pina 97; Demontáž a montáž reléové desky.
+Není-Ii zjištìno pøerušené vedení: .
+-Zkontrolovat napájení a ovládání relé pali-
+vového èerpadla.
+Kontrola napájení a ovládání relé pali-
+vového èerpadla
+o -Vytáhnout relé palivového èerpadla z
+~ ~ ~ ~ ~ § E ~ I ~ ~ § o 6 ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ reléového a pojistkového panelu pozice È. 5.
+-Kontrola napájení
+EJ~<;;) -Zapnout zapalování.
+Zmìøit postupnì napìtí multimetrem mezi
+konektorem 85 a kostrou a dále mezi konek-
+I 824-0055 I torem 30 a kostrou
+požadovaná hodnota: cca napìtí aku-
+.mulátoru.
+Není-Ii tìchto hodnot dosaženo:
+~ // "O ~I -Vymìnit reléový a pojistkový panel:
+R => Elektrická zaøízení; opravárenská sku-
+t=j ~ pina 97; Demontáž a montáž reléové desky.
+~~~~~~~~~B~~BB~~~~~~~ Kon~ol~.ovlád:n~ v, .Prlpo]lt zkousecku napetl ke konektorum
+t:T-""\=JEJ ~ 85 a 86.
+<;;)
+-Zapnout zapalování.
+Svìtelná dioda se musí rozsvítit asi na
+dobu 1 s, a pak zase zhasnout.
+I 824-0056 I Z t rt tI ~~~-vvvv I -as a ova.
+Svìtelná dioda musí svítit trvale. .
+-24-42 -Vydání 05.99
+SOO.5216.03.15
+IFELlCIA Pøíprava smìsi, vstøikování 24 '
+. Jestliže je ovládání relé palivového èerpadla i !
+vedení v poøádku:
+-Vymìnit relé palivového èerpadla.
+Upozornìní:
+Zkoušeèky s malým odbìrem proudu po 1 s
+nezhasnou zcela, nýbrž svítí slabì dál až do
+okamžiku startování.
+Jestliže svìtelná dioda nesvítí:
+Pøipojit zkušební box V.A.G 1598/22 na svor-
+kovnici øídicí jednotky.
+Upozornìní:
+Císelná oznaèení kontaktu svorkovnice øídicí
+. jednotky a zdíøek zkušebního boxu si vzájemnì
+odpovídaj~
+Zkontrolovat prùchodnost vedení mezi
+zdíøkou 4 zkušebního boxu a konektorem 86
+-šipka- v patici relé, pøípadné závady odstra-
+nit podle elektrického schématu zapojení
+odpor vedení: max. 1,5 ,0,.
+~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~o~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ Jestliže ne.ní zjištìn~ ~e vedení žádná závada a
+svìtelná dioda nesvitl:
+. -Vymìnit øídicí jednotku motoru (J361)
+=> strana 24-14.
+I 824-00571
+.
+Vydání 05.99 -24-43 -
+=52160315- J
+24 Pøíprava smìsi, vstøíkování FELlCIA
+I
+i
+Kontrola regulátoru tlaku paliva a ~ I
+tlaku v systému -I
+Regulátor tlaku paliva rídí tlak paliva v závislosti
+na tlaku v sacím potrubí.
+Potøebné speciální náøadí, pøístroje a
+pomùcky
+.Diagnostický prístroj V.A.G 1552 s vedením
+V.A.G 1551/3
+.prípravek na mìrení tlaku napr. V.A.G 1318
+.Adaptér napr. 1318/10
+.Adaptér napr. 1318/11
+.Adaptér napr. 1318/16 .
+Podmínka kontroly
+.množství paliva dodávané èerpadlem v
+porádku, kontrola:
+~ Motor 1,3 I -mech. èást; skupina oprav 20,
+Zkouška el. palivového èerpadla.
+Pracovní postup
+Pozor!
+Palivový systém je pod tlakem! Pøed rozpojením
+hadic nebo otevøením zkušebních pøípojek
+podložit místo spoje hadrem. Pak opatrným sta-
+2 hováním hadice, resp. uzávìru tlak postupnì
+snižovat.
+Odpojitprívodnívìtevpaliva -1-odprípojky .
+na rozdìlovaèi paliva -2- a pomocí adaptéru
+1318/10 pripojit k prípravku na mìrení tlaku
+V.A.G 1318.
+-Spojit prípravek na mìrenítlaku V.A.G 1318
+s adaptéry 1318/11 a 1318/16 a napojit ho na
+rozdìlovaè paliva -2-. Otevøít prívodní kohout
+na prípravku na mìrení tlaku (páèku otoèit do
+smìru prùtoku paliva -šipka-).
+-Nastartovat motor a nechat ho bìžet ve vol-
+nobìžnýchotáèkách.
+-Zmìrit tlak paliva
+požadovaná hodnota:
+cca 2,5 baru (0,25 MPa).
+.
+-24-44 -Vydání 05.99
+SOO.5216.03.15
+-!
+IFELlCIA Pøíprava smìsi, vstøikování 24 i
+Odpojit podtlakovou hadici -1- z pøípojného
+hrdla -2-. Tlak paliva musí vystoupit na cca
+3 bary (0,3 MPa).
+-Vypnout zapalování.
+Jestliže tlak nevystoupí:
+-Zkontrolovat nepropustnost a tlak v systé-
+mu pomocí V.A.G 1318. Po 10 minutách
+musí manometr ještì ukazovat nejménì
+2 bary (0,2 MPa).
+Jestliže tlak klesne pod 2 bary (0,2 MPa):
+-Zkontrolovat utìsnìní pøípojek vedení,
+"0"- kroužky na rozdìlovaèi paliva a tìsnost
+vstøikovacích ventilù.
+.-Zkontrolovat zpìtný ventil palivového èer-
+padla.
+~ Motor 1 ,31- mechanická èást, opravárenská
+skupina 20, Zkouška el. palivového èer-
+padla.
+-Nastartovat motor a nechat ho bìžet ve vol-
+nobìžnýchotáèkách.
+..-Po zvýšení tlaku vypnout zapalování
+a souèasnì uzavøít pøívodní kohout (páèku
+otoèit napøíè smìru prùtoku paliva -šipka-)
+na pøípravku na mìøení tlaku V.A.G. 1318.
+-Sledovat na manometru pokles tlaku.
+Jestiže tlak opìt poklesne:
+.-Vymìnit regulátor tlaku paliva.
+..-Otevøít pøívodní kohout na pøípravku na
+mìøení tlaku V.A.G 1318 (páèku otoèit do
+smìru prùtoku paliva -šipka-).
+-Nastartovat motor a nechat ho bìžet ve vol-
+nobìžnýchotáèkách.
+-Po zvýšení tlaku stisknout hadici vratného
+vedení na rozdìlovaèi paliva a vypnout zapa-
+lování.
+-Uvolnit vratné vedení a pozorovat pokles
+.tlaku.
+Vydání 05.99 -24-45 -
+$00.5216.03.15
+I
+24 Pøíprava smìsi, vstøikování FELlCIA I
+I
+Jestliže tlak neklesne: ~
+-
+-Vymìnit regulátor tlaku paliva.
+Upozornìní:
+.Pøed odpojením pøípravku na mìøení tlaku
+paliva snížit tlak opatrným postupným sta-
+hováním hadice z pøívodního potrubí. Držet
+pøitom pod spojem pomocnou nádobku a
+hadr pro zachycení uniklého paliva.
+-Do dokonèení kontroly pøipojit zpìt podtla-
+kovou hadici na regulátor tlaku.
+Kontrola provozního stavu re-
+gulátoru tlaku paliva
+Souèet tlaku v sacím potrubí a tlaku paliva ve
+.vstøikovací lištì musí být roven hodnotì re-
+gulaèního tlaku regulátoru paliva. Tato hodnota
+musí být dosažena v celém prùbìhu otáèek mo-
+toru
+požadovaná hodnota: 3 bary (0,3 MPa).
+2 Odpojit pøívodní vìtev paliva -1- od pøípojky
+na rozdìlovaèi paliva -2- a pomocí adaptéru
+1318/10 pøipojit k pøípravku na mìøení tlaku
+V.A.G 1318.
+-Spojit pøípravek na mìøení tlaku V.A.G 1318
+s adaptéry 1318/11 a 1318/16 a napojit ho na
+rozdìlovaè paliva -2-. Otevøít pøívodní kohout
+na pøípravku na mìøení tlaku (páèku otoèit do
+smìru prùtoku paliva -šipka-).
+-Pøipojit diagnostický pøístroj V.A.G 1552
+a zadat elektroniku motoru (adresa 01); mo-
+tor bìží ve volnobìhu => strana 01-2. .
+Test systemu vozidla HELP ...Na displeji se zobrazí:
+Zvolte funkci XX
+-Zadat 08 pro funkci ,. Naètení bloku
+namìøených hodnot" a potvrdit stisknutím
+tlaèítka O.
+Nacteni bloku namerenych hodnot HELP... Na displeji se zobrazí:
+Zadejte cislo zobrazovane skupiny XXX
+-Zadat 000 a potvrdit stisknutím tlaèítka O.
+Nacteni bloku namerenych hodnot O ~... Na displeji se zobrazí:
+O 1 2 3 4 5 6 7 8 9 10 (1...10= indikaèní pole)
+-Sledovat zobrazenou hodnotu v poli -4-.
+-Souèasnì na manometru sledovat hodnotu
+tlaku paliva.
+.
+-24-46 -Vydání 05.99
+500.5216.03.15
+IFELlCIA Pøíprava smìsi, vstøikování 24 i
+. O ~
+Požadovaná hodnota regulaèního tlaku:
+50 => Obrázek -oblast C
+I100
+150 A -pole zobrazení 4, hodnota tlaku vzduchu '
+I(decimální)
+A 200 ,
+250 8 -Tlak paliva na manometru I
+300 C -požadovaná regulaèní hodnota
+350
+400 Není-Ii této hodnoty dosaženo:
+1 1,5 2 2,5 3 -(bar)
+-B I S24-{)325 I -Vymìnit regulátor tlaku paliva.
+Kontrola utìsnìní sacího systému
+(pøisávaný vzduch)
+. Potøebné speciální náøadí, pøístroje a
+pomùcky
+.Diagnostický pøístroj V.A.G 1552 s vedením
+V.A.G 1551/3
+.Sprej G 001 800 A 1 na vyhledávání netìs-
+ností
+Pracovní postup
+Upozornìní:
+.Podtlakem v sacím systému je s falešným
+vzduchem pfisáván i sprej. Tento sprej
+snižuje zápalnost smìsi, což vede ke snížení
+otáèek motoru a ke zvýšení polohy škrtící
+klapky.
+.Bezpodmíneènì musejí být dodrženy
+bezpeènostní pfedpisy uvedené na obalu
+.spreje.
+-Pøipojit diagnostický pøístroj V.A.G 1552
+a zadat elektroniku motoru (adresa 01);
+zadávat pøi volnobìhu => strana 01-2.
+Test systemu vozidla HELP ...Na displeji se zobrazí:
+Zvolte funkci XX
+-Zadat 08 pro funkci "Naètení bloku
+namìøených hodnot" a potvrdit stisknutím
+tlaèítka O.
+Nacteni bloku namerenych hodnot HELP... Na displeji se zobrazí:
+Zadejte cislo zobrazovane skupiny XXX
+-Zadat 003 a potvrdit stisknutím tlaèítka O.
+Nacteni bloku namerenych hodnot 3 ~... Na displeji se zobrazí napø. :
+800 1/min xxxx mg/H 5 Lo 40%
+.
+Vydání 05.99 -24-47 -
+500.5216.03.15
+I
+24 Pøíprava smìsi, vstøikování FELlCIA
+-Sledovat údaj v poli 3 (úhel otevøení škrticí ~
+klapky) a hodnotu úhlu si poznamenat. -
+-Systematicky postøíkávat èásti sacího
+systému sprejem na vyhledávání
+netìsností.
+Jestliže otáèky motoru poklesnou resp. zvìtší
+se zobrazovaná hodnota nad døívìjší meze:
+-Zkontrolovat postøíkané místo sacího
+systému na tìsnost, pøípadné netìsnosti
+odstranit.
+-Stisknout tlaèítko~.
+-Zadat 06 pro funkci "Ukonèení výstupu" a
+potvrdit stisknutím tlaèítka O.
+Kontrola napájení øídicí jednotky .
+Potøebné speciální náøadí, pøístroje a
+pomùcky
+.Diagnostický pøístroj V.A.G 1552 s vedením
+V.A.G 1551/3
+.Zkušební box V.A.G 1598/22
+.Multimetr napø. V.A.G 1526 A
+.Schéma elektrického zapojení
+Podmínky kontroly
+.Napìtí akumulátoru nejménì 11,5 V
+.Alternátor v poøádku .
+.Pojistka S1 v poøádku
+Pracovní postup
+Kontrola napájení pøes relé (J17)
+-Pøipojit diagnostický pøístroj V.A.G 1552
+a zadat elektroniku motoru (adresa 01);
+zadávat pøi volnobìhu ~ strana 01-2.
+Test systemu vozidla HELP Na displeji se zobrazí:
+Zvolte funkci XX
+-Zadat 08 pro funkci" Naètení bloku
+namìøených hodnot" a potvrdit stisknutím
+tlaèítka O.
+.
+-24-48 -Vydání 05.99
+SOO.5216.03.15
+i
+I
+IFELlCIA Pøíprava smìsi, vstøikování 24 '
+. Nacteni bloku namerenych hodnot HELP... Na displeji se zobrazí:
+Zadejte cislo zobrazovane skupiny XXX
+-Zadat 005 a potvrdit stisknutím tlaèítka O.
+Nacteni bloku namerenych hodnot 5 ~... Na displeji se zobrazí napø:
+790/min 13,70 V 85°C 22°C
+-Odeèíst hodnotu v poli 2
+požadovaná hodnota: cca napìtí aku-
+mulátoru
+-Stisknout tlaèítko ~.
+-Zadat 06 pro funkci "Ukonèení výstupu" a
+potvrdit stisknutím tlaèítka O.
+-Vypnout zapalování.
+Není-Ii požadovaná hodnota dosažena:
+PYipojit zkušební box V.A. G 1598/22 na svor-
+kovnici øídicí jednotky.
+Upozornìní:
+Èíselná oznaèení kontaktù svorkovnice øídicí
+jednotky a zdíøek zkušebního boxu si vzájemnì
+odpovídají.
+Kontrola napájení øídicí jednotky
+na svorce 30
+-Zmìøit multimetrem napájení mezi zdíøkami
+2 a 3 zkušebního boxu
+požadovaná hodnota: min. 11,5 V.
+Není-Ii požadovaná hodnota dosažena:
+-Zkontrolovat dle el. schématu vedení od
+. zdíøky 3 zkušebního boxu k pojistce S1 a ve-
+dení od zdíøky 2 zkušebního boxu na kostru
+motoru.
+Kontrola napájení øídicí jednotky
+na svorce 15
+-Zapnout zapalování.
+-Zmìøit multimetrem napájení jednotky mezi
+zdíøkami 1 a 2 zkušebního boxu
+požadovaná hodnota: min. 11,5 V.
+Není-Ii požadovaná hodnota dosažena:
+-Zkontrolovat vedení dle el. schématu zapo-
+jení
+=> Poøadaè EI. schémata, Hledání závad,
+Montážní místa.
+.
+Vydání 05.99 -24-49 -
+SOO.5216.03.15
+~
+-
+.
+.
+.
+I
+FELlCIA Zapalovací soustava 28
+.Opravy zapalovací èásti
+Upozornìní:
+.Zde se probírají jen dí/~ které se týkají zapa-
+lování. Ostatní díly vstøikovacího a zapalo-
+vacího zaøízení => opravárenská skupina 24.
+.Øídicí jednotka vstøikovacího a zapalovacího
+zaøízení je vybavena vlastní diagnostikou.
+.Pro bezchybnou funkci elektrických sou-
+èástí je zapotøebí napìtí nejménì 11, 5 ~
+Bezpeènostní opatøení
+Aby se zabránilo poranìní osob nebo poškození
+vstøikovacího a zapalovacího zaøízení, je nutno
+vìnovat pozornost následujicímu:
+.Svorkovnice vstøikovacího a zapalovacího
+. zaøízení, stejnì jako mìøicích pøístrojù se
+smìjí odpojovat a pøipojovat jen pøi vyp-
+nutém zapalování.
+.Pokud má být motor startován, aniž by
+naskoèil, napø. pøi kontrole kompresního
+tlaku, musí se rozpojit svorkovnice Hallova
+snímaèe.
+Seøizovací hodnoty zapalovací svíèky
+typ motoru výrobní oznaèení vzdálenost utahovací mo- interval pro výmìnu
+elektrod ment
+135 M, 136 M Chamion RC 89 PVC 0,8 mm
+BRISK DR 15 TC 30 Nm 60000 km
+NG K BKUR 5 ET 1,0 mm
+.
+.
+~Óg.~~í1~~Ï;~15 -28-1- I
+500.5216.03.15 I
+I
+28 Zapalovací soustava FELlCIA
+I
+.i
+Demontáž a montáž zapalovací soustavy ~ I
+1 2 3 4 -I
+5
+.
+..
+I I, ,
+~ ~(@Y"""'"""-(@l'" "",,,- 7
+1 °1 8
+I
+l- .
+9
+1828-00781
+1 -Zapalovací lišta 3 -2-pólová svorkovnice
+.kontrola zapalovací lišty ~ str. 28-4 .snímaèe klepání
+2 -Zapalovací svíèka 4 -Snímaè klepání ( 661)
+.seøizovací hodnoty zapalovací svíèky .kontrola ~ strana 28-6
+~ str. 28-1
+.pozor na trhliny, stopy bludných 5 -20 Nm
+proudù v, o .bezpodmíneènì dodržet utahovací
+.zkontrolovat opotrebenl kontaktu moment má vliv na funkci snímaèe
+.pøed nasazením vyèistit klepání'
+.
+-28-2 -Vydání 05.99
+SOO.5216.03.15
+I
+FELlCIA Zapalovací soustava 28
+.1 2 3 4
+5
+.
+..
+I I..
+~~7
+1 °-1 8
+I,
+l-
+.9
+1828-00781
+6 -4-pólová svorkovnice 9 -Snímaè otáèek motoru (628)
++ zapalovací lišty + kontrola ~ strana 28-5
+7-9Nm 10-10Nm
+8 -3-pólová svorkovnice
++ snímaèe otáèek motoru
+.
+Vydání 05.99 -28-3 -
+SOO.5216.03.15
+I
+28 Zapalovací soustava FELlCIA
+Kontrola vedení zapalovací lišty ~ I
+-
+Potøebné speciální náøadí, pøístroje a
+pomùcky:
+.Zkušební box V.A.G 1598/22
+.Multimetr, napø. V.A.G 1526 A
+.Pomocné vedení napø. V.A.G 1594 A
+.Elektrická schémata
+Pøipojit zkušební box V.A.G 1598/22 na svor-
+kovnici øídicí jednotky.
+Upozornìní:
+Èíselná oznaèení kontaktù svorkovnice øídicí
+.jednotky a zdíøek zkušebního boxu si vzájemnì
+odpovídají.
+Rozpojit 4-pólovou svorkovnici zapalovací
+lišty.
+-Zkontrolovat vedení mezi zkušebním boxem
+a 4-pólovou svorkovnicí zapalovací lišty s oh-
+ledem na pøerušení, pøípadné závady odstra-
+.nit podle schématu elektrického zapojení
+kontakt 3 a zdíøka 78
+kontakt 2 a zdíøka 71
+kontakt 1 a zdíøka 1
+odpor vedení: max. 1,5.0..
+-Vodièe na 4-pólové svorkovnici mezi sebou
+zkontrolovat s ohledem na zkrat, pøípadné
+závady odstranit podle schématu elek-
+trického zapojení
+požadovaná hodnota: 00 .0..
+.
+-28-4 -Vydání 05.99
+SOO.5216.03.15 I
+FELlCIA Zapalovací soustava 28
+.Kontrola snímaèe otáèek I
+Potøebné speciální náøadí, pøístroje a I
+pomùcky:
+.Zkušební box V.A.G 1598/22
+.Multimetr, napø. V.A.G 1526 A
+.Pomocné vedení napø. V.A.G 1594 A
+.Elektrická schémata
+Podmínky
+.Vlastní diagnostika musí indikovat závadu.
+Postup
+.-Rozpojit 3-pólovou svorkovnici vedení
+snímaèe otáèek motoru => strana 28-3, po-
+zice 8.
+-Pøipojit multimetr pro mìøení napìtí k
+vnìjším konektorùm svorkovnice.
+-Zapnout zapalování
+požadovaná hodnota: min 5 V.
+-Vypnout zapalování.
+-Pøipojit zkušební box V.A. G 1598/22 na svor-
+kovnici øídicí jednotky.
+Upozornìní:
+Císelná oznaèení kontaktù svorkovnice fídicí
+. jednotky a zdífek zkušebního boxu si vzájemnì
+odpovídají.
+~ -Zkontrolovat vedení mezi zkušebním boxem
+a 3-pólovou svorkovnicí s ohledem na
+pøerušení, ev. závady odstranit podle el.
+schématu
+kontakt 1 a zdíøka 62
+kontakt 2 a zdíøka 76
+kontakt 3 a zdíøka 67.
+-Zkontrolovat navíc mezi sebou vodièe ve
+svorkovnici s ohledem na zkrat.
+požadovaná hodnota: 00 Q.
+Jestliže nebyla zjištìna závada ve vedení a mezi
+kontakty 1 a 3 bylo napìtí:
+. -Vymìnit snímaè otáèek motoru (G28)
+=> strana 28-3, pozice 9.
+Vydání 05.99 -28-5 -
+SOO.5216.03.15
+28 Zapalovací soustava FELlCIA
+Jestliže nebyla zjištìna závada ve vedení a mezi ~
+kontakty 1 a 3 nebylo namìøeno žádné napìtí: -
+-Vymìnit øídicí jednotku motoru (J 361)
+~ strana 24-14.
+Kontrola snímaèe klepání
+Potøebné speciální náøadí, pøístroje a
+pomùcky:
+.Zkušební box V.A.G 1598/22
+.Multimetr, napø. V.A.G 1526 A
+.Pomocné vedení napø. V.A.G 1594 A
+.Elektrická schemata .
+Postup
+-Rozpojit 2-p6lovou svorkovnici snímaèe
+klepání (G61) ~ strana 28-2, pozice 3.
+-Zmìøit odpor mezi kontakty 1 a 2, na svor-
+kovnici snímaèe klepání
+požadovaná hodnota: ooQ.
+Pøipojit zkušební box V.A.G. 1598/22 na
+svorkovnici øídicí jednotky.
+Zkontrolovat vedení mezi zkušebním boxem
+ay 2-~6Io~ou svorkovnicí s ohledem na
+.prerusenl
+kontakt 1 a zdíøka 68
+kontakt 2 a zdíøka 67.
+~~~~~~~~~..- 2 Jestliže nebyla zjištìna žádná závada ve vedení:
+-_//,)~ -Povolit snímaè klepání a znovu ho momen-
+1 tem 20 Nm dotáhnout.
+I ""O n..n.. I Objevuje-Ii se závada i nadále (závada je opìt
+I 828-0101 I uložena v pamìti závad):
+-Vymìnit snímaè klepání.
+.
+-28-6 -Vydání 05.99
+500.5216.03.15

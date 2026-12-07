@@ -1,0 +1,310 @@
+{
+  "source_sha256": {
+    "own_5WP4326": "67BAA02CFBE5416D2473581156769A3996FFBA78FBD8342ED33129A7C96A6D06",
+    "OK4326": "C852F0D413A6C8B5BDB2DDA33B7C1FD7010CE78A486FBEC67E8CA70BEC179FA7",
+    "AC4329": "5016EE83EE804A98D2BBA5FEAB3D0C9E0C6F65E5FAE411E61BFEB1291B278056",
+    "TUN_5WP4352": "268FF44E09C289ED3A6F39BA6A553B568F96AEF7EBBEE24053702D86D609B762"
+  },
+  "code_checked": [
+    {
+      "start": "0482C",
+      "end_exclusive": "04A44",
+      "sha256": {
+        "own_5WP4326": "58ff232c5ef9aa18f3edb53fb4c03243c68da2bb8570ddc0ef20ac3c069460cf",
+        "OK4326": "3a9f9eba94cfa7a848240cec215b81f1aec42da9a4f568846d55429e3a30089f",
+        "AC4329": "3a9f9eba94cfa7a848240cec215b81f1aec42da9a4f568846d55429e3a30089f",
+        "TUN_5WP4352": "3a9f9eba94cfa7a848240cec215b81f1aec42da9a4f568846d55429e3a30089f"
+      },
+      "own_preserves_full_range": false
+    },
+    {
+      "start": "045F0",
+      "end_exclusive": "04632",
+      "sha256": {
+        "own_5WP4326": "d1675a990013054b0ac0e779bcc4b071333d7f5622be61861660822e00fa7fa0",
+        "OK4326": "8b41de97c2a3e6f687f51f6158e306a0d4127c0785ff7332d83fa84d66166bbd",
+        "AC4329": "8b41de97c2a3e6f687f51f6158e306a0d4127c0785ff7332d83fa84d66166bbd",
+        "TUN_5WP4352": "8b41de97c2a3e6f687f51f6158e306a0d4127c0785ff7332d83fa84d66166bbd"
+      },
+      "own_preserves_full_range": false
+    },
+    {
+      "start": "04684",
+      "end_exclusive": "046C6",
+      "sha256": {
+        "own_5WP4326": "b4a6f38e5edba2bfafed08b557848d0139e71b8b2c58489881870598814484c1",
+        "OK4326": "b4a6f38e5edba2bfafed08b557848d0139e71b8b2c58489881870598814484c1",
+        "AC4329": "b4a6f38e5edba2bfafed08b557848d0139e71b8b2c58489881870598814484c1",
+        "TUN_5WP4352": "b4a6f38e5edba2bfafed08b557848d0139e71b8b2c58489881870598814484c1"
+      },
+      "own_preserves_full_range": true
+    },
+    {
+      "start": "07B6A",
+      "end_exclusive": "07B86",
+      "sha256": {
+        "own_5WP4326": "d351b699066f432182299e5090e25468186a264a25fa0c97fd402441c55380b2",
+        "OK4326": "d351b699066f432182299e5090e25468186a264a25fa0c97fd402441c55380b2",
+        "AC4329": "d351b699066f432182299e5090e25468186a264a25fa0c97fd402441c55380b2",
+        "TUN_5WP4352": "d351b699066f432182299e5090e25468186a264a25fa0c97fd402441c55380b2"
+      },
+      "own_preserves_full_range": true
+    },
+    {
+      "start": "0774C",
+      "end_exclusive": "07764",
+      "sha256": {
+        "own_5WP4326": "224bd129cfd613526f55b470ddcf3cc9426bd1d4417811b08d2ddd9fc1221b6b",
+        "OK4326": "224bd129cfd613526f55b470ddcf3cc9426bd1d4417811b08d2ddd9fc1221b6b",
+        "AC4329": "224bd129cfd613526f55b470ddcf3cc9426bd1d4417811b08d2ddd9fc1221b6b",
+        "TUN_5WP4352": "224bd129cfd613526f55b470ddcf3cc9426bd1d4417811b08d2ddd9fc1221b6b"
+      },
+      "own_preserves_full_range": true
+    },
+    {
+      "start": "07786",
+      "end_exclusive": "0779E",
+      "sha256": {
+        "own_5WP4326": "224bd129cfd613526f55b470ddcf3cc9426bd1d4417811b08d2ddd9fc1221b6b",
+        "OK4326": "224bd129cfd613526f55b470ddcf3cc9426bd1d4417811b08d2ddd9fc1221b6b",
+        "AC4329": "224bd129cfd613526f55b470ddcf3cc9426bd1d4417811b08d2ddd9fc1221b6b",
+        "TUN_5WP4352": "224bd129cfd613526f55b470ddcf3cc9426bd1d4417811b08d2ddd9fc1221b6b"
+      },
+      "own_preserves_full_range": true
+    },
+    {
+      "start": "07820",
+      "end_exclusive": "078DE",
+      "sha256": {
+        "own_5WP4326": "9abda7bdb9745fb00cc4360d08883eb09d8b490c18edbd24b3ec99a6c32ab047",
+        "OK4326": "9abda7bdb9745fb00cc4360d08883eb09d8b490c18edbd24b3ec99a6c32ab047",
+        "AC4329": "9abda7bdb9745fb00cc4360d08883eb09d8b490c18edbd24b3ec99a6c32ab047",
+        "TUN_5WP4352": "9abda7bdb9745fb00cc4360d08883eb09d8b490c18edbd24b3ec99a6c32ab047"
+      },
+      "own_preserves_full_range": true
+    },
+    {
+      "start": "151A6",
+      "end_exclusive": "151F6",
+      "sha256": {
+        "own_5WP4326": "4035729ead63e48fbe21522fb597391c559ac5f862a64a7a21333dc7c8a988ae",
+        "OK4326": "4035729ead63e48fbe21522fb597391c559ac5f862a64a7a21333dc7c8a988ae",
+        "AC4329": "4035729ead63e48fbe21522fb597391c559ac5f862a64a7a21333dc7c8a988ae",
+        "TUN_5WP4352": "4035729ead63e48fbe21522fb597391c559ac5f862a64a7a21333dc7c8a988ae"
+      },
+      "own_preserves_full_range": true
+    },
+    {
+      "start": "152FA",
+      "end_exclusive": "15328",
+      "sha256": {
+        "own_5WP4326": "c5526d9871c057e4d16552bb21c853d21ff092470709addf00e94d667bfada8a",
+        "OK4326": "c5526d9871c057e4d16552bb21c853d21ff092470709addf00e94d667bfada8a",
+        "AC4329": "c5526d9871c057e4d16552bb21c853d21ff092470709addf00e94d667bfada8a",
+        "TUN_5WP4352": "c5526d9871c057e4d16552bb21c853d21ff092470709addf00e94d667bfada8a"
+      },
+      "own_preserves_full_range": true
+    },
+    {
+      "start": "1BEEC",
+      "end_exclusive": "1BF26",
+      "sha256": {
+        "own_5WP4326": "71d969cf83485f086dce3a9aaa7138ac01b14d6aeff36fa42afe45ede2ece369",
+        "OK4326": "71d969cf83485f086dce3a9aaa7138ac01b14d6aeff36fa42afe45ede2ece369",
+        "AC4329": "71d969cf83485f086dce3a9aaa7138ac01b14d6aeff36fa42afe45ede2ece369",
+        "TUN_5WP4352": "71d969cf83485f086dce3a9aaa7138ac01b14d6aeff36fa42afe45ede2ece369"
+      },
+      "own_preserves_full_range": true
+    },
+    {
+      "start": "05F74",
+      "end_exclusive": "05F84",
+      "sha256": {
+        "own_5WP4326": "42fe4004f9bb33269f2308866cd15534d9bbf57e1dd531da63ef8bdad1a00eaf",
+        "OK4326": "42fe4004f9bb33269f2308866cd15534d9bbf57e1dd531da63ef8bdad1a00eaf",
+        "AC4329": "42fe4004f9bb33269f2308866cd15534d9bbf57e1dd531da63ef8bdad1a00eaf",
+        "TUN_5WP4352": "42fe4004f9bb33269f2308866cd15534d9bbf57e1dd531da63ef8bdad1a00eaf"
+      },
+      "own_preserves_full_range": true
+    },
+    {
+      "start": "0C840",
+      "end_exclusive": "0CA5E",
+      "sha256": {
+        "own_5WP4326": "7f33dfa13dfef395d1c6ac7d41d0e2f2e56e0db5a569da9e7b12c6a1e770f72d",
+        "OK4326": "7f33dfa13dfef395d1c6ac7d41d0e2f2e56e0db5a569da9e7b12c6a1e770f72d",
+        "AC4329": "7f33dfa13dfef395d1c6ac7d41d0e2f2e56e0db5a569da9e7b12c6a1e770f72d",
+        "TUN_5WP4352": "7f33dfa13dfef395d1c6ac7d41d0e2f2e56e0db5a569da9e7b12c6a1e770f72d"
+      },
+      "own_preserves_full_range": true
+    },
+    {
+      "start": "16FB8",
+      "end_exclusive": "1700E",
+      "sha256": {
+        "own_5WP4326": "0749e13a45deeabac851bc3b41e9f62e89cf82f59282c0270c20a39dc479875c",
+        "OK4326": "0749e13a45deeabac851bc3b41e9f62e89cf82f59282c0270c20a39dc479875c",
+        "AC4329": "0749e13a45deeabac851bc3b41e9f62e89cf82f59282c0270c20a39dc479875c",
+        "TUN_5WP4352": "0749e13a45deeabac851bc3b41e9f62e89cf82f59282c0270c20a39dc479875c"
+      },
+      "own_preserves_full_range": true
+    },
+    {
+      "start": "16D80",
+      "end_exclusive": "16D98",
+      "sha256": {
+        "own_5WP4326": "1563291dd27d5ff86ee5348c8c470898f6f958898d8ce2a5e34a9137227bf348",
+        "OK4326": "1563291dd27d5ff86ee5348c8c470898f6f958898d8ce2a5e34a9137227bf348",
+        "AC4329": "1563291dd27d5ff86ee5348c8c470898f6f958898d8ce2a5e34a9137227bf348",
+        "TUN_5WP4352": "1563291dd27d5ff86ee5348c8c470898f6f958898d8ce2a5e34a9137227bf348"
+      },
+      "own_preserves_full_range": true
+    },
+    {
+      "start": "0C574",
+      "end_exclusive": "0C5FA",
+      "sha256": {
+        "own_5WP4326": "58639c637faaa90a87555517593b42aa4376334fd4c80ec50c925b902d9908e7",
+        "OK4326": "58639c637faaa90a87555517593b42aa4376334fd4c80ec50c925b902d9908e7",
+        "AC4329": "58639c637faaa90a87555517593b42aa4376334fd4c80ec50c925b902d9908e7",
+        "TUN_5WP4352": "58639c637faaa90a87555517593b42aa4376334fd4c80ec50c925b902d9908e7"
+      },
+      "own_preserves_full_range": true
+    },
+    {
+      "start": "1517E",
+      "end_exclusive": "151A2",
+      "sha256": {
+        "own_5WP4326": "cdd8e887baf255aa428da11083af4000714017cb2c291e91bd326c0dfa4b0e96",
+        "OK4326": "cdd8e887baf255aa428da11083af4000714017cb2c291e91bd326c0dfa4b0e96",
+        "AC4329": "cdd8e887baf255aa428da11083af4000714017cb2c291e91bd326c0dfa4b0e96",
+        "TUN_5WP4352": "cdd8e887baf255aa428da11083af4000714017cb2c291e91bd326c0dfa4b0e96"
+      },
+      "own_preserves_full_range": true
+    },
+    {
+      "start": "04508",
+      "end_exclusive": "0454E",
+      "sha256": {
+        "own_5WP4326": "c512ab9ddd2ade405bfcedc69308fb2255f87b1b932225f42249bb32e722c47e",
+        "OK4326": "4088471c9beab511454c8c30cdc7e58d669190f9077f449cdccb1e5375d24f5e",
+        "AC4329": "4088471c9beab511454c8c30cdc7e58d669190f9077f449cdccb1e5375d24f5e",
+        "TUN_5WP4352": "4088471c9beab511454c8c30cdc7e58d669190f9077f449cdccb1e5375d24f5e"
+      },
+      "own_preserves_full_range": false
+    }
+  ],
+  "constants": {
+    "65691": "80",
+    "65756": "2F",
+    "65872": "010103",
+    "65936": "C40D83",
+    "65940": "0000",
+    "66024": "80",
+    "66088": "1400",
+    "67347": "08182C405B7590B1D3",
+    "67752": "08707C8894A0ACB8C4",
+    "67761": "082840587088A0B8D0",
+    "100010": "60510100",
+    "100030": "1A520100",
+    "36232": "DA011A52"
+  },
+  "model": {
+    "BF16_cases": 917504,
+    "counter_modulo_cases": 131072,
+    "selector_truth_table": [
+      {
+        "FD1A_2_FD32_2_FD12_3": [
+          false,
+          false,
+          false
+        ],
+        "entry": 75194,
+        "reselect": null
+      },
+      {
+        "FD1A_2_FD32_2_FD12_3": [
+          false,
+          false,
+          true
+        ],
+        "entry": 75178,
+        "reselect": 75178
+      },
+      {
+        "FD1A_2_FD32_2_FD12_3": [
+          false,
+          true,
+          false
+        ],
+        "entry": 75210,
+        "reselect": 75210
+      },
+      {
+        "FD1A_2_FD32_2_FD12_3": [
+          false,
+          true,
+          true
+        ],
+        "entry": 75210,
+        "reselect": 75210
+      },
+      {
+        "FD1A_2_FD32_2_FD12_3": [
+          true,
+          false,
+          false
+        ],
+        "entry": 75226,
+        "reselect": 75226
+      },
+      {
+        "FD1A_2_FD32_2_FD12_3": [
+          true,
+          false,
+          true
+        ],
+        "entry": 75226,
+        "reselect": 75226
+      },
+      {
+        "FD1A_2_FD32_2_FD12_3": [
+          true,
+          true,
+          false
+        ],
+        "entry": 75226,
+        "reselect": 75226
+      },
+      {
+        "FD1A_2_FD32_2_FD12_3": [
+          true,
+          true,
+          true
+        ],
+        "entry": 75226,
+        "reselect": 75226
+      }
+    ],
+    "coolant_nodes_raw": [
+      24,
+      44,
+      64,
+      91,
+      117,
+      144,
+      177,
+      211
+    ],
+    "direct_151D4_gate_possible_signed_bytes": [],
+    "example_entry_20_counter_steps_no_other_corrections": {
+      "coolant_deg_C": 20.25,
+      "counts_by_table": {
+        "125AA": 60,
+        "125BA": 60,
+        "125CA": 60,
+        "125DA": 132
+      }
+    }
+  }
+}

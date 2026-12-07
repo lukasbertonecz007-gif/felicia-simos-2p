@@ -1,0 +1,15 @@
+address	was_instruction	disassemble_result
+001FB6	false	true
+001FF6	true	true
+00203A	false	true
+00208C	true	true
+0020D4	false	true
+0020D8	true	true
+00211C	true	true
+0021F4	false	true
+002234	true	true
+002278	false	true
+0022CA	true	true
+002312	false	true
+002316	true	true
+00235A	true	true

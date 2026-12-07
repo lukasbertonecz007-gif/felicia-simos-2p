@@ -1,0 +1,11 @@
+program=AC4329.bin
+project_mode=read_only
+analysis_mode=noanalysis; selected lookup helpers and call site only
+DPP_context=UNKNOWN_NOT_INJECTED
+seed=01C4BA already_instruction=true disassemble=true
+seed=01C4E0 already_instruction=true disassemble=true
+seed=01C50A already_instruction=false disassemble=true
+seed=01C532 already_instruction=true disassemble=true
+seed=01C53E already_instruction=true disassemble=true
+seed=01C54A already_instruction=true disassemble=true
+seed=008C80 already_instruction=true disassemble=true

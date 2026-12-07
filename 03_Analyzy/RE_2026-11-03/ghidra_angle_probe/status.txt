@@ -1,0 +1,3 @@
+program=OK4326.bin
+read_only_project=true
+analysis_context=UNKNOWN; CP/interrupt semantics interpreted from raw instructions

@@ -1,0 +1,124 @@
+Rizin 0.9.1 / C166; manually anchored raw instruction starts; target=OWN0
+input=C:\Users\Lukasbertone\Desktop\Škoda felicia ECU DUMP\01_Originalni_dumpy\AM27C010@PLCC32(0).BIN
+Invocation uses -n -N -a c166 -b 16 -m 0; no automatic cross-reference scan.
+Offset 0x04136 is in the FF-filled acquisition gap in this dump; no code claim is made there.
+
+### reset_vector at 0x00000
+        ,=< 0x00000000      jmps  0x017a98                             ; 0x17a98
+       @=-> 0x00000004      jmps  0x000004
+       ,==< 0x00000008      jmps  0x0040da                             ; 0x40da
+      @==-> 0x0000000c      jmps  0x00000c                             ; 0xc
+      ,===< 0x00000010      jmps  0x0040de                             ; 0x40de
+     @===-> 0x00000014      jmps  0x000014                             ; 0x14
+
+### call_helper_C3A8 at 0x04142
+            0x00004142      calls 0x01c3a8                             ; 0x1c3a8
+            0x00004146      movbz r9, rl4
+            0x00004148      add   r9, #0x0080
+            0x0000414c      mov   r12, #0x0b58
+            0x00004150      mov   r13, 0xfe06:0x21ee
+            0x00004154      calls 0x01c2b4                             ; 0x1c2b4
+            0x00004158      mov   r12, #0x08c3
+            0x0000415c      movbz rh6, 0xfe06:0x228d
+
+### select_RPM_axis_and_following_call at 0x041A6
+            0x000041a6      mov   r12, #0x099a
+            0x000041aa      mov   r13, 0xfe06:0x2002
+            0x000041ae      calls 0x01c2b4                             ; 0x1c2b4
+        ,=< 0x000041b2      jb    0xfd2e.11, 0x0041c4                  ; 0x41c4
+        |   0x000041b6      mov   r12, #0x07a1
+        |   0x000041ba      movbz rh6, 0xfe06:0x2258
+        |   0x000041be      calls 0x01c354                             ; 0x1c354
+       ,==< 0x000041c2      jmpr  cc_UC, 0x0041d0
+       |`-> 0x000041c4      mov   r12, #0x07a1
+       |    0x000041c8      movbz rh6, 0xfe06:0x201b
+
+### select_table_and_bilinear_call at 0x041D0
+            0x000041d0      mov   r12, #0x1eac
+            0x000041d4      calls 0x01c42c                             ; 0x1c42c
+            0x000041d8      mov   0xfe06:0x20ee, r4
+            0x000041dc      mov   r12, r4
+            0x000041de      movbz rh6, 0xfe06:0x2291
+            0x000041e2      shl   r13, #0x01
+            0x000041e4      calls 0x01c106                             ; 0x1c106
+            0x000041e8      mov   0xfe06:0x20f0, r4
+
+### startup_DPP0_DPP1_DPP2 at 0x17A98
+            0x00017a98      mov   0xfe10, #0xf610
+            0x00017a9c      nop
+            0x00017a9e      mov   0xfe00, #0x0004
+            0x00017aa2      mov   0xfe02, #0x0005
+            0x00017aa6      mov   0xfe04, #0x0006
+            0x00017aaa      bfldh 0xff12, #0xff, #0xe2
+            0x00017aae      bfldl 0xff12, #0xff, #0x04
+            0x00017ab2      mov   0xfe18, #0x0205
+
+### linear_helper_01_C3A8 at 0x1C3A8
+            0x0001c3a8      movbz rh0, 0xfe06:0x366f
+            0x0001c3ac      add   r1, r12
+            0x0001c3ae      movb  rl4, [r1]
+            0x0001c3b0      movb  rh4, #0x0000
+        ,=< 0x0001c3b2      jnb   0xfd0c.2, 0x01c3b8                   ; 0x1c3b8
+        |   0x0001c3b6      rets
+        `-> 0x0001c3b8      movb  rl2, [r1+#0x0001]
+            0x0001c3bc      movb  rh2, #0x0000
+            0x0001c3be      calls 0x01c476                             ; 0x1c476
+            0x0001c3c2      rets
+            0x0001c3c4      movbz rh0, 0xfe06:0x366f
+            0x0001c3c8      add   r1, r1
+            0x0001c3ca      add   r1, r12
+            0x0001c3cc      mov   r4, [r1]
+        ,=< 0x0001c3ce      jnb   0xfd0c.2, 0x01c3d4                   ; 0x1c3d4
+        |   0x0001c3d2      rets
+        `-> 0x0001c3d4      mov   r2, [r1+#0x0002]
+            0x0001c3d8      calls 0x01c476                             ; 0x1c476
+
+### bilinear_helper_01_C42C at 0x1C42C
+            0x0001c42c      movbz rl5, 0xfe06:0x3670
+            0x0001c430      movbz rh0, 0xfe06:0x366f
+            0x0001c434      mulu  r10, r1
+            0x0001c436      movbz rh0, 0xfe06:0x366e
+            0x0001c43a      add   r1, 0xfe06:0x3e0e
+            0x0001c43e      add   r1, r1
+            0x0001c440      add   r1, r12
+            0x0001c442      mov   r4, [r1]
+        ,=< 0x0001c444      jb    0xfd0c.3, 0x01c450                   ; 0x1c450
+        |   0x0001c448      mov   r2, [r1+#0x0002]
+        |   0x0001c44c      calls 0x01c498                             ; 0x1c498
+       ,`-> 0x0001c450      jb    0xfd0c.2, 0x01c474                   ; 0x1c474
+       |    0x0001c454      mov   r10, r4
+       |    0x0001c456      movbz rl1, 0xfe06:0x3670
+       |    0x0001c45a      add   r2, r2
+       |    0x0001c45c      add   r1, r2
+       |    0x0001c45e      mov   r4, [r1]
+       |,=< 0x0001c460      jb    0xfd0c.3, 0x01c46c                   ; 0x1c46c
+
+### indexed_cmp_01C2CC at 0x1C2CC
+        :   0x0001c2cc      cmp   r5, [r3]
+       ,==< 0x0001c2ce      jmpr  cc_NC/UGE, 0x01c2dc
+       |:   0x0001c2d0      subb  rl1, #0x0001
+       |`=< 0x0001c2d2      jmpr  cc_NZ/NE, 0x01c2ca
+       |    0x0001c2d4      movb  0xfe06:0x366f, rl1
+       |    0x0001c2d8      bset  0xfd0c.2
+       |    0x0001c2da      rets
+       `--> 0x0001c2dc      cmpb  rl1, 0xfe06:0x366f
+
+### indexed_cmp_01C31E at 0x1C31E
+        :   0x0001c31e      cmp   r5, [r3]
+       ,==< 0x0001c320      jmpr  cc_NC/UGE, 0x01c32e
+       |:   0x0001c322      subb  rl1, #0x0001
+       |`=< 0x0001c324      jmpr  cc_NZ/NE, 0x01c31c
+       |    0x0001c326      movb  0xfe06:0x366e, rl1
+       |    0x0001c32a      bset  0xfd0c.3
+       |    0x0001c32c      rets
+       `--> 0x0001c32e      cmpb  rl1, 0xfe06:0x366e
+
+### indexed_cmp_01C51C at 0x1C51C
+        :   0x0001c51c      cmp   r5, [r3]
+       ,==< 0x0001c51e      jmpr  cc_NC/UGE, 0x01c52a
+       |:   0x0001c520      subb  rl1, #0x0001
+       |`=< 0x0001c522      jmpr  cc_NZ/NE, 0x01c51a
+       |    0x0001c524      movb  0xfe06:0x366f, rl1
+       |    0x0001c528      rets
+       `--> 0x0001c52a      subb  rl1, #0x0001
+            0x0001c52c      movb  0xfe06:0x366f, rl1

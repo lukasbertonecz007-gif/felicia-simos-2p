@@ -1,0 +1,120 @@
+{
+  "schema": "c166_crc_verification_v1",
+  "purpose": "Compute-only check of the statically decoded 5WP image CRC path.",
+  "algorithm": {
+    "name": "C166 reflected CRC-16 update",
+    "polynomial_u16": "0xA001",
+    "per_byte_bits": 8,
+    "seed_source": "LE16(file[0x10044:0x10046])",
+    "covered_file_range_inclusive": [
+      "0x10000",
+      "0x125E9"
+    ],
+    "covered_length_bytes": 9706,
+    "stored_word_offset": "0x125EA",
+    "stored_word_endian": "little",
+    "firmware_code_anchors": {
+      "caller": "file 0x071BE: CALLS 01:6A5A (guarded by E234 state)",
+      "range_scan": "file 0x16A5A-0x16CA7",
+      "byte_update_helper": "file 0x16C76-0x16CA7; XOR #0xA001 at 0x16C8C",
+      "range_pointer_table": "file 0x18168-0x1817B"
+    }
+  },
+  "image_results": [
+    {
+      "name": "own_5WP4326",
+      "path": "01_Originalni_dumpy/AM27C010@PLCC32(0).BIN",
+      "length_bytes": 131072,
+      "sha256": "67baa02cfbe5416d2473581156769a3996ffba78fbd8342ed33129a7c96a6d06",
+      "seed": {
+        "file_offset": "0x10044",
+        "raw_hex": "38 30",
+        "value_u16_le": "0x3038"
+      },
+      "stored_crc": {
+        "file_offset": "0x125EA",
+        "raw_hex": "CB A3",
+        "value_u16_le": "0xA3CB"
+      },
+      "computed_crc_u16": "0xA3CB",
+      "matches": true
+    },
+    {
+      "name": "OK4326",
+      "path": "02_Stazene_podklady/OKSkodn___S.4326",
+      "length_bytes": 131072,
+      "sha256": "c852f0d413a6c8b5bdb2dda33b7c1fd7010ce78a486fbec67e8ca70bec179fa7",
+      "seed": {
+        "file_offset": "0x10044",
+        "raw_hex": "38 30",
+        "value_u16_le": "0x3038"
+      },
+      "stored_crc": {
+        "file_offset": "0x125EA",
+        "raw_hex": "CB A3",
+        "value_u16_le": "0xA3CB"
+      },
+      "computed_crc_u16": "0xA3CB",
+      "matches": true
+    },
+    {
+      "name": "AC4329",
+      "path": "01_Originalni_dumpy/AM27C010@PLCC32(1.3MPI 50kw)(klimatizace)(5WP4329 06)(047 906 030 N)(Benzin SIMONS2.3D.BIN",
+      "length_bytes": 131072,
+      "sha256": "5016ee83ee804a98d2bba5feab3d0c9e0c6f65e5fae411e61bfeb1291b278056",
+      "seed": {
+        "file_offset": "0x10044",
+        "raw_hex": "38 30",
+        "value_u16_le": "0x3038"
+      },
+      "stored_crc": {
+        "file_offset": "0x125EA",
+        "raw_hex": "06 60",
+        "value_u16_le": "0x6006"
+      },
+      "computed_crc_u16": "0x6006",
+      "matches": true
+    },
+    {
+      "name": "50TUN_archive_validated",
+      "path": "02_Stazene_podklady/felda50mpi_898_7z/Felda50MPI/50.TUN",
+      "length_bytes": 131072,
+      "sha256": "268ff44e09c289ed3a6f39ba6a553b568f96aef7ebbee24053702d86d609b762",
+      "seed": {
+        "file_offset": "0x10044",
+        "raw_hex": "38 30",
+        "value_u16_le": "0x3038"
+      },
+      "stored_crc": {
+        "file_offset": "0x125EA",
+        "raw_hex": "4B D5",
+        "value_u16_le": "0xD54B"
+      },
+      "computed_crc_u16": "0xD54B",
+      "matches": true
+    }
+  ],
+  "own_4326_ff_hole_outside_crc_range": {
+    "file_range_inclusive": [
+      "0x04100",
+      "0x0413F"
+    ],
+    "all_bytes_ff": true,
+    "byte_count": 64,
+    "covered_by_this_crc": false,
+    "whole_image_or_first_64k_check_claimed": false
+  },
+  "shared_code_identity": {
+    "OK4326": {
+      "crc_routine_bytes_match_own": true,
+      "pointer_table_bytes_match_own": true
+    },
+    "AC4329": {
+      "crc_routine_bytes_match_own": true,
+      "pointer_table_bytes_match_own": true
+    }
+  },
+  "programmer_byte_sum_own": "0x0125EEF6",
+  "writes_to_inputs": false,
+  "hardware_access": false
+}

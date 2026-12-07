@@ -1,0 +1,288 @@
+{
+  "date": "2026-11-05",
+  "image_manifest": {
+    "own_5WP4326": {
+      "path": "01_Originalni_dumpy/AM27C010@PLCC32(0).BIN",
+      "length_bytes": 131072,
+      "sha256": "67BAA02CFBE5416D2473581156769A3996FFBA78FBD8342ED33129A7C96A6D06"
+    },
+    "OK4326": {
+      "path": "02_Stazene_podklady/OKSkodn___S.4326",
+      "length_bytes": 131072,
+      "sha256": "C852F0D413A6C8B5BDB2DDA33B7C1FD7010CE78A486FBEC67E8CA70BEC179FA7"
+    },
+    "AC4329": {
+      "path": "01_Originalni_dumpy/AM27C010@PLCC32(1.3MPI 50kw)(klimatizace)(5WP4329 06)(047 906 030 N)(Benzin SIMONS2.3D.BIN",
+      "length_bytes": 131072,
+      "sha256": "5016EE83EE804A98D2BBA5FEAB3D0C9E0C6F65E5FAE411E61BFEB1291B278056"
+    }
+  },
+  "raw_anchor_checks": 6,
+  "model_cases": 256,
+  "formula": "min(64,floor((u8(E2C5)+17)/4))",
+  "field_slot": "E67D",
+  "group_entry": "019A2C",
+  "branch": "MOVBZ -> CMP immediate239 -> below: ADD immediate17/ASHR2; at-or-above: immediate64",
+  "post_copy_overwrite": "The initial E2C5->E67D store at19A48 is overwritten at19A5C or19A68 before exit",
+  "transmitted_range": [
+    4,
+    64
+  ],
+  "distinct_values": 61,
+  "inverse_raw_ranges": {
+    "4": [
+      0,
+      2
+    ],
+    "5": [
+      3,
+      6
+    ],
+    "6": [
+      7,
+      10
+    ],
+    "7": [
+      11,
+      14
+    ],
+    "8": [
+      15,
+      18
+    ],
+    "9": [
+      19,
+      22
+    ],
+    "10": [
+      23,
+      26
+    ],
+    "11": [
+      27,
+      30
+    ],
+    "12": [
+      31,
+      34
+    ],
+    "13": [
+      35,
+      38
+    ],
+    "14": [
+      39,
+      42
+    ],
+    "15": [
+      43,
+      46
+    ],
+    "16": [
+      47,
+      50
+    ],
+    "17": [
+      51,
+      54
+    ],
+    "18": [
+      55,
+      58
+    ],
+    "19": [
+      59,
+      62
+    ],
+    "20": [
+      63,
+      66
+    ],
+    "21": [
+      67,
+      70
+    ],
+    "22": [
+      71,
+      74
+    ],
+    "23": [
+      75,
+      78
+    ],
+    "24": [
+      79,
+      82
+    ],
+    "25": [
+      83,
+      86
+    ],
+    "26": [
+      87,
+      90
+    ],
+    "27": [
+      91,
+      94
+    ],
+    "28": [
+      95,
+      98
+    ],
+    "29": [
+      99,
+      102
+    ],
+    "30": [
+      103,
+      106
+    ],
+    "31": [
+      107,
+      110
+    ],
+    "32": [
+      111,
+      114
+    ],
+    "33": [
+      115,
+      118
+    ],
+    "34": [
+      119,
+      122
+    ],
+    "35": [
+      123,
+      126
+    ],
+    "36": [
+      127,
+      130
+    ],
+    "37": [
+      131,
+      134
+    ],
+    "38": [
+      135,
+      138
+    ],
+    "39": [
+      139,
+      142
+    ],
+    "40": [
+      143,
+      146
+    ],
+    "41": [
+      147,
+      150
+    ],
+    "42": [
+      151,
+      154
+    ],
+    "43": [
+      155,
+      158
+    ],
+    "44": [
+      159,
+      162
+    ],
+    "45": [
+      163,
+      166
+    ],
+    "46": [
+      167,
+      170
+    ],
+    "47": [
+      171,
+      174
+    ],
+    "48": [
+      175,
+      178
+    ],
+    "49": [
+      179,
+      182
+    ],
+    "50": [
+      183,
+      186
+    ],
+    "51": [
+      187,
+      190
+    ],
+    "52": [
+      191,
+      194
+    ],
+    "53": [
+      195,
+      198
+    ],
+    "54": [
+      199,
+      202
+    ],
+    "55": [
+      203,
+      206
+    ],
+    "56": [
+      207,
+      210
+    ],
+    "57": [
+      211,
+      214
+    ],
+    "58": [
+      215,
+      218
+    ],
+    "59": [
+      219,
+      222
+    ],
+    "60": [
+      223,
+      226
+    ],
+    "61": [
+      227,
+      230
+    ],
+    "62": [
+      231,
+      234
+    ],
+    "63": [
+      235,
+      238
+    ],
+    "64": [
+      239,
+      255
+    ]
+  },
+  "documented_retard_groups": "015/016 copy their final F6A2..F6A5 bytes directly and jump to19E00; no same quarter-scale transform",
+  "unit": null,
+  "manual_scope": "Local manual explicitly omits018; no named angle or global BTDC scale is assigned",
+  "limits": [
+    "The transmitted byte is a quantized/saturated indicator, not a lossless snapshot ofE2C5.",
+    "No physical ignition angle, timing reference or vehicle behavior follows from this conversion alone."
+  ],
+  "inputs_unchanged": true,
+  "hardware_access": false,
+  "modified_bin_written": false
+}

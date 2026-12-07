@@ -1,0 +1,17 @@
+﻿table;role;axis_encoded;error_signed_counts;programmed_error_deg;value_encoded;signed_command_counts;normalized_command_or_increment_percent
+0x12478;Integrator increment per controller update, decoded as raw-32768;31393;-1375;-5.37109375;32604;-164;-0.50048828125
+0x12478;Integrator increment per controller update, decoded as raw-32768;32480;-288;-1.125;32604;-164;-0.50048828125
+0x12478;Integrator increment per controller update, decoded as raw-32768;32702;-66;-0.2578125;32637;-131;-0.3997802734375
+0x12478;Integrator increment per controller update, decoded as raw-32768;32735;-33;-0.12890625;32735;-33;-0.1007080078125
+0x12478;Integrator increment per controller update, decoded as raw-32768;32801;33;0.12890625;32801;33;0.1007080078125
+0x12478;Integrator increment per controller update, decoded as raw-32768;32831;63;0.24609375;32909;141;0.4302978515625
+0x12478;Integrator increment per controller update, decoded as raw-32768;33056;288;1.125;33296;528;1.611328125
+0x12478;Integrator increment per controller update, decoded as raw-32768;34143;1375;5.37109375;33296;528;1.611328125
+0x12488;Proportional actuator command, decoded as raw-32768;31393;-1375;-5.37109375;30147;-2621;-7.9986572265625
+0x12488;Proportional actuator command, decoded as raw-32768;32480;-288;-1.125;30147;-2621;-7.9986572265625
+0x12488;Proportional actuator command, decoded as raw-32768;32702;-66;-0.2578125;31621;-1147;-3.5003662109375
+0x12488;Proportional actuator command, decoded as raw-32768;32735;-33;-0.12890625;31883;-885;-2.7008056640625
+0x12488;Proportional actuator command, decoded as raw-32768;32801;33;0.12890625;33653;885;2.7008056640625
+0x12488;Proportional actuator command, decoded as raw-32768;32831;63;0.24609375;33751;983;2.9998779296875
+0x12488;Proportional actuator command, decoded as raw-32768;33056;288;1.125;36589;3821;11.6607666015625
+0x12488;Proportional actuator command, decoded as raw-32768;34143;1375;5.37109375;36372;3604;10.99853515625

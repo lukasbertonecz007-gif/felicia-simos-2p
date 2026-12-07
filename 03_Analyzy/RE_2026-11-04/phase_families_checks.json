@@ -1,0 +1,52 @@
+{
+  "date": "2026-11-04",
+  "image_manifest": {
+    "own_5WP4326": {
+      "path": "01_Originalni_dumpy/AM27C010@PLCC32(0).BIN",
+      "length_bytes": 131072,
+      "sha256": "67BAA02CFBE5416D2473581156769A3996FFBA78FBD8342ED33129A7C96A6D06"
+    },
+    "OK4326": {
+      "path": "02_Stazene_podklady/OKSkodn___S.4326",
+      "length_bytes": 131072,
+      "sha256": "C852F0D413A6C8B5BDB2DDA33B7C1FD7010CE78A486FBEC67E8CA70BEC179FA7"
+    },
+    "AC4329": {
+      "path": "01_Originalni_dumpy/AM27C010@PLCC32(1.3MPI 50kw)(klimatizace)(5WP4329 06)(047 906 030 N)(Benzin SIMONS2.3D.BIN",
+      "length_bytes": 131072,
+      "sha256": "5016EE83EE804A98D2BBA5FEAB3D0C9E0C6F65E5FAE411E61BFEB1291B278056"
+    }
+  },
+  "raw_anchor_checks": 9,
+  "reference_code_windows": {
+    "02CB8-02DA9": "F4A55EFA9F0FAC1D388DA537315816E2186305B1B491ACFBC6B94CF0824316B3",
+    "0349C-034FF": "DA54D28275E49BF85B28EEC0EFA5C726071636E4B36696D65D0CB405A2DBBAA6"
+  },
+  "base_cases": 65536,
+  "partial_product_cases": 1048576,
+  "common_phase": "floor((D*A+256)/512), A in0..255, D in0..65535",
+  "alternate_base": "floor((7*P+4)/8)",
+  "alternate_phase_word": "floor((P*A*502+32768)/65536) mod65536",
+  "alternate_result_word": "(alternate_base-alternate_phase_word) mod65536",
+  "rejected_ceil_counterexample": {
+    "P": 5,
+    "actual_round_half_up": 4,
+    "rejected_ceil": 5
+  },
+  "unrestricted_input_wrap_example": {
+    "P": 1000,
+    "A": 255,
+    "base": 875,
+    "phase": 1953,
+    "stored_F76E_or_F774": 64458
+  },
+  "limits": [
+    "Arithmetic tests use unrestricted local inputs, not demonstrated live state combinations.",
+    "Wrap example is not a claim of a live engine fault or a reachable input tuple.",
+    "No physical degree conversion follows from coefficient equality alone.",
+    "CC4 alternate code is reference-only where own FF gaps interrupt instructions."
+  ],
+  "inputs_unchanged": true,
+  "modified_bin_written": false,
+  "hardware_access": false
+}

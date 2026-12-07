@@ -1,0 +1,61 @@
+C167 software analysis - 50.TUN versus stock OK4326
+======================================================
+
+Input files
+-----------
+Stock: OKSkodn___S.4326
+SHA256: C852F0D413A6C8B5BDB2DDA33B7C1FD7010CE78A486FBEC67E8CA70BEC179FA7
+
+Tune: 50.TUN
+SHA256: 268FF44E09C289ED3A6F39BA6A553B568F96AEF7EBBEE24053702D86D609B762
+
+Confirmed main map
+------------------
+- Code 0x041A6 selects the 16-bit RPM axis at EPROM 0x1099A.
+- Code 0x041B6 selects the 8-bit load axis at EPROM 0x107A1.
+- Code 0x041D0 selects a 16x16 little-endian map at EPROM 0x11EAC.
+- Code 0x041D4 calls the 16-bit bilinear interpolation routine 01:C42C.
+- Map range: 0x11EAC-0x120AB.
+- RPM axis: [448, 768, 1088, 1408, 1696, 1920, 2144, 2240, 2528, 2880, 3168, 3488, 4000, 4448, 5216, 5856]
+- Raw load axis: [28, 40, 52, 64, 76, 88, 100, 112, 124, 136, 148, 160, 172, 184, 196, 208]
+- Changed cells: 36 of 256.
+- First changed RPM row: 3168 RPM.
+- Peak change: 12.65% at 5856 RPM,
+  raw load 208.
+
+High-load progression
+---------------------
+- 3168 RPM: about +2.0%
+- 3488 RPM: about +4.0%
+- 4000 RPM: about +6.1%
+- 4448 RPM: about +8.2%
+- 5216 RPM: about +10.4%
+- 5856 RPM: about +12.7%
+
+Other confirmed changes
+-----------------------
+- RPM correction at 0x10C50 rises from the stock value 23 to as much as 31
+  above roughly 2144 RPM. Its result is shifted left by four in code.
+- The RPM limiter thresholds at 0x100DB/0x100E1 move from approximately
+  6016/6208 RPM to 6304/6336 RPM.
+- Two 16x4 event scheduling maps at 0x11950 and 0x11990 are raised by
+  2 raw counts at 4704 RPM and by 3 counts at 5408 RPM.
+- The 16-bit RPM-indexed table at 0x11DA8 is strongly reshaped above
+  roughly 3136 RPM. Its exact physical unit is not yet proven.
+- The stock primary 256-byte ignition table at 0x111BA is
+  unchanged.
+
+Performance conclusion
+----------------------
+- 50.TUN is a real calibration change, not merely a renamed stock image.
+- The strongest change is in a confirmed RPM/load map in the high-load,
+  high-RPM corner. Its surrounding arithmetic is consistent with the main
+  fuel/load calculation, but the final engineering unit is not documented.
+- A +12.7% map value does not mean +12.7% power. It may command more fuel,
+  alter calculated load, or compensate another model term.
+- Exact kW cannot be calculated without measured AFR, ignition angle,
+  airflow and a dynamometer run. On an otherwise stock naturally aspirated
+  1.3 MPI, a realistic expectation is only a low single-digit kW gain;
+  roughly 2-5 kW is plausible if the calibration and engine are healthy.
+- The data does not support a guaranteed power figure. Excess enrichment
+  can also produce no gain or reduce power.

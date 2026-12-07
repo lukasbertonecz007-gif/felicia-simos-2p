@@ -1,0 +1,3 @@
+﻿threshold;address;stock_rpm;50TUN_rpm
+lower_threshold;0x100DB;6016;6304
+upper_threshold;0x100E1;6208;6336

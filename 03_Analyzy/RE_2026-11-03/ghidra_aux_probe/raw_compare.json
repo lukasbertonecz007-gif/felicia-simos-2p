@@ -1,0 +1,10 @@
+{
+  "source": "01_Originalni_dumpy/AM27C010@PLCC32(0).BIN",
+  "source_size_bytes": 131072,
+  "source_sha256": "67baa02cfbe5416d2473581156769a3996ffba78fbd8342ed33129a7c96a6d06",
+  "compared_artifact": "03_Analyzy/RE_2026-11-03/ghidra_aux_probe/selected_listing.tsv",
+  "parsed_rows": 73,
+  "all_exported_row_bytes_match_source": true,
+  "mismatches": [],
+  "scope": "Selected listing rows only; not a claim of full-image semantic verification"
+}
