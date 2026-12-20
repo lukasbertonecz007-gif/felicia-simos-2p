@@ -1,5 +1,7 @@
 # Škoda Felicia Simos 2P, stav rozboru
 
+[20. 12. 2026 · Automatické měření v programu FeliciaDiag-Sber.exe](../09_Diagnostika_C3/SBER.md). Používá stávající firmware C3 bez nového nahrávání. Při převzetí ZIPu na hlavním počítači začni kontrolou přes [check_trip.py](../09_Diagnostika_C3/pc/check_trip.py). Odděl ukázku DEMO od dat AUTO, zkontroluj výsledek, časy, identitu jednotky, závady a skutečné pokrytí skupin. Výsledky auta se na GitHub neposílají.
+
 [20. 12. 2026 · Felicia Log C3 1.0 nahrán na ESP32-C3](../09_Diagnostika_C3/OVERENI.md). COM10, úplná záloha, shodné zpětné čtení aplikace, tři potvrzení READY po restartu. Auto dosud nezkoušeno. Příště ověřit aktuální port a začít pouze identifikací motorové ECU. [Postup měření](Prvni_zaznam_K_line_4326.md)
 
 [19. 12. 2026 · Felicia Log C3](../09_Diagnostika_C3/README.md) · [Testy](../09_Diagnostika_C3/OVERENI.md) · [První měření](Prvni_zaznam_K_line_4326.md). Lokální měřicí verze pro stávající převodník TX 4 a RX 5, USB CDC 115200 a KW1281 9600. Zpracovává 02 + F4 a standardní E7, ukládá původní data i CSV. Ověřen překlad, simulace a přehrání 280 vzorků. Nebyl otevřen COM ani zapsána deska. Při dalším kroku nejdřív ověřit konkrétní převodník a uchovat původní firmware před případným nahráním. Identifikace musí předcházet sběru dat.

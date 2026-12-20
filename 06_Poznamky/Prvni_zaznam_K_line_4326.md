@@ -1,5 +1,7 @@
 # První záznam K-line · Felicia 1.3 MPI, 5WP4326
 
+**[Pro měření jedním tlačítkem použij nový postup FeliciaDiag](../09_Diagnostika_C3/SBER.md).** Níže je starší postup s ruční volbou skupin.
+
 [Felicia Log C3 · postup a zapojení](../09_Diagnostika_C3/README.md) · [Výsledek zkoušek bez auta](../09_Diagnostika_C3/OVERENI.md). Nová aplikace pro živá data očekává vlastní měřicí firmware v převodníku. Samotný režim ukázky jde spustit bez ESP32. Původní diagnostika má odlišné příkazy.
 
 **Cílem první návštěvy je ověřit spojení a uložit čitelný záznam ze zahřátého motoru.** K tomuto kroku stačí stojící auto. V4 zůstává v simulátoru.

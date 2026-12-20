@@ -2,6 +2,12 @@
 
 ## Pokračování na notebooku · 20. 12. 2026
 
+**[Stáhnout FeliciaDiag-Sber.exe](https://github.com/lukasbertonecz007-gif/felicia-simos-2p/raw/refs/heads/main/09_Diagnostika_C3/FeliciaDiag-Sber.exe)** · [Rychlý postup](09_Diagnostika_C3/SBER.md)
+
+Pro automatické měření stačí toto jedno EXE. V záložce **Sběr dat** klikni na **Spustit sběr** a po dokončení na **Ukázat výsledný ZIP**. ESP32-C3 už má potřebný firmware. Na hlavní PC přenes pouze nový archiv `Felicia_…zip`.
+
+### Ruční diagnostika a podklady
+
 [Stav rozboru](06_Poznamky/RE_PREDANI.md) · [První měření přes K-line](06_Poznamky/Prvni_zaznam_K_line_4326.md) · [Felicia Log C3 pro Windows](09_Diagnostika_C3/FeliciaLog-C3.zip) · [Ověření převodníku](09_Diagnostika_C3/OVERENI.md)
 
 Na notebooku rozbal `09_Diagnostika_C3/FeliciaLog-C3.zip` do zapisovatelné složky a spusť `FeliciaLog.exe`. ESP32-C3 už má nahraný firmware 1.0 a odpovědělo přes USB. Číslo portu se může změnit. První krok u auta je pouze identifikace motorové jednotky. Spojení s autem zatím není ověřené.

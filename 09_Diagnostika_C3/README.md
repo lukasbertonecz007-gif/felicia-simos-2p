@@ -1,5 +1,7 @@
 # Felicia Log C3 · 1.0
 
+**[Automatický sběr na notebooku](SBER.md)** používá samostatné [FeliciaDiag-Sber.exe](FeliciaDiag-Sber.exe) se stejným firmwarem. Kroky níže se týkají původní aplikace s ruční volbou portu a měřicích skupin.
+
 Samostatná měřicí verze pro Škodu Felicia 1.3 MPI, Siemens SIMOS 2P a převodník ESP32-C3. Kód převodníku vychází z [Lukášova firmwaru V0.5.0](https://github.com/lukasbertonecz007-gif/Diagnostika-Felicia-1.3MPI-arduino-/blob/77783b7e7a4066c4b408a469ce9657bc96559828/arduino/Diagnostika_Felicia_KLine_ESP32/Diagnostika_Felicia_KLine_ESP32.ino). Počítačová část využívá offline profil 409.1 pro 047906030N a data sériové 4326 a V3. Vydání je lokální, bez změny původního repozitáře a původní aplikace.
 
 ## Co jde udělat hned bez auta
