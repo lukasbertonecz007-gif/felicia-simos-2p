@@ -1,0 +1,17 @@
+﻿tip;statistical_bits;classification;start;delta_bytes;table;dimensions;encoding;axes;calls;subject
+1060C;8;hlavička osy;1060C;0;10C60;8×8;u8;1060C, 109BC;156D8;Teplotně-časová váha E2C9 v zapalovacím režimu 2.
+10792;16;uzel osy;10790;2;1100E;4×4;u8;10790, 10AA8;04796;Počáteční čitatel polohy vstřiku při roztáčení.
+10FCE;8;začátek dat;10FCE;0;10FCE;8×8;u8;1077E, 10787;087CA;Horní mez předvzorkovaného povelu R6 ve zvolené korekční větvi zážehu.
+11072;8;začátek dat;11072;0;11072;8×8;u8;107CF, 107D8;04C98, 04CC2;Tlakově-otáčkový příspěvek do E0FA a z něj do násobitele dávky.
+111BA;8;začátek dat;111BA;0;111BA;16×16;u8;10AF6, 1081D;04260;Základ fázového výpočtu přes E2C4, E2C5 a sloty do CC4/CC5.
+11312;16;uvnitř dat;1130A;8;1130A;7×8;u8;10840, 10848;0653E;Základní požadavek odvětrání E2B9 a vstup do brány korekce dávky.
+1134A;8;uvnitř dat;11342;8;11342;7×8;u8;10840, 10848;06162;Limit E2BA pro porovnání s aktuálním požadavkem odvětrání.
+11448;16;začátek dat;11448;0;11448;8×8;u8;108A8, 108B1;04524;Tlakový člen násobitele dávky
+114D4;16;začátek dat;114D4;0;114D4;8×8;u8;10B58, 108C3;04168;Dvourozměrná pomocná korekce E122 pro teplotní člen vstřiku.
+117F2;16;uvnitř dat;117F0;2;117F0;8×8;u8;10BA4, 10914;0BCD4;Záporný skok živého lambda členu E130 při přechodu stavu sondy.
+11880;8;uvnitř dat;11870;16;11870;8×8;u8;10BA4, 10914;0BC82, 0BC94;Záporný krok živého lambda členu E130 pro shodný stav sondy 1/1.
+118C0;8;uvnitř dat;118B0;16;118B0;8×8;u8;10BA4, 10914;0BCF4, 0BD06;Kladný krok živého lambda členu E130 pro shodný stav sondy 0/0.
+11A88;16;začátek dat;11A88;0;11A88;8×8;u8;1097A, 10983;1595A;Hodnota E2CA pro výběr znaménkové větve a váhy korekce fáze E2CC.
+11EAC;16;začátek dat;11EAC;0;11EAC;16×16;u16le;1099A, 107A1;041D4;Základ vstřiku
+120AC;16;začátek dat;120AC;0;120AC;10×8;u16le;107BB, 10AC0;04BAE;Primární člen historie pro E0F2 přičítaný do čitatele s bází 2048.
+121D8;16;začátek dat;121D8;0;121D8;16×16;u16le;1099A, 107F2;04DE6;Základový stav přechodové korekce. Buňka upraví E106 a změna mezi dvěma výpočty vytvoří E102.

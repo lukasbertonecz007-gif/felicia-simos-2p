@@ -1,0 +1,257 @@
+{
+  "sha256": {
+    "own_5WP4326": "67baa02cfbe5416d2473581156769a3996ffba78fbd8342ed33129a7c96a6d06",
+    "OK4326": "c852f0d413a6c8b5bdb2dda33b7c1fd7010ce78a486fbec67e8ca70bec179fa7",
+    "AC4329": "5016ee83ee804a98d2bba5feab3d0c9e0c6f65e5fae411e61bfeb1291b278056",
+    "TUN_5WP4352": "268ff44e09c289ed3a6f39ba6a553b568f96aef7ebbee24053702d86d609b762"
+  },
+  "rows": 1536,
+  "turns_per_width": 128,
+  "gates": [
+    {
+      "pc": "2726",
+      "key": "P",
+      "threshold": 4400,
+      "own": true,
+      "short": "273C",
+      "long": "2824"
+    },
+    {
+      "pc": "2E76",
+      "key": "P",
+      "threshold": 4400,
+      "own": true,
+      "short": "2E8E",
+      "long": "2F76"
+    },
+    {
+      "pc": "2878",
+      "key": "D",
+      "threshold": 16500,
+      "own": true,
+      "short": "2890",
+      "long": "2978"
+    },
+    {
+      "pc": "2A10",
+      "key": "D",
+      "threshold": 16500,
+      "own": true,
+      "short": "2A28",
+      "long": "2B10"
+    },
+    {
+      "pc": "2B90",
+      "key": "D",
+      "threshold": 16500,
+      "own": true,
+      "short": "2BB8",
+      "long": "2CA0"
+    },
+    {
+      "pc": "2FCA",
+      "key": "D",
+      "threshold": 16500,
+      "own": true,
+      "short": "2FE2",
+      "long": "30CA"
+    },
+    {
+      "pc": "3162",
+      "key": "D",
+      "threshold": 16500,
+      "own": true,
+      "short": "317A",
+      "long": "3262"
+    },
+    {
+      "pc": "32E2",
+      "key": "D",
+      "threshold": 16500,
+      "own": false,
+      "short": "330A",
+      "long": "33F2"
+    },
+    {
+      "pc": "282C",
+      "key": "D",
+      "threshold": 62500,
+      "own": true,
+      "short": "2840",
+      "long": "2870"
+    },
+    {
+      "pc": "2988",
+      "key": "D",
+      "threshold": 62500,
+      "own": true,
+      "short": "299C",
+      "long": "29CC"
+    },
+    {
+      "pc": "2B20",
+      "key": "D",
+      "threshold": 62500,
+      "own": true,
+      "short": "2B34",
+      "long": "2B64"
+    },
+    {
+      "pc": "2DCC",
+      "key": "D",
+      "threshold": 62500,
+      "own": true,
+      "short": "2DE6",
+      "long": "2DE0"
+    },
+    {
+      "pc": "2F7E",
+      "key": "D",
+      "threshold": 62500,
+      "own": true,
+      "short": "2F92",
+      "long": "2FC2"
+    },
+    {
+      "pc": "30DA",
+      "key": "D",
+      "threshold": 62500,
+      "own": false,
+      "short": "30EE",
+      "long": "311E"
+    },
+    {
+      "pc": "3272",
+      "key": "D",
+      "threshold": 62500,
+      "own": true,
+      "short": "3286",
+      "long": "32B6"
+    },
+    {
+      "pc": "3520",
+      "key": "D",
+      "threshold": 62500,
+      "own": true,
+      "short": "353A",
+      "long": "3534"
+    }
+  ],
+  "cutoff_D": 23040,
+  "cutoff": {
+    "48": {
+      "first_complement_at_or_after_P": 136,
+      "intercept_error_T1": 0,
+      "first_negative_P_command": 115
+    },
+    "54": {
+      "first_complement_at_or_after_P": 153,
+      "intercept_error_T1": 1440,
+      "first_negative_P_command": 115
+    }
+  },
+  "physical_TDC": null,
+  "controls": [
+    {
+      "state": "06D6",
+      "ticks": 9,
+      "stop": "071A"
+    },
+    {
+      "state": "06D6",
+      "ticks": 10,
+      "stop": "0C20"
+    },
+    {
+      "state": "07E2",
+      "ticks": 9,
+      "stop": "0826"
+    },
+    {
+      "state": "07E2",
+      "ticks": 10,
+      "stop": "0C20"
+    },
+    {
+      "state": "0874",
+      "ticks": 9,
+      "stop": "08B8"
+    },
+    {
+      "state": "0874",
+      "ticks": 10,
+      "stop": "0C20"
+    },
+    {
+      "state": "0980",
+      "ticks": 9,
+      "stop": "09BC"
+    },
+    {
+      "state": "0980",
+      "ticks": 10,
+      "stop": "0C20"
+    },
+    {
+      "state": "09FC",
+      "ticks": 9,
+      "stop": "0A38"
+    },
+    {
+      "state": "09FC",
+      "ticks": 10,
+      "stop": "0C20"
+    },
+    {
+      "state": "0A78",
+      "ticks": 9,
+      "stop": "0AC4"
+    },
+    {
+      "state": "0A78",
+      "ticks": 10,
+      "stop": "0C20"
+    },
+    {
+      "tail": [
+        440,
+        24,
+        50
+      ],
+      "stop": "0C02",
+      "FDF0": "0080"
+    },
+    {
+      "tail": [
+        600,
+        24,
+        10
+      ],
+      "stop": "0C02",
+      "FDF0": "0100"
+    }
+  ],
+  "anchors": {
+    "000E4": "fa002226",
+    "0018C": "fa000c38",
+    "1707C": "1aacb0f0e6cb7300",
+    "17090": "0a904f0bd190e6280000",
+    "17268": "9bc60a93f050d180e6b93200",
+    "00690": "d180e6280000f22850f06fa86f90",
+    "006C6": "d1800ab9c0c0",
+    "00BF8": "f68e50f0e6f0d606",
+    "0381A": "e6f33226e6f0ca26e6f1762e",
+    "02622": "c608d6f8cc00f2f4c4f7f6f47ef79c03",
+    "02648": "e6390100e6f35226",
+    "02670": "22391effe6f37a26",
+    "02690": "22391effe6f39a26",
+    "026B8": "e03404f472fee6f33226",
+    "026C8": "9c00",
+    "02E18": "9c01",
+    "02D50": "e6f400e0f2f5e8f7",
+    "034A4": "e6f400e0f2f5c8f7",
+    "02CC0": "e6f40080f2f5c0f7",
+    "03412": "e6f40080f2f5c0f7"
+  },
+  "dispatch_rows": 238
+}

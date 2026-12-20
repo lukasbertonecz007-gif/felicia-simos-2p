@@ -1,0 +1,412 @@
+{
+  "sha256": {
+    "own_5WP4326": "67baa02cfbe5416d2473581156769a3996ffba78fbd8342ed33129a7c96a6d06",
+    "OK4326": "c852f0d413a6c8b5bdb2dda33b7c1fd7010ce78a486fbec67e8ca70bec179fa7",
+    "AC4329": "5016ee83ee804a98d2bba5feab3d0c9e0c6f65e5fae411e61bfeb1291b278056",
+    "TUN_5WP4352": "268ff44e09c289ed3a6f39ba6a553b568f96aef7ebbee24053702d86d609b762"
+  },
+  "anchors": {
+    "17A9E": "e6000400 e6010500 e6020600",
+    "185F0": "00900100 0cff",
+    "19000": "e7f82200 c2f52ef8 e4854ff8",
+    "17A76": "c0c4 f4a44ff8 c0a4 5c24 f0a4 d44a6686 d45a6886 da01ec7f",
+    "1A50A": "e6f2eb04 f6f21ee2 0d20 f2f41ee2 46f4eb04 3d05 e6f5df04 f6f51ee2",
+    "186EE": "32900100",
+    "19032": "e6f42800 f6f4f4f6 3a0404aa f2f51ee2 46f5eb04 3d05 8a0402a0 2ee4 0d01 2fe4",
+    "19052": "f2f41ee2 46f4df04 3d05 8a0402a0 1fe0 db00 1ee0 db00",
+    "1EEAA": "e6e40000 e6e54f00",
+    "08DE4": "e7f8fe00 65f8f8e3 f3f8f8e3 3d02 2fe4 0d01 2ee4 e6f42800 f6f4f6f6",
+    "08E98": "f78e24f8",
+    "1705E": "9bc0 3e37 4e37 0e37 1e37 2e37 6e37 f78e7df8",
+    "17070": "e6a48400 e6240000 e6b47600 1aacb0f0 e6cb7300",
+    "00200": "c6087ef8 cc00 9c00 3f37",
+    "0023E": "8ae006f0 6ea4 e6240417 e011 6fa4 0d05 6ea4 e6244cff e021 6fa4 1f37",
+    "00270": "e6f07802 ea00200c",
+    "00098": "fa00240c",
+    "00C24": "c6087ef8 cc00 2811 9d0c 6f78 0acb4000 6eb4 6ea4 6ea8 6e90 0f37 4f37",
+    "00C46": "fc08 fb88",
+    "03AA2": "f3f25ff8 4924 3d04 5f26 f78e5ff8 0d02 258f5ff8",
+    "179C4": "9a261750 5e26 da01ea77",
+    "17830": "058f26f8 f3f826f8 3d24 e12a f7fa26f8 da01ae74",
+    "174EA": "e7f81000 c2f52af8 e4852ff8",
+    "17A16": "c0c4 f4a42ff8 c0a4 5c24 f0a4 d44a6686 d45a6886 da01ec7f",
+    "17FEC": "ecf5 ecf4 db00",
+    "186A6": "8e7e0100",
+    "17E8E": "f3f824f8 4985 eae0ac7f c084 5c14 06f43887 a844 9c04",
+    "18738": "a47e fc7e 3e7f",
+    "17EA4": "da01c0bc 8a260940",
+    "1BCC0": "9a370c30 f68ef6f6 e7f8fe00 65f8f8e3 f3f8f8e3 3d02 2fe4 db00 2ee4 db00",
+    "17EBE": "9a371010 da0176ba 9a370720 da0194ba e128 f7f824f8 ea00c47f e118 f7f824f8 ea00c47f",
+    "17EE2": "8a370200 ea00c47f",
+    "1BA76": "f68e06f7 f68ef6f6 e7f8fe00 65f8f8e3 f3f8f8e3 3d02 2fe4 db00 2ee4 db00",
+    "17EFC": "da01debc 8a260840",
+    "1BCDE": "db00",
+    "17F14": "9a370620 da0156bb e128 f7f824f8 0d50 9a374e00 da015e70 da016872 da019a71 da015cbb f78e24f8 0d43",
+    "1BB5C": "da01dc72 e024 f6f406f7 f2f55802 f6f5f6f6 db00",
+    "17882": "058f27f8 f3f827f8 3d25 e7fa1400 f7fa27f8 da016a76 e10c 0d1a",
+    "1789C": "c0c4 5c14 d494f6f6 2d14 2891 3d0e c0c4 5c14 c494f6f6 c0c4 5c24 f0a4 d44af685 d45af885 da01ec7f",
+    "178C6": "c0c4 5c14 c494f6f6 09c1 43fc3a86 8de3",
+    "185F6": "2c7b0000",
+    "07B2C": "e118 75f8f8e3 f3f8f8e3 3d02 2fe4 db00 2ee4 f3f8db01 f7f8f9e3 db00"
+  },
+  "results": {
+    "own_5WP4326": {
+      "limits": [
+        {
+          "initial_T6": 5892,
+          "initial_R1": 1,
+          "underflows": 2,
+          "ticks": 71429
+        },
+        {
+          "initial_T6": 65356,
+          "initial_R1": 2,
+          "underflows": 3,
+          "ticks": 196429
+        }
+      ],
+      "T6_load_sites": {
+        "low": [
+          "00244",
+          "002EC",
+          "003D0",
+          "004BE",
+          "0073A",
+          "008D8",
+          "00A58"
+        ],
+        "high": [
+          "00250",
+          "00322",
+          "00406",
+          "004F6",
+          "00846",
+          "009DC",
+          "00AE4"
+        ]
+      },
+      "normalized_low_deg": 48.00013439956992,
+      "normalized_high_deg": 131.99986560043007,
+      "E3F8_masks_allowing_on": [
+        0,
+        1
+      ],
+      "reload_after_loss": 15,
+      "examples": [
+        {
+          "P2_15_after_first_edge": 0,
+          "T6_to_timeout": 71429,
+          "P4_2_from_reload_through_expiry": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "P2_15_after_first_edge": 1,
+          "T6_to_timeout": 196429,
+          "P4_2_from_reload_through_expiry": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    "OK4326": {
+      "limits": [
+        {
+          "initial_T6": 5892,
+          "initial_R1": 1,
+          "underflows": 2,
+          "ticks": 71429
+        },
+        {
+          "initial_T6": 65356,
+          "initial_R1": 2,
+          "underflows": 3,
+          "ticks": 196429
+        }
+      ],
+      "T6_load_sites": {
+        "low": [
+          "00244",
+          "002EC",
+          "003D0",
+          "004BE",
+          "0073A",
+          "008D8",
+          "00A58"
+        ],
+        "high": [
+          "00250",
+          "00322",
+          "00406",
+          "004F6",
+          "00846",
+          "009DC",
+          "00AE4"
+        ]
+      },
+      "normalized_low_deg": 48.00013439956992,
+      "normalized_high_deg": 131.99986560043007,
+      "E3F8_masks_allowing_on": [
+        0,
+        1
+      ],
+      "reload_after_loss": 15,
+      "examples": [
+        {
+          "P2_15_after_first_edge": 0,
+          "T6_to_timeout": 71429,
+          "P4_2_from_reload_through_expiry": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "P2_15_after_first_edge": 1,
+          "T6_to_timeout": 196429,
+          "P4_2_from_reload_through_expiry": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    "AC4329": {
+      "limits": [
+        {
+          "initial_T6": 5892,
+          "initial_R1": 1,
+          "underflows": 2,
+          "ticks": 71429
+        },
+        {
+          "initial_T6": 65356,
+          "initial_R1": 2,
+          "underflows": 3,
+          "ticks": 196429
+        }
+      ],
+      "T6_load_sites": {
+        "low": [
+          "00244",
+          "002EC",
+          "003D0",
+          "004BE",
+          "0073A",
+          "008D8",
+          "00A58"
+        ],
+        "high": [
+          "00250",
+          "00322",
+          "00406",
+          "004F6",
+          "00846",
+          "009DC",
+          "00AE4"
+        ]
+      },
+      "normalized_low_deg": 48.00013439956992,
+      "normalized_high_deg": 131.99986560043007,
+      "E3F8_masks_allowing_on": [
+        0,
+        1
+      ],
+      "reload_after_loss": 15,
+      "examples": [
+        {
+          "P2_15_after_first_edge": 0,
+          "T6_to_timeout": 71429,
+          "P4_2_from_reload_through_expiry": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "P2_15_after_first_edge": 1,
+          "T6_to_timeout": 196429,
+          "P4_2_from_reload_through_expiry": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    "TUN_5WP4352": {
+      "limits": [
+        {
+          "initial_T6": 5892,
+          "initial_R1": 1,
+          "underflows": 2,
+          "ticks": 71429
+        },
+        {
+          "initial_T6": 65356,
+          "initial_R1": 2,
+          "underflows": 3,
+          "ticks": 196429
+        }
+      ],
+      "T6_load_sites": {
+        "low": [
+          "00244",
+          "002EC",
+          "003D0",
+          "004BE",
+          "0073A",
+          "008D8",
+          "00A58"
+        ],
+        "high": [
+          "00250",
+          "00322",
+          "00406",
+          "004F6",
+          "00846",
+          "009DC",
+          "00AE4"
+        ]
+      },
+      "normalized_low_deg": 48.00013439956992,
+      "normalized_high_deg": 131.99986560043007,
+      "E3F8_masks_allowing_on": [
+        0,
+        1
+      ],
+      "reload_after_loss": 15,
+      "examples": [
+        {
+          "P2_15_after_first_edge": 0,
+          "T6_to_timeout": 71429,
+          "P4_2_from_reload_through_expiry": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "P2_15_after_first_edge": 1,
+          "T6_to_timeout": 196429,
+          "P4_2_from_reload_through_expiry": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0
+          ]
+        }
+      ]
+    }
+  },
+  "cadence_limit": "Own CC26 gap 03AC0-03AFF. Complete handler only in reference images.",
+  "scope": "Partial software model. No static sensor startup test or physical TDC reference."
+}

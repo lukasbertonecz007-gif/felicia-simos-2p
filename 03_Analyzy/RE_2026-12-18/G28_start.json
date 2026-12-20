@@ -1,0 +1,175 @@
+{
+  "interval_cases": 1088,
+  "controls": 4,
+  "spans": {
+    "103A2-103A3": {
+      "own_exact": true,
+      "sha256": "ab74ddaca1f4bbf9630190a2414b9a2f85409367cec70562e7b7a5cdb8c07387"
+    },
+    "07C54-07CE5": {
+      "own_exact": true,
+      "sha256": "e88bb590fd0049710bfebf9e33250a4230cec1137acd9508151d749e869a33d6"
+    },
+    "02628-0262F": {
+      "own_exact": true,
+      "sha256": "57555f974e0e23a2d1d45c364b1f7d010338f6e91d0d83e1d1c1a95598e97656"
+    },
+    "02B20-02B8B": {
+      "own_exact": true,
+      "sha256": "d7261beb5c3c66505f40f68170b24dd62f4e1786032bd33f10bddcd06bf02391"
+    },
+    "03272-032DD": {
+      "own_exact": false,
+      "sha256": "37ea24145762205c1c7d48768e4d08767819d581a9be2df545d73cfc2180d6f1"
+    },
+    "0356C-03615": {
+      "own_exact": false,
+      "sha256": "9b7ed5f9260e220fb6319ebc423b936673c1eaab9513d21a52772da0d6e964cc"
+    },
+    "036BC-03765": {
+      "own_exact": false,
+      "sha256": "71daf7e24cbb50c43bb7fa20fa614825d2e5ff9aee45cd12b98795e9fadb6014"
+    },
+    "180BC-180C7": {
+      "own_exact": true,
+      "sha256": "c6b9c6127b1e1479c74a3b64a08988f9b76f1ef144453c4c357c4b16d31ada21"
+    },
+    "17268-172C9": {
+      "own_exact": true,
+      "sha256": "4a6678f8b91320af6d5ade60ac1c3b0d6b866eb82156dcddd9ef7a7ae211ed36"
+    },
+    "10FB6-1100D": {
+      "own_exact": true,
+      "sha256": "e7479065ef9cd1a418dcab52a9f92f8330050246197234ec7ab4742825cb0bf3"
+    },
+    "11D88-11DA7": {
+      "own_exact": true,
+      "sha256": "c070871ac8b023bd34b15a339726581628108a9b834f2aad979d4b19e29fc4e0"
+    },
+    "02BB8-02DC9": {
+      "own_exact": true,
+      "sha256": "18589e665ec594c191c44fc5ba36d09692ae2673724b00bf27b5c05eea681726"
+    },
+    "041EC-0421F": {
+      "own_exact": false,
+      "sha256": "439d8c9f75f8627d13b92185f3d5014ca3671b67052a29d48d6a42d60cac67bc"
+    },
+    "0839A-083AB": {
+      "own_exact": true,
+      "sha256": "ec86c0becead3e64646f1153ef583484aa9f302f4f6c059bc27eda837f060b2b"
+    },
+    "08742-087DD": {
+      "own_exact": true,
+      "sha256": "4e798fffcdb46feb1579dcef58a5c11eb1f4b528e4c9b69101ee2ec45a4f9ac4"
+    },
+    "08C26-08CAF": {
+      "own_exact": true,
+      "sha256": "a5115d177aa143df73f137468ec240cfd3e2d42a9159131dd9a6fa0d64dcab40"
+    },
+    "0AD20-0AD49": {
+      "own_exact": true,
+      "sha256": "9f96e5ab154d6d95fc07948a5160ac94b09a73f94e1efc7132b81c560744f367"
+    },
+    "0737C-07383": {
+      "own_exact": true,
+      "sha256": "3fe240eeb9dbcf21c4e5209c04a879130997caed651dd43f490399d84d73baee"
+    },
+    "0883A-08871": {
+      "own_exact": true,
+      "sha256": "b3555c16c6497b7541d22b3d9da4c1a8fffe13ce2b104474d7481ce9fa6526e1"
+    },
+    "1C0BC-1C0C9": {
+      "own_exact": true,
+      "sha256": "001e2e7d780419ba41a0ce3d9b1f8e34b1c1ba3b6a457493605356c43b5d2ca1"
+    },
+    "1C0DE-1C105": {
+      "own_exact": true,
+      "sha256": "94cbb8cc8d3122f9f4ba54832610726d6908ba8c53fb9c802bf6510227e6e139"
+    }
+  },
+  "minimum_range": [
+    75,
+    756
+  ],
+  "assumptions": {
+    "T1_reads_after_edge": [
+      5,
+      7
+    ],
+    "applied_to": "slow steady branch",
+    "other_interrupts": false
+  },
+  "nominal_TDC": null,
+  "status": {
+    "plně ověřeno": 172,
+    "částečně podloženo": 12
+  },
+  "fast_trials": 112,
+  "running_example": {
+    "D": 1875,
+    "P": 500,
+    "command": 173,
+    "start": -446,
+    "interim": 1048,
+    "end": 304,
+    "until_P": 196,
+    "deg_before_end_of_window": 18.816
+  },
+  "running_cases": 20,
+  "grid_test": {
+    "10FB6": {
+      "nodes": 8,
+      "range_raw": [
+        118,
+        124
+      ],
+      "distinct": 2,
+      "grid_invariance_deg": [
+        1,
+        5
+      ]
+    },
+    "10FBE": {
+      "nodes": 16,
+      "range_raw": [
+        104,
+        133
+      ],
+      "distinct": 9,
+      "grid_invariance_deg": [
+        1,
+        5
+      ]
+    },
+    "10FCE": {
+      "nodes": 64,
+      "range_raw": [
+        95,
+        190
+      ],
+      "distinct": 19,
+      "grid_invariance_deg": [
+        1,
+        5
+      ]
+    },
+    "111BA": {
+      "nodes": 256,
+      "range_raw": [
+        104,
+        239
+      ],
+      "distinct": 98,
+      "grid_invariance_deg": [
+        1,
+        5
+      ]
+    }
+  },
+  "sha256": {
+    "own_5WP4326": "67baa02cfbe5416d2473581156769a3996ffba78fbd8342ed33129a7c96a6d06",
+    "OK4326": "c852f0d413a6c8b5bdb2dda33b7c1fd7010ce78a486fbec67e8ca70bec179fa7",
+    "AC4329": "5016ee83ee804a98d2bba5feab3d0c9e0c6f65e5fae411e61bfeb1291b278056",
+    "TUN_5WP4352": "268ff44e09c289ed3a6f39ba6a553b568f96aef7ebbee24053702d86d609b762"
+  }
+}

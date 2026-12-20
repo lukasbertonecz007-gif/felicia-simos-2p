@@ -1,0 +1,105 @@
+{
+  "source": "https://www.combustion-engines.eu/pdf-117280-46474?filename=Computerized-diagnostic-f.pdf#page=3",
+  "pdf_sha256": "699871c3f7462872d0e038dd27dc5ffee5e65461608994013bb561f8747d1c78",
+  "figure": "p. 27 Fig. 1, image 0, page index 2",
+  "retained": 260,
+  "attempted": 264,
+  "unique_readouts": 3,
+  "median_x": [
+    349.0,
+    427.5,
+    435.5,
+    440.5,
+    694.5,
+    784.5
+  ],
+  "D_falling_px": 345.5,
+  "D_rising_px": 344.0,
+  "widths_if_uniform_and_D_180": [
+    47.67004341534009,
+    46.888567293777136
+  ],
+  "widths_if_rising_denominator": [
+    47.877906976744185,
+    47.093023255813954
+  ],
+  "observed_readout_limits": [
+    [
+      46.8886,
+      47.67
+    ],
+    [
+      46.7532,
+      46.8886
+    ]
+  ],
+  "two_pixel_stress": [
+    [
+      45.5861,
+      49.754
+    ],
+    [
+      44.2918,
+      49.5461
+    ]
+  ],
+  "expected_pixels": {
+    "48": 92.13333333333334,
+    "54": 103.65
+  },
+  "replay": [
+    {
+      "scale": 10,
+      "initial_D": 5850,
+      "measured_interval_D": 3455,
+      "P_split": 915,
+      "P_plain": 900,
+      "equivalent_widths": [
+        47.67004341534009,
+        46.888567293777136
+      ]
+    },
+    {
+      "scale": 20,
+      "initial_D": 11700,
+      "measured_interval_D": 6910,
+      "P_split": 1830,
+      "P_plain": 1800,
+      "equivalent_widths": [
+        47.67004341534009,
+        46.888567293777136
+      ]
+    },
+    {
+      "scale": 50,
+      "initial_D": 29250,
+      "measured_interval_D": 17275,
+      "P_split": 4575,
+      "P_plain": 4500,
+      "equivalent_widths": [
+        47.67004341534009,
+        46.888567293777136
+      ]
+    },
+    {
+      "scale": 100,
+      "initial_D": 58500,
+      "measured_interval_D": 34550,
+      "P_split": 9150,
+      "P_plain": 9000,
+      "equivalent_widths": [
+        47.67004341534009,
+        46.888567293777136
+      ]
+    }
+  ],
+  "sha256_rom": {
+    "own_5WP4326": "67baa02cfbe5416d2473581156769a3996ffba78fbd8342ed33129a7c96a6d06",
+    "OK4326": "c852f0d413a6c8b5bdb2dda33b7c1fd7010ce78a486fbec67e8ca70bec179fa7",
+    "AC4329": "5016ee83ee804a98d2bba5feab3d0c9e0c6f65e5fae411e61bfeb1291b278056",
+    "TUN_5WP4352": "268ff44e09c289ed3a6f39ba6a553b568f96aef7ebbee24053702d86d609b762"
+  },
+  "physical_TDC": null,
+  "engine_code": null,
+  "ecu_number": null
+}

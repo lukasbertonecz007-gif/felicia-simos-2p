@@ -1,0 +1,303 @@
+{
+  "sha256": {
+    "serie": "c852f0d413a6c8b5bdb2dda33b7c1fd7010ce78a486fbec67e8ca70bec179fa7",
+    "V1": "143740ba4f152e9d7343da6f125b71bcaf03d0a3db2239237e28cb41b80ed729",
+    "V2": "286e26a3f7e52eb4a9bf994a55139fff05b153db377ac4c5751a9a8c425dee2d",
+    "V3": "bfc9ea9e417cdd61b6a832918dbfc59bde6d7d86f999e017cb54512cb6c21898",
+    "AC4329": "5016ee83ee804a98d2bba5feab3d0c9e0c6f65e5fae411e61bfeb1291b278056",
+    "TUN_5WP4352": "268ff44e09c289ed3a6f39ba6a553b568f96aef7ebbee24053702d86d609b762"
+  },
+  "own_sha256": "67baa02cfbe5416d2473581156769a3996ffba78fbd8342ed33129a7c96a6d06",
+  "differences": {
+    "V1": [
+      "10C58",
+      "10C59",
+      "10C5A",
+      "10C5B",
+      "10C5C",
+      "10C5D",
+      "10C5E",
+      "10C5F",
+      "125EA",
+      "125EB"
+    ],
+    "V2": [
+      "10C57",
+      "10C58",
+      "10C59",
+      "10C5A",
+      "10C5B",
+      "10C5C",
+      "10C5D",
+      "10C5E",
+      "10C5F",
+      "125EA",
+      "125EB"
+    ],
+    "V3": [
+      "10C57",
+      "10C58",
+      "10C59",
+      "10C5A",
+      "10C5B",
+      "10C5C",
+      "10C5D",
+      "10C5E",
+      "10C5F",
+      "12006",
+      "12008",
+      "1200A",
+      "12026",
+      "12028",
+      "1202A",
+      "12046",
+      "12048",
+      "1204A",
+      "12066",
+      "12067",
+      "12068",
+      "1206A",
+      "1206B",
+      "12086",
+      "12088",
+      "12089",
+      "1208A",
+      "120A6",
+      "120A8",
+      "120A9",
+      "120AA",
+      "125EA",
+      "125EB"
+    ]
+  },
+  "changed_words_11EAC": [
+    "12006",
+    "12008",
+    "1200A",
+    "12026",
+    "12028",
+    "1202A",
+    "12046",
+    "12048",
+    "1204A",
+    "12066",
+    "12068",
+    "1206A",
+    "12086",
+    "12088",
+    "1208A",
+    "120A6",
+    "120A8",
+    "120AA"
+  ],
+  "step_rpm": 4,
+  "count": 1126,
+  "warmup": 10,
+  "pressure_kpa": [
+    86,
+    92,
+    98
+  ],
+  "parameters": {
+    "angle": 160,
+    "coolant": 171,
+    "intake": 104,
+    "reference": 184,
+    "mode": 3,
+    "E144": 4096,
+    "E13E": 0,
+    "E0F2": 0,
+    "E10C": 0,
+    "voltage": 138,
+    "knock": 128,
+    "ac": false
+  },
+  "results": {
+    "86": {
+      "serie": {
+        "min_T1": 1646,
+        "max_T1": 1960,
+        "max_T1_first_rpm": 4448,
+        "max_pct": 0.0,
+        "max_pct_first_rpm": 1500,
+        "differs": 0,
+        "at4000": 1928,
+        "end": 1681
+      },
+      "V1": {
+        "min_T1": 1646,
+        "max_T1": 1980,
+        "max_T1_first_rpm": 4448,
+        "max_pct": 1.36761,
+        "max_pct_first_rpm": 5312,
+        "differs": 869,
+        "at4000": 1947,
+        "end": 1703
+      },
+      "V2": {
+        "min_T1": 1646,
+        "max_T1": 2006,
+        "max_T1_first_rpm": 4448,
+        "max_pct": 2.68199,
+        "max_pct_first_rpm": 5316,
+        "differs": 941,
+        "at4000": 1966,
+        "end": 1725
+      },
+      "V3": {
+        "min_T1": 1646,
+        "max_T1": 2006,
+        "max_T1_first_rpm": 4448,
+        "max_pct": 2.68199,
+        "max_pct_first_rpm": 5316,
+        "differs": 941,
+        "at4000": 1966,
+        "end": 1725
+      },
+      "AC4329": {
+        "min_T1": 1646,
+        "max_T1": 1960,
+        "max_T1_first_rpm": 4448,
+        "max_pct": 0.0,
+        "max_pct_first_rpm": 1500,
+        "differs": 0,
+        "at4000": 1928,
+        "end": 1681
+      },
+      "TUN_5WP4352": {
+        "min_T1": 1646,
+        "max_T1": 2119,
+        "max_T1_first_rpm": 4448,
+        "max_pct": 8.55188,
+        "max_pct_first_rpm": 5584,
+        "differs": 941,
+        "at4000": 2077,
+        "end": 1823
+      }
+    },
+    "92": {
+      "serie": {
+        "min_T1": 1773,
+        "max_T1": 2131,
+        "max_T1_first_rpm": 4448,
+        "max_pct": 0.0,
+        "max_pct_first_rpm": 1500,
+        "differs": 0,
+        "at4000": 2033,
+        "end": 1804
+      },
+      "V1": {
+        "min_T1": 1773,
+        "max_T1": 2153,
+        "max_T1_first_rpm": 4448,
+        "max_pct": 1.37615,
+        "max_pct_first_rpm": 5368,
+        "differs": 869,
+        "at4000": 2054,
+        "end": 1828
+      },
+      "V2": {
+        "min_T1": 1773,
+        "max_T1": 2181,
+        "max_T1_first_rpm": 4448,
+        "max_pct": 2.7027,
+        "max_pct_first_rpm": 5256,
+        "differs": 941,
+        "at4000": 2074,
+        "end": 1852
+      },
+      "V3": {
+        "min_T1": 1773,
+        "max_T1": 2265,
+        "max_T1_first_rpm": 4448,
+        "max_pct": 6.66667,
+        "max_pct_first_rpm": 5216,
+        "differs": 941,
+        "at4000": 2133,
+        "end": 1922
+      },
+      "AC4329": {
+        "min_T1": 1773,
+        "max_T1": 2131,
+        "max_T1_first_rpm": 4448,
+        "max_pct": 0.0,
+        "max_pct_first_rpm": 1500,
+        "differs": 0,
+        "at4000": 2033,
+        "end": 1804
+      },
+      "TUN_5WP4352": {
+        "min_T1": 1773,
+        "max_T1": 2350,
+        "max_T1_first_rpm": 4448,
+        "max_pct": 10.60229,
+        "max_pct_first_rpm": 5220,
+        "differs": 941,
+        "at4000": 2193,
+        "end": 1992
+      }
+    },
+    "98": {
+      "serie": {
+        "min_T1": 1881,
+        "max_T1": 2273,
+        "max_T1_first_rpm": 4448,
+        "max_pct": 0.0,
+        "max_pct_first_rpm": 1500,
+        "differs": 0,
+        "at4000": 2228,
+        "end": 1914
+      },
+      "V1": {
+        "min_T1": 1881,
+        "max_T1": 2296,
+        "max_T1_first_rpm": 4448,
+        "max_pct": 1.37636,
+        "max_pct_first_rpm": 5380,
+        "differs": 869,
+        "at4000": 2251,
+        "end": 1940
+      },
+      "V2": {
+        "min_T1": 1881,
+        "max_T1": 2326,
+        "max_T1_first_rpm": 4448,
+        "max_pct": 2.70649,
+        "max_pct_first_rpm": 5292,
+        "differs": 941,
+        "at4000": 2273,
+        "end": 1965
+      },
+      "V3": {
+        "min_T1": 1881,
+        "max_T1": 2416,
+        "max_T1_first_rpm": 4448,
+        "max_pct": 7.5,
+        "max_pct_first_rpm": 5248,
+        "differs": 941,
+        "at4000": 2338,
+        "end": 2055
+      },
+      "AC4329": {
+        "min_T1": 1881,
+        "max_T1": 2273,
+        "max_T1_first_rpm": 4448,
+        "max_pct": 0.0,
+        "max_pct_first_rpm": 1500,
+        "differs": 0,
+        "at4000": 2228,
+        "end": 1914
+      },
+      "TUN_5WP4352": {
+        "min_T1": 1881,
+        "max_T1": 2507,
+        "max_T1_first_rpm": 4448,
+        "max_pct": 14.64304,
+        "max_pct_first_rpm": 5844,
+        "differs": 941,
+        "at4000": 2405,
+        "end": 2194
+      }
+    }
+  }
+}

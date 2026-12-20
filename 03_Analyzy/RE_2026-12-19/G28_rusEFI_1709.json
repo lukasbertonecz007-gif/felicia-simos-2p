@@ -1,0 +1,80 @@
+{
+  "checked": "2026-12-19",
+  "source": "https://rusefi.com/online/download.php?msq=1709",
+  "source_page": "https://rusefi.com/online/view.php?msq=1709",
+  "size": 187645,
+  "sha256": "e1a8e6b1deff9a28b4f301fafff367df4a49b1f29be002391e6c95223550d656",
+  "signature": "rusEFI master.2024.10.13.uaefi.2390121378",
+  "fields": {
+    "engineType": {
+      "line": 85,
+      "value": "MINIMAL_PINS",
+      "unit": null
+    },
+    "compressionRatio": {
+      "line": 95,
+      "value": "9.0",
+      "unit": "CR"
+    },
+    "displacement": {
+      "line": 260,
+      "value": "1.296",
+      "unit": "L"
+    },
+    "crankingTimingAngle": {
+      "line": 275,
+      "value": "6.0",
+      "unit": "deg"
+    },
+    "ignitionMode": {
+      "line": 276,
+      "value": "Wasted Spark",
+      "unit": null
+    },
+    "timingMode": {
+      "line": 281,
+      "value": "dynamic",
+      "unit": null
+    },
+    "globalTriggerAngleOffset": {
+      "line": 284,
+      "value": "30.0",
+      "unit": "deg btdc"
+    },
+    "trigger_type": {
+      "line": 299,
+      "value": "Skoda Favorit",
+      "unit": null
+    },
+    "engineMake": {
+      "line": 625,
+      "value": "Skoda",
+      "unit": null
+    },
+    "engineCode": {
+      "line": 626,
+      "value": "136B",
+      "unit": null
+    },
+    "vehicleName": {
+      "line": 627,
+      "value": "Felicia 1.3 MPI",
+      "unit": null
+    },
+    "invertPrimaryTriggerSignal": {
+      "line": 706,
+      "value": "Rising",
+      "unit": null
+    },
+    "fixedTiming": {
+      "line": 941,
+      "value": "0.0",
+      "unit": "deg"
+    }
+  },
+  "scope": "Vybraná pole nastavení z 18. 10. 2024. Nenahrazují fyzické ověření motoru nebo polohy kliky.",
+  "verified_physical_engine_code": null,
+  "verified_mechanical_tdc_method": null,
+  "global_offset_in_test_of_pr_7023": null,
+  "verified_edge_relative_to_136m_tdc_deg": null
+}

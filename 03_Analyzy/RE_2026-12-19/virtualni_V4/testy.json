@@ -1,0 +1,186 @@
+{
+  "sha256": {
+    "serie": "c852f0d413a6c8b5bdb2dda33b7c1fd7010ce78a486fbec67e8ca70bec179fa7",
+    "V3": "bfc9ea9e417cdd61b6a832918dbfc59bde6d7d86f999e017cb54512cb6c21898"
+  },
+  "own_sha256": "67baa02cfbe5416d2473581156769a3996ffba78fbd8342ed33129a7c96a6d06",
+  "reference": "OK4326",
+  "design": {
+    "111BA": [
+      [
+        3488,
+        4000,
+        4448
+      ],
+      [
+        92,
+        100
+      ],
+      1
+    ],
+    "1191C": [
+      [
+        2144,
+        3488
+      ],
+      [
+        57.5,
+        70
+      ],
+      2
+    ]
+  },
+  "identical_ranges": [
+    "084A8-084B5",
+    "0855E-086B5",
+    "08742-08755",
+    "08B00-08CAF",
+    "0ACF6-0AD1F",
+    "0C950-0C9ED",
+    "0CB68-0CBBF",
+    "1191C-1194F",
+    "111BA-112B9",
+    "02CC0-02D19",
+    "02D50-02DA9"
+  ],
+  "changes": {
+    "111BA": [
+      {
+        "rpm": 3488,
+        "kPa": 92.0,
+        "before": 177,
+        "after": 178
+      },
+      {
+        "rpm": 3488,
+        "kPa": 100.0,
+        "before": 171,
+        "after": 172
+      },
+      {
+        "rpm": 4000,
+        "kPa": 92.0,
+        "before": 175,
+        "after": 176
+      },
+      {
+        "rpm": 4000,
+        "kPa": 100.0,
+        "before": 168,
+        "after": 169
+      },
+      {
+        "rpm": 4448,
+        "kPa": 92.0,
+        "before": 177,
+        "after": 178
+      },
+      {
+        "rpm": 4448,
+        "kPa": 100.0,
+        "before": 172,
+        "after": 173
+      }
+    ],
+    "1191C": [
+      {
+        "rpm": 2144,
+        "kPa": 57.5,
+        "before": 14,
+        "after": 16
+      },
+      {
+        "rpm": 2144,
+        "kPa": 70.0,
+        "before": 6,
+        "after": 8
+      },
+      {
+        "rpm": 3488,
+        "kPa": 57.5,
+        "before": 0,
+        "after": 2
+      },
+      {
+        "rpm": 3488,
+        "kPa": 70.0,
+        "before": 0,
+        "after": 2
+      }
+    ]
+  },
+  "CC5": {
+    "serie_0": {
+      "D": 1875,
+      "P": 500,
+      "command": 173,
+      "start": -446,
+      "interim": 1048,
+      "end": 304,
+      "until_P": 196,
+      "deg_before_end_of_window": 18.816
+    },
+    "V3_0": {
+      "D": 1875,
+      "P": 500,
+      "command": 173,
+      "start": -446,
+      "interim": 1048,
+      "end": 304,
+      "until_P": 196,
+      "deg_before_end_of_window": 18.816
+    },
+    "V4_0": {
+      "D": 1875,
+      "P": 500,
+      "command": 174,
+      "start": -449,
+      "interim": 1045,
+      "end": 301,
+      "until_P": 199,
+      "deg_before_end_of_window": 19.104
+    },
+    "serie_-4": {
+      "D": 1875,
+      "P": 500,
+      "command": 169,
+      "start": -431,
+      "interim": 1063,
+      "end": 319,
+      "until_P": 181,
+      "deg_before_end_of_window": 17.376
+    },
+    "V3_-4": {
+      "D": 1875,
+      "P": 500,
+      "command": 169,
+      "start": -431,
+      "interim": 1063,
+      "end": 319,
+      "until_P": 181,
+      "deg_before_end_of_window": 17.376
+    },
+    "V4_-4": {
+      "D": 1875,
+      "P": 500,
+      "command": 170,
+      "start": -435,
+      "interim": 1059,
+      "end": 315,
+      "until_P": 185,
+      "deg_before_end_of_window": 17.76
+    }
+  },
+  "CC5_scenarios": 120,
+  "steady_points": 170,
+  "additional_cases": 7,
+  "transient_steps": 688,
+  "transient_cases": 11,
+  "changed_points": 41,
+  "fuel_differences_V4_V3": 0,
+  "max_steady_advance_deg": 0.427046,
+  "physical_TDC": null,
+  "power_kW": null,
+  "actual_pedal_response": null,
+  "scope": "D timer comparison only. One reference CC5 path at 4000 rpm. No simulated combustion."
+}

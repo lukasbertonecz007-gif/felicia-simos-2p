@@ -14,7 +14,9 @@ Na `C950–C9EE` se zvyšující rozdíl `d0=max(E275−E276,0)` ukládá do E27
 
 Například kombinace posledních rozdílů `[4,2,0,0]` dává E27E=16. Hraniční rovnost L=S patří do první větve. Tato podmínka se používá nad vzorky programu. Převod na °/s by potřeboval skutečný čas mezi vzorky.
 
-Při klesající klapce nastaví `CB72` FD32.7 a uloží E27F jako E279−E275. Při rozdílu větším než 4 raw, tedy nad 2° v tomto čtyřvzorkovém porovnání, nastaví i FD32.8. Když E275≥E279, znamená E27F opačný rozdíl. Tato druhá větev drží FD32.7 nastavený, dokud E27F nedosáhne ROM[`100BA`]=255. **FD32.7 se proto může použít také při otevřené nebo téměř stálé klapce.** V obou případech musí `CAB8` dojít na `CB68`. Při zavřené klapce FD34.0 se tato část z `CAC2` přeskočí.
+Při klesající klapce nastaví `CB72` FD32.7 a uloží E27F jako E279−E275. Při rozdílu větším než 4 raw, tedy nad 2° v tomto čtyřvzorkovém porovnání, nastaví i FD32.8. Když E275≥E279, znamená E27F opačný rozdíl. Tato druhá větev drží FD32.7 nastavený, dokud E27F nedosáhne ROM[`100BA`]=255. **FD32.7 se proto může použít také při otevřené nebo téměř stálé klapce.**
+
+**Oprava 16. 12. 2026.** Při FD34.0=1 jde skok z `CAC2` na `CB60`, který zruší stav plné zátěže. Po `CB66` následuje přímo `CB68`. Porovnání polohy se tedy může provést i při zavřené klapce. [Nová kontrola větve a prahů 10FA8](../RE_2026-12-16/prirucky_a_rychlost.md)
 
 ## Rychlé a menší otevření mění fázový povel různě
 

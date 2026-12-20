@@ -1,0 +1,581 @@
+{
+  "images": {
+    "own_5WP4326": "67BAA02CFBE5416D2473581156769A3996FFBA78FBD8342ED33129A7C96A6D06",
+    "OK4326": "C852F0D413A6C8B5BDB2DDA33B7C1FD7010CE78A486FBEC67E8CA70BEC179FA7",
+    "AC4329": "5016EE83EE804A98D2BBA5FEAB3D0C9E0C6F65E5FAE411E61BFEB1291B278056",
+    "TUN_5WP4352": "268FF44E09C289ED3A6F39BA6A553B568F96AEF7EBBEE24053702D86D609B762"
+  },
+  "KAT_commit": "ebed2970f58753216d0f520904b390892c2fd820",
+  "OK4326_git_blob": "6a2df349150e6f62c75ca7a7089e69ce8de81fe9",
+  "common_ranges_end_exclusive": {
+    "0466E-04684": "ab655c3d234d3580971414aa7ac24e555928eb2f188d689dfbf198ff690851d7",
+    "04A5C-04AC4": "42c09d3cac35e41c551bfeec36bf60a48fa8b87f6a5d22736413833f2c110cec",
+    "051AC-051CE": "b5bc836908c24c09e27d2ded31a953df89ad53ee0d2da67484f5bf44981b7481",
+    "075CA-07662": "93b866e29408f397acea1392e711f2bc8867e6ef89836987882548daf5611dee",
+    "08DD0-08DE4": "66db3b52bab11e50df6bfd319f921d1c5d36a3ce01cb3727bc810883d68a4cbe",
+    "08F5C-08F9C": "4bc5b18bea0867ae0d0cee42c54e821d702b6e78b86098059ceb3895006e8f96",
+    "092A6-092BA": "636fc0970e65a12209ed5ee58e87f321d42cdd3e45b7d1edff6eee1c7e81fe73",
+    "09382-093D6": "c453ac3bdb1b034034fe113ad60bc1b0a6cb916086b2a03c4834f0470c429988",
+    "09438-0946E": "fa297963f9d85c04928bae90588d4cf93dc121badbaca501ffc687f14daf6ead",
+    "09640-0965C": "5a9f20569d6a2a58e9842118679bf536440230c360a1258746f503ce5169a5ed",
+    "098BC-0996E": "b0ee0b291ae2c8c33e93050ba9bf66b3127f67d620fd09abbac9c7814870796e",
+    "09D80-09DE2": "369867acbc193034d1f0b65d8a8d78933f6e6b7fdf6c2a1e21a11a00ad81c9f2",
+    "09ED8-09F2C": "ac51bdae3adc7897940d70cae4e4a3fab2670c1ffa6838bd0dfe3aba695a7b72",
+    "0A064-0A0A8": "9f3a34387f6938e59283e2d756b1dcca76970aa247af339d3379d56569d49cdb",
+    "0A176-0A1A0": "a61db6c8ad23b4a6478be23d8f3e3543f7e371e1a6c5819097e1337ee8fdf437",
+    "0A1E4-0A1EA": "f509c3e7d726d468a8ffb4ef5ec92d34dec3bf924ad0793b76c48499a2fe5776",
+    "0C782-0C7B6": "50637a16a43c8fbab63e229609da7647a2560c0a0f0467a16eb41f36149dd640",
+    "0CAB8-0CAC6": "6073b901e3d36d5f89178dcf684869a0992bcdf0e331d8656f8611db416d1568",
+    "0CAE6-0CAEA": "a5c4d5b97b4522b9345fc740887e452a9229f546122560ac10ad0ab94fec6b25",
+    "0CB60-0CB8A": "11731ea6a8ad583e52e55a94c7220ec973efd9bb09918c01a57078debcab6789",
+    "0DBEC-0DC2C": "6db9daf9c8d4d37b220a306b1d730d01048c1108545258871b6a68ec27720706",
+    "0DE68-0DE90": "e5d32dea6217dce02b3423019ba7046874d20c7e987e6c5a19937451289f17a9",
+    "151B4-151E2": "a0fff64cad3a6b259407ed6fa6cf791d03f360bfc70e39112aef8039d358ea2c",
+    "1529A-152C2": "7f9847c03c7bf0d2bd947c3e756e29c1f463d51f5c4985319650c19bb8384442",
+    "156FC-157F2": "160497bd66af08b5aeb524e018d706dc761291b7455e797dc60646916cf84b00",
+    "16996-16A50": "834f08b7f180ef29da70142cf86ede74e0da85f780c07dfc4716ea7352c4d2ed",
+    "16CE8-16D08": "2356cc10d7c9a885dfbe8110fe1cd8695521d289fbc341ebd0060ad199f9cbde",
+    "16FFE-1700E": "01376a5e7ac8cb886d26ac9503fcfb06841ceae0ed140855d2bcc499a07ec67d",
+    "17848-17882": "eed56d1c168409b0ec6bde2cdf19e815517e10a8cda90ffb519da65430d1bc74",
+    "178D6-1792A": "919945e574a2f17dcfc776f565b18aa26e8b3cc2f6392ab2d37a8cc64e54371a",
+    "185C4-185F5": "3d8f6c2a17f0737d840b3703ef3ab6baeeb958150ac713399395f4df06d643b5",
+    "18660-18665": "7221a258a2524443dc6dadfebd2077f8ab387694d9bb9a51b619c9897001dfe3",
+    "19A2C-19B2C": "f83f595723025efd3ccdb0ab0cbad11e076d8ec73db3abae9f595c19a3ded966",
+    "19C20-19C50": "7a4dd217fb53f9121a16bf72806ece9ae6bfb06cb55d4535625226106841b1b5",
+    "1C010-1C01E": "dcb86f6f00d912524826b73e5adf2ab4bcb1abb0662009291f7013585803300a",
+    "1C0CA-1C0DE": "0ab743d5163a897ee0b90739c4e6147fba3432a29eacc34ed1c9ac1d23b3fc5f",
+    "1C214-1C22E": "31716866faa798f1d88a14343f3fa8e441eab487cd419f8484156ec971897f0e",
+    "005F0-00688": "239d33aaa3470521711997c542df87f669d5f0756ba9d6a1b04ff38f3869807e",
+    "00746-0074E": "b5114ca41015d313f7a053fcc0f3cf149d23f5de67cd390ccf3109c0ad09abc3",
+    "008E4-008EC": "06d58dc7989bd62006243cbfc9a716866f03ecbf918c903713ae9990e5bdd896"
+  },
+  "tests": {
+    "own_5WP4326": {
+      "speed": {
+        "direct_uses": {
+          "E251": [
+            "051AC",
+            "09438",
+            "09D80",
+            "0A176",
+            "169BA",
+            "169C0",
+            "169C8",
+            "169E4",
+            "169FE",
+            "19B18",
+            "19CF8"
+          ],
+          "F674": [
+            "08DE0",
+            "16998"
+          ],
+          "F690": [
+            "08DC6",
+            "169D8"
+          ],
+          "E28C": [
+            "04A8E",
+            "04AB6",
+            "19B20"
+          ],
+          "E2CE": [
+            "1598E"
+          ]
+        },
+        "copy_lists": {
+          "102B0": {
+            "size": 0,
+            "E251_source": false
+          },
+          "10328": {
+            "size": 0,
+            "E251_source": false
+          },
+          "10404": {
+            "size": 0,
+            "E251_source": false
+          },
+          "1047C": {
+            "size": 0,
+            "E251_source": false
+          },
+          "104F4": {
+            "size": 0,
+            "E251_source": false
+          },
+          "1056C": {
+            "size": 0,
+            "E251_source": false
+          }
+        },
+        "013_4_timer_index": 9,
+        "013_4_possible_bytes": [
+          0
+        ],
+        "013_4_1026C": 0
+      },
+      "throttle": {
+        "declining_pairs_above_threshold": 31626,
+        "pressure_example_E258_E019_E01D": [
+          [
+            100,
+            170,
+            70
+          ],
+          [
+            100,
+            100,
+            0
+          ],
+          [
+            100,
+            100,
+            0
+          ]
+        ],
+        "10FA8_gate_passes": 0,
+        "table_min": 255
+      },
+      "idle_alt": [
+        [
+          0,
+          0,
+          "11514",
+          "11E24",
+          800
+        ],
+        [
+          0,
+          1,
+          "118F6",
+          "11E30",
+          717
+        ],
+        [
+          1,
+          0,
+          "11488",
+          "11B36",
+          855
+        ],
+        [
+          1,
+          1,
+          "118F0",
+          "11B2A",
+          800
+        ]
+      ]
+    },
+    "OK4326": {
+      "speed": {
+        "direct_uses": {
+          "E251": [
+            "051AC",
+            "09438",
+            "09D80",
+            "0A176",
+            "169BA",
+            "169C0",
+            "169C8",
+            "169E4",
+            "169FE",
+            "19B18",
+            "19CF8"
+          ],
+          "F674": [
+            "08DE0",
+            "16998"
+          ],
+          "F690": [
+            "08DC6",
+            "169D8"
+          ],
+          "E28C": [
+            "04A8E",
+            "04AB6",
+            "19B20"
+          ],
+          "E2CE": [
+            "1598E"
+          ]
+        },
+        "copy_lists": {
+          "102B0": {
+            "size": 0,
+            "E251_source": false
+          },
+          "10328": {
+            "size": 0,
+            "E251_source": false
+          },
+          "10404": {
+            "size": 0,
+            "E251_source": false
+          },
+          "1047C": {
+            "size": 0,
+            "E251_source": false
+          },
+          "104F4": {
+            "size": 0,
+            "E251_source": false
+          },
+          "1056C": {
+            "size": 0,
+            "E251_source": false
+          }
+        },
+        "013_4_timer_index": 9,
+        "013_4_possible_bytes": [
+          0
+        ],
+        "013_4_1026C": 0
+      },
+      "throttle": {
+        "declining_pairs_above_threshold": 31626,
+        "pressure_example_E258_E019_E01D": [
+          [
+            100,
+            170,
+            70
+          ],
+          [
+            100,
+            100,
+            0
+          ],
+          [
+            100,
+            100,
+            0
+          ]
+        ],
+        "10FA8_gate_passes": 0,
+        "table_min": 255
+      },
+      "idle_alt": [
+        [
+          0,
+          0,
+          "11514",
+          "11E24",
+          800
+        ],
+        [
+          0,
+          1,
+          "118F6",
+          "11E30",
+          717
+        ],
+        [
+          1,
+          0,
+          "11488",
+          "11B36",
+          855
+        ],
+        [
+          1,
+          1,
+          "118F0",
+          "11B2A",
+          800
+        ]
+      ]
+    },
+    "AC4329": {
+      "speed": {
+        "direct_uses": {
+          "E251": [
+            "051AC",
+            "09438",
+            "09D80",
+            "0A176",
+            "169BA",
+            "169C0",
+            "169C8",
+            "169E4",
+            "169FE",
+            "19B18",
+            "19CF8"
+          ],
+          "F674": [
+            "08DE0",
+            "16998"
+          ],
+          "F690": [
+            "08DC6",
+            "169D8"
+          ],
+          "E28C": [
+            "04A8E",
+            "04AB6",
+            "19B20"
+          ],
+          "E2CE": [
+            "1598E"
+          ]
+        },
+        "copy_lists": {
+          "102B0": {
+            "size": 0,
+            "E251_source": false
+          },
+          "10328": {
+            "size": 0,
+            "E251_source": false
+          },
+          "10404": {
+            "size": 38,
+            "E251_source": true
+          },
+          "1047C": {
+            "size": 37,
+            "E251_source": false
+          },
+          "104F4": {
+            "size": 35,
+            "E251_source": false
+          },
+          "1056C": {
+            "size": 37,
+            "E251_source": false
+          }
+        },
+        "013_4_timer_index": 9,
+        "013_4_possible_bytes": [
+          0
+        ],
+        "013_4_1026C": 0
+      },
+      "throttle": {
+        "declining_pairs_above_threshold": 31626,
+        "pressure_example_E258_E019_E01D": [
+          [
+            100,
+            170,
+            70
+          ],
+          [
+            100,
+            100,
+            0
+          ],
+          [
+            100,
+            100,
+            0
+          ]
+        ],
+        "10FA8_gate_passes": 0,
+        "table_min": 255
+      },
+      "idle_alt": [
+        [
+          0,
+          0,
+          "11514",
+          "11E24",
+          800
+        ],
+        [
+          0,
+          1,
+          "118F6",
+          "11E30",
+          717
+        ],
+        [
+          1,
+          0,
+          "11488",
+          "11B36",
+          855
+        ],
+        [
+          1,
+          1,
+          "118F0",
+          "11B2A",
+          800
+        ]
+      ]
+    },
+    "TUN_5WP4352": {
+      "speed": {
+        "direct_uses": {
+          "E251": [
+            "051AC",
+            "09438",
+            "09D80",
+            "0A176",
+            "169BA",
+            "169C0",
+            "169C8",
+            "169E4",
+            "169FE",
+            "19B18",
+            "19CF8"
+          ],
+          "F674": [
+            "08DE0",
+            "16998"
+          ],
+          "F690": [
+            "08DC6",
+            "169D8"
+          ],
+          "E28C": [
+            "04A8E",
+            "04AB6",
+            "19B20"
+          ],
+          "E2CE": [
+            "1598E"
+          ]
+        },
+        "copy_lists": {
+          "102B0": {
+            "size": 0,
+            "E251_source": false
+          },
+          "10328": {
+            "size": 0,
+            "E251_source": false
+          },
+          "10404": {
+            "size": 38,
+            "E251_source": true
+          },
+          "1047C": {
+            "size": 37,
+            "E251_source": false
+          },
+          "104F4": {
+            "size": 35,
+            "E251_source": false
+          },
+          "1056C": {
+            "size": 37,
+            "E251_source": false
+          }
+        },
+        "013_4_timer_index": 9,
+        "013_4_possible_bytes": [
+          0
+        ],
+        "013_4_1026C": 0
+      },
+      "throttle": {
+        "declining_pairs_above_threshold": 31626,
+        "pressure_example_E258_E019_E01D": [
+          [
+            100,
+            170,
+            70
+          ],
+          [
+            100,
+            100,
+            0
+          ],
+          [
+            100,
+            100,
+            0
+          ]
+        ],
+        "10FA8_gate_passes": 0,
+        "table_min": 255
+      },
+      "idle_alt": [
+        [
+          0,
+          0,
+          "11514",
+          "11E24",
+          800
+        ],
+        [
+          0,
+          1,
+          "118F6",
+          "11E30",
+          717
+        ],
+        [
+          1,
+          0,
+          "11488",
+          "11B36",
+          855
+        ],
+        [
+          1,
+          1,
+          "118F0",
+          "11B2A",
+          800
+        ]
+      ]
+    }
+  },
+  "idle_records": {
+    "M93C56_x16": {
+      "sha256_C0_C9": "2cde75d962346c54ba10aa4c78bc40de40f10abe5b4145f76e2f7602e2be1bce",
+      "sum": "0090",
+      "E0AC_E0AE_E0B0": [
+        5243,
+        0,
+        0
+      ],
+      "007_2_3_model": [
+        "1.08",
+        "1.00"
+      ]
+    },
+    "AC4329": {
+      "sha256_C0_C9": "f7f651256dedf879fd0ccc34d8335320509f5b3c4368093404d0dc800d42bfbd",
+      "sum": "00D7",
+      "E0AC_E0AE_E0B0": [
+        5243,
+        0,
+        2621
+      ],
+      "007_2_3_model": [
+        "1.08",
+        "1.00"
+      ]
+    },
+    "po_startu": {
+      "sha256_C0_C9": "2cde75d962346c54ba10aa4c78bc40de40f10abe5b4145f76e2f7602e2be1bce",
+      "sum": "0090",
+      "E0AC_E0AE_E0B0": [
+        5243,
+        0,
+        0
+      ],
+      "007_2_3_model": [
+        "1.08",
+        "1.00"
+      ]
+    }
+  },
+  "remaining": [
+    "10D24",
+    "10D29",
+    "10D31",
+    "10D71",
+    "10E76",
+    "10FA8",
+    "111BA",
+    "11406",
+    "11488",
+    "11514",
+    "118F0",
+    "125DA"
+  ]
+}

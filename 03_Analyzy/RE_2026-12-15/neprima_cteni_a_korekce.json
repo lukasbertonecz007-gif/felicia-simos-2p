@@ -1,0 +1,570 @@
+{
+  "sha256": {
+    "own_5WP4326": "67BAA02CFBE5416D2473581156769A3996FFBA78FBD8342ED33129A7C96A6D06",
+    "OK4326": "C852F0D413A6C8B5BDB2DDA33B7C1FD7010CE78A486FBEC67E8CA70BEC179FA7",
+    "AC4329": "5016EE83EE804A98D2BBA5FEAB3D0C9E0C6F65E5FAE411E61BFEB1291B278056",
+    "TUN_5WP4352": "268FF44E09C289ED3A6F39BA6A553B568F96AEF7EBBEE24053702D86D609B762"
+  },
+  "records": {
+    "M93C56_x16": {
+      "model_rom": "own_5WP4326",
+      "sha256_6E_to_85": "0b3dbde8f7c2d5c865940a74d939599181e9b7c5e2b60925cad010298d24a24d",
+      "throttle": {
+        "offset": "6E",
+        "checksum": "0366",
+        "E050_to_E05A": [
+          808,
+          875,
+          0,
+          928,
+          633,
+          700
+        ],
+        "E02C": 3180,
+        "E02E": 3180,
+        "model_E060": 13680,
+        "model_E05E": 3180,
+        "threshold_5D0E": 1024
+      },
+      "fuel": {
+        "offset": "80",
+        "checksum": "017F",
+        "E13A": "800F",
+        "E142": "9F50",
+        "warm_model_saved": {
+          "E13E": 5,
+          "E144_over_4096": 1.122314453125,
+          "E0F0": 1734,
+          "E144": 4597,
+          "before_gain": 1951,
+          "G": 2232,
+          "E0E6": 2126,
+          "E0E8": 2126,
+          "F742_before_E124": 2270
+        },
+        "warm_model_neutral": {
+          "E13E": 0,
+          "E144_over_4096": 1.0,
+          "E0F0": 1734,
+          "E144": 4096,
+          "before_gain": 1734,
+          "G": 2232,
+          "E0E6": 1889,
+          "E0E8": 1889,
+          "F742_before_E124": 2033
+        }
+      }
+    },
+    "AC4329": {
+      "model_rom": "AC4329",
+      "sha256_6E_to_85": "e50f1f057d76cd09ee7fcabd0e02565798aae0647854b127ed6cdce716ec4bd2",
+      "throttle": {
+        "offset": "6E",
+        "checksum": "0385",
+        "E050_to_E05A": [
+          821,
+          887,
+          0,
+          906,
+          651,
+          710
+        ],
+        "E02C": 1140,
+        "E02E": 1140,
+        "model_E060": 11760,
+        "model_E05E": 1140,
+        "threshold_5D0E": 1024
+      },
+      "fuel": {
+        "offset": "80",
+        "checksum": "02AE",
+        "E13A": "7FF7",
+        "E142": "9F98",
+        "warm_model_saved": {
+          "E13E": -3,
+          "E144_over_4096": 1.123291015625,
+          "E0F0": 1734,
+          "E144": 4601,
+          "before_gain": 1944,
+          "G": 2232,
+          "E0E6": 2118,
+          "E0E8": 2118,
+          "F742_before_E124": 2262
+        },
+        "warm_model_neutral": {
+          "E13E": 0,
+          "E144_over_4096": 1.0,
+          "E0F0": 1734,
+          "E144": 4096,
+          "before_gain": 1734,
+          "G": 2232,
+          "E0E6": 1889,
+          "E0E8": 1889,
+          "F742_before_E124": 2033
+        }
+      }
+    },
+    "po_startu": {
+      "model_rom": "own_5WP4326",
+      "sha256_6E_to_85": "0b3dbde8f7c2d5c865940a74d939599181e9b7c5e2b60925cad010298d24a24d",
+      "throttle": {
+        "offset": "6E",
+        "checksum": "0366",
+        "E050_to_E05A": [
+          808,
+          875,
+          0,
+          928,
+          633,
+          700
+        ],
+        "E02C": 3180,
+        "E02E": 3180,
+        "model_E060": 13680,
+        "model_E05E": 3180,
+        "threshold_5D0E": 1024
+      },
+      "fuel": {
+        "offset": "80",
+        "checksum": "017F",
+        "E13A": "800F",
+        "E142": "9F50",
+        "warm_model_saved": {
+          "E13E": 5,
+          "E144_over_4096": 1.122314453125,
+          "E0F0": 1734,
+          "E144": 4597,
+          "before_gain": 1951,
+          "G": 2232,
+          "E0E6": 2126,
+          "E0E8": 2126,
+          "F742_before_E124": 2270
+        },
+        "warm_model_neutral": {
+          "E13E": 0,
+          "E144_over_4096": 1.0,
+          "E0F0": 1734,
+          "E144": 4096,
+          "before_gain": 1734,
+          "G": 2232,
+          "E0E6": 1889,
+          "E0E8": 1889,
+          "F742_before_E124": 2033
+        }
+      }
+    }
+  },
+  "address_checks": {
+    "F652_reads_min_max": [
+      "0F652",
+      "0F659"
+    ],
+    "E292_local_uses": {
+      "0B0CE": [
+        "0B0CE",
+        "0B240"
+      ],
+      "0B262": [
+        "0B262",
+        "0B270",
+        "0B4A4"
+      ]
+    },
+    "literal_low14_occurrences_reference": {
+      "E2CE": [
+        "15990"
+      ],
+      "F690": [
+        "02E8B",
+        "06277",
+        "08DC8",
+        "0D143",
+        "169DA"
+      ]
+    },
+    "page_prefixes": {
+      "07EBC": {
+        "prefix": "dc49",
+        "following": [
+          "9848"
+        ],
+        "same_in": [
+          "own_5WP4326",
+          "OK4326",
+          "AC4329",
+          "TUN_5WP4352"
+        ]
+      },
+      "07EC6": {
+        "prefix": "dc49",
+        "following": [
+          "a848"
+        ],
+        "same_in": [
+          "own_5WP4326",
+          "OK4326",
+          "AC4329",
+          "TUN_5WP4352"
+        ]
+      },
+      "16AB8": {
+        "prefix": "dc05",
+        "following": [
+          "a964"
+        ],
+        "same_in": [
+          "own_5WP4326",
+          "OK4326",
+          "AC4329",
+          "TUN_5WP4352"
+        ]
+      },
+      "16AC4": {
+        "prefix": "dc05",
+        "following": [
+          "a964"
+        ],
+        "same_in": [
+          "own_5WP4326",
+          "OK4326",
+          "AC4329",
+          "TUN_5WP4352"
+        ]
+      },
+      "16B4E": {
+        "prefix": "dc05",
+        "following": [
+          "a824"
+        ],
+        "same_in": [
+          "own_5WP4326",
+          "OK4326",
+          "AC4329",
+          "TUN_5WP4352"
+        ]
+      },
+      "16B92": {
+        "prefix": "dc05",
+        "following": [
+          "a824"
+        ],
+        "same_in": [
+          "own_5WP4326",
+          "OK4326",
+          "AC4329",
+          "TUN_5WP4352"
+        ]
+      },
+      "16BEE": {
+        "prefix": "dc05",
+        "following": [
+          "a824"
+        ],
+        "same_in": [
+          "own_5WP4326",
+          "OK4326",
+          "AC4329",
+          "TUN_5WP4352"
+        ]
+      },
+      "16C4C": {
+        "prefix": "dc05",
+        "following": [
+          "a824"
+        ],
+        "same_in": [
+          "own_5WP4326",
+          "OK4326",
+          "AC4329",
+          "TUN_5WP4352"
+        ]
+      },
+      "16C78": {
+        "prefix": "dc0d",
+        "following": [
+          "a98c"
+        ],
+        "same_in": [
+          "own_5WP4326",
+          "OK4326",
+          "AC4329",
+          "TUN_5WP4352"
+        ]
+      },
+      "1A886": {
+        "prefix": "dc49",
+        "following": [
+          "a988"
+        ],
+        "same_in": [
+          "own_5WP4326",
+          "OK4326",
+          "AC4329",
+          "TUN_5WP4352"
+        ]
+      },
+      "1A926": {
+        "prefix": "dc4f",
+        "following": [
+          "b9ae"
+        ],
+        "same_in": [
+          "own_5WP4326",
+          "OK4326",
+          "AC4329",
+          "TUN_5WP4352"
+        ]
+      },
+      "1BDC6": {
+        "prefix": "dc35",
+        "following": [
+          "98a4",
+          "4840",
+          "3d02",
+          "0851"
+        ],
+        "same_in": [
+          "own_5WP4326",
+          "OK4326",
+          "AC4329",
+          "TUN_5WP4352"
+        ]
+      },
+      "1BDD0": {
+        "prefix": "dc05",
+        "following": [
+          "a8b4"
+        ],
+        "same_in": [
+          "own_5WP4326",
+          "OK4326",
+          "AC4329",
+          "TUN_5WP4352"
+        ]
+      },
+      "1D77A": {
+        "prefix": "d7500300",
+        "following": [
+          "f68eac26",
+          "f68eae26"
+        ],
+        "same_in": [
+          "own_5WP4326",
+          "OK4326",
+          "AC4329",
+          "TUN_5WP4352"
+        ]
+      },
+      "1D7B6": {
+        "prefix": "d7400300",
+        "following": [
+          "248fae26"
+        ],
+        "same_in": [
+          "own_5WP4326",
+          "OK4326",
+          "AC4329",
+          "TUN_5WP4352"
+        ]
+      },
+      "1D7EC": {
+        "prefix": "d7400300",
+        "following": [
+          "f6f4ac26"
+        ],
+        "same_in": [
+          "own_5WP4326",
+          "OK4326",
+          "AC4329",
+          "TUN_5WP4352"
+        ]
+      },
+      "1D808": {
+        "prefix": "d7400300",
+        "following": [
+          "f2f4ac26"
+        ],
+        "same_in": [
+          "own_5WP4326",
+          "OK4326",
+          "AC4329",
+          "TUN_5WP4352"
+        ]
+      },
+      "1D82C": {
+        "prefix": "d7400300",
+        "following": [
+          "42fdae26"
+        ],
+        "same_in": [
+          "own_5WP4326",
+          "OK4326",
+          "AC4329",
+          "TUN_5WP4352"
+        ]
+      },
+      "1E8B6": {
+        "prefix": "dc0d",
+        "following": [
+          "a84c"
+        ],
+        "same_in": [
+          "own_5WP4326",
+          "OK4326",
+          "AC4329",
+          "TUN_5WP4352"
+        ]
+      },
+      "1ED26": {
+        "prefix": "dc0f",
+        "following": [
+          "b84e"
+        ],
+        "same_in": [
+          "own_5WP4326",
+          "OK4326",
+          "AC4329",
+          "TUN_5WP4352"
+        ]
+      },
+      "1ED88": {
+        "prefix": "dc09",
+        "following": [
+          "a8f8"
+        ],
+        "same_in": [
+          "own_5WP4326",
+          "OK4326",
+          "AC4329",
+          "TUN_5WP4352"
+        ]
+      },
+      "1EE10": {
+        "prefix": "d7400300",
+        "following": [
+          "f2f49620"
+        ],
+        "same_in": [
+          "own_5WP4326",
+          "OK4326",
+          "AC4329",
+          "TUN_5WP4352"
+        ]
+      },
+      "1EE22": {
+        "prefix": "d7400300",
+        "following": [
+          "42f49620"
+        ],
+        "same_in": [
+          "own_5WP4326",
+          "OK4326",
+          "AC4329",
+          "TUN_5WP4352"
+        ]
+      }
+    },
+    "copy_list_counts": {
+      "own_5WP4326": {
+        "102B0": 0,
+        "10328": 0,
+        "10404": 0,
+        "1047C": 0,
+        "104F4": 0,
+        "1056C": 0
+      },
+      "OK4326": {
+        "102B0": 0,
+        "10328": 0,
+        "10404": 0,
+        "1047C": 0,
+        "104F4": 0,
+        "1056C": 0
+      },
+      "AC4329": {
+        "102B0": 0,
+        "10328": 0,
+        "10404": 38,
+        "1047C": 37,
+        "104F4": 35,
+        "1056C": 37
+      },
+      "TUN_5WP4352": {
+        "102B0": 0,
+        "10328": 0,
+        "10404": 38,
+        "1047C": 37,
+        "104F4": 35,
+        "1056C": 37
+      }
+    },
+    "sequential_reads_inclusive": [
+      [
+        "00000",
+        "0DFFF"
+      ],
+      [
+        "15000",
+        "17FFF"
+      ],
+      [
+        "19000",
+        "1C563"
+      ],
+      [
+        "10000",
+        "125E9"
+      ]
+    ],
+    "covered_by_block_read_only_within_gaps": 974
+  },
+  "equal_spans_end_exclusive_sha256": {
+    "006C0-006C6": "7df3b228e3138a940be9ed794502cdb6d10f442464c196ea71c0d1cdc08ec4c4",
+    "00792-007A2": "5607d10575ab490bdf226790214b87462f009fad15dda71d9ef9a8fceecb7eca",
+    "00930-00940": "5607d10575ab490bdf226790214b87462f009fad15dda71d9ef9a8fceecb7eca",
+    "02E8A-02E8E": "ec64006e528d719e069dc158880b5576b98056e8b55be488343528b657b8ed97",
+    "06276-0627A": "95a3e5946273a1b168a7d5dcf0443545dfc6af5c79908c50f67d38cfbfd34b91",
+    "0D140-0D148": "8eeca22a07f4562d4a2baff660b2b0705010938f29db3da2ecd5498ec625efd6",
+    "16E44-16E60": "58e890b333327346a8da55a249e2474c873a0eecec84eec8149eaad2cc79cd2c",
+    "16E88-16F7E": "01d57477f313423e4a6453e7390f79ad1c31d45e52e3a0e0579ad48241acac7d",
+    "18127-1812D": "a6da5671467b03d21e4fa38ff746d6ca6152b029c174fdf0635edd48497ffd24",
+    "0B0CA-0B246": "6b605ce8d56500dfa2e7947a7b6ea6bdad9f4f8e7c97585e7a450411d0395985",
+    "0B246-0B4B6": "b3930b2d5f13633afe31b13e6f7a5b05cd7f31799c5291ab477b94b6f85468fb",
+    "08DC4-08DCA": "166c3f1b65961e575b602f831f3a35defe415f507b006ec49cd64f5907f8be46",
+    "1597A-15992": "df0e1e0401895b9e3c76517f82c436f197f900b3b876331dd518dae18f6f3aa9",
+    "169C4-169DC": "63bc87c7b8f81bb8457159987207d36f10c28128f4e3e038c993246713386f62",
+    "07EB4-07ECA": "e06ce953047723240218e0eecadbf3a9b74c2fd8f047af965ae18b02b2c1a7e4",
+    "05FCE-06032": "98023910dd3db25b971ef316f00615d52939b67a3137979eb6cd2c34e9b1847b",
+    "16D28-16D40": "10a38b6cfa31e99906a1fbfebef80804b20096f36d27f2decc9167d3f6c3e07f",
+    "17A60-17A96": "aaed0e4ba72fb3a7818d754cb5b81633c6efb4a3bc1a9aab73c4adebf64bdb91",
+    "17040-17046": "92344e283666da2e31c1e2651ed8ca672e299d39f7cce16aa3a5d0aa62eabf17",
+    "071B4-071C2": "120eeea2bea4bf8cc67d88737ca8ec4239486cc6f01a10d970bde75717e7b94a",
+    "08F0C-08F16": "c0b0d43b96cf57d9731fd4815ab4b72a34dc5a0c198ebd5d2c20068ec55f166b",
+    "16A5A-16CA8": "f6bdd655221378ee2861f54bf1b84f834d6289956a92664dcadbacc279a07ec0",
+    "18044-18060": "1370f5ec38fe98695f3efa4ee92ef01df3e27793fba134a57aecc79258cd0975",
+    "18168-1817C": "536effc1c67c7859bdc28e4139746cdc424085f8a5aa762ac12a61045ce76add",
+    "08E60-08E68": "4c46ea5c963d87423f52e45e8714caee8d40cb5bf7c2a1816af64f552013da39",
+    "0D96C-0DAF4": "a38fe61c9182378c051ed57c028af9ea2305c890d4e4babd82afc81f907ae9c2",
+    "0DD78-0DDDA": "94929376c0afcefafc95282537fe46392eeb2448cdae5b67881724807e8b9529",
+    "05E46-05E62": "930ee95b4ea969c76e4f60d2212e227c1e55fabe658602f7409f4b07a1c0122b",
+    "053DE-057FA": "18c9c6a604b4d7fb3cdf973a4bc739dac957fe63be85d4ca6777a4d7a9debd9c",
+    "05934-05948": "5e4fff92c6530380d0df7105bcc994073e9bc07627104d108f1e29978982f039",
+    "059D8-059F0": "2444759f9eb204b847cfbec62392339add04cbc2e90372867dcf464464698193",
+    "05B18-05D3C": "9341d44b8b9392cede6df8bf4fcfa07e601e802321f34f381b9c88c627874203",
+    "1C000-1C01E": "b196af431ef0082721c733d69cfa5cd256124653c1e928d030346736d0d291f0",
+    "1C160-1C172": "55f8bb2f0484329bb0bd94317d5b3adba92b90cf07b8a91bac796d85d0a7df97",
+    "158F4-15938": "192deef49df074a89feefa094dac58be56be7a84af590ed096d9c0fe9904ae42",
+    "0B006-0B09C": "b124e2be8b1f24389aaaacac444a2f000d271419849dc6007de1f6131056bb2d",
+    "0B9F2-0BA26": "7884f2cd8f5a7528340cf4701aa2353344b572dc18e6822fe992ce46b8cb52c3",
+    "0C39E-0C3F4": "e78802e03d2228e8ae1b72b8e3a71cb579b18dc68a1e7eaf28296c03e4cddc93",
+    "045B4-045D2": "3b62765971c767f069ae2bda245001b5ed1012c51528076ef25e6bdeba31147d",
+    "10210-10212": "d90eaf2f84f97cdfdbbedf22a3c25ec728edbedbf3cf3e772625516fd67d1435",
+    "1021E-10226": "9eadb006fc953af73a17d10a0fec393999d22a298f14fd8d27f8191f6642f081",
+    "102AC-102AE": "4a2a7b898f79e4e459b8bb00c50430a11d5936ad43ee9c14660a267789f7be23",
+    "10116-10117": "9d277175737fb50041e75f641acf94d10df9b9721db8fffe874ab57f8ffb062e",
+    "10189-1018A": "c555eab45d08845ae9f10d452a99bfcb06f74a50b988fe7e48dd323789b88ee3",
+    "1004E-1004F": "76be8b528d0075f7aae98d6fa57a6d3c83ae480a8469e668d7b0af968995ac71",
+    "10149-1014A": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+    "10D87-10DB9": "c4612d488c8b730aecd874b92924f9b8f4ecb8f3e78689adfbd94e2f9452c7fc"
+  }
+}

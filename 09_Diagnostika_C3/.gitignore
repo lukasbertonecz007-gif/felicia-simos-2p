@@ -1,0 +1,8 @@
+build/
+balicek/
+Zaznamy/
+Zalohy_ESP/
+*.zip
+!FeliciaLog-C3.zip
+__pycache__/
+*.pyc

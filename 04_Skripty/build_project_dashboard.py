@@ -38,8 +38,21 @@ def evidence_links(evidence):
 
 def read_data():
     raw = json.loads((SOURCE / "inventar_kalibraci.json").read_text(encoding="utf-8"))
+    with (SOURCE.parent / "RE_2026-12-15/winols_16.csv").open(encoding="utf-8-sig", newline="") as stream:
+        tips = {r["table"]:r for r in csv.DictReader(stream, delimiter=";")}
+    if len(tips) != 16 or set(tips) - {row["offset"] for row in raw["inventory"]}:
+        raise ValueError("Check WinOLS cross-references against the current inventory")
     maps = []
     for row in sorted(raw["inventory"], key=lambda entry: int(entry["offset"], 16)):
+        selection = row.get("selection_and_corrections", "")
+        if isinstance(selection, dict):
+            selection = f'{selection["variant"]} → {selection["destination"]}'
+        tip = tips.get(row["offset"])
+        match = ""
+        if tip:
+            match = f'{tip["tip"]} · {tip["classification"]}'
+            if tip["delta_bytes"] != "0":
+                match += f' · +{tip["delta_bytes"]} B od {tip["start"]}'
         maps.append({
             "offset": row["offset"],
             "status": STATES[row["status"]],
@@ -48,6 +61,10 @@ def read_data():
             "encoding": row.get("encoding", ""),
             "lookupMode": row.get("lookup_mode", ""),
             "axes": row.get("axis_units") or row.get("axes", ""),
+            "axisOffsets": row.get("axes", ""),
+            "calls": row.get("calls", ""),
+            "tip": match,
+            "selection": selection,
             "formula": row.get("unit_and_formula", ""),
             "missing": row.get("missing", ""),
             "evidence": evidence_links(row.get("evidence", [])),
@@ -106,7 +123,7 @@ def write_image(data):
     label(826, 281, str(partial), 41, "amber", True)
     label(827, 332, "částečně podložených adres", 19, "muted")
     label(826, 401, str(data["gaps"]), 41, bold=True)
-    label(827, 451, "nepřiřazených úseků mimo inventář", 19, "muted")
+    label(827, 451, "nepřiřazených nenulových úseků", 19, "muted")
 
     for index, item in enumerate(maps):
         row, column = divmod(index, columns)

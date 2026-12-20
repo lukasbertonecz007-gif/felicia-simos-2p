@@ -1,0 +1,337 @@
+{
+  "sha256": {
+    "own_5WP4326": "67baa02cfbe5416d2473581156769a3996ffba78fbd8342ed33129a7c96a6d06",
+    "OK4326": "c852f0d413a6c8b5bdb2dda33b7c1fd7010ce78a486fbec67e8ca70bec179fa7",
+    "AC4329": "5016ee83ee804a98d2bba5feab3d0c9e0c6f65e5fae411e61bfeb1291b278056",
+    "TUN_5WP4352": "268ff44e09c289ed3a6f39ba6a553b568f96aef7ebbee24053702d86d609b762"
+  },
+  "decoder": {
+    "source": "https://github.com/rusefi/rusefi/blob/0251c4f1d526c3b0e563c34a334526a2767a9158/firmware/controllers/trigger/decoders/trigger_vw.cpp#L12-L25",
+    "internal_rising_deg": [
+      133,
+      180,
+      313
+    ],
+    "gap_deg": [
+      180,
+      47,
+      133
+    ],
+    "ratios": [
+      1.3533834586466165,
+      0.2611111111111111,
+      2.8297872340425534
+    ],
+    "sync_deg": 313,
+    "tdc_distance": 227,
+    "split_tdc_deg": 180,
+    "simple_tdc_deg": 0,
+    "global_offset_assumed": 0
+  },
+  "sources": {
+    "rusEFI": {
+      "coordinates": [
+        133,
+        177,
+        180,
+        183,
+        313,
+        360
+      ],
+      "span": 180,
+      "simple_width": 47.0,
+      "split_width": 50.0,
+      "rise_separation": 6.0,
+      "split_offsets_if_simple_at_tdc": [
+        -3.0,
+        0.0,
+        3.0
+      ],
+      "stress_px": 0,
+      "stress_bounds": null,
+      "url": "https://github.com/rusefi/rusefi/blob/0251c4f1d526c3b0e563c34a334526a2767a9158/firmware/controllers/trigger/decoders/trigger_vw.cpp#L12-L25",
+      "unit": "deg",
+      "runs": [
+        {
+          "scale": 10,
+          "initial_D": 2700,
+          "next_D": 1800,
+          "accepted_normal": 6,
+          "accepted_inverted": 0
+        },
+        {
+          "scale": 20,
+          "initial_D": 5400,
+          "next_D": 3600,
+          "accepted_normal": 6,
+          "accepted_inverted": 0
+        },
+        {
+          "scale": 50,
+          "initial_D": 13500,
+          "next_D": 9000,
+          "accepted_normal": 6,
+          "accepted_inverted": 0
+        },
+        {
+          "scale": 100,
+          "initial_D": 27000,
+          "next_D": 18000,
+          "accepted_normal": 6,
+          "accepted_inverted": 0
+        }
+      ],
+      "conditional_angles_after_start_deg": {
+        "-6": {
+          "rising": [
+            -6,
+            171.0,
+            177.0
+          ],
+          "level_at_start": "HIGH",
+          "level_at_photo": "HIGH"
+        },
+        "0": {
+          "rising": [
+            0,
+            177.0,
+            183.0
+          ],
+          "level_at_start": "edge",
+          "level_at_photo": "HIGH"
+        },
+        "1": {
+          "rising": [
+            1,
+            178.0,
+            184.0
+          ],
+          "level_at_start": "LOW",
+          "level_at_photo": "HIGH"
+        },
+        "5": {
+          "rising": [
+            5,
+            182.0,
+            188.0
+          ],
+          "level_at_start": "LOW",
+          "level_at_photo": "HIGH"
+        }
+      }
+    },
+    "MaxxECU": {
+      "coordinates": [
+        248.5,
+        320.5,
+        327.5,
+        331.5,
+        562,
+        643.5
+      ],
+      "span": 313.5,
+      "simple_width": 46.79425837320574,
+      "split_width": 47.655502392344495,
+      "rise_separation": 6.315789473684211,
+      "split_offsets_if_simple_at_tdc": [
+        -5.454545454545454,
+        -1.4354066985645932,
+        0.861244019138756
+      ],
+      "stress_px": 1,
+      "stress_bounds": [
+        [
+          -7.800963081861958,
+          -3.1378763866877972
+        ],
+        [
+          -3.756019261637239,
+          0.8557844690966719
+        ],
+        [
+          -1.4446227929373996,
+          3.1378763866877972
+        ]
+      ],
+      "url": "https://www.maxxecu.se/webhelp/images/clip2194.png",
+      "unit": "px",
+      "runs": [
+        {
+          "scale": 10,
+          "initial_D": 4950,
+          "next_D": 3135,
+          "accepted_normal": 6,
+          "accepted_inverted": 0
+        },
+        {
+          "scale": 20,
+          "initial_D": 9900,
+          "next_D": 6270,
+          "accepted_normal": 6,
+          "accepted_inverted": 0
+        },
+        {
+          "scale": 50,
+          "initial_D": 24750,
+          "next_D": 15675,
+          "accepted_normal": 6,
+          "accepted_inverted": 0
+        },
+        {
+          "scale": 100,
+          "initial_D": 49500,
+          "next_D": 31350,
+          "accepted_normal": 6,
+          "accepted_inverted": 0
+        }
+      ],
+      "conditional_angles_after_start_deg": {
+        "-6": {
+          "rising": [
+            -6,
+            168.54545454545453,
+            174.86124401913875
+          ],
+          "level_at_start": "HIGH",
+          "level_at_photo": "HIGH"
+        },
+        "0": {
+          "rising": [
+            0,
+            174.54545454545453,
+            180.86124401913875
+          ],
+          "level_at_start": "edge",
+          "level_at_photo": "HIGH"
+        },
+        "1": {
+          "rising": [
+            1,
+            175.54545454545453,
+            181.86124401913875
+          ],
+          "level_at_start": "LOW",
+          "level_at_photo": "HIGH"
+        },
+        "5": {
+          "rising": [
+            5,
+            179.54545454545453,
+            185.86124401913875
+          ],
+          "level_at_start": "LOW",
+          "level_at_photo": "HIGH"
+        }
+      }
+    },
+    "2008": {
+      "coordinates": [
+        349.0,
+        427.5,
+        435.5,
+        440.5,
+        694.5,
+        784.5
+      ],
+      "span": 345.5,
+      "simple_width": 46.888567293777136,
+      "split_width": 47.67004341534009,
+      "rise_separation": 6.772793053545586,
+      "split_offsets_if_simple_at_tdc": [
+        -5.991316931982634,
+        -1.8234442836468885,
+        0.7814761215629522
+      ],
+      "stress_px": 1,
+      "stress_bounds": [
+        [
+          -8.12227074235808,
+          -3.884892086330935
+        ],
+        [
+          -3.930131004366812,
+          0.2589928057553957
+        ],
+        [
+          -1.3100436681222707,
+          2.8489208633093526
+        ]
+      ],
+      "url": "https://www.combustion-engines.eu/pdf-117280-46474?filename=Computerized-diagnostic-f.pdf#page=3",
+      "unit": "px",
+      "runs": [
+        {
+          "scale": 10,
+          "initial_D": 5850,
+          "next_D": 3455,
+          "accepted_normal": 6,
+          "accepted_inverted": 0
+        },
+        {
+          "scale": 20,
+          "initial_D": 11700,
+          "next_D": 6910,
+          "accepted_normal": 6,
+          "accepted_inverted": 0
+        },
+        {
+          "scale": 50,
+          "initial_D": 29250,
+          "next_D": 17275,
+          "accepted_normal": 6,
+          "accepted_inverted": 0
+        },
+        {
+          "scale": 100,
+          "initial_D": 58500,
+          "next_D": 34550,
+          "accepted_normal": 6,
+          "accepted_inverted": 0
+        }
+      ],
+      "conditional_angles_after_start_deg": {
+        "-6": {
+          "rising": [
+            -6,
+            168.00868306801738,
+            174.78147612156295
+          ],
+          "level_at_start": "HIGH",
+          "level_at_photo": "HIGH"
+        },
+        "0": {
+          "rising": [
+            0,
+            174.00868306801738,
+            180.78147612156295
+          ],
+          "level_at_start": "edge",
+          "level_at_photo": "HIGH"
+        },
+        "1": {
+          "rising": [
+            1,
+            175.00868306801738,
+            181.78147612156295
+          ],
+          "level_at_start": "LOW",
+          "level_at_photo": "HIGH"
+        },
+        "5": {
+          "rising": [
+            5,
+            179.00868306801738,
+            185.78147612156295
+          ],
+          "level_at_start": "LOW",
+          "level_at_photo": "HIGH"
+        }
+      }
+    }
+  },
+  "observed_vehicle_angle_deg": null,
+  "sign": "negative before TDC, positive after TDC",
+  "scope": "Only the rusEFI model has a declared TDC. The two traces are aligned by assumption.",
+  "synthetic_acquisition_tests": 576,
+  "nominal_end_shift_measured_on_136M": false
+}

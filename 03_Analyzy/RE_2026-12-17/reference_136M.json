@@ -1,0 +1,50 @@
+{
+  "sha256": {
+    "own_5WP4326": "67baa02cfbe5416d2473581156769a3996ffba78fbd8342ed33129a7c96a6d06",
+    "OK4326": "c852f0d413a6c8b5bdb2dda33b7c1fd7010ce78a486fbec67e8ca70bec179fa7",
+    "AC4329": "5016ee83ee804a98d2bba5feab3d0c9e0c6f65e5fae411e61bfeb1291b278056",
+    "TUN_5WP4352": "268ff44e09c289ed3a6f39ba6a553b568f96aef7ebbee24053702d86d609b762"
+  },
+  "spans": {
+    "0051A-00687": "d6de45c8e17336b3ddbdd9887764e3b6b51409d1622bce90ffb634a1189680fa",
+    "006D6-00C01": "ea984762550715e99314b2b72dcdc13fa95b40c1428f3e41e533d15501887866",
+    "02CC0-02D19": "10f6420745be9a578e49f2c6cec673802073cdf7c6237af400e664fad3d40673"
+  },
+  "conditions_tested": 2910,
+  "accepted": 505,
+  "synthetic_cases": [
+    {
+      "intervals": [
+        440,
+        24,
+        16
+      ],
+      "D": 1800,
+      "P": 480,
+      "gap": 1320,
+      "FD6E": 36,
+      "instructions": 122,
+      "residual_T1": 0
+    },
+    {
+      "intervals": [
+        500,
+        24,
+        16
+      ],
+      "D": 1800,
+      "P": 540,
+      "gap": 1320,
+      "FD6E": 36,
+      "instructions": 122,
+      "residual_T1": -60
+    }
+  ],
+  "relative_test": {
+    "command": 173,
+    "D": 1875,
+    "delay": 304,
+    "degrees_after_anchor_if_D_half_turn": 29.184
+  },
+  "absolute_reference_136M": null
+}

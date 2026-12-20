@@ -1,0 +1,1291 @@
+{
+  "source_digests": {
+    "screenshot": "a8f5a0a1f46cf358520d4c62cf9dc61d0e61ce6ed0220a784428f9464df88cea",
+    "ecuconnections_95112_html": "3761b10ca80029c6d55557dbae52a95f36bc1655f3aa563eead202d3e4e108a1"
+  },
+  "rom_sha256": {
+    "own_5WP4326": "67BAA02CFBE5416D2473581156769A3996FFBA78FBD8342ED33129A7C96A6D06",
+    "OK4326": "C852F0D413A6C8B5BDB2DDA33B7C1FD7010CE78A486FBEC67E8CA70BEC179FA7",
+    "AC4329": "5016EE83EE804A98D2BBA5FEAB3D0C9E0C6F65E5FAE411E61BFEB1291B278056",
+    "TUN_5WP4352": "268FF44E09C289ED3A6F39BA6A553B568F96AEF7EBBEE24053702D86D609B762"
+  },
+  "byte_sums_mod_65536": {
+    "own_5WP4326": "EEF6",
+    "OK4326": "83F2",
+    "AC4329": "3C55",
+    "TUN_5WP4352": "4275"
+  },
+  "screenshot": [
+    {
+      "tip": "1060C",
+      "statistical_bits": 8,
+      "classification": "hlavička osy",
+      "start": "1060C",
+      "delta_bytes": 0,
+      "table": "10C60",
+      "dimensions": "8×8",
+      "encoding": "u8",
+      "axes": "1060C, 109BC",
+      "calls": "156D8",
+      "subject": "Teplotně-časová váha E2C9 v zapalovacím režimu 2.",
+      "evidence": [
+        {
+          "pc": "156D8",
+          "raw": "e6fc600cda01dec3",
+          "present_in": [
+            "own_5WP4326",
+            "OK4326",
+            "AC4329",
+            "TUN_5WP4352"
+          ]
+        }
+      ]
+    },
+    {
+      "tip": "10792",
+      "statistical_bits": 16,
+      "classification": "uzel osy",
+      "start": "10790",
+      "delta_bytes": 2,
+      "table": "1100E",
+      "dimensions": "4×4",
+      "encoding": "u8",
+      "axes": "10790, 10AA8",
+      "calls": "04796",
+      "subject": "Počáteční čitatel polohy vstřiku při roztáčení.",
+      "evidence": [
+        {
+          "pc": "04796",
+          "raw": "e6fc0e10da01dec3",
+          "present_in": [
+            "own_5WP4326",
+            "OK4326",
+            "AC4329",
+            "TUN_5WP4352"
+          ]
+        }
+      ]
+    },
+    {
+      "tip": "10FCE",
+      "statistical_bits": 8,
+      "classification": "začátek dat",
+      "start": "10FCE",
+      "delta_bytes": 0,
+      "table": "10FCE",
+      "dimensions": "8×8",
+      "encoding": "u8",
+      "axes": "1077E, 10787",
+      "calls": "087CA",
+      "subject": "Horní mez předvzorkovaného povelu R6 ve zvolené korekční větvi zážehu.",
+      "evidence": [
+        {
+          "pc": "087CA",
+          "raw": "e6fcce0fda014ac5",
+          "present_in": [
+            "own_5WP4326",
+            "OK4326",
+            "AC4329",
+            "TUN_5WP4352"
+          ]
+        }
+      ]
+    },
+    {
+      "tip": "11072",
+      "statistical_bits": 8,
+      "classification": "začátek dat",
+      "start": "11072",
+      "delta_bytes": 0,
+      "table": "11072",
+      "dimensions": "8×8",
+      "encoding": "u8",
+      "axes": "107CF, 107D8",
+      "calls": "04C98, 04CC2",
+      "subject": "Tlakově-otáčkový příspěvek do E0FA a z něj do násobitele dávky.",
+      "evidence": [
+        {
+          "pc": "04C98",
+          "raw": "e6fc7210da01dec3",
+          "present_in": [
+            "own_5WP4326",
+            "OK4326",
+            "AC4329",
+            "TUN_5WP4352"
+          ]
+        },
+        {
+          "pc": "04CC2",
+          "raw": "e6fc7210da01dec3",
+          "present_in": [
+            "own_5WP4326",
+            "OK4326",
+            "AC4329",
+            "TUN_5WP4352"
+          ]
+        }
+      ]
+    },
+    {
+      "tip": "111BA",
+      "statistical_bits": 8,
+      "classification": "začátek dat",
+      "start": "111BA",
+      "delta_bytes": 0,
+      "table": "111BA",
+      "dimensions": "16×16",
+      "encoding": "u8",
+      "axes": "10AF6, 1081D",
+      "calls": "04260",
+      "subject": "Základ fázového výpočtu přes E2C4, E2C5 a sloty do CC4/CC5.",
+      "evidence": [
+        {
+          "pc": "04260",
+          "raw": "e6fcba11da01dec3",
+          "present_in": [
+            "own_5WP4326",
+            "OK4326",
+            "AC4329",
+            "TUN_5WP4352"
+          ]
+        }
+      ]
+    },
+    {
+      "tip": "11312",
+      "statistical_bits": 16,
+      "classification": "uvnitř dat",
+      "start": "1130A",
+      "delta_bytes": 8,
+      "table": "1130A",
+      "dimensions": "7×8",
+      "encoding": "u8",
+      "axes": "10840, 10848",
+      "calls": "0653E",
+      "subject": "Základní požadavek odvětrání E2B9 a vstup do brány korekce dávky.",
+      "evidence": [
+        {
+          "pc": "0653E",
+          "raw": "e6fc0a13da01dec3",
+          "present_in": [
+            "own_5WP4326",
+            "OK4326",
+            "AC4329",
+            "TUN_5WP4352"
+          ]
+        }
+      ]
+    },
+    {
+      "tip": "1134A",
+      "statistical_bits": 8,
+      "classification": "uvnitř dat",
+      "start": "11342",
+      "delta_bytes": 8,
+      "table": "11342",
+      "dimensions": "7×8",
+      "encoding": "u8",
+      "axes": "10840, 10848",
+      "calls": "06162",
+      "subject": "Limit E2BA pro porovnání s aktuálním požadavkem odvětrání.",
+      "evidence": [
+        {
+          "pc": "06162",
+          "raw": "e6fc4213da01dec3",
+          "present_in": [
+            "own_5WP4326",
+            "OK4326",
+            "AC4329",
+            "TUN_5WP4352"
+          ]
+        }
+      ]
+    },
+    {
+      "tip": "11448",
+      "statistical_bits": 16,
+      "classification": "začátek dat",
+      "start": "11448",
+      "delta_bytes": 0,
+      "table": "11448",
+      "dimensions": "8×8",
+      "encoding": "u8",
+      "axes": "108A8, 108B1",
+      "calls": "04524",
+      "subject": "Tlakový člen násobitele dávky",
+      "evidence": [
+        {
+          "pc": "04524",
+          "raw": "e6fc4814da01dec3",
+          "present_in": [
+            "OK4326",
+            "AC4329",
+            "TUN_5WP4352"
+          ]
+        }
+      ]
+    },
+    {
+      "tip": "114D4",
+      "statistical_bits": 16,
+      "classification": "začátek dat",
+      "start": "114D4",
+      "delta_bytes": 0,
+      "table": "114D4",
+      "dimensions": "8×8",
+      "encoding": "u8",
+      "axes": "10B58, 108C3",
+      "calls": "04168",
+      "subject": "Dvourozměrná pomocná korekce E122 pro teplotní člen vstřiku.",
+      "evidence": [
+        {
+          "pc": "04168",
+          "raw": "e6fcd414da01dec3",
+          "present_in": [
+            "own_5WP4326",
+            "OK4326",
+            "AC4329",
+            "TUN_5WP4352"
+          ]
+        }
+      ]
+    },
+    {
+      "tip": "117F2",
+      "statistical_bits": 16,
+      "classification": "uvnitř dat",
+      "start": "117F0",
+      "delta_bytes": 2,
+      "table": "117F0",
+      "dimensions": "8×8",
+      "encoding": "u8",
+      "axes": "10BA4, 10914",
+      "calls": "0BCD4",
+      "subject": "Záporný skok živého lambda členu E130 při přechodu stavu sondy.",
+      "evidence": [
+        {
+          "pc": "0BCD4",
+          "raw": "e6fcf017da01dec3",
+          "present_in": [
+            "own_5WP4326",
+            "OK4326",
+            "AC4329",
+            "TUN_5WP4352"
+          ]
+        }
+      ]
+    },
+    {
+      "tip": "11880",
+      "statistical_bits": 8,
+      "classification": "uvnitř dat",
+      "start": "11870",
+      "delta_bytes": 16,
+      "table": "11870",
+      "dimensions": "8×8",
+      "encoding": "u8",
+      "axes": "10BA4, 10914",
+      "calls": "0BC82, 0BC94",
+      "subject": "Záporný krok živého lambda členu E130 pro shodný stav sondy 1/1.",
+      "evidence": [
+        {
+          "pc": "0BC82",
+          "raw": "e6fc7018da01dec3",
+          "present_in": [
+            "own_5WP4326",
+            "OK4326",
+            "AC4329",
+            "TUN_5WP4352"
+          ]
+        },
+        {
+          "pc": "0BC94",
+          "raw": "e6fc7018da01dec3",
+          "present_in": [
+            "own_5WP4326",
+            "OK4326",
+            "AC4329",
+            "TUN_5WP4352"
+          ]
+        }
+      ]
+    },
+    {
+      "tip": "118C0",
+      "statistical_bits": 8,
+      "classification": "uvnitř dat",
+      "start": "118B0",
+      "delta_bytes": 16,
+      "table": "118B0",
+      "dimensions": "8×8",
+      "encoding": "u8",
+      "axes": "10BA4, 10914",
+      "calls": "0BCF4, 0BD06",
+      "subject": "Kladný krok živého lambda členu E130 pro shodný stav sondy 0/0.",
+      "evidence": [
+        {
+          "pc": "0BCF4",
+          "raw": "e6fcb018da01dec3",
+          "present_in": [
+            "own_5WP4326",
+            "OK4326",
+            "AC4329",
+            "TUN_5WP4352"
+          ]
+        },
+        {
+          "pc": "0BD06",
+          "raw": "e6fcb018da01dec3",
+          "present_in": [
+            "own_5WP4326",
+            "OK4326",
+            "AC4329",
+            "TUN_5WP4352"
+          ]
+        }
+      ]
+    },
+    {
+      "tip": "11A88",
+      "statistical_bits": 16,
+      "classification": "začátek dat",
+      "start": "11A88",
+      "delta_bytes": 0,
+      "table": "11A88",
+      "dimensions": "8×8",
+      "encoding": "u8",
+      "axes": "1097A, 10983",
+      "calls": "1595A",
+      "subject": "Hodnota E2CA pro výběr znaménkové větve a váhy korekce fáze E2CC.",
+      "evidence": [
+        {
+          "pc": "1595A",
+          "raw": "e6fc881ada01dec3",
+          "present_in": [
+            "own_5WP4326",
+            "OK4326",
+            "AC4329",
+            "TUN_5WP4352"
+          ]
+        }
+      ]
+    },
+    {
+      "tip": "11EAC",
+      "statistical_bits": 16,
+      "classification": "začátek dat",
+      "start": "11EAC",
+      "delta_bytes": 0,
+      "table": "11EAC",
+      "dimensions": "16×16",
+      "encoding": "u16le",
+      "axes": "1099A, 107A1",
+      "calls": "041D4",
+      "subject": "Základ vstřiku",
+      "evidence": [
+        {
+          "pc": "041D4",
+          "raw": "e6fcac1eda012cc4",
+          "present_in": [
+            "own_5WP4326",
+            "OK4326",
+            "AC4329",
+            "TUN_5WP4352"
+          ]
+        }
+      ]
+    },
+    {
+      "tip": "120AC",
+      "statistical_bits": 16,
+      "classification": "začátek dat",
+      "start": "120AC",
+      "delta_bytes": 0,
+      "table": "120AC",
+      "dimensions": "10×8",
+      "encoding": "u16le",
+      "axes": "107BB, 10AC0",
+      "calls": "04BAE",
+      "subject": "Primární člen historie pro E0F2 přičítaný do čitatele s bází 2048.",
+      "evidence": [
+        {
+          "pc": "04BAE",
+          "raw": "e6fcac20da012cc4",
+          "present_in": [
+            "own_5WP4326",
+            "OK4326",
+            "AC4329",
+            "TUN_5WP4352"
+          ]
+        }
+      ]
+    },
+    {
+      "tip": "121D8",
+      "statistical_bits": 16,
+      "classification": "začátek dat",
+      "start": "121D8",
+      "delta_bytes": 0,
+      "table": "121D8",
+      "dimensions": "16×16",
+      "encoding": "u16le",
+      "axes": "1099A, 107F2",
+      "calls": "04DE6",
+      "subject": "Základový stav přechodové korekce. Buňka upraví E106 a změna mezi dvěma výpočty vytvoří E102.",
+      "evidence": [
+        {
+          "pc": "04DE6",
+          "raw": "e6fcd821da012cc4",
+          "present_in": [
+            "own_5WP4326",
+            "OK4326",
+            "AC4329",
+            "TUN_5WP4352"
+          ]
+        }
+      ]
+    }
+  ],
+  "other_forum_readers": {
+    "10E64": [
+      {
+        "pc": "08F50",
+        "raw": "e6fc640eda01a8c3",
+        "present_in": [
+          "own_5WP4326",
+          "OK4326",
+          "AC4329",
+          "TUN_5WP4352"
+        ]
+      }
+    ],
+    "111A2": [
+      {
+        "pc": "04FA0",
+        "raw": "e6fca211da01a8c3",
+        "present_in": [
+          "own_5WP4326",
+          "OK4326",
+          "AC4329",
+          "TUN_5WP4352"
+        ]
+      }
+    ],
+    "111AA": [
+      {
+        "pc": "0504A",
+        "raw": "e6fcaa11da01a8c3",
+        "present_in": [
+          "own_5WP4326",
+          "OK4326",
+          "AC4329",
+          "TUN_5WP4352"
+        ]
+      }
+    ],
+    "111B2": [
+      {
+        "pc": "04E92",
+        "raw": "e6fcb211da01a8c3",
+        "present_in": [
+          "own_5WP4326",
+          "OK4326",
+          "AC4329",
+          "TUN_5WP4352"
+        ]
+      },
+      {
+        "pc": "04EBC",
+        "raw": "e6fcb211da01a8c3",
+        "present_in": [
+          "own_5WP4326",
+          "OK4326",
+          "AC4329",
+          "TUN_5WP4352"
+        ]
+      }
+    ]
+  },
+  "headers": {
+    "008": {
+      "base": "18332",
+      "length": 32,
+      "header_path": "1972E",
+      "value_path": "19BF2",
+      "fields": [
+        {
+          "type": "80",
+          "parameter": 32,
+          "count": 0,
+          "data": [],
+          "descriptor": "18335"
+        },
+        {
+          "type": "80",
+          "parameter": 32,
+          "count": 0,
+          "data": [],
+          "descriptor": "18338"
+        },
+        {
+          "type": "93",
+          "parameter": 50,
+          "count": 17,
+          "data": [
+            0,
+            6,
+            13,
+            19,
+            25,
+            31,
+            38,
+            44,
+            50,
+            56,
+            63,
+            69,
+            75,
+            81,
+            88,
+            94,
+            100
+          ],
+          "descriptor": "1833B"
+        },
+        {
+          "type": "96",
+          "parameter": 0,
+          "count": 0,
+          "data": [],
+          "descriptor": "1834F"
+        }
+      ]
+    },
+    "009": {
+      "base": "18352",
+      "length": 49,
+      "header_path": "1971A",
+      "value_path": "19BC8",
+      "fields": [
+        {
+          "type": "93",
+          "parameter": 50,
+          "count": 17,
+          "data": [
+            0,
+            6,
+            13,
+            19,
+            25,
+            31,
+            38,
+            44,
+            50,
+            56,
+            63,
+            69,
+            75,
+            81,
+            88,
+            94,
+            100
+          ],
+          "descriptor": "18355"
+        },
+        {
+          "type": "88",
+          "parameter": 15,
+          "count": 0,
+          "data": [],
+          "descriptor": "18369"
+        },
+        {
+          "type": "8C",
+          "parameter": 48,
+          "count": 17,
+          "data": [
+            0,
+            12,
+            24,
+            36,
+            48,
+            60,
+            72,
+            84,
+            96,
+            108,
+            120,
+            132,
+            144,
+            156,
+            168,
+            180,
+            192
+          ],
+          "descriptor": "1836C"
+        },
+        {
+          "type": "80",
+          "parameter": 32,
+          "count": 0,
+          "data": [],
+          "descriptor": "18380"
+        }
+      ]
+    },
+    "010": {
+      "base": "18383",
+      "length": 49,
+      "header_path": "19706",
+      "value_path": "19B9E",
+      "fields": [
+        {
+          "type": "93",
+          "parameter": 50,
+          "count": 17,
+          "data": [
+            0,
+            6,
+            13,
+            19,
+            25,
+            31,
+            38,
+            44,
+            50,
+            56,
+            63,
+            69,
+            75,
+            81,
+            88,
+            94,
+            100
+          ],
+          "descriptor": "18386"
+        },
+        {
+          "type": "85",
+          "parameter": 5,
+          "count": 0,
+          "data": [],
+          "descriptor": "1839A"
+        },
+        {
+          "type": "81",
+          "parameter": 100,
+          "count": 0,
+          "data": [],
+          "descriptor": "1839D"
+        },
+        {
+          "type": "93",
+          "parameter": 50,
+          "count": 17,
+          "data": [
+            0,
+            6,
+            13,
+            19,
+            25,
+            31,
+            38,
+            44,
+            50,
+            56,
+            63,
+            69,
+            75,
+            81,
+            88,
+            94,
+            100
+          ],
+          "descriptor": "183A0"
+        }
+      ]
+    },
+    "012": {
+      "base": "183C3",
+      "length": 32,
+      "header_path": "196E0",
+      "value_path": "19B2C",
+      "fields": [
+        {
+          "type": "80",
+          "parameter": 32,
+          "count": 0,
+          "data": [],
+          "descriptor": "183C6"
+        },
+        {
+          "type": "98",
+          "parameter": 217,
+          "count": 0,
+          "data": [],
+          "descriptor": "183C9"
+        },
+        {
+          "type": "93",
+          "parameter": 50,
+          "count": 17,
+          "data": [
+            0,
+            6,
+            13,
+            19,
+            25,
+            31,
+            38,
+            44,
+            50,
+            56,
+            63,
+            69,
+            75,
+            81,
+            88,
+            94,
+            100
+          ],
+          "descriptor": "183CC"
+        },
+        {
+          "type": "85",
+          "parameter": 5,
+          "count": 0,
+          "data": [],
+          "descriptor": "183E0"
+        }
+      ]
+    },
+    "015": {
+      "base": "18401",
+      "length": 15,
+      "header_path": "196AA",
+      "value_path": "19AC0",
+      "fields": [
+        {
+          "type": "80",
+          "parameter": 32,
+          "count": 0,
+          "data": [],
+          "descriptor": "18404"
+        },
+        {
+          "type": "98",
+          "parameter": 217,
+          "count": 0,
+          "data": [],
+          "descriptor": "18407"
+        },
+        {
+          "type": "97",
+          "parameter": 38,
+          "count": 0,
+          "data": [],
+          "descriptor": "1840A"
+        },
+        {
+          "type": "97",
+          "parameter": 38,
+          "count": 0,
+          "data": [],
+          "descriptor": "1840D"
+        }
+      ]
+    },
+    "016": {
+      "base": "18410",
+      "length": 15,
+      "header_path": "19698",
+      "value_path": "19A9C",
+      "fields": [
+        {
+          "type": "80",
+          "parameter": 32,
+          "count": 0,
+          "data": [],
+          "descriptor": "18413"
+        },
+        {
+          "type": "98",
+          "parameter": 217,
+          "count": 0,
+          "data": [],
+          "descriptor": "18416"
+        },
+        {
+          "type": "97",
+          "parameter": 38,
+          "count": 0,
+          "data": [],
+          "descriptor": "18419"
+        },
+        {
+          "type": "97",
+          "parameter": 38,
+          "count": 0,
+          "data": [],
+          "descriptor": "1841C"
+        }
+      ]
+    },
+    "018": {
+      "base": "1842E",
+      "length": 15,
+      "header_path": "19674",
+      "value_path": "19A2C",
+      "fields": [
+        {
+          "type": "80",
+          "parameter": 32,
+          "count": 0,
+          "data": [],
+          "descriptor": "18431"
+        },
+        {
+          "type": "98",
+          "parameter": 217,
+          "count": 0,
+          "data": [],
+          "descriptor": "18434"
+        },
+        {
+          "type": "97",
+          "parameter": 38,
+          "count": 0,
+          "data": [],
+          "descriptor": "18437"
+        },
+        {
+          "type": "8F",
+          "parameter": 38,
+          "count": 0,
+          "data": [],
+          "descriptor": "1843A"
+        }
+      ]
+    },
+    "099": {
+      "base": "184A8",
+      "length": 49,
+      "header_path": "19616",
+      "value_path": "1990C",
+      "fields": [
+        {
+          "type": "80",
+          "parameter": 32,
+          "count": 0,
+          "data": [],
+          "descriptor": "184AB"
+        },
+        {
+          "type": "8C",
+          "parameter": 48,
+          "count": 17,
+          "data": [
+            0,
+            12,
+            24,
+            36,
+            48,
+            60,
+            72,
+            84,
+            96,
+            108,
+            120,
+            132,
+            144,
+            156,
+            168,
+            180,
+            192
+          ],
+          "descriptor": "184AE"
+        },
+        {
+          "type": "93",
+          "parameter": 50,
+          "count": 17,
+          "data": [
+            0,
+            6,
+            13,
+            19,
+            25,
+            31,
+            38,
+            44,
+            50,
+            56,
+            63,
+            69,
+            75,
+            81,
+            88,
+            94,
+            100
+          ],
+          "descriptor": "184C2"
+        },
+        {
+          "type": "88",
+          "parameter": 255,
+          "count": 0,
+          "data": [],
+          "descriptor": "184D6"
+        }
+      ]
+    }
+  },
+  "forum_load_tips": {
+    "1833F": {
+      "group": 8,
+      "field": 3,
+      "first_knot": "1833E",
+      "source": "E0A8",
+      "load": "19C04",
+      "store": "19C0E"
+    },
+    "18359": {
+      "group": 9,
+      "field": 1,
+      "first_knot": "18358",
+      "source": "E0A8",
+      "load": "19BC8",
+      "store": "19BD2"
+    },
+    "1838A": {
+      "group": 10,
+      "field": 1,
+      "first_knot": "18389",
+      "source": "E2AE",
+      "load": "19B9E",
+      "store": "19BA2"
+    },
+    "183A4": {
+      "group": 10,
+      "field": 4,
+      "first_knot": "183A3",
+      "source": "E2AD",
+      "load": "19BBC",
+      "store": "19BC0"
+    },
+    "183D0": {
+      "group": 12,
+      "field": 3,
+      "first_knot": "183CF",
+      "source": "E2AE",
+      "load": "19B3C",
+      "store": "19B40"
+    },
+    "184C6": {
+      "group": 99,
+      "field": 3,
+      "first_knot": "184C5",
+      "source": "E2AE",
+      "load": "1991C",
+      "store": "19920"
+    }
+  },
+  "angle": {
+    "E2C5_to_018_field4": [
+      4,
+      4,
+      4,
+      5,
+      5,
+      5,
+      5,
+      6,
+      6,
+      6,
+      6,
+      7,
+      7,
+      7,
+      7,
+      8,
+      8,
+      8,
+      8,
+      9,
+      9,
+      9,
+      9,
+      10,
+      10,
+      10,
+      10,
+      11,
+      11,
+      11,
+      11,
+      12,
+      12,
+      12,
+      12,
+      13,
+      13,
+      13,
+      13,
+      14,
+      14,
+      14,
+      14,
+      15,
+      15,
+      15,
+      15,
+      16,
+      16,
+      16,
+      16,
+      17,
+      17,
+      17,
+      17,
+      18,
+      18,
+      18,
+      18,
+      19,
+      19,
+      19,
+      19,
+      20,
+      20,
+      20,
+      20,
+      21,
+      21,
+      21,
+      21,
+      22,
+      22,
+      22,
+      22,
+      23,
+      23,
+      23,
+      23,
+      24,
+      24,
+      24,
+      24,
+      25,
+      25,
+      25,
+      25,
+      26,
+      26,
+      26,
+      26,
+      27,
+      27,
+      27,
+      27,
+      28,
+      28,
+      28,
+      28,
+      29,
+      29,
+      29,
+      29,
+      30,
+      30,
+      30,
+      30,
+      31,
+      31,
+      31,
+      31,
+      32,
+      32,
+      32,
+      32,
+      33,
+      33,
+      33,
+      33,
+      34,
+      34,
+      34,
+      34,
+      35,
+      35,
+      35,
+      35,
+      36,
+      36,
+      36,
+      36,
+      37,
+      37,
+      37,
+      37,
+      38,
+      38,
+      38,
+      38,
+      39,
+      39,
+      39,
+      39,
+      40,
+      40,
+      40,
+      40,
+      41,
+      41,
+      41,
+      41,
+      42,
+      42,
+      42,
+      42,
+      43,
+      43,
+      43,
+      43,
+      44,
+      44,
+      44,
+      44,
+      45,
+      45,
+      45,
+      45,
+      46,
+      46,
+      46,
+      46,
+      47,
+      47,
+      47,
+      47,
+      48,
+      48,
+      48,
+      48,
+      49,
+      49,
+      49,
+      49,
+      50,
+      50,
+      50,
+      50,
+      51,
+      51,
+      51,
+      51,
+      52,
+      52,
+      52,
+      52,
+      53,
+      53,
+      53,
+      53,
+      54,
+      54,
+      54,
+      54,
+      55,
+      55,
+      55,
+      55,
+      56,
+      56,
+      56,
+      56,
+      57,
+      57,
+      57,
+      57,
+      58,
+      58,
+      58,
+      58,
+      59,
+      59,
+      59,
+      59,
+      60,
+      60,
+      60,
+      60,
+      61,
+      61,
+      61,
+      61,
+      62,
+      62,
+      62,
+      62,
+      63,
+      63,
+      63,
+      63,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64
+    ],
+    "conditional_examples": [
+      {
+        "rpm": 850,
+        "E253": 144,
+        "idle_base": 124,
+        "if_E2C5_equals_base": 35,
+        "AndrOBD_deg_x100": 1330,
+        "KLineKWP1281Lib_deg_x100": -3534
+      },
+      {
+        "rpm": 850,
+        "E253": 157,
+        "idle_base": 122,
+        "if_E2C5_equals_base": 34,
+        "AndrOBD_deg_x100": 1292,
+        "KLineKWP1281Lib_deg_x100": -3572
+      },
+      {
+        "rpm": 850,
+        "E253": 171,
+        "idle_base": 118,
+        "if_E2C5_equals_base": 33,
+        "AndrOBD_deg_x100": 1254,
+        "KLineKWP1281Lib_deg_x100": -3610
+      }
+    ],
+    "minus37_5_exact_decoder_hits": 0,
+    "physical_TDC_verified": false
+  },
+  "identical_spans_end_exclusive_sha256": {
+    "19540-19E12": "0ec2aac31e10bd7fdeaf97a71205e9cd2aae6162fa56375ee2f9e0b89a8ecc7d",
+    "18285-184E8": "339e95db30d5e811af2758860daea9a3a2391f1ad4faca2cbe096584f9c2ae5d",
+    "1A6F2-1A70A": "0e364ae3e52c14015ceede5def47f086fc101194df79db97959a868d6eb38fff",
+    "04244-04264": "e25a6cb7b9c524139e800487addf9ad59716225f96666e50048bc194cdec07f6",
+    "10FB6-10FBE": "94bf87f42d90facf03cac32ab1f86f9677e1ff4b8b112618bdb13b31c3a1d6b5",
+    "10AF6-10B18": "81db98993491c5e1e2e66b186f8f9cc0d7937e134bef33ae5557900473dbcebe",
+    "1081D-1082E": "d2ff3ca8867f27fcdaedae76263493570d2ee5cfe44126e182531ede6f349aae",
+    "111BA-112BA": "457270ab60bef4c9991fd8f08b5a6f0d37616ea60d95e4624119da80ca407d56"
+  }
+}

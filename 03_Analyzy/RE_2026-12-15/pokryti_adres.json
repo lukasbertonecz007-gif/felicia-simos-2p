@@ -1,0 +1,771 @@
+{
+  "rom_sha256": {
+    "own_5WP4326": "67BAA02CFBE5416D2473581156769A3996FFBA78FBD8342ED33129A7C96A6D06",
+    "OK4326": "C852F0D413A6C8B5BDB2DDA33B7C1FD7010CE78A486FBEC67E8CA70BEC179FA7",
+    "AC4329": "5016EE83EE804A98D2BBA5FEAB3D0C9E0C6F65E5FAE411E61BFEB1291B278056",
+    "TUN_5WP4352": "268FF44E09C289ED3A6F39BA6A553B568F96AEF7EBBEE24053702D86D609B762"
+  },
+  "direct_calls": {
+    "by_image": {
+      "own_5WP4326": {
+        "direct_calls_excluding_interpolation": 386,
+        "intact_pointer_and_call": {
+          "value": 204,
+          "axis": 180
+        }
+      },
+      "OK4326": {
+        "direct_calls_excluding_interpolation": 416,
+        "intact_pointer_and_call": {
+          "value": 220,
+          "axis": 196
+        }
+      },
+      "AC4329": {
+        "direct_calls_excluding_interpolation": 416,
+        "intact_pointer_and_call": {
+          "value": 220,
+          "axis": 196
+        }
+      },
+      "TUN_5WP4352": {
+        "direct_calls_excluding_interpolation": 416,
+        "intact_pointer_and_call": {
+          "value": 220,
+          "axis": 196
+        }
+      }
+    },
+    "pointer_distance_bytes": {
+      "axis_6": 3,
+      "axis_8": 180,
+      "axis_10": 1,
+      "axis_12": 10,
+      "axis_14": 2,
+      "value_4": 220
+    }
+  },
+  "lookup_code_sha256": "04b525e2fc4c04ee6726d6e9dd919962a0e9c0f86598a54cbb0caabe23183a74",
+  "axis_screen": {
+    "unique_referenced": 141,
+    "unique_used_by_rom_tables": 139,
+    "ram_axes": [
+      "10948",
+      "10959"
+    ],
+    "setup_without_matching_value_family": "0A3FA/106A2",
+    "unreferenced_candidates_only": {
+      "1066A": {
+        "width": 1,
+        "knots_if_axis": [
+          22,
+          31,
+          47,
+          63,
+          94,
+          125,
+          156,
+          188
+        ]
+      },
+      "1068A": {
+        "width": 1,
+        "knots_if_axis": [
+          31,
+          47,
+          63,
+          78,
+          94,
+          125,
+          156,
+          188
+        ]
+      },
+      "106B3": {
+        "width": 1,
+        "knots_if_axis": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "106B8": {
+        "width": 1,
+        "knots_if_axis": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "106C1": {
+        "width": 1,
+        "knots_if_axis": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "106D6": {
+        "width": 1,
+        "knots_if_axis": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "1070A": {
+        "width": 1,
+        "knots_if_axis": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "10723": {
+        "width": 1,
+        "knots_if_axis": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "1072C": {
+        "width": 1,
+        "knots_if_axis": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "10735": {
+        "width": 1,
+        "knots_if_axis": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "1073E": {
+        "width": 1,
+        "knots_if_axis": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "1088C": {
+        "width": 1,
+        "knots_if_axis": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "10893": {
+        "width": 1,
+        "knots_if_axis": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "10A2A": {
+        "width": 2,
+        "knots_if_axis": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "unique_axis_and_helper_pairs_tested_for_rom": 145,
+  "axis_samples_for_rom": 28315,
+  "table_address_cases_per_replay": 5207,
+  "declared_bytes": 5620,
+  "reached_bytes": 5614,
+  "within_objects_not_addressed": [
+    [
+      "10E45",
+      "10E4B"
+    ]
+  ],
+  "outside_objects": {
+    "10C48": {
+      "end_exclusive": "10C50",
+      "length": 8,
+      "zero": false
+    },
+    "10D2D": {
+      "end_exclusive": "10D31",
+      "length": 4,
+      "zero": false
+    },
+    "10D4D": {
+      "end_exclusive": "10D55",
+      "length": 8,
+      "zero": true
+    },
+    "10D79": {
+      "end_exclusive": "10D87",
+      "length": 14,
+      "zero": false
+    },
+    "10DE9": {
+      "end_exclusive": "10E2D",
+      "length": 68,
+      "zero": true
+    },
+    "10E94": {
+      "end_exclusive": "10F14",
+      "length": 128,
+      "zero": true
+    },
+    "10F5C": {
+      "end_exclusive": "10F68",
+      "length": 12,
+      "zero": false
+    },
+    "11420": {
+      "end_exclusive": "11444",
+      "length": 36,
+      "zero": true
+    },
+    "119D0": {
+      "end_exclusive": "11A10",
+      "length": 64,
+      "zero": true
+    },
+    "11B48": {
+      "end_exclusive": "11D88",
+      "length": 576,
+      "zero": true
+    },
+    "11DC8": {
+      "end_exclusive": "11DE0",
+      "length": 24,
+      "zero": false
+    },
+    "11DF8": {
+      "end_exclusive": "11E18",
+      "length": 32,
+      "zero": true
+    }
+  },
+  "aligned_dpp0_operands_or_constants": {
+    "10C48": [],
+    "10D2D": [],
+    "10D4D": [],
+    "10D79": [],
+    "10DE9": [
+      [
+        "169A2",
+        "e6fd100e",
+        "AC4329"
+      ],
+      [
+        "169A2",
+        "e6fd100e",
+        "OK4326"
+      ],
+      [
+        "169A2",
+        "e6fd100e",
+        "TUN_5WP4352"
+      ],
+      [
+        "169A2",
+        "e6fd100e",
+        "own_5WP4326"
+      ],
+      [
+        "16FC0",
+        "e6fc000e",
+        "AC4329"
+      ],
+      [
+        "16FC0",
+        "e6fc000e",
+        "OK4326"
+      ],
+      [
+        "16FC0",
+        "e6fc000e",
+        "TUN_5WP4352"
+      ],
+      [
+        "16FC0",
+        "e6fc000e",
+        "own_5WP4326"
+      ],
+      [
+        "1D35C",
+        "06fe020e",
+        "AC4329"
+      ],
+      [
+        "1D35C",
+        "06fe020e",
+        "OK4326"
+      ],
+      [
+        "1D35C",
+        "06fe020e",
+        "TUN_5WP4352"
+      ],
+      [
+        "1D35C",
+        "06fe020e",
+        "own_5WP4326"
+      ],
+      [
+        "1E7A0",
+        "06fd020e",
+        "AC4329"
+      ],
+      [
+        "1E7A0",
+        "06fd020e",
+        "OK4326"
+      ],
+      [
+        "1E7A0",
+        "06fd020e",
+        "TUN_5WP4352"
+      ],
+      [
+        "1E7A0",
+        "06fd020e",
+        "own_5WP4326"
+      ]
+    ],
+    "10E94": [
+      [
+        "00D6A",
+        "e6f1bc0e",
+        "AC4329"
+      ],
+      [
+        "00D6A",
+        "e6f1bc0e",
+        "OK4326"
+      ],
+      [
+        "00D6A",
+        "e6f1bc0e",
+        "TUN_5WP4352"
+      ],
+      [
+        "00D6A",
+        "e6f1bc0e",
+        "own_5WP4326"
+      ]
+    ],
+    "10F5C": [],
+    "11420": [],
+    "119D0": [
+      [
+        "01248",
+        "e6f1f019",
+        "AC4329"
+      ],
+      [
+        "01248",
+        "e6f1f019",
+        "OK4326"
+      ],
+      [
+        "01248",
+        "e6f1f019",
+        "TUN_5WP4352"
+      ],
+      [
+        "01248",
+        "e6f1f019",
+        "own_5WP4326"
+      ],
+      [
+        "01448",
+        "e6f0ee19",
+        "AC4329"
+      ],
+      [
+        "01448",
+        "e6f0ee19",
+        "OK4326"
+      ],
+      [
+        "01448",
+        "e6f0ee19",
+        "TUN_5WP4352"
+      ],
+      [
+        "01448",
+        "e6f0ee19",
+        "own_5WP4326"
+      ],
+      [
+        "017E2",
+        "e6f1f019",
+        "AC4329"
+      ],
+      [
+        "017E2",
+        "e6f1f019",
+        "OK4326"
+      ],
+      [
+        "017E2",
+        "e6f1f019",
+        "TUN_5WP4352"
+      ],
+      [
+        "017E2",
+        "e6f1f019",
+        "own_5WP4326"
+      ],
+      [
+        "019E6",
+        "e6f0ee19",
+        "AC4329"
+      ],
+      [
+        "019E6",
+        "e6f0ee19",
+        "OK4326"
+      ],
+      [
+        "019E6",
+        "e6f0ee19",
+        "TUN_5WP4352"
+      ],
+      [
+        "019E6",
+        "e6f0ee19",
+        "own_5WP4326"
+      ],
+      [
+        "1F830",
+        "4200001a",
+        "AC4329"
+      ],
+      [
+        "1F830",
+        "4200001a",
+        "OK4326"
+      ],
+      [
+        "1F830",
+        "4200001a",
+        "TUN_5WP4352"
+      ],
+      [
+        "1F830",
+        "4200001a",
+        "own_5WP4326"
+      ]
+    ],
+    "11B48": [
+      [
+        "01414",
+        "e6f1d01b",
+        "AC4329"
+      ],
+      [
+        "01414",
+        "e6f1d01b",
+        "OK4326"
+      ],
+      [
+        "01414",
+        "e6f1d01b",
+        "TUN_5WP4352"
+      ],
+      [
+        "01414",
+        "e6f1d01b",
+        "own_5WP4326"
+      ],
+      [
+        "01442",
+        "e6f1d61b",
+        "AC4329"
+      ],
+      [
+        "01442",
+        "e6f1d61b",
+        "OK4326"
+      ],
+      [
+        "01442",
+        "e6f1d61b",
+        "TUN_5WP4352"
+      ],
+      [
+        "01442",
+        "e6f1d61b",
+        "own_5WP4326"
+      ],
+      [
+        "019AE",
+        "e6f1d01b",
+        "AC4329"
+      ],
+      [
+        "019AE",
+        "e6f1d01b",
+        "OK4326"
+      ],
+      [
+        "019AE",
+        "e6f1d01b",
+        "TUN_5WP4352"
+      ],
+      [
+        "019AE",
+        "e6f1d01b",
+        "own_5WP4326"
+      ],
+      [
+        "019DC",
+        "e6f1d61b",
+        "AC4329"
+      ],
+      [
+        "019DC",
+        "e6f1d61b",
+        "OK4326"
+      ],
+      [
+        "019DC",
+        "e6f1d61b",
+        "TUN_5WP4352"
+      ],
+      [
+        "019DC",
+        "e6f1d61b",
+        "own_5WP4326"
+      ],
+      [
+        "01A90",
+        "e6f1921c",
+        "AC4329"
+      ],
+      [
+        "01A90",
+        "e6f1921c",
+        "OK4326"
+      ],
+      [
+        "01A90",
+        "e6f1921c",
+        "TUN_5WP4352"
+      ],
+      [
+        "01A90",
+        "e6f1921c",
+        "own_5WP4326"
+      ],
+      [
+        "01BCA",
+        "e6f1801d",
+        "AC4329"
+      ],
+      [
+        "01BCA",
+        "e6f1801d",
+        "OK4326"
+      ],
+      [
+        "01BCA",
+        "e6f1801d",
+        "TUN_5WP4352"
+      ],
+      [
+        "01BCA",
+        "e6f1801d",
+        "own_5WP4326"
+      ],
+      [
+        "01BE2",
+        "e6f0ea1b",
+        "AC4329"
+      ],
+      [
+        "01BE2",
+        "e6f0ea1b",
+        "OK4326"
+      ],
+      [
+        "01BE2",
+        "e6f0ea1b",
+        "TUN_5WP4352"
+      ],
+      [
+        "01BE2",
+        "e6f0ea1b",
+        "own_5WP4326"
+      ],
+      [
+        "01C28",
+        "e6f1921c",
+        "AC4329"
+      ],
+      [
+        "01C28",
+        "e6f1921c",
+        "OK4326"
+      ],
+      [
+        "01C28",
+        "e6f1921c",
+        "TUN_5WP4352"
+      ],
+      [
+        "01C28",
+        "e6f1921c",
+        "own_5WP4326"
+      ],
+      [
+        "01C2E",
+        "e6f1801d",
+        "AC4329"
+      ],
+      [
+        "01C2E",
+        "e6f1801d",
+        "OK4326"
+      ],
+      [
+        "01C2E",
+        "e6f1801d",
+        "TUN_5WP4352"
+      ],
+      [
+        "01C2E",
+        "e6f1801d",
+        "own_5WP4326"
+      ]
+    ],
+    "11DC8": [],
+    "11DF8": []
+  },
+  "candidate_axis_start_operands": {
+    "1066A": [],
+    "1068A": [],
+    "106B3": [],
+    "106B8": [],
+    "106C1": [],
+    "106D6": [
+      [
+        "00688",
+        "e6f0d606",
+        "AC4329"
+      ],
+      [
+        "00688",
+        "e6f0d606",
+        "OK4326"
+      ],
+      [
+        "00688",
+        "e6f0d606",
+        "TUN_5WP4352"
+      ],
+      [
+        "00688",
+        "e6f0d606",
+        "own_5WP4326"
+      ],
+      [
+        "00BFC",
+        "e6f0d606",
+        "AC4329"
+      ],
+      [
+        "00BFC",
+        "e6f0d606",
+        "OK4326"
+      ],
+      [
+        "00BFC",
+        "e6f0d606",
+        "TUN_5WP4352"
+      ],
+      [
+        "00BFC",
+        "e6f0d606",
+        "own_5WP4326"
+      ]
+    ],
+    "1070A": [],
+    "10723": [],
+    "1072C": [],
+    "10735": [],
+    "1073E": [],
+    "1088C": [],
+    "10893": [],
+    "10A2A": []
+  },
+  "CALLA_CALLR_to_lookup_or_6032_or_16998": []
+}

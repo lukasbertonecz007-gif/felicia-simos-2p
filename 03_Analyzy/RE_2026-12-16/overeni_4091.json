@@ -1,0 +1,101 @@
+{
+  "sha256": {
+    "cz": "c5911de9156f75ed5091807987d9257fd362dc0e083a57c1138861f0b9101eff",
+    "us": "dab711075e889ffd3576ed27ba7734d77eb6dfc144fe5d7a75a1f4c0a87a3ba7",
+    "pdf": "70cae5bf68e51c2562995861311d7e7ddae35437515c453ed502388a6464c7ca",
+    "own_5WP4326": "67BAA02CFBE5416D2473581156769A3996FFBA78FBD8342ED33129A7C96A6D06",
+    "OK4326": "C852F0D413A6C8B5BDB2DDA33B7C1FD7010CE78A486FBEC67E8CA70BEC179FA7",
+    "AC4329": "5016EE83EE804A98D2BBA5FEAB3D0C9E0C6F65E5FAE411E61BFEB1291B278056",
+    "TUN_5WP4352": "268FF44E09C289ED3A6F39BA6A553B568F96AEF7EBBEE24053702D86D609B762"
+  },
+  "CZ_VA_end_exclusive": {
+    "0040EFA3-0040F027": {
+      "sha256": "c73d627f5b269259aa434482b297d01919a46aab9367854a777cd4316718457e",
+      "match_in_us": false
+    },
+    "0040F757-0040F7A5": {
+      "sha256": "30a2a6fa9c78d46a0a4329b9e323d81a5809700415b26bf7431a9796db3823ba",
+      "match_in_us": false
+    },
+    "00412A5F-00412AEA": {
+      "sha256": "31615ee37a20fad4032b2e857964f7dc0e006b0a8955434727735ad277da99dd",
+      "match_in_us": false
+    },
+    "00412AEA-00412B70": {
+      "sha256": "746cc63d7b6bce1724cbba967d906aa096d8572ea7001eecf333bed7d0a57d3c",
+      "match_in_us": false
+    },
+    "00416BD7-00416EFE": {
+      "sha256": "4e5b9a818bc1dae0ed72a9a11132791e3d6e94681d76f9bf5edf1975ecedb7af",
+      "match_in_us": false
+    },
+    "0041700C-0041704B": {
+      "sha256": "66b792dd1e508f7798dbf130260357f8e7b59e4a74e6933674231efc731abf21",
+      "match_in_us": false
+    },
+    "0041704B-00417094": {
+      "sha256": "ff28c30b93b0efc9f7db389c586f44f90f985456a5f35d95c2be268d5ebeb146",
+      "match_in_us": false
+    },
+    "004171D9-0041721E": {
+      "sha256": "6c77bc8b5a2ba48f7bd9b56d9001e4aa5ceed154c918509741cda2aa90e8aab0",
+      "match_in_us": false
+    },
+    "0041721E-0041727D": {
+      "sha256": "b7affcc4b5906e52a50bb47955ee03b6e29f164c3d065cd4e51d8cf95d16ffbe",
+      "match_in_us": false
+    },
+    "004173DE-0041747A": {
+      "sha256": "901408d9d997f0d66b8c0db7f5776fff4dee59ebda38b054601a576438b10f45",
+      "match_in_us": false
+    },
+    "00418644-004186A7": {
+      "sha256": "a25898ff949333de837445ece54a90fb5353aedf3104d194ec1d6e4b2ecffb11",
+      "match_in_us": false
+    },
+    "00478CE0-00478D10": {
+      "sha256": "877516c1b9495169edbba470865e636c21f0e4892b99951f3bd41d26e0a3686a",
+      "match_in_us": false
+    },
+    "00478E60-00478E90": {
+      "sha256": "461b0dbee12cf3d441a35d29a62698bd68b570074c297ae51cf1387b68ac30e2",
+      "match_in_us": false
+    }
+  },
+  "labels": {
+    "lbl_count": 180,
+    "mentions_felicia_or_simos": {
+      "032-906-030.lbl": {
+        "sha256": "4fab8986364e24a107a082512699810676c0db6770f79de2d4ea5a30036ffdfb",
+        "group_018_4_lines": []
+      },
+      "037-906-025.lbl": {
+        "sha256": "a611cbe98f068d182248f2a8b8ccd925d4aa40b059f85919433a325f1d0a22d4",
+        "group_018_4_lines": []
+      },
+      "06A-906-019-XX.lbl": {
+        "sha256": "f4c5705b461c2b2ad676e87df3b8a2a39cbc15568cf6851ee38f54e3ba4ef11b",
+        "group_018_4_lines": [
+          171
+        ]
+      },
+      "06A-906-019-XXX.lbl": {
+        "sha256": "2082c41dc6958af1b8a7d9be231ec31b8319d73f5cfac02098cb0d81f5326fce",
+        "group_018_4_lines": [
+          177
+        ]
+      },
+      "6X0-907-379.lbl": {
+        "sha256": "16b6cdd7960aaed4865706ff5370693aaa2a8bcc97552da9005fbea3ed22e822",
+        "group_018_4_lines": []
+      }
+    }
+  },
+  "normal_018_raw_inputs": 256,
+  "distinct_018_values": 61,
+  "tests_019_low_byte": 256,
+  "field_input_combinations": 24576,
+  "US_conversion_verified": false,
+  "physical_TDC_verified": false,
+  "live_capture": false
+}

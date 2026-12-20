@@ -146,10 +146,12 @@ def main():
     tables = {}
     for address in NEW_TABLES + ("125A6",):
         row = inventory[address]
-        if address in NEW_TABLES:
-            assert row["status"] == "plně ověřeno", address
-        else:
-            assert row["status"] == "částečně podloženo", address
+        assert row["status"] == "plně ověřeno", address
+        if address == "125A6":
+            # The later audit resolved the selector. Keep this report's historical
+            # NEW_TABLES unchanged and check the new evidence in the live inventory.
+            assert "../RE_2026-12-15/volba_125A6_a_adaptace.md" in row["evidence"]
+            assert "1820C/184E8" in row["selection_and_corrections"]
         start, stop = int(address, 16), int(row["byte_span_exclusive"], 16)
         width = 2 if row["encoding"] == "u16le" else 1
         cells = {key: [raw_value(image, i, width) for i in range(start, stop, width)]

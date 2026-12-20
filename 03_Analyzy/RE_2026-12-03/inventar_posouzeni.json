@@ -63,6 +63,7 @@
     "selection_and_corrections": "E2CF=1 a alespoň jeden z FD22.6, FD12.1, FD12.0 při obnově na 156D8. Čtení ve `(FD16&7)==2` a FD16.5=1 na 8438. FD22.6 dovolí obnovu E1E7 z 113C2.",
     "missing": "Přepočet na absolutní stupně vůči HÚ zůstává otevřený.",
     "evidence": [
+      "../RE_2026-12-15/overeni_fora_a_winols.md",
       "1568C–156DC, 8434–84A2",
       "../RE_2026-12-04/audit_volnobeh_zatez.md"
     ]
@@ -187,12 +188,16 @@
     ]
   },
   "10D24": {
-    "role": "Diskrétní výběr bytu F690 podle diagnostické rychlosti E251.",
+    "role": "Křivka podle diagnostické rychlosti E251. U sériové Felicie 1.3 MPI pravděpodobně nevyužitá.",
     "axis_units": "1064C, E251 v km/h, uzly 30/70/120/160/200.",
     "unit_and_formula": "5×u8. C4BA/C532 vybere dolní uzel s krajním omezením. Všech pět buněk je 18, byte se uloží přímo do F690.",
     "selection_and_corrections": "16998–169DC počítá E251 z F674 a provede lookup bez další lokální brány. 8DC6 inicializuje F690 na 1.",
-    "missing": "Chybí doložený vstup do 16998 v sériové cestě a čtenář F690. Pointery 18626/186FA volí samostatnou rutinu 169E2. Přímý a lokálně rozřešený nepřímý sken nové čtení nenašel.",
+    "missing": "Mechanický náhon je doložen. Ve schématech 31 a 43 chybí přívod rychlosti do J361. Kód neprokázal zdroj F674, spuštění 16998 ani čtenáře F690. Samotná pole 002.3 a 013.3 čtou pouze E251.",
     "evidence": [
+      "../RE_2026-12-16/prirucky_a_rychlost.md",
+      "../RE_2026-12-16/VAG_4091_Simos.md",
+      "../RE_2026-12-15/dalsi_overeni_12.md",
+      "../RE_2026-12-15/audit_zbyvajicich_adres.md",
       "../RE_2026-12-04/audit_zbyvajici_cteni.md",
       "../RE_2026-12-04/audit_zbyvajici_kalibrace.md"
     ]
@@ -200,10 +205,15 @@
   "10D29": {
     "role": "Diskrétní výběr bytu E2CE podle teploty nasávaného vzduchu.",
     "axis_units": "10657, E254 × 0,75 − 48 °C, uzly −9,75/30/51/81 °C.",
-    "unit_and_formula": "4×u8. C4BA/C532 vybere dolní uzel s krajním omezením. Buňky 0/70/160/211 se ukládají do E2CE bez změny.",
+    "unit_and_formula": "4×u8, výběr dolního uzlu. E2CE se mění z 0 na 70 při 30 °C, na 160 při 51 °C a na 211 při 81 °C. První uzel −9,75 °C není zlom výstupu.",
     "selection_and_corrections": "Dispečer 15584 z události 02 nebo inicializace volí při E2CF=4 přes 1822A větev 1593A. 1598A čte a 1598E ukládá bez další lokální brány.",
-    "missing": "Chybí čtenář E2CE a tím i funkční převod výsledného bytu. Přímé bajtové čtení sousedů ani známé seznamy kopií E2CE nepokrývají.",
+    "missing": "Skupina 005.4 potvrzuje vstup E254, na 1598E se ukládá E2CE. Ani příručky nedokládají další použití E2CE.",
     "evidence": [
+      "../RE_2026-12-16/virtualni_ecu/rozbor.md",
+      "../RE_2026-12-16/prirucky_a_rychlost.md",
+      "../RE_2026-12-16/VAG_4091_Simos.md",
+      "../RE_2026-12-15/dalsi_overeni_12.md",
+      "../RE_2026-12-15/audit_zbyvajicich_adres.md",
       "../RE_2026-12-04/audit_zbyvajici_cteni.md",
       "../RE_2026-12-04/audit_zbyvajici_kalibrace.md"
     ]
@@ -213,8 +223,12 @@
     "axis_units": "10652, E24E × 32 ot/min, uzly 1216/2496/3200/4896 ot/min.",
     "unit_and_formula": "4×u8 interpolovaná. F6E8 = 4 × v. Krok čítače je 2500 počtů T8, tedy 40 ms × v při 4 µs/T8. Vlastní 4326 má na uzlech 5,12/5,12/6,40/7,20 s.",
     "selection_and_corrections": "17580 volá 96F8 přes bránu FD22.3. Při FD12.0=0, FD34.0=1, FD30.0=0 a F6E8=0 se založí odpočet. Index 5 banky F6DE po doběhu volá 96F4. Zastavení nebo zrušení stavu zavřené klapky nuluje F6E8 a FD30.0.",
-    "missing": "Mimo blokaci opakovaného založení téhož čítače chybí doložený funkční spotřebitel FD30.0.",
+    "missing": "Po doběhu F6E8 je prokázána blokace opakovaného načtení. Chybí další účinek FD30.0. Rychlost E251 obsluhuje samostatný časovač F6E2.",
     "evidence": [
+      "../RE_2026-12-16/virtualni_ecu/rozbor.md",
+      "../RE_2026-12-16/prirucky_a_rychlost.md",
+      "../RE_2026-12-15/dalsi_overeni_12.md",
+      "../RE_2026-12-15/audit_zbyvajicich_adres.md",
       "../RE_2026-12-04/audit_zbyvajici_cteni.md",
       "../RE_2026-11-04/software_timers.md",
       "../RE_2026-11-05/fd30_status_audit.md",
@@ -314,10 +328,14 @@
     ],
     "axis_units": "E253 ×0,75 − 48 °C",
     "role": "Alternativní požadavek fáze E2CD ve větvi 893A.",
-    "unit_and_formula": "Výstup 63 se na 893E násobí 256 do R9; potom podléhá omezení E1EA/E1E8. Výpočet svého možného účinku je doložený.",
-    "selection_and_corrections": "1567C používá teplotní osu z 15668. Spotřebitel 8932–894E vyžaduje FD1A.2 a FD16.11 po dosažení větve 8932.",
-    "missing": "Přímá cesta FD1A.2 je při E24F<−128 nedosažitelná, nepřímý aktivující zápis neprokázán.",
+    "unit_and_formula": "Při výběru R9 = 63 × 256. Po omezení a neutrální 113BA vyjde E2C5 = max(63, E2C4−128). Při E2C4 = 239 vyjde 111 před korekcemi slotů.",
+    "selection_and_corrections": "1567C → E2CD. Na 8932 a 8936 jsou nutné FD1A.2 a FD16.11. Čtyři buňky mají hodnotu 63.",
+    "missing": "16FFE–1700A omezuje E24F na −128 až 127. Podmínka na 151CE vyžaduje hodnotu pod −128. Další zdroj FD1A.2 nedoložen.",
     "evidence": [
+      "../RE_2026-12-16/virtualni_ecu/rozbor.md",
+      "../RE_2026-12-16/prirucky_a_rychlost.md",
+      "../RE_2026-12-15/dalsi_overeni_12.md",
+      "../RE_2026-12-15/audit_zbyvajicich_adres.md",
       "audit_vetve_vstriku.md",
       "../RE_2026-12-04/audit_zazeh_od_mapy_k_compare.md",
       "../RE_2026-12-04/audit_zbyvajici_kalibrace.md"
@@ -447,6 +465,7 @@
     "selection_and_corrections": "16A18 při E002>0, E251>0 a FD18.15=1. 169F4 ukládá nulu při nevyhovění. 16A30 čte E3F7 před oběma otáčkovými mezemi.",
     "missing": "Provozní stavy a fyzický výstup na vozidle nebyly měřené. Uvedená jednotka popisuje ověřený výpočet řadiče.",
     "evidence": [
+      "../RE_2026-12-16/prirucky_a_rychlost.md",
       "../RE_2026-12-04/audit_odpojeni_a_navrat_vstriku.md"
     ]
   },
@@ -499,6 +518,7 @@
     "selection_and_corrections": "8F40–8F58 při FD18.15=0. Sčítá se do všech čtyř maskovaných možností FD18&0x50. AC4329 mění dvě buňky.",
     "missing": "Konkrétní změna E028/512° závisí na dalších složkách a stavové větvi.",
     "evidence": [
+      "../RE_2026-12-15/overeni_fora_a_winols.md",
       "8F40–8F9A, 918E, 93B4–93D2, 9514–9528",
       "../RE_2026-12-04/audit_volnobeh_zatez.md"
     ]
@@ -529,10 +549,17 @@
     "selection_and_corrections": "E2CF=2 a FD18.15=0 volí 157C6. 7A80 nastaví FD22.6 po potvrzení F702, 42F8 bit smaže po doběhu. E09E se sčítá do E09A v události 06. 5WP4352 mění teplotní bránu povolení FD22.6, buňky tabulky jsou shodné."
   },
   "10E76": {
-    "missing": "V běžné inicializaci FD18.15=0. V alternativní větvi FD18.15=1 jsou všechny buňky nulové, provozní aktivace alternativy nebyla doložená.",
+    "missing": "Jde o samostatnou rezervu E0A0 v alternativě. Kopie při FD22.6 vyžaduje další podmínky, samotný stav klimatizace ani údaj voliče neprokazují FD18.15.",
     "evidence": [
+      "../RE_2026-12-16/virtualni_ecu/rozbor.md",
+      "../RE_2026-12-16/prirucky_a_rychlost.md",
+      "../RE_2026-12-15/dalsi_overeni_12.md",
+      "../RE_2026-12-15/audit_zbyvajicich_adres.md",
       "../RE_2026-12-04/audit_zbyvajici_kalibrace.md"
-    ]
+    ],
+    "role": "Alternativní teplotní složka požadavku klapky pro E0A0 (rezerva pro E09E).",
+    "axis_units": "10673, E253 ×0,75 − 48 °C.",
+    "unit_and_formula": "6×u8. Do E0A0 jde interpolovaný bajt ×256. Ve všech čtyřech souborech je každá hodnota nulová."
   },
   "10E7C": {
     "role": "Převod ADC vzorku teploty chladicí kapaliny.",
@@ -568,6 +595,7 @@
     "selection_and_corrections": "16A3C nastaví F68A. 7522 jej volí při FD18.12=1, pokud některý z FD48.8/.9/.10/.11 nepřepne na konstantu 63. 76E2/7884 jsou prokázaní spotřebitelé.",
     "missing": "Provozní stavy a fyzický výstup na vozidle nebyly měřené. Uvedená jednotka popisuje ověřený výpočet řadiče.",
     "evidence": [
+      "../RE_2026-12-16/prirucky_a_rychlost.md",
       "../RE_2026-12-04/audit_odpojeni_a_navrat_vstriku.md"
     ]
   },
@@ -588,6 +616,7 @@
     "selection_and_corrections": "16A48 nastaví F689 se zděděnými osami. 7522 jej volí při FD18.12=0, pokud některý z FD48.8/.9/.10/.11 nepřepne na konstantu 63. 76E2/7884 jsou prokázaní spotřebitelé.",
     "missing": "Provozní stavy a fyzický výstup na vozidle nebyly měřené. Uvedená jednotka popisuje ověřený výpočet řadiče.",
     "evidence": [
+      "../RE_2026-12-16/prirucky_a_rychlost.md",
       "audit_osy_sdilene.md",
       "../RE_2026-12-04/audit_odpojeni_a_navrat_vstriku.md"
     ]
@@ -615,11 +644,15 @@
       1
     ],
     "axis_units": "E24E ×32 ot/min",
-    "role": "Prahový byte proti E019 na 7642.",
-    "unit_and_formula": "Prahový byte proti E019 na 7642.",
-    "selection_and_corrections": "763E vyžaduje mimo jiné E01D>ROM[1018F]. Ve čtyřech obrazech má konstanta 255, E01D je u8. Tuto větev proto pro žádný platný E01D nelze aktivovat.",
-    "missing": "Všechny uzly dávají 255. Podmínka E019>255 a předchozí E01D>ROM[1018F]=255 jsou nedosažitelné. Aktivní vliv na volbu FD1A.3 se touto cestou nedoložil.",
+    "role": "Otáčkový práh proti tlakové hodnotě E019 při rychlém poklesu polohy klapky.",
+    "unit_and_formula": "6×u8, všechny hodnoty 255. E019 je horní bajt E018, které při poklesu postupuje k E258×256 o 1/8 rozdílu. E01D = max(E019−E258, 0).",
+    "selection_and_corrections": "Při zavření vede CAC2 přes CB60 dál na CB68. CB86 při rozdílu E279−E275 > 4 nastaví FD32.8. K 7604 vede větev přes E002 ≥ E0D4. Dále je nutné E253 > 117, E01D > 255 a E019 > v.",
+    "missing": "Přímou větev zastaví 7638 ještě před lookupem. Také druhý test není pro žádné platné u8 splnitelný.",
     "evidence": [
+      "../RE_2026-12-16/virtualni_ecu/rozbor.md",
+      "../RE_2026-12-16/prirucky_a_rychlost.md",
+      "../RE_2026-12-15/dalsi_overeni_12.md",
+      "../RE_2026-12-15/audit_zbyvajicich_adres.md",
       "audit_osy_sdilene.md",
       "../RE_2026-12-04/audit_odpojeni_a_navrat_vstriku.md",
       "../RE_2026-12-04/audit_kratkodoba_reakce_klapky.md",
@@ -639,6 +672,8 @@
   },
   "10FB6": {
     "evidence": [
+      "../RE_2026-12-16/VAG_4091_Simos.md",
+      "../RE_2026-12-15/overeni_fora_a_winols.md",
       "../RE_2026-12-04/audit_start_a_zahrivani.md",
       "../RE_2026-12-04/audit_zbyvajici_kalibrace.md"
     ],
@@ -669,6 +704,7 @@
     "selection_and_corrections": "Po FD12.2=1 a při FD42.9=0 v 87AA. Výběr navazuje na zpracování E2D7, otáčkovou odchylku a stav FD2E.1.",
     "missing": "Absolutní úhel jiskry vyžaduje referenci HÚ a potvrzení odpovídající výstupní hrany.",
     "evidence": [
+      "../RE_2026-12-15/overeni_fora_a_winols.md",
       "../RE_2026-12-04/audit_zazeh_od_mapy_k_compare.md"
     ]
   },
@@ -680,6 +716,7 @@
     "selection_and_corrections": "4796 při FD12.1=1, potom 4800–481E. Tato větev současně nastaví F868=30 na 476E. Konečné použití závisí na stavových bránách obsluhy.",
     "missing": "Provozní vstupy a výsledný fyzický projev nejsou měřené. Uvedená jednotka popisuje výpočet řadiče.",
     "evidence": [
+      "../RE_2026-12-15/overeni_fora_a_winols.md",
       "../RE_2026-12-04/audit_start_a_zahrivani.md"
     ]
   },
@@ -794,6 +831,7 @@
     "selection_and_corrections": "4C98/4CC2 podle FD28.3, při FD36.6=0 a FD16.4=1. E287 je lookup 10D00 z teploty vody. Příspěvek se uplatní v normálním výpočtu FD12.1=0.",
     "missing": "Konečný výstup na vozidle závisí na dalších stavech a limitech, uvedený výpočet je softwarový.",
     "evidence": [
+      "../RE_2026-12-15/overeni_fora_a_winols.md",
       "audit_osy_sdilene.md",
       "../RE_2026-12-04/audit_navrat_plneho_zatizeni_a_davka.md"
     ]
@@ -1003,6 +1041,7 @@
     "selection_and_corrections": "4FA0 pokud kladná větev vybere E072>164 nebo E102>125, po dalších branách.",
     "missing": "Celá cesta v referencích.",
     "evidence": [
+      "../RE_2026-12-15/overeni_fora_a_winols.md",
       "audit_palivo.md",
       "audit_osy_sdilene.md",
       "../RE_2026-12-04/audit_121d8_a_historie.md"
@@ -1024,6 +1063,7 @@
     "selection_and_corrections": "504A ve větvi 4FCC, která vyžaduje E072<−164 po předchozích branách.",
     "missing": "Celá cesta v referencích.",
     "evidence": [
+      "../RE_2026-12-15/overeni_fora_a_winols.md",
       "audit_palivo.md",
       "audit_osy_sdilene.md",
       "../RE_2026-12-04/audit_121d8_a_historie.md"
@@ -1045,6 +1085,7 @@
     "selection_and_corrections": "4E92 a 4EBC pro obě znaménka kandidáta; FD48.2 vyžaduje FD34.0, jinak FD34.1.",
     "missing": "Celá cesta v referencích.",
     "evidence": [
+      "../RE_2026-12-15/overeni_fora_a_winols.md",
       "audit_palivo.md",
       "audit_osy_sdilene.md",
       "../RE_2026-12-04/audit_121d8_a_historie.md"
@@ -1052,8 +1093,14 @@
   },
   "111BA": {
     "role": "Základ fázového výpočtu přes E2C4, E2C5 a sloty do CC4/CC5.",
-    "missing": "Převod na ° před HÚ z dumpu neověřitelný bez mechanického vztahu hrany k HÚ. Další větve mění sklon i posun.",
+    "missing": "Ověřeno 2 500 bodů včetně všech 256 uzlů. Při shodném bajtu 018.4 = 47 vedou sloty 173 a 169 při D = 1 875 k posunům 304 a 319 T1. Pro skutečný předstih chybí fyzická vazba hrany na HÚ motoru 136M.",
     "evidence": [
+      "../RE_2026-12-16/virtualni_ecu/rozbor.md",
+      "../RE_2026-12-16/prirucky_a_rychlost.md",
+      "../RE_2026-12-16/VAG_4091_Simos.md",
+      "../RE_2026-12-15/overeni_fora_a_winols.md",
+      "../RE_2026-12-15/dalsi_overeni_12.md",
+      "../RE_2026-12-15/audit_zbyvajicich_adres.md",
       "absolutni_predstih.md",
       "../RE_2026-11-04/phase_slope_audit.md",
       "../RE_2026-12-04/audit_zazeh_od_mapy_k_compare.md",
@@ -1109,6 +1156,7 @@
   "1130A": {
     "axis_units": "E24E ×32 ot/min; E25B ×0,5 kPa (kladný rozdíl E25A−E258)",
     "evidence": [
+      "../RE_2026-12-15/overeni_fora_a_winols.md",
       "audit_e10c_tlak.md",
       "6108–615A, 626E–628A, 6522–6572",
       "../RE_2026-12-04/audit_castecne_zatizeni.md"
@@ -1136,6 +1184,7 @@
     "selection_and_corrections": "6162 využije indexy vytvořené na 6522–653A. Pokud E2B7≤práh, 637E přejde k E1C6, jehož normalizace používá nenulový E2B9.",
     "missing": "",
     "evidence": [
+      "../RE_2026-12-15/overeni_fora_a_winols.md",
       "audit_osy_sdilene.md",
       "audit_e10c_tlak.md",
       "615E–6166, 636E–6398",
@@ -1210,12 +1259,16 @@
     "axis_widths": [
       2
     ],
-    "axis_units": "E002",
-    "role": "R6 += v−128",
-    "unit_and_formula": "R6 += v−128",
-    "selection_and_corrections": "8718 při FD42.5=1",
-    "missing": "Spotřebitel přidává v−128 do R6 při FD42.5=1. Přímý zdroj FD1A.3 pro 7764 je blokovaný podmínkami 10FA8/E01D. Jiný dosah této větve zůstává otevřený.",
+    "axis_units": "10B18, E002 v ot/min. Uzly 1 152, 1 400, 2 800 a 4 000.",
+    "role": "Podmíněná korekce interního součtu R6 podle otáček.",
+    "unit_and_formula": "4×u8 s interpolací. Na 871E–8722 se k R6 přičte v−128. Při 2 885 ot/min je v=14, při 2 886 už 13. Po ořezu a dalších mezích se E1E4 předá na 885C, pokud FD42.5 zůstává nastavený.",
+    "selection_and_corrections": "86C2 vybere větev 8714–8722 při FD42.5=1. 7764 nastavuje bit po testu FD1A.3 na 7712.",
+    "missing": "Přechod přes 7764 vyžaduje FD1A.3, který oba tlakové testy blokují. Jiný dosažitelný zdroj FD42.5 nezjištěn.",
     "evidence": [
+      "../RE_2026-12-16/virtualni_ecu/rozbor.md",
+      "../RE_2026-12-16/prirucky_a_rychlost.md",
+      "../RE_2026-12-15/dalsi_overeni_12.md",
+      "../RE_2026-12-15/audit_zbyvajicich_adres.md",
       "audit_osy_sdilene.md",
       "../RE_2026-12-04/audit_kratkodoba_reakce_klapky.md",
       "../RE_2026-12-04/audit_zbyvajici_kalibrace.md"
@@ -1279,15 +1332,26 @@
     "selection_and_corrections": "Větev FD12.1=0 v 4508–454E. 11448 a 112BA vstupují do C080; po floor(v×r/256) následuje Q11 součet a saturace.",
     "missing": "E25A je vypočtená tlaková reference s provozními stavy. Konečný vstřik závisí na ostatních vstupech.",
     "evidence": [
+      "../RE_2026-12-15/overeni_fora_a_winols.md",
       "audit_e10c_tlak.md",
       "../RE_2026-11-04/fuel_factor_paths.md"
-    ]
+    ],
+    "role": "Tlakový příspěvek do násobitele dávky vážený křivkou 112BA.",
+    "unit_and_formula": "Podíl na zesílení je floor(v × r / 256) / 256, kde r je výstup 112BA."
   },
   "11488": {
-    "missing": "V běžné inicializaci FD18.15=0. V alternativní větvi FD18.15=1 jsou všechny buňky nulové, provozní aktivace alternativy nebyla doložená.",
+    "missing": "Maska 0x40 volí E08E a v alternativě odpovídá otáčkové křivce 11B36. Starší manuál vykládá 019.2 jako polohu voliče. Skupina neukazuje FD18.15 a aktivní alternativní sadu v 4326 nedokládá.",
     "evidence": [
+      "../RE_2026-12-16/virtualni_ecu/rozbor.md",
+      "../RE_2026-12-16/prirucky_a_rychlost.md",
+      "../RE_2026-12-16/VAG_4091_Simos.md",
+      "../RE_2026-12-15/dalsi_overeni_12.md",
+      "../RE_2026-12-15/audit_zbyvajicich_adres.md",
       "../RE_2026-12-04/audit_zbyvajici_kalibrace.md"
-    ]
+    ],
+    "role": "Alternativní teplotní složka požadavku klapky pro E08E (FD18 & 0x50 = 0x40).",
+    "axis_units": "10673, E253 ×0,75 − 48 °C.",
+    "unit_and_formula": "6×u8. Do E08E jde interpolovaný bajt ×256. Ve všech čtyřech souborech je každá hodnota nulová."
   },
   "1148E": {
     "status": "plně ověřeno",
@@ -1321,14 +1385,23 @@
     "selection_and_corrections": "Lookup 4168, větev 4118–4120 při FD36.0=1 nebo FD12.1=0. Dělení C11A a pozdější saturace.",
     "missing": "Vstup E1EE je programovaná veličina; fyzická hmotnost paliva vyžaduje další podklady.",
     "evidence": [
+      "../RE_2026-12-15/overeni_fora_a_winols.md",
       "../RE_2026-12-04/audit_kalibraci.md"
     ]
   },
   "11514": {
-    "missing": "V běžné inicializaci FD18.15=0. V alternativní větvi FD18.15=1 jsou všechny buňky nulové, provozní aktivace alternativy nebyla doložená.",
+    "missing": "Maska 0x00 volí E08C a v alternativě odpovídá otáčkové křivce 11E24. Starší manuál vykládá 019.2 jako polohu voliče. Skupina neukazuje FD18.15 a aktivní alternativní sadu v 4326 nedokládá.",
     "evidence": [
+      "../RE_2026-12-16/virtualni_ecu/rozbor.md",
+      "../RE_2026-12-16/prirucky_a_rychlost.md",
+      "../RE_2026-12-16/VAG_4091_Simos.md",
+      "../RE_2026-12-15/dalsi_overeni_12.md",
+      "../RE_2026-12-15/audit_zbyvajicich_adres.md",
       "../RE_2026-12-04/audit_zbyvajici_kalibrace.md"
-    ]
+    ],
+    "role": "Alternativní teplotní složka požadavku klapky pro E08C (FD18 & 0x50 = 0).",
+    "axis_units": "10673, E253 ×0,75 − 48 °C.",
+    "unit_and_formula": "6×u8. Do E08C jde interpolovaný bajt ×256. Ve všech čtyřech souborech je každá hodnota nulová."
   },
   "1151A": {
     "status": "plně ověřeno",
@@ -1710,6 +1783,7 @@
     "selection_and_corrections": "BCD4 při FD0E.10=1 a předchozím FD0E.11=0 v povoleném živém kroku B4B6. BCAE–BCCC vyhodnocuje i volnoběžný čítač E159. Regulaci pozastavuje mimo jiné FD16.10.",
     "missing": "Převod provozní odezvy na skutečnou λ vyžaduje měření.",
     "evidence": [
+      "../RE_2026-12-15/overeni_fora_a_winols.md",
       "audit_osy_sdilene.md",
       "../RE_2026-12-04/audit_plne_zatizeni_lambda.md"
     ]
@@ -1752,6 +1826,7 @@
     "selection_and_corrections": "BC82/BC94 při FD0E.10=FD0E.11=1 a FD36.8=0 v povoleném živém kroku B4B6. V samostatné volnoběžné větvi BBBA se používají konstanty místo tabulky.",
     "missing": "Převod provozní odezvy na skutečnou λ vyžaduje měření.",
     "evidence": [
+      "../RE_2026-12-15/overeni_fora_a_winols.md",
       "audit_osy_sdilene.md",
       "../RE_2026-12-04/audit_plne_zatizeni_lambda.md"
     ]
@@ -1773,15 +1848,24 @@
     "selection_and_corrections": "BCF4/BD06 při FD0E.10=FD0E.11=0 v povoleném živém kroku B4B6. V samostatné volnoběžné větvi BBBA se používají konstanty místo tabulky.",
     "missing": "Převod provozní odezvy na skutečnou λ vyžaduje měření.",
     "evidence": [
+      "../RE_2026-12-15/overeni_fora_a_winols.md",
       "audit_osy_sdilene.md",
       "../RE_2026-12-04/audit_plne_zatizeni_lambda.md"
     ]
   },
   "118F0": {
-    "missing": "V běžné inicializaci FD18.15=0. V alternativní větvi FD18.15=1 jsou všechny buňky nulové, provozní aktivace alternativy nebyla doložená.",
+    "missing": "Maska 0x50 volí E092 a v alternativě odpovídá otáčkové křivce 11B2A. Starší manuál vykládá 019.2 jako polohu voliče. Skupina neukazuje FD18.15 a aktivní alternativní sadu v 4326 nedokládá.",
     "evidence": [
+      "../RE_2026-12-16/virtualni_ecu/rozbor.md",
+      "../RE_2026-12-16/prirucky_a_rychlost.md",
+      "../RE_2026-12-16/VAG_4091_Simos.md",
+      "../RE_2026-12-15/dalsi_overeni_12.md",
+      "../RE_2026-12-15/audit_zbyvajicich_adres.md",
       "../RE_2026-12-04/audit_zbyvajici_kalibrace.md"
-    ]
+    ],
+    "role": "Alternativní teplotní složka požadavku klapky pro E092 (FD18 & 0x50 = 0x50).",
+    "axis_units": "10673, E253 ×0,75 − 48 °C.",
+    "unit_and_formula": "6×u8. Do E092 jde interpolovaný bajt ×256. Ve všech čtyřech souborech je každá hodnota nulová."
   },
   "118F6": {
     "status": "plně ověřeno",
@@ -1791,6 +1875,7 @@
     "selection_and_corrections": "E2CF=2 a FD18.15=1 při obnově; FD18&0x50=0x10 při spotřebě. Běžný loader vybere FD18.15=0.",
     "missing": "Provozní aktivace alternativní varianty a skutečný úhel se neměřily.",
     "evidence": [
+      "../RE_2026-12-16/prirucky_a_rychlost.md",
       "15700–15728, 8F86–8F9A, 9514–9528",
       "../RE_2026-12-04/audit_volnobeh_zatez.md"
     ]
@@ -1977,6 +2062,7 @@
     "selection_and_corrections": "1595A–1595E je pátá větev dispečinku s E2CF=4 od 15584. Zápis E2CA ovlivňuje následné čtení v 15232. Běžné DPP0=4, tabulka skoků DPP2=6.",
     "missing": "Absolutní úhel jiskry vyžaduje referenci HÚ a potvrzení odpovídající výstupní hrany.",
     "evidence": [
+      "../RE_2026-12-15/overeni_fora_a_winols.md",
       "../RE_2026-12-04/audit_zazeh_od_mapy_k_compare.md"
     ]
   },
@@ -2132,9 +2218,11 @@
     "selection_and_corrections": "FD18.15=1, FD18 & 0x50 == 0x50. Dál působí výběr cíle, rampa a meze E0D0.",
     "missing": "Popsaný výstup je požadavek řadiče.",
     "evidence": [
+      "../RE_2026-12-16/prirucky_a_rychlost.md",
       "audit_klapka_volnobeh.md",
       "../RE_2026-11-04/idle_targets.json"
-    ]
+    ],
+    "role": "Alternativní základ cílových otáček volnoběhu pro masku FD18 & 0x50 = 0x50 před rampou a omezením."
   },
   "11B36": {
     "status": "plně ověřeno",
@@ -2142,9 +2230,11 @@
     "selection_and_corrections": "FD18.15=1, FD18 & 0x50 == 0x40. Dál působí výběr cíle, rampa a meze E0D0.",
     "missing": "Popsaný výstup je požadavek řadiče.",
     "evidence": [
+      "../RE_2026-12-16/prirucky_a_rychlost.md",
       "audit_klapka_volnobeh.md",
       "../RE_2026-11-04/idle_targets.json"
-    ]
+    ],
+    "role": "Alternativní základ cílových otáček volnoběhu pro masku FD18 & 0x50 = 0x40 před rampou a omezením."
   },
   "11B42": {
     "status": "plně ověřeno",
@@ -2230,9 +2320,11 @@
     "selection_and_corrections": "FD18.15=1, FD18 & 0x50 == 0. Dál působí výběr cíle, rampa a meze E0D0.",
     "missing": "Popsaný výstup je požadavek řadiče.",
     "evidence": [
+      "../RE_2026-12-16/prirucky_a_rychlost.md",
       "audit_klapka_volnobeh.md",
       "../RE_2026-11-04/idle_targets.json"
-    ]
+    ],
+    "role": "Alternativní základ cílových otáček volnoběhu pro masku FD18 & 0x50 = 0x00 před rampou a omezením."
   },
   "11E30": {
     "status": "plně ověřeno",
@@ -2240,9 +2332,11 @@
     "selection_and_corrections": "FD18.15=1, FD18 & 0x50 == 0x10. Dál působí výběr cíle, rampa a meze E0D0.",
     "missing": "Popsaný výstup je požadavek řadiče.",
     "evidence": [
+      "../RE_2026-12-16/prirucky_a_rychlost.md",
       "audit_klapka_volnobeh.md",
       "../RE_2026-11-04/idle_targets.json"
-    ]
+    ],
+    "role": "Alternativní základ cílových otáček volnoběhu pro masku FD18 & 0x50 = 0x10 před rampou a omezením."
   },
   "11E3C": {
     "missing": "Skutečný průtok par, časová odezva odvětrání a výsledné AFR zůstávají bez provozního měření.",
@@ -2303,6 +2397,7 @@
     "selection_and_corrections": "Lookup 152B6 v události 16. E019 pochází z E018 na C782–C7AA. Přípravná větev FD12.4 na 7724 čeká na FD42.0.",
     "missing": "Provozní stavy a fyzický výstup na vozidle nebyly měřené. Uvedená jednotka popisuje ověřený výpočet řadiče.",
     "evidence": [
+      "../RE_2026-12-16/prirucky_a_rychlost.md",
       "../RE_2026-12-04/audit_odpojeni_a_navrat_vstriku.md"
     ]
   },
@@ -2336,11 +2431,14 @@
     "selection_and_corrections": "Lookup 4110–41D8 v úplných referencích. E291, E144, E0EC, F69C, saturace, minimum 288 a F746 mění navazující dobu. Identita E0E8=lookup je prokázána pro neutrální referenční stav.",
     "missing": "Živá finální doba vyžaduje provozní vstupy a krok T1.",
     "evidence": [
+      "../RE_2026-12-15/overeni_fora_a_winols.md",
       "../RE_2026-11-04/fuel_factor_paths.md",
       "../RE_2026-11-04/fuel_unit_chain.md",
       "../RE_2026-12-04/audit_navrat_plneho_zatizeni_a_davka.md",
       "../RE_2026-12-04/audit_castecne_zatizeni.md"
-    ]
+    ],
+    "role": "Základní tabulka dávky vstřiku podle otáček a tlaku v sání.",
+    "unit_and_formula": "16×16 u16 LE. V přesně vymezeném neutrálním stavu odpovídá výstup počtům T1. Pro čas v sekundách je nutný skutečný takt T1."
   },
   "120AC": {
     "axis_units": "E284=snímek E253 v °C; E0F6 v počtech volání 4B88 od resetu.",
@@ -2349,6 +2447,7 @@
     "selection_and_corrections": "482C volá 4B88 při FD36.1 nebo nově při FD14.2/FD14.0, E0F6 se tehdy nuluje. E0F2 přispívá při FD12.1=0.",
     "missing": "Četnost volání potřebná pro sekundy není doložená. Úplná větev v referencích.",
     "evidence": [
+      "../RE_2026-12-15/overeni_fora_a_winols.md",
       "lookup_candidate_120AC.json",
       "audit_osy_sdilene.md",
       "../RE_2026-12-04/audit_121d8_a_historie.md"
@@ -2396,6 +2495,7 @@
     "selection_and_corrections": "482C volá 4D98 při FD12.1=0. FD00.6 umožní update E100. FD48.2/FD34.0/.1 a prahy E072/E102 vyberou větev. Dále teplota, znaménko a saturace.",
     "missing": "Úplná větev v referencích. Buňka m je historický stav, fyzický pulz závisí na dalších členech.",
     "evidence": [
+      "../RE_2026-12-15/overeni_fora_a_winols.md",
       "../RE_2026-12-04/audit_kalibraci.md",
       "../RE_2026-11-05/throttle_controller.md",
       "../RE_2026-12-04/audit_121d8_a_historie.md"
@@ -2563,14 +2663,17 @@
     ]
   },
   "125A6": {
-    "axis_units": "E2E2 ×0,5 kPa absolutně",
-    "unit_and_formula": "Signed byte −9 až −14 do místní složky všech čtyř fázových slotů.",
-    "selection_and_corrections": "AC80–ACD0 při FD1C.2=1, FD4A.3=0 a FD28.4=1.",
-    "missing": "Sériový ROM byte 1004F=0x08 při běžné inicializaci tuto volbu nepovolí. Alternativní aktivace zůstává otevřená.",
+    "axis_units": "10995, držený E2E2 ×0,5 kPa absolutně. Uzly 56, 68, 80 a 92 kPa.",
+    "unit_and_formula": "Interpolace u8, poté signed. Výstup −9 − floor(5 × clamp(E2E2−136,0,24) / 24) v interních krocích. AC90–ACCC přičte výsledek se saturací s8, ACF6–AD9C následují dvě saturace u8 a doplněk.",
+    "selection_and_corrections": "FD28.12=1, FD1C.2=1, FD4A.3=0 a FD28.4=1. Tabulky skoků 1820C/184E8 nastaví bit 4 při indexech 2, 5, 6, 7, 9 a 10. U FD28.6 se před tím upraví sloty 0 a 2 o −14.",
+    "missing": "Doložená je softwarová volba. Živé zapnutí a absolutní úhel vůči HÚ nejsou změřené.",
     "evidence": [
+      "../RE_2026-12-15/volba_125A6_a_adaptace.md",
       "../RE_2026-12-04/audit_klepani_ustalene_zatizeni.md",
       "../RE_2026-12-04/audit_zbyvajici_kalibrace.md"
-    ]
+    ],
+    "status": "plně ověřeno",
+    "role": "Podmíněná tlaková korekce zážehu pro všechny čtyři sloty. Při běžné inicializaci se třemi dostupnými výpisy EEPROM je vypnutá."
   },
   "125AA": {
     "status": "plně ověřeno",
@@ -2652,8 +2755,12 @@
     "role": "Teplotní příspěvek při návratu z potlačeného plánování vstřiku.",
     "unit_and_formula": "C53E vybere v. Náběh E10C=min(32767,E108+v); případný přepočet je sat_s16(sat_s16(E10C+v)−E10E). V neutrální větvi bez omezení jeden E10C count znamená jeden krok T1.",
     "selection_and_corrections": "Po FD36.2 na náběhu nebo při přepočtu s FD36.4. Nejvyšší priorita FD1A.2=1. Přímý zapisovač 151D4 je při ROM[101E8]=0x80 nedosažitelný. Doběh po čtyřech aktivních průchodech o 1/3, při nule se smaže E108 a FD36.3.",
-    "missing": "Přímý bitový setter 151D4 je při ROM[101E8]=0x80 nedosažitelný, 723C bit nulovým maskováním maže. Provedený lokální přezkum nepřímých zápisů nenalezl další setter; neznámé ukazatele zůstávají otevřené.",
+    "missing": "Doložené jsou větve FD36.3=0 a FD36.2=1 pro náběh, FD36.3=1 a FD36.4=1 pro přepočet. U obou chybí dosažitelný zdroj FD1A.2. Vytvoření E10E přes 125BA na 4A24 je v referencích.",
     "evidence": [
+      "../RE_2026-12-16/virtualni_ecu/rozbor.md",
+      "../RE_2026-12-16/prirucky_a_rychlost.md",
+      "../RE_2026-12-15/dalsi_overeni_12.md",
+      "../RE_2026-12-15/audit_zbyvajicich_adres.md",
       "audit_e10c_tlak.md",
       "audit_palivo.md",
       "../RE_2026-11-04/injection_timer_domain.md",

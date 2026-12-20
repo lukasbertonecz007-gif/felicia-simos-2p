@@ -1,6 +1,16 @@
 # Inventura kalibračních map Felicia Simos 2P
 
-5. 12. 2026. **Z 184 identifikovaných tabulkových adres je 171 plně ověřených v popsaných softwarových větvích. U zbývajících 13 je doložený tvar a alespoň část funkce nebo první spotřebitel.** Jmenovatel se týká prohledaného rozsahu a konkrétních lookup pomocníků. Kód může číst další tabulky přes vypočtený ukazatel, vlastní indexování nebo jinou rutinu. [Inventář CSV](inventar_kalibraci.csv) · [Inventář JSON s bajty, osami a instrukcemi](inventar_kalibraci.json) · [220 přímých volání lookupů a samostatná volání přípravy os](volani_lookup.csv)
+[Virtuální 4326 a kontrola 111BA](../RE_2026-12-16/virtualni_ecu/rozbor.md) doplňuje simulaci aktivace a relativní časování. 172/184 adres má doloženou softwarovou funkci. Absolutní reference 136M je otevřená.
+
+[Rešerše 17 příruček a ověření proti čtyřem ROM](../RE_2026-12-16/prirucky_a_rychlost.md) doplňuje pravděpodobně nevyužitou rychlost jízdy, nulový násobitel spotřeby v 013.4, interpretaci 019.2 a opravu kontroly zavřené klapky na CB68. Stav po kontrole je 172/184.
+
+16. 12. 2026. [Ověření diagnostiky 409.1 CZ](../RE_2026-12-16/VAG_4091_Simos.md) přidalo převod 018.4 a vazbu 019.2 na FD18.6. Sériovou aktivaci alternativní sady ani mechanickou referenci HÚ z nich nelze určit. Stav inventáře zůstává 172/184.
+
+[Druhý průchod 12 otevřenými adresami](../RE_2026-12-15/dalsi_overeni_12.md) · [Ověření obrázku WinOLS a příspěvků ECU Connections](../RE_2026-12-15/overeni_fora_a_winols.md) · [Srovnání časovačů po 256 vstupech](../RE_2026-12-15/10D31_casovac.csv)
+
+15. 12. 2026. **Z 184 identifikovaných tabulkových adres je 172 plně ověřených v popsaných softwarových větvích. U zbývajících 12 je doložený tvar a alespoň část funkce nebo první spotřebitel.** Jmenovatel se týká prohledaného rozsahu a konkrétních lookup pomocníků. Kód může číst další tabulky přes vypočtený ukazatel, vlastní indexování nebo jinou rutinu. [Inventář CSV](inventar_kalibraci.csv) · [Inventář JSON s bajty, osami a instrukcemi](inventar_kalibraci.json) · [220 přímých volání lookupů a samostatná volání přípravy os](volani_lookup.csv)
+
+[Prosincová kontrola zbývajících adres](../RE_2026-12-15/audit_zbyvajicich_adres.md) doložila u `125A6` dvě shodné volby větve pro 11 variant a převod pro všech 256 vstupů. Při běžné inicializaci z dostupných výpisů vychází vypnutá. [Naučená tabulka 16×4 v EEPROM](../RE_2026-12-15/volba_125A6_a_adaptace.md) patří k osám `10948/10959` a je vedená samostatně. Zkouška čtení všech pevných tabulek doložila dosažitelnost 5 614 z 5 620 vymezených bajtů podle indexů. Prvních šest bajtů `10E45` čtecí rutina vždy přeskočí.
 
 [Souhrn výpočtu vstřiku ve 5WP4326 při ustálené plné zátěži](../RE_2026-12-04/palivo_ustalena_plna_zatez_4326.md) sleduje `11EAC` a `10C50` přes teplotní korekce a adaptace až k CC0/CC3. Obsahuje modelový bod 4000 ot/min a 92 kPa a uvádí mezery vlastního obrazu. [Navazující kontrola mezí indexů](../RE_2026-12-04/audit_neprirazenych_cteni_4326.md) ponechává `10D2D`, `10D79` a `11DC8` nepřiřazené.
 

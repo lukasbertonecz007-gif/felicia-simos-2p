@@ -24,3 +24,9 @@ SHA-256  bfc9ea9e417cdd61b6a832918dbfc59bde6d7d86f999e017cb54512cb6c21898
 ```
 
 Krátké porovnání s V1 dělej se stejnou hruškou, palivem a převodem, se zahřátým motorem na uzavřeném úseku. Při klepání, cukání nebo vadnutí motoru uber plyn a ukonči zkoušku. [Reprodukční skript](../../04_Skripty/build_5wp4326_high_load_v3.py) · [Haltech k zatěžování při zkouškách](https://support.haltech.com/portal/en/kb/articles/applying-load-to-the-engine)
+
+## Zápis na SST27SF010
+
+8. 12. 2026. T48 v XGPro 13.16 potvrdil ID čipu `BF A5` a kontrolu pinů. První čtení celého čipu se bajt po bajtu shodovalo s V1. [Záloha před zápisem](SST27SF010_PRED_V3_V1_2026-12-08.BIN) má shodný SHA-256 s uloženou V1.
+
+Mazací cyklus, zápis rozsahu `000000–01FFFF` a automatické Verify prošly. Následné samostatné čtení se shoduje s V3 ve všech **131 072 B**, v celém výše uvedeném SHA-256 i v CRC `878B`.

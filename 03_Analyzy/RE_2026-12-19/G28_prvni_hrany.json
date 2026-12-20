@@ -1,0 +1,54 @@
+{
+  "rom_sha256": {
+    "own_5WP4326": "67baa02cfbe5416d2473581156769a3996ffba78fbd8342ed33129a7c96a6d06",
+    "OK4326": "c852f0d413a6c8b5bdb2dda33b7c1fd7010ce78a486fbec67e8ca70bec179fa7",
+    "AC4329": "5016ee83ee804a98d2bba5feab3d0c9e0c6f65e5fae411e61bfeb1291b278056",
+    "TUN_5WP4352": "268ff44e09c289ed3a6f39ba6a553b568f96aef7ebbee24053702d86d609b762"
+  },
+  "spans": {
+    "0007C-0007F": "08d31fc858a270e60af952536e5853a1f172659b751e9f1eebd4d8617923cbf1",
+    "00180-00183": "17b8551f61d8a5d0313482a6d097ae105cc7964a46554ef2a1a31f5098de8978",
+    "00200-006CD": "ef47fcbcbaeb00ad86473db835c4678064341ecf028765c7ad180b49ed18ab5b",
+    "00C24-00C59": "8ee65c58718dab8f7af2191c75b31af061e785f1d0d7cc5bb591fdb4f387c07c",
+    "1705E-1709F": "0fcbab325607bb9155e92afac1d5d2c091fb900c3ca962274f2e3aa6ac7e1c46",
+    "17D7E-17D81": "4f7e900736350c360d047aceaee856111dc9135381652fbf74122bc61f619844",
+    "17322-17377": "edd23c00f2a1a608505d038f35f43b1ba06b7e51c5ec43adba72a935994c21f6",
+    "03F02-03F1D": "489c3afdfc47aeacf902ef7cfd963dd1218c0989512e88b39798679b954ac82b"
+  },
+  "inputs": {
+    "nominal48": [
+      1320,
+      480,
+      1320,
+      440,
+      24,
+      16
+    ],
+    "nominal54": [
+      1260,
+      540,
+      1260,
+      500,
+      24,
+      16
+    ],
+    "trace_extended": [
+      5080,
+      1800,
+      5110,
+      1570,
+      160,
+      100
+    ]
+  },
+  "poll": {
+    "mask_hex": "4700",
+    "input_count_per_mask": 65536,
+    "includes_P2_15": false
+  },
+  "scenarios": 108,
+  "replays": 1296,
+  "first_valid_capture_count": 4,
+  "actual_sensor_power_on_behavior": null,
+  "physical_TDC": null
+}

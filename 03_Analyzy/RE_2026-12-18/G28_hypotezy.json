@@ -1,0 +1,59 @@
+{
+  "source_sha256": {
+    "rysky_G28.json": "7399e02f2639dfc21b4899b641cb04480274b38fc0255b55ee36b6091ccafd1e",
+    "G28_dvojice.json": "4a4c11877080aa85ed961ce3a82182a300897ac4b66995e83465e771de3cb448",
+    "oscilogram_2008.json": "3e7b36702bf10a3fc26a898ebcbc23637231d73d94e186ac40a3d6e543468e3c",
+    "G28_start.json": "47f232779d54f25ca7e9e11a17691fa4de04cc0d9d57ef0ca5794bedbba601b4",
+    "G28_start.csv": "f5a48756ea123130ae281225162e2ee766ed73f87bfeeed008b9db1026f0a638"
+  },
+  "initial_and_final_v": {
+    "assumed_zero_signal_V": 0.7,
+    "supply_V": 5.0,
+    "reported_end_signal_V": 5.0
+  },
+  "photo_angle_range_deg": [
+    201.78173563238533,
+    221.42378790019
+  ],
+  "two_internal_notch_models_deg_before_end": [
+    [
+      6.772793053545586,
+      2.6049204052098407
+    ],
+    [
+      4,
+      1.6
+    ]
+  ],
+  "sample_cases": 20,
+  "same_trace_checks": 7200,
+  "margins_under_6deg_hypothesis": {
+    "48": {
+      "first_sample_distance_deg": 6,
+      "end_range_clearance_deg": 27.781735632385335
+    },
+    "54": {
+      "first_sample_distance_deg": 6,
+      "end_range_clearance_deg": 27.781735632385335
+    }
+  },
+  "delay_sensitivity": [
+    {
+      "rpm": 150,
+      "deg_per_ms": 0.9,
+      "ms_per_6deg": 6.666666666666667
+    },
+    {
+      "rpm": 250,
+      "deg_per_ms": 1.5,
+      "ms_per_6deg": 4.0
+    },
+    {
+      "rpm": 400,
+      "deg_per_ms": 2.4,
+      "ms_per_6deg": 2.5
+    }
+  ],
+  "verified_mechanical_offset": null,
+  "verified_cranking_spark_BTDC": null
+}

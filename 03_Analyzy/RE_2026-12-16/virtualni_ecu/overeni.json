@@ -1,0 +1,236 @@
+{
+  "sha256": {
+    "own_5WP4326": "67BAA02CFBE5416D2473581156769A3996FFBA78FBD8342ED33129A7C96A6D06",
+    "OK4326": "C852F0D413A6C8B5BDB2DDA33B7C1FD7010CE78A486FBEC67E8CA70BEC179FA7",
+    "AC4329": "5016EE83EE804A98D2BBA5FEAB3D0C9E0C6F65E5FAE411E61BFEB1291B278056",
+    "TUN_5WP4352": "268FF44E09C289ED3A6F39BA6A553B568F96AEF7EBBEE24053702D86D609B762"
+  },
+  "conditions": {
+    "own_5WP4326": {
+      "timer_minmax_ticks": [
+        512,
+        720
+      ],
+      "temperature_calls": [
+        "10D29",
+        "10D71",
+        "10D75",
+        "10E70",
+        "1148E",
+        "1151A"
+      ],
+      "151D4_visits": 0,
+      "763E_visits": 0
+    },
+    "OK4326": {
+      "timer_minmax_ticks": [
+        512,
+        720
+      ],
+      "temperature_calls": [
+        "10D29",
+        "10D71",
+        "10D75",
+        "10E70",
+        "1148E",
+        "1151A"
+      ],
+      "151D4_visits": 0,
+      "763E_visits": 0
+    },
+    "AC4329": {
+      "timer_minmax_ticks": [
+        352,
+        540
+      ],
+      "temperature_calls": [
+        "10D29",
+        "10D71",
+        "10D75",
+        "10E70",
+        "1148E",
+        "1151A"
+      ],
+      "151D4_visits": 0,
+      "763E_visits": 0
+    },
+    "TUN_5WP4352": {
+      "timer_minmax_ticks": [
+        512,
+        720
+      ],
+      "temperature_calls": [
+        "10D29",
+        "10D71",
+        "10D75",
+        "10E70",
+        "1148E",
+        "1151A"
+      ],
+      "151D4_visits": 0,
+      "763E_visits": 0
+    }
+  },
+  "111BA_direct_cases": 2500,
+  "exact_knots": 256,
+  "timer_cases": 4608,
+  "random_cases": 350,
+  "synthetic_reference_example": [
+    {
+      "assumed_reference_before_TDC": 35,
+      "computed_edge_before_TDC": 8.288
+    },
+    {
+      "assumed_reference_before_TDC": 45,
+      "computed_edge_before_TDC": 18.288
+    }
+  ],
+  "code_ranges": [
+    [
+      "04122",
+      "042EE",
+      "bf42e9015312110a5fa8af317915cacf85608eaf5ec3f690876ca6e5c13ded0d"
+    ],
+    [
+      "04508",
+      "04632",
+      "92ff482419e4cc00ded3b37bba7010d82bf24157f709ca6d162b16e677109744"
+    ],
+    [
+      "04D98",
+      "050D2",
+      "6f104f2b97905ccd02ce8114f7f72f104c406ba92d66f789c7038b172e32d55b"
+    ],
+    [
+      "1593E",
+      "15962",
+      "88e9d86521179e14bf58813875fd99661bd2922132e8b7690598e02f63d8913b"
+    ],
+    [
+      "1521A",
+      "1529A",
+      "737a593c8d380205307c207133616628d1ada51f20d29f600bdeae21a561c653"
+    ],
+    [
+      "084A8",
+      "084B6",
+      "47a2df28092ac0c7eb4a96317ac55dfdbc5a54a65807dff758a0c12be46f9fa2"
+    ],
+    [
+      "08C26",
+      "08CB0",
+      "a5115d177aa143df73f137468ec240cfd3e2d42a9159131dd9a6fa0d64dcab40"
+    ],
+    [
+      "0ACF6",
+      "0AD20",
+      "43146c6f9b80da81a9c3a477ac7670970e0997b7f6bd7e080d10f5b30ef9f8d6"
+    ],
+    [
+      "02CC0",
+      "02D1A",
+      "10f6420745be9a578e49f2c6cec673802073cdf7c6237af400e664fad3d40673"
+    ],
+    [
+      "02D50",
+      "02DAA",
+      "1a8b80dab395306fcdcd1134f6706c6d8d6e7ff10b2daf99c1aed41b20e773b7"
+    ],
+    [
+      "1578E",
+      "157D2",
+      "260ac2759c299ef6a6746df997a5f5519c74e7ad81f92e077204256de4753425"
+    ],
+    [
+      "08F1E",
+      "08F9C",
+      "8cad40d638f52d319556f90d5f0855d96690b4467973f09e30da8cebdc034703"
+    ],
+    [
+      "19A44",
+      "19A70",
+      "92aaa0f4aef3d7fd158b3cd56eae93357b36577ea719f9e1b01bfb4d83585b2d"
+    ],
+    [
+      "15660",
+      "15684",
+      "ddf66a952590e9053f1909344592d3c6d894b5f3dd00b7456677e5794ab92cdf"
+    ],
+    [
+      "1597A",
+      "15992",
+      "df0e1e0401895b9e3c76517f82c436f197f900b3b876331dd518dae18f6f3aa9"
+    ],
+    [
+      "09712",
+      "09748",
+      "a012730a594b1ea5c841c00c26033025ca419d0ef9bd94b0cc909d66f97ec93c"
+    ],
+    [
+      "156FC",
+      "1578E",
+      "005baa647258b2de030669787707f86f2f475658eddef5b410ad9919da89ea74"
+    ],
+    [
+      "08932",
+      "08940",
+      "5f8f88942c2e341cd7c3b48d51acf0ed2b277d6961def9db9d3eef0c259cf659"
+    ],
+    [
+      "048C8",
+      "048D4",
+      "20351ffc82f5e2ff476bafd082c4146653ade8d3f97d2284bfd65abbfac8adca"
+    ],
+    [
+      "049CA",
+      "049D6",
+      "a5ad9695bed39480754b841b3f4044c521cb5437630c0d6c6a6d70bbef2f390b"
+    ],
+    [
+      "07622",
+      "07662",
+      "a419291b4473255fef8c521b06aef495f8009b796222f0ba884f6ac0b03cf7dd"
+    ],
+    [
+      "086C2",
+      "086C6",
+      "ddc590801ba68c0ffff208082a15d2154fd51362a939986a39d7cc6e60f925d5"
+    ],
+    [
+      "151BC",
+      "151DA",
+      "6eac2d55aea797dc934e9408b0f80329435943b662b2ef070c5f46c8dc8dd22b"
+    ]
+  ],
+  "reference_only_end_exclusive": [
+    [
+      "04122",
+      "04140"
+    ],
+    [
+      "04200",
+      "04240"
+    ],
+    [
+      "04508",
+      "04540"
+    ],
+    [
+      "04600",
+      "04632"
+    ],
+    [
+      "04E00",
+      "04E40"
+    ],
+    [
+      "04F00",
+      "04F40"
+    ]
+  ],
+  "TDC_verified": false,
+  "verified": {
+    "plně ověřeno": 172,
+    "částečně podloženo": 12
+  }
+}

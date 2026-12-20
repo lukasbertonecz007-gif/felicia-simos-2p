@@ -1,0 +1,76 @@
+{
+  "input_hashes": {
+    "rysky_G28.json": "7399e02f2639dfc21b4899b641cb04480274b38fc0255b55ee36b6091ccafd1e",
+    "G28_dvojice.json": "4a4c11877080aa85ed961ce3a82182a300897ac4b66995e83465e771de3cb448",
+    "oscilogram_2008.json": "3e7b36702bf10a3fc26a898ebcbc23637231d73d94e186ac40a3d6e543468e3c",
+    "G28_hypotezy.json": "6f4985c485e9cb33e572849ad114a9b0fad35a02c5ba24f62cac47dc0abaa4c1"
+  },
+  "stop_ranges": {
+    "fixed_210": [
+      210.0,
+      210.0
+    ],
+    "six_estimates": [
+      206.64076742077793,
+      215.9331003942457
+    ],
+    "photo_stress": [
+      201.78173563238533,
+      221.42378790019
+    ]
+  },
+  "edges_from_plain_end": {
+    "48_trace_tooth": [
+      0.0,
+      132.0,
+      173.2272069464544,
+      177.39507959479016,
+      180.0,
+      312.0,
+      360.0
+    ],
+    "48_test_tooth": [
+      0.0,
+      132.0,
+      176.0,
+      178.4,
+      180.0,
+      312.0,
+      360.0
+    ],
+    "54_trace_tooth": [
+      0.0,
+      126.0,
+      173.2272069464544,
+      177.39507959479016,
+      180.0,
+      306.0,
+      360.0
+    ],
+    "54_test_tooth": [
+      0.0,
+      126.0,
+      176.0,
+      178.4,
+      180.0,
+      306.0,
+      360.0
+    ],
+    "trace_2008": [
+      0.0,
+      133.11143270622287,
+      174.00868306801738,
+      178.1765557163531,
+      180.78147612156295,
+      313.11143270622284,
+      360.0
+    ]
+  },
+  "independently_checked_points": 990,
+  "checks": 30,
+  "forward_model_checks": 86400,
+  "semantics": "beta = delta_BTDC + zero_error_ATDC, modulo 360",
+  "boundary_convention": "open; on-edge level unknown",
+  "identified_mechanical_offset": null,
+  "identified_spark_advance": null
+}

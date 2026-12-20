@@ -1,0 +1,1292 @@
+{
+  "source": "VagCom-cz.exe 409.1 / Simos 2P 047906030N",
+  "types": {
+    "80": {
+      "type": "80",
+      "va": "00478A10",
+      "file_offset": "076E10",
+      "mode": 2,
+      "gain": 1.0,
+      "bias": 0.0,
+      "unit": "/min",
+      "format": "%1.0f",
+      "label_id": 265
+    },
+    "81": {
+      "type": "81",
+      "va": "00478A40",
+      "file_offset": "076E40",
+      "mode": 2,
+      "gain": 0.00390625,
+      "bias": 0.0,
+      "unit": "%",
+      "format": "%1.1f",
+      "label_id": 267
+    },
+    "84": {
+      "type": "84",
+      "va": "00478AD0",
+      "file_offset": "076ED0",
+      "mode": 2,
+      "gain": 0.5,
+      "bias": 0.0,
+      "unit": "°",
+      "format": "%1.1f",
+      "label_id": 268
+    },
+    "85": {
+      "type": "85",
+      "va": "00478B00",
+      "file_offset": "076F00",
+      "mode": 2,
+      "gain": 0.00390625,
+      "bias": 0.0,
+      "unit": "V",
+      "format": "%1.2f",
+      "label_id": 271
+    },
+    "86": {
+      "type": "86",
+      "va": "00478B30",
+      "file_offset": "076F30",
+      "mode": 2,
+      "gain": 1.0,
+      "bias": 0.0,
+      "unit": "km/h",
+      "format": "%1.1f",
+      "label_id": 272
+    },
+    "87": {
+      "type": "87",
+      "va": "00478B60",
+      "file_offset": "076F60",
+      "mode": 2,
+      "gain": 1.0,
+      "bias": 0.0,
+      "unit": "",
+      "format": "%1.1f",
+      "label_id": 273
+    },
+    "88": {
+      "type": "88",
+      "va": "00478B90",
+      "file_offset": "076F90",
+      "mode": 11,
+      "gain": 1.0,
+      "bias": 0.0,
+      "unit": "",
+      "format": "",
+      "label_id": 281
+    },
+    "89": {
+      "type": "89",
+      "va": "00478BC0",
+      "file_offset": "076FC0",
+      "mode": 2,
+      "gain": 0.01,
+      "bias": 0.0,
+      "unit": "ms",
+      "format": "%1.2f",
+      "label_id": 280
+    },
+    "8A": {
+      "type": "8A",
+      "va": "00478BF0",
+      "file_offset": "076FF0",
+      "mode": 2,
+      "gain": 0.001,
+      "bias": 0.0,
+      "unit": "V",
+      "format": "%1.3f",
+      "label_id": 329
+    },
+    "8C": {
+      "type": "8C",
+      "va": "00478C50",
+      "file_offset": "077050",
+      "mode": 15,
+      "gain": 1.0,
+      "bias": 0.0,
+      "unit": "°C",
+      "format": "%1.0f",
+      "label_id": 270
+    },
+    "8F": {
+      "type": "8F",
+      "va": "00478CE0",
+      "file_offset": "0770E0",
+      "mode": 2,
+      "gain": 0.01,
+      "bias": -128.0,
+      "unit": "°",
+      "format": "%1.1f",
+      "label_id": 269
+    },
+    "90": {
+      "type": "90",
+      "va": "00478D10",
+      "file_offset": "077110",
+      "mode": 2,
+      "gain": 0.01,
+      "bias": 0.0,
+      "unit": "l/h",
+      "format": "%1.1f",
+      "label_id": 291
+    },
+    "92": {
+      "type": "92",
+      "va": "00478D70",
+      "file_offset": "077170",
+      "mode": 9,
+      "gain": 0.0001,
+      "bias": -128.0,
+      "unit": "",
+      "format": "%1.2f",
+      "label_id": 276
+    },
+    "93": {
+      "type": "93",
+      "va": "00478DA0",
+      "file_offset": "0771A0",
+      "mode": 15,
+      "gain": 1.0,
+      "bias": 0.0,
+      "unit": "%",
+      "format": "%1.1f",
+      "label_id": 330
+    },
+    "96": {
+      "type": "96",
+      "va": "00478E30",
+      "file_offset": "077230",
+      "mode": 3,
+      "gain": 0.00555555,
+      "bias": 0.0,
+      "unit": "g/s",
+      "format": "%1.2f",
+      "label_id": 287
+    },
+    "97": {
+      "type": "97",
+      "va": "00478E60",
+      "file_offset": "077260",
+      "mode": 2,
+      "gain": 0.01,
+      "bias": -128.0,
+      "unit": "CF",
+      "format": "%1.2f",
+      "label_id": 332
+    },
+    "98": {
+      "type": "98",
+      "va": "00478E90",
+      "file_offset": "077290",
+      "mode": 99,
+      "gain": 0.025,
+      "bias": 0.0,
+      "unit": "",
+      "format": "%1.2f",
+      "label_id": 301
+    }
+  },
+  "groups": {
+    "001": {
+      "name": "Podmínky seřízení",
+      "header": "18285",
+      "header_code": "197AC",
+      "value_code": "19D0C",
+      "fields": [
+        {
+          "type": "80",
+          "parameter": 32,
+          "nodes": [],
+          "name": "Otáčky",
+          "descriptor": "18288"
+        },
+        {
+          "type": "8C",
+          "parameter": 48,
+          "nodes": [
+            0,
+            12,
+            24,
+            36,
+            48,
+            60,
+            72,
+            84,
+            96,
+            108,
+            120,
+            132,
+            144,
+            156,
+            168,
+            180,
+            192
+          ],
+          "name": "Voda",
+          "descriptor": "1828B"
+        },
+        {
+          "type": "85",
+          "parameter": 5,
+          "nodes": [],
+          "name": "Lambda sonda",
+          "descriptor": "1829F"
+        },
+        {
+          "type": "88",
+          "parameter": 255,
+          "nodes": [],
+          "name": "Podmínky",
+          "descriptor": "182A2"
+        }
+      ]
+    },
+    "002": {
+      "name": "Provozní stav",
+      "header": "182A5",
+      "header_code": "19794",
+      "value_code": "19CE8",
+      "fields": [
+        {
+          "type": "80",
+          "parameter": 32,
+          "nodes": [],
+          "name": "Otáčky",
+          "descriptor": "182A8"
+        },
+        {
+          "type": "98",
+          "parameter": 217,
+          "nodes": [],
+          "name": "E258",
+          "descriptor": "182AB"
+        },
+        {
+          "type": "86",
+          "parameter": 1,
+          "nodes": [],
+          "name": "Rychlost E251",
+          "descriptor": "182AE"
+        },
+        {
+          "type": "88",
+          "parameter": 15,
+          "nodes": [],
+          "name": "Provozní stav",
+          "descriptor": "182B1"
+        }
+      ]
+    },
+    "003": {
+      "name": "Poloha klapky",
+      "header": "182B4",
+      "header_code": "19782",
+      "value_code": "19CBE",
+      "fields": [
+        {
+          "type": "80",
+          "parameter": 32,
+          "nodes": [],
+          "name": "Otáčky",
+          "descriptor": "182B7"
+        },
+        {
+          "type": "98",
+          "parameter": 217,
+          "nodes": [],
+          "name": "E258",
+          "descriptor": "182BA"
+        },
+        {
+          "type": "84",
+          "parameter": 1,
+          "nodes": [],
+          "name": "Klapka",
+          "descriptor": "182BD"
+        },
+        {
+          "type": "93",
+          "parameter": 100,
+          "nodes": [
+            0,
+            12,
+            26,
+            38,
+            50,
+            62,
+            76,
+            88,
+            100,
+            112,
+            126,
+            138,
+            150,
+            162,
+            176,
+            188,
+            200
+          ],
+          "name": "Střída pohonu",
+          "descriptor": "182C0"
+        }
+      ]
+    },
+    "004": {
+      "name": "Doba vstřiku",
+      "header": "182D4",
+      "header_code": "19772",
+      "value_code": "19C98",
+      "fields": [
+        {
+          "type": "80",
+          "parameter": 32,
+          "nodes": [],
+          "name": "Otáčky",
+          "descriptor": "182D7"
+        },
+        {
+          "type": "98",
+          "parameter": 217,
+          "nodes": [],
+          "name": "E258",
+          "descriptor": "182DA"
+        },
+        {
+          "type": "89",
+          "parameter": 10,
+          "nodes": [],
+          "name": "Vstřik",
+          "descriptor": "182DD"
+        },
+        {
+          "type": "96",
+          "parameter": 0,
+          "nodes": [],
+          "name": "Pole 4",
+          "descriptor": "182E0"
+        }
+      ]
+    },
+    "005": {
+      "name": "Teploty a napětí",
+      "header": "182E3",
+      "header_code": "19760",
+      "value_code": "19C74",
+      "fields": [
+        {
+          "type": "80",
+          "parameter": 32,
+          "nodes": [],
+          "name": "Otáčky",
+          "descriptor": "182E6"
+        },
+        {
+          "type": "85",
+          "parameter": 26,
+          "nodes": [],
+          "name": "Napětí E252",
+          "descriptor": "182E9"
+        },
+        {
+          "type": "8C",
+          "parameter": 48,
+          "nodes": [
+            0,
+            12,
+            24,
+            36,
+            48,
+            60,
+            72,
+            84,
+            96,
+            108,
+            120,
+            132,
+            144,
+            156,
+            168,
+            180,
+            192
+          ],
+          "name": "Voda E253",
+          "descriptor": "182EC"
+        },
+        {
+          "type": "8C",
+          "parameter": 48,
+          "nodes": [
+            0,
+            12,
+            24,
+            36,
+            48,
+            60,
+            72,
+            84,
+            96,
+            108,
+            120,
+            132,
+            144,
+            156,
+            168,
+            180,
+            192
+          ],
+          "name": "Sání E254",
+          "descriptor": "18300"
+        }
+      ]
+    },
+    "006": {
+      "name": "Korekce výšky",
+      "header": "18314",
+      "header_code": "19750",
+      "value_code": "19C50",
+      "fields": [
+        {
+          "type": "80",
+          "parameter": 32,
+          "nodes": [],
+          "name": "Otáčky",
+          "descriptor": "18317"
+        },
+        {
+          "type": "98",
+          "parameter": 217,
+          "nodes": [],
+          "name": "E258",
+          "descriptor": "1831A"
+        },
+        {
+          "type": "84",
+          "parameter": 1,
+          "nodes": [],
+          "name": "Klapka",
+          "descriptor": "1831D"
+        },
+        {
+          "type": "87",
+          "parameter": 5,
+          "nodes": [],
+          "name": "Koeficient E25A",
+          "descriptor": "18320"
+        }
+      ]
+    },
+    "007": {
+      "name": "Stav motoru",
+      "header": "18323",
+      "header_code": "19740",
+      "value_code": "19C20",
+      "fields": [
+        {
+          "type": "84",
+          "parameter": 1,
+          "nodes": [],
+          "name": "Klapka",
+          "descriptor": "18326"
+        },
+        {
+          "type": "92",
+          "parameter": 39,
+          "nodes": [],
+          "name": "Adaptace E0AC",
+          "descriptor": "18329"
+        },
+        {
+          "type": "92",
+          "parameter": 39,
+          "nodes": [],
+          "name": "Adaptace E0AE",
+          "descriptor": "1832C"
+        },
+        {
+          "type": "88",
+          "parameter": 15,
+          "nodes": [],
+          "name": "Provozní stav",
+          "descriptor": "1832F"
+        }
+      ]
+    },
+    "008": {
+      "name": "Stabilizace volnoběhu",
+      "header": "18332",
+      "header_code": "1972E",
+      "value_code": "19BF2",
+      "fields": [
+        {
+          "type": "80",
+          "parameter": 32,
+          "nodes": [],
+          "name": "Otáčky",
+          "descriptor": "18335"
+        },
+        {
+          "type": "80",
+          "parameter": 32,
+          "nodes": [],
+          "name": "Cílové otáčky",
+          "descriptor": "18338"
+        },
+        {
+          "type": "93",
+          "parameter": 50,
+          "nodes": [
+            0,
+            6,
+            13,
+            19,
+            25,
+            31,
+            38,
+            44,
+            50,
+            56,
+            63,
+            69,
+            75,
+            81,
+            88,
+            94,
+            100
+          ],
+          "name": "Regulátor",
+          "descriptor": "1833B"
+        },
+        {
+          "type": "96",
+          "parameter": 0,
+          "nodes": [],
+          "name": "Pole 4",
+          "descriptor": "1834F"
+        }
+      ]
+    },
+    "009": {
+      "name": "Regulace volnoběhu",
+      "header": "18352",
+      "header_code": "1971A",
+      "value_code": "19BC8",
+      "fields": [
+        {
+          "type": "93",
+          "parameter": 50,
+          "nodes": [
+            0,
+            6,
+            13,
+            19,
+            25,
+            31,
+            38,
+            44,
+            50,
+            56,
+            63,
+            69,
+            75,
+            81,
+            88,
+            94,
+            100
+          ],
+          "name": "Regulátor",
+          "descriptor": "18355"
+        },
+        {
+          "type": "88",
+          "parameter": 15,
+          "nodes": [],
+          "name": "Stav klapky",
+          "descriptor": "18369"
+        },
+        {
+          "type": "8C",
+          "parameter": 48,
+          "nodes": [
+            0,
+            12,
+            24,
+            36,
+            48,
+            60,
+            72,
+            84,
+            96,
+            108,
+            120,
+            132,
+            144,
+            156,
+            168,
+            180,
+            192
+          ],
+          "name": "Voda",
+          "descriptor": "1836C"
+        },
+        {
+          "type": "80",
+          "parameter": 32,
+          "nodes": [],
+          "name": "Otáčky",
+          "descriptor": "18380"
+        }
+      ]
+    },
+    "010": {
+      "name": "Lambda a odvětrání",
+      "header": "18383",
+      "header_code": "19706",
+      "value_code": "19B9E",
+      "fields": [
+        {
+          "type": "93",
+          "parameter": 50,
+          "nodes": [
+            0,
+            6,
+            13,
+            19,
+            25,
+            31,
+            38,
+            44,
+            50,
+            56,
+            63,
+            69,
+            75,
+            81,
+            88,
+            94,
+            100
+          ],
+          "name": "Regulace lambda",
+          "descriptor": "18386"
+        },
+        {
+          "type": "85",
+          "parameter": 5,
+          "nodes": [],
+          "name": "Lambda sonda",
+          "descriptor": "1839A"
+        },
+        {
+          "type": "81",
+          "parameter": 100,
+          "nodes": [],
+          "name": "Střída ventilu",
+          "descriptor": "1839D"
+        },
+        {
+          "type": "93",
+          "parameter": 50,
+          "nodes": [
+            0,
+            6,
+            13,
+            19,
+            25,
+            31,
+            38,
+            44,
+            50,
+            56,
+            63,
+            69,
+            75,
+            81,
+            88,
+            94,
+            100
+          ],
+          "name": "Korekce",
+          "descriptor": "183A0"
+        }
+      ]
+    },
+    "011": {
+      "name": "Adaptace směsi",
+      "header": "183B4",
+      "header_code": "196F4",
+      "value_code": "19B56",
+      "fields": [
+        {
+          "type": "89",
+          "parameter": 10,
+          "nodes": [],
+          "name": "Vstřik",
+          "descriptor": "183B7"
+        },
+        {
+          "type": "89",
+          "parameter": 51,
+          "nodes": [],
+          "name": "Volnoběh",
+          "descriptor": "183BA"
+        },
+        {
+          "type": "92",
+          "parameter": 39,
+          "nodes": [],
+          "name": "Částečná zátěž",
+          "descriptor": "183BD"
+        },
+        {
+          "type": "88",
+          "parameter": 255,
+          "nodes": [],
+          "name": "Stav ventilu",
+          "descriptor": "183C0"
+        }
+      ]
+    },
+    "012": {
+      "name": "Regulace lambda",
+      "header": "183C3",
+      "header_code": "196E0",
+      "value_code": "19B2C",
+      "fields": [
+        {
+          "type": "80",
+          "parameter": 32,
+          "nodes": [],
+          "name": "Otáčky",
+          "descriptor": "183C6"
+        },
+        {
+          "type": "98",
+          "parameter": 217,
+          "nodes": [],
+          "name": "E258",
+          "descriptor": "183C9"
+        },
+        {
+          "type": "93",
+          "parameter": 50,
+          "nodes": [
+            0,
+            6,
+            13,
+            19,
+            25,
+            31,
+            38,
+            44,
+            50,
+            56,
+            63,
+            69,
+            75,
+            81,
+            88,
+            94,
+            100
+          ],
+          "name": "Regulace lambda",
+          "descriptor": "183CC"
+        },
+        {
+          "type": "85",
+          "parameter": 5,
+          "nodes": [],
+          "name": "Lambda sonda",
+          "descriptor": "183E0"
+        }
+      ]
+    },
+    "013": {
+      "name": "Rychlost a spotřeba",
+      "header": "183E3",
+      "header_code": "196CE",
+      "value_code": "19B08",
+      "fields": [
+        {
+          "type": "80",
+          "parameter": 32,
+          "nodes": [],
+          "name": "Otáčky",
+          "descriptor": "183E6"
+        },
+        {
+          "type": "98",
+          "parameter": 217,
+          "nodes": [],
+          "name": "E258",
+          "descriptor": "183E9"
+        },
+        {
+          "type": "86",
+          "parameter": 1,
+          "nodes": [],
+          "name": "Rychlost E251",
+          "descriptor": "183EC"
+        },
+        {
+          "type": "90",
+          "parameter": 25,
+          "nodes": [],
+          "name": "Spotřeba E28C",
+          "descriptor": "183EF"
+        }
+      ]
+    },
+    "014": {
+      "name": "Korekce po slotech",
+      "header": "183F2",
+      "header_code": "196BC",
+      "value_code": "19AE4",
+      "fields": [
+        {
+          "type": "97",
+          "parameter": 38,
+          "nodes": [],
+          "name": "F6A2",
+          "descriptor": "183F5"
+        },
+        {
+          "type": "97",
+          "parameter": 38,
+          "nodes": [],
+          "name": "F6A5",
+          "descriptor": "183F8"
+        },
+        {
+          "type": "97",
+          "parameter": 38,
+          "nodes": [],
+          "name": "F6A3",
+          "descriptor": "183FB"
+        },
+        {
+          "type": "97",
+          "parameter": 38,
+          "nodes": [],
+          "name": "F6A4",
+          "descriptor": "183FE"
+        }
+      ]
+    },
+    "015": {
+      "name": "Korekce klepání A",
+      "header": "18401",
+      "header_code": "196AA",
+      "value_code": "19AC0",
+      "fields": [
+        {
+          "type": "80",
+          "parameter": 32,
+          "nodes": [],
+          "name": "Otáčky",
+          "descriptor": "18404"
+        },
+        {
+          "type": "98",
+          "parameter": 217,
+          "nodes": [],
+          "name": "E258",
+          "descriptor": "18407"
+        },
+        {
+          "type": "97",
+          "parameter": 38,
+          "nodes": [],
+          "name": "F6A2 · dvojice 1/4",
+          "descriptor": "1840A"
+        },
+        {
+          "type": "97",
+          "parameter": 38,
+          "nodes": [],
+          "name": "F6A5 · dvojice 2/3",
+          "descriptor": "1840D"
+        }
+      ]
+    },
+    "016": {
+      "name": "Korekce klepání B",
+      "header": "18410",
+      "header_code": "19698",
+      "value_code": "19A9C",
+      "fields": [
+        {
+          "type": "80",
+          "parameter": 32,
+          "nodes": [],
+          "name": "Otáčky",
+          "descriptor": "18413"
+        },
+        {
+          "type": "98",
+          "parameter": 217,
+          "nodes": [],
+          "name": "E258",
+          "descriptor": "18416"
+        },
+        {
+          "type": "97",
+          "parameter": 38,
+          "nodes": [],
+          "name": "F6A3 · dvojice 2/3",
+          "descriptor": "18419"
+        },
+        {
+          "type": "97",
+          "parameter": 38,
+          "nodes": [],
+          "name": "F6A4 · dvojice 1/4",
+          "descriptor": "1841C"
+        }
+      ]
+    },
+    "017": {
+      "name": "Signál snímače klepání",
+      "header": "1841F",
+      "header_code": "19686",
+      "value_code": "19A70",
+      "fields": [
+        {
+          "type": "8A",
+          "parameter": 20,
+          "nodes": [],
+          "name": "F676 · dvojice 1/4",
+          "descriptor": "18422"
+        },
+        {
+          "type": "8A",
+          "parameter": 20,
+          "nodes": [],
+          "name": "F67C · dvojice 2/3",
+          "descriptor": "18425"
+        },
+        {
+          "type": "8A",
+          "parameter": 20,
+          "nodes": [],
+          "name": "F678 · dvojice 1/4",
+          "descriptor": "18428"
+        },
+        {
+          "type": "8A",
+          "parameter": 20,
+          "nodes": [],
+          "name": "F67A · dvojice 2/3",
+          "descriptor": "1842B"
+        }
+      ]
+    },
+    "018": {
+      "name": "Časování zážehu",
+      "header": "1842E",
+      "header_code": "19674",
+      "value_code": "19A2C",
+      "fields": [
+        {
+          "type": "80",
+          "parameter": 32,
+          "nodes": [],
+          "name": "Otáčky",
+          "descriptor": "18431"
+        },
+        {
+          "type": "98",
+          "parameter": 217,
+          "nodes": [],
+          "name": "E258",
+          "descriptor": "18434"
+        },
+        {
+          "type": "97",
+          "parameter": 38,
+          "nodes": [],
+          "name": "Korekce F6A2",
+          "descriptor": "18437"
+        },
+        {
+          "type": "8F",
+          "parameter": 38,
+          "nodes": [],
+          "name": "Časování 018.4",
+          "descriptor": "1843A"
+        }
+      ]
+    },
+    "019": {
+      "name": "Stavové bity klapky",
+      "header": "1843D",
+      "header_code": "19662",
+      "value_code": "199EE",
+      "fields": [
+        {
+          "type": "80",
+          "parameter": 32,
+          "nodes": [],
+          "name": "Otáčky",
+          "descriptor": "18440"
+        },
+        {
+          "type": "88",
+          "parameter": 1,
+          "nodes": [],
+          "name": "Volba FD18.6",
+          "descriptor": "18443"
+        },
+        {
+          "type": "88",
+          "parameter": 1,
+          "nodes": [],
+          "name": "Klimatizace FD18.4",
+          "descriptor": "18446"
+        },
+        {
+          "type": "88",
+          "parameter": 1,
+          "nodes": [],
+          "name": "Kompresor FD18.5",
+          "descriptor": "18449"
+        }
+      ]
+    },
+    "020": {
+      "name": "Stav regulace lambda",
+      "header": "1844C",
+      "header_code": "1964E",
+      "value_code": "199CA",
+      "fields": [
+        {
+          "type": "80",
+          "parameter": 32,
+          "nodes": [],
+          "name": "Otáčky",
+          "descriptor": "1844F"
+        },
+        {
+          "type": "98",
+          "parameter": 217,
+          "nodes": [],
+          "name": "E258",
+          "descriptor": "18452"
+        },
+        {
+          "type": "8C",
+          "parameter": 48,
+          "nodes": [
+            0,
+            12,
+            24,
+            36,
+            48,
+            60,
+            72,
+            84,
+            96,
+            108,
+            120,
+            132,
+            144,
+            156,
+            168,
+            180,
+            192
+          ],
+          "name": "Voda",
+          "descriptor": "18455"
+        },
+        {
+          "type": "88",
+          "parameter": 255,
+          "nodes": [],
+          "name": "Stav regulace",
+          "descriptor": "18469"
+        }
+      ]
+    },
+    "021": {
+      "name": "Nastavovač klapky",
+      "header": "1846C",
+      "header_code": "1963C",
+      "value_code": "199A0",
+      "fields": [
+        {
+          "type": "88",
+          "parameter": 15,
+          "nodes": [],
+          "name": "Stav klapky",
+          "descriptor": "1846F"
+        },
+        {
+          "type": "81",
+          "parameter": 100,
+          "nodes": [],
+          "name": "Minimum",
+          "descriptor": "18472"
+        },
+        {
+          "type": "81",
+          "parameter": 100,
+          "nodes": [],
+          "name": "Nouzová poloha",
+          "descriptor": "18475"
+        },
+        {
+          "type": "81",
+          "parameter": 100,
+          "nodes": [],
+          "name": "Maximum",
+          "descriptor": "18478"
+        }
+      ]
+    },
+    "097": {
+      "name": "Potenciometry klapky",
+      "header": "1848A",
+      "header_code": "1962A",
+      "value_code": "19974",
+      "fields": [
+        {
+          "type": "85",
+          "parameter": 5,
+          "nodes": [],
+          "name": "E056",
+          "descriptor": "1848D"
+        },
+        {
+          "type": "85",
+          "parameter": 5,
+          "nodes": [],
+          "name": "E054",
+          "descriptor": "18490"
+        },
+        {
+          "type": "85",
+          "parameter": 5,
+          "nodes": [],
+          "name": "E05A",
+          "descriptor": "18493"
+        },
+        {
+          "type": "85",
+          "parameter": 5,
+          "nodes": [],
+          "name": "E058",
+          "descriptor": "18496"
+        }
+      ]
+    },
+    "098": {
+      "name": "Stav nastavení klapky",
+      "header": "18499",
+      "header_code": "197BE",
+      "value_code": "19930",
+      "fields": [
+        {
+          "type": "85",
+          "parameter": 5,
+          "nodes": [],
+          "name": "Klapka",
+          "descriptor": "1849C"
+        },
+        {
+          "type": "85",
+          "parameter": 5,
+          "nodes": [],
+          "name": "Nastavovač",
+          "descriptor": "1849F"
+        },
+        {
+          "type": "88",
+          "parameter": 15,
+          "nodes": [],
+          "name": "Stav klapky",
+          "descriptor": "184A2"
+        },
+        {
+          "type": "88",
+          "parameter": 3,
+          "nodes": [],
+          "name": "Stav nastavení",
+          "descriptor": "184A5"
+        }
+      ]
+    },
+    "099": {
+      "name": "Lambda a teplota",
+      "header": "184A8",
+      "header_code": "19616",
+      "value_code": "1990C",
+      "fields": [
+        {
+          "type": "80",
+          "parameter": 32,
+          "nodes": [],
+          "name": "Otáčky",
+          "descriptor": "184AB"
+        },
+        {
+          "type": "8C",
+          "parameter": 48,
+          "nodes": [
+            0,
+            12,
+            24,
+            36,
+            48,
+            60,
+            72,
+            84,
+            96,
+            108,
+            120,
+            132,
+            144,
+            156,
+            168,
+            180,
+            192
+          ],
+          "name": "Voda",
+          "descriptor": "184AE"
+        },
+        {
+          "type": "93",
+          "parameter": 50,
+          "nodes": [
+            0,
+            6,
+            13,
+            19,
+            25,
+            31,
+            38,
+            44,
+            50,
+            56,
+            63,
+            69,
+            75,
+            81,
+            88,
+            94,
+            100
+          ],
+          "name": "Regulace lambda",
+          "descriptor": "184C2"
+        },
+        {
+          "type": "88",
+          "parameter": 255,
+          "nodes": [],
+          "name": "Stav regulace",
+          "descriptor": "184D6"
+        }
+      ]
+    }
+  }
+}
