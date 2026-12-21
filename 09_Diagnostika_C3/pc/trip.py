@@ -13,16 +13,21 @@ import time
 import zipfile
 
 import capture
+import vag4091
 from metrics import Decoder, PROFILES, TRIP_DECODER
 
 # USB-Serial/JTAG serial of the verified converter, not a COM number.
 SERIAL_ID = "1CDBD4C3BEA8"
 DEVICE = (0x303A, 0x1001)
 # R2 duration is per group, the rest are per session.
-SCHEDULE = ((2, 10, 'Závady, teploty, vstřik a směs'),
-            (3, 45, 'Zatížení, vstřik a klapka'),
+# Save timing and both knock groups early, even if a later session fails.
+SCHEDULE = ((6, 15, 'Diagnostické časování'),
             (4, 35, 'Korekce při klepání'),
-            (6, 15, 'Diagnostické časování'),
+            (10, 10, 'Signál snímače klepání'),
+            (2, 10, 'Závady, teploty, vstřik a směs'),
+            (12, 10, 'Teplota, lambda a stavové bity'),
+            (11, 10, 'Klapka a její pohon'),
+            (3, 45, 'Zatížení, vstřik a klapka'),
             (7, 10, 'Závěrečné teploty a napětí'))
 START_WINDOW = 150
 USB_WINDOW = 300
@@ -76,6 +81,7 @@ class BlockSession(capture.Session):
         self.begin_seen=False
 
     def line(self,line,stamp=None):
+        stamp=stamp or capture.utc()
         before=self.samples
         super().line(line,stamp)
         if line.startswith("FL1|BEGIN|"):
@@ -103,7 +109,7 @@ class BlockSession(capture.Session):
         self.group_hits[group]+=1
         values={TAGS[f['name']]:f['v'] for f in row['fields']
                 if f['name'] in TAGS and f['u']!='raw'}
-        self.owner.sample(row,values)
+        self.owner.sample(row,values,stamp,self.waiting)
         if 'rpm' in values:
             self.has_values=True
             if self.waiting:
@@ -137,6 +143,7 @@ class Trip:
         self.done=threading.Event()
         self.session=None
         self.records=[]
+        self.vag=vag4091.VagLog(self.kind)
         self.events=[]
         self.counts=Counter()
         self.started=capture.utc()
@@ -144,7 +151,7 @@ class Trip:
         self.state=dict(title='Příprava záznamu',detail='Ověřuji složku pro data.',
                         elapsed=0,number=0,samples=0,group='',ecu='čekám na spojení',
                         dtc='nečteno',reading={},status='WORK',file='',port='',duration=0,
-                        identity=[],last={},phases={})
+                        identity=[],last={},phases={},main_counts=Counter())
         self.phase_start=time.monotonic()
 
     def update(self,**changes):
@@ -157,9 +164,11 @@ class Trip:
             self.state.update(number=n,title=title,detail=detail,group='',duration=seconds)
             if n:self.state['phases'][n]=('běží',0)
 
-    def sample(self,row,values):
+    def sample(self,row,values,stamp,waiting):
+        self.vag.add(len(self.records)+1,stamp,row)
         with self.lock:
             self.counts[row['g']]+=1
+            if not waiting:self.state['main_counts'][row['g']]+=1
             self.state['samples']+=1
             self.state['group']=f"{row['g']:03d}"
             n=self.state['number']
@@ -171,6 +180,7 @@ class Trip:
         with self.lock:
             return dict(self.state,reading=self.state['reading'].copy(),last=self.state['last'].copy(),
                         phases=self.state['phases'].copy(),
+                        main_counts=self.state['main_counts'].copy(),
                         elapsed=int(time.monotonic()-self.phase_start))
 
     def cancel(self):
@@ -184,6 +194,7 @@ class Trip:
         rom_samples=sum(r['rom_samples'] for r in self.records)
         joined=sum(r['usb_joined'] for r in self.records)
         meta=dict(format='FeliciaAuto/1',decoder=TRIP_DECODER,source=self.kind,started=self.started,
+                  vag_format=vag4091.FORMAT,planned_groups=EXPECTED,
                   saved=capture.utc(),result=status,detail=description,engine_seen=self.detected,
                   rom_samples=rom_samples,usb_joined=joined,
                   port=self.port,ecu=self.state['ecu'],version=self.version,dtc=self.state['dtc'],
@@ -194,6 +205,8 @@ class Trip:
              'Čip podle volby obsluhy  '+self.version,'Paměť závad  '+meta['dtc'],'Počet vzorků  '+str(meta['samples']),
              'Z toho podle profilu ROM bez vlastní hlavičky 02  '+str(rom_samples),
              'USB zprávy složené z více čtení  '+str(joined),
+             '01 Motor  /  08 Měřené hodnoty  ·  viz '+vag4091.CSV_NAME,
+             'Skupiny hlavního měření  '+str(len(EXPECTED)-len(missing))+' / '+str(len(EXPECTED)),
              'Počty ve skupinách včetně čekání na motor']
         msg+=['%03d    %d'%(k,v) for k,v in sorted(self.counts.items())]
         if missing:msg+=['Chybějící skupiny hlavního měření  '+', '.join('%03d'%g for g in missing)]
@@ -204,7 +217,9 @@ class Trip:
         (self.path/'prehled.txt').write_text('\n'.join(msg)+'\n',encoding='utf-8-sig')
         (self.path/'jizda.json').write_text(json.dumps(meta,ensure_ascii=False,indent=2),encoding='utf-8')
         temp=self.archive.with_suffix('.zip.tmp')
-        paths=[self.path/'prehled.txt',self.path/'jizda.json']
+        vag_path=self.path/vag4091.CSV_NAME
+        vag_path.write_bytes(self.vag.data())
+        paths=[self.path/'prehled.txt',self.path/'jizda.json',vag_path]
         for run in self.records:
             paths.extend(self.path/run['folder']/f for f in FILES)
         hashes={}
@@ -220,7 +235,7 @@ class Trip:
             if z.testzip() is not None or any(hashlib.sha256(z.read(k)).hexdigest()!=v
                                                for k,v in hashes.items()):
                 raise OSError('Kontrola archivu selhala.')
-            if status=='OK' and (not self.detected or missing or len(hashes)!=2+3*len(self.records)):
+            if status=='OK' and (not self.detected or missing or len(hashes)!=3+3*len(self.records)):
                 raise OSError('Chybí část měření.')
         os.replace(temp,self.archive)
 

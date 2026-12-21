@@ -1,5 +1,7 @@
 from pathlib import Path
+import csv
 import hashlib
+import io
 import tempfile
 import unittest
 from unittest.mock import patch
@@ -12,6 +14,8 @@ sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'pc'))
 import trip
 import metrics
 import autodiag
+import vag4091
+from simos_4091_decode import decode
 from check_trip import inspect
 
 def dev(number,tag='1C:DB:D4:C3:BE:A8',vid=0x303a,pid=0x1001):
@@ -136,7 +140,8 @@ class TestTrip(unittest.TestCase):
 
     def test_complete(self):
         r=self.simulate()
-        self.assertEqual(self.link.commands,['R7:120','R2:10','R3:45','R4:35','R6:15','R7:10'])
+        self.assertEqual(self.link.commands,['R7:120','R6:15','R4:35','R10:10','R2:10',
+                                              'R12:10','R11:10','R3:45','R7:10'])
         self.assertEqual(r['result'],'OK')
         self.assertEqual(r['missing'],[])
         self.assertEqual(self.job.records[0]['samples'],5)
@@ -144,6 +149,77 @@ class TestTrip(unittest.TestCase):
         self.assertEqual(r['DTC'],['00513 / 03'])
         self.assertEqual(self.link.stop_count,1)
         self.assertEqual(set(r['groups']),set(trip.EXPECTED))
+        self.assertEqual(set(trip.EXPECTED),{1,3,4,5,7,11,12,15,16,17,18})
+        self.assertTrue(r['vag_csv_verified'])
+
+    def test_vag_export_and_offsets(self):
+        self.link=SingleHeaderLink()
+        r=self.simulate()
+        with zipfile.ZipFile(self.job.archive) as z:
+            data=z.read(vag4091.CSV_NAME)
+        rows=list(csv.DictReader(io.StringIO(data.decode('utf-8-sig')),delimiter=';'))
+        self.assertEqual(len(rows),4*r['samples'])
+        fields={row['skupina.pole']:row for row in rows}
+        self.assertEqual(len(fields),44)
+        self.assertEqual(set(autodiag.ORDER),metrics.ALLOWED)
+        self.assertEqual(fields['G018.4']['popis pole ROM hex'],'0x1843A')
+        self.assertEqual(fields['G018.4']['rutina ROM hex'],'0x19A2C')
+        self.assertEqual(fields['G018.4']['model CZ 409.1'],'-36,1')
+        self.assertEqual(fields['G018.4']['hodnota Simos'],'33')
+        self.assertIn('HÚ',fields['G018.4']['poznámka'])
+        self.assertEqual(fields['G007.4']['hodnota Simos'],'0b0100')
+        self.assertEqual(fields['G007.4']['podklad'],'ROM')
+        self.assertEqual(fields['G016.3']['zdroj F4 v referenci'],'F6A3')
+        self.assertEqual(fields['G017.2']['zdroj F4 v referenci'],'F67C horní bajt')
+        self.assertEqual(fields['G004.2']['jednotka Simos'],'kPa')
+        self.assertEqual(fields['G011.3']['jednotka Simos'],'raw')
+        self.assertTrue(all(row['zdroj']=='DEMO' for row in rows))
+        dest=self.folder/'replayed.csv'
+        inspect(self.job.archive,vag_csv=dest)
+        self.assertEqual(dest.read_bytes(),data)
+
+    def test_vag_all_field_conversions(self):
+        for g in trip.EXPECTED:
+            for b in range(256):
+                reference=decode(metrics.DEFS,g,bytes([b])*4)
+                for i,f in enumerate(reference['fields']):
+                    val,unit,_=vag4091.display(g,i,b)
+                    self.assertEqual(val.removeprefix('0b'),f['display_model'].replace('.',','))
+                    self.assertEqual(unit,f['unit'])
+
+    def test_vag_recomputed_even_if_hashes_match(self):
+        self.simulate()
+        with zipfile.ZipFile(self.job.archive) as z:
+            files={key:z.read(key) for key in z.namelist() if key!='sha256.json'}
+        name=vag4091.CSV_NAME
+        files[name]=files[name].replace(b'G018.4',b'G018.1',1)
+        path=self.folder/'wronggroup.zip'
+        with zipfile.ZipFile(path,'x') as out:
+            for key,body in files.items():out.writestr(key,body)
+            out.writestr('sha256.json',json.dumps({k:hashlib.sha256(v).hexdigest() for k,v in files.items()}))
+        with self.assertRaisesRegex(ValueError,'Tabulka VAG'):inspect(path)
+
+    def test_vag_no_f4_assumptions_for_e7(self):
+        d=metrics.Decoder(6)
+        d.process(metrics.frame(10,0,1,246,b'047906030N'))
+        v=vag4091.VagLog('DEMO')
+        v.add(1,'time',d.process(metrics.frame(20,18,3,244,b'\x19\x50\x80\x21')))
+        self.assertEqual(len(v.data().splitlines()),1)
+        v.add(1,'time',d.process(metrics.frame(30,18,5,231,bytes([1,160,25])+bytes(9))))
+        rows=list(csv.DictReader(io.StringIO(v.data().decode('utf-8-sig')),delimiter=';'))
+        self.assertEqual(len(rows),4)
+        for r in rows:
+            self.assertEqual(r['odpověď'],'E7')
+            self.assertFalse(r['model CZ 409.1'] or r['zdroj F4 v referenci'] or r['rutina ROM hex'])
+
+    def test_early_interruption_preserves_priority_groups(self):
+        self.link.drop=10
+        r=self.simulate()
+        self.assertEqual(r['result'],'ERROR')
+        self.assertTrue({15,16,18}<=r['groups'].keys())
+        self.assertTrue(r['vag_csv_verified'])
+        self.assertEqual(r['dtc_state'],'nečteno')
+        self.assertIn(1,r['groups_outside_recording'])
 
     def test_fragmented_reads_and_no_secondary_headers(self):
         class Split(SingleHeaderLink):
@@ -192,6 +268,7 @@ class TestTrip(unittest.TestCase):
             files={name:z.read(name) for name in z.namelist() if name!='sha256.json'}
         meta=json.loads(files['jizda.json'])
         del meta['decoder']
+        del meta['vag_format'],meta['planned_groups'],files[vag4091.CSV_NAME]
         files['jizda.json']=json.dumps(meta).encode()
         def pack(path):
             with zipfile.ZipFile(path,'x') as out:
@@ -205,7 +282,7 @@ class TestTrip(unittest.TestCase):
         self.assertEqual(r['recovered_from_raw'],{4:3,7:6,11:3,12:3,16:3})
         self.assertEqual((r['still_missing'],r['after_replay'][4]),([],6))
         self.assertIn(';RAW;ROM;',out.read_text(encoding='utf-8-sig'))
-        table=meta['attempts'][1]['folder']+'/mereni.csv'
+        table=next(a['folder'] for a in meta['attempts'] if a['profile']==2)+'/mereni.csv'
         files[table]=files[table].replace(b';RAW;',b';SAMPLE;',1)
         broken=self.folder/'different.zip'
         pack(broken)
@@ -289,12 +366,12 @@ class TestTrip(unittest.TestCase):
         r=self.simulate()
         self.assertEqual(r['result'],'ERROR')
         self.assertGreater(r['samples'],35)
-        self.assertEqual(len(self.link.commands),3)
+        self.assertEqual((len(self.link.commands),self.link.commands[-1]),(8,'R3:45'))
 
     def test_engine_off(self):
         self.link.dead=True
         self.assertEqual(self.simulate()['result'],'ENGINE_STOP')
-        self.assertEqual(len(self.link.commands),3)
+        self.assertEqual((len(self.link.commands),self.link.commands[-1]),(8,'R3:45'))
 
     def test_manual_stop(self):
         self.link.cancel=self.job.cancel
@@ -307,10 +384,10 @@ class TestTrip(unittest.TestCase):
             self.job.run(lambda j:autodiag.demo(j,True))
         self.assertEqual(self.job.state['title'],'Hotovo')
         r=inspect(self.job.archive)
-        self.assertEqual((r['samples'],r['source']),(114,'DEMO'))
+        self.assertEqual((r['samples'],r['source']),(144,'DEMO'))
         with zipfile.ZipFile(self.job.archive) as z:
             self.assertTrue(all('AUTO_' not in name for name in z.namelist()))
-            self.assertEqual(len(z.namelist()),21)
+            self.assertEqual(len(z.namelist()),31)
             self.assertEqual(json.loads(z.read('jizda.json'))['result'],'OK')
 
     def test_full_path_with_fake_handle(self):

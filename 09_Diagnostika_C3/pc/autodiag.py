@@ -9,8 +9,9 @@ import tkinter as tk
 from tkinter import ttk, messagebox
 
 import capture
-from metrics import frame, header, example, PROFILES
-from trip import Trip, SCHEDULE
+import vag4091
+from metrics import frame, header, example, PROFILES, NAMES
+from trip import Trip, SCHEDULE, EXPECTED
 
 BG='#0b1120'
 NAV='#131d31'
@@ -21,6 +22,9 @@ MUTED='#b3c5db'
 INK='#f3f8ff'
 MINT='#4fe3b5'
 AMBER='#ffcb73'
+ORDER=tuple(dict.fromkeys(g for p,_,_ in SCHEDULE for g in PROFILES[p][1]))
+LABELS={1:'Lambda',3:'Pohon',4:'Vstřik',5:'Teploty',7:'Klapka',11:'Adaptace',
+        12:'Regulace',15:'Korekce A',16:'Korekce B',17:'Snímač',18:'Časování'}
 
 
 def demo(trip,quick=False):
@@ -43,6 +47,8 @@ def demo(trip,quick=False):
             for i in range(10):
                 ms+=150
                 data=example(g,i)
+                if g==1:data=bytes([data[0],172,42 if i%2 else 8,0])
+                if g==3:data=data[:3]+bytes([160+i])
                 if g==12:data=data[:3]+bytes([42 if i%2 else 8])
                 if s.waiting and i<2:data=bytes([0])+data[1:]
                 s.line(frame(ms,g,seq,244,data));seq+=2
@@ -80,7 +86,7 @@ class Window:
         self.stop_requested=False
         self.demo_only=demo_only
         self.rendered=False
-        root.title('FeliciaDiag 1.1 · Sběr dat · 1.3 MPI')
+        root.title('FeliciaDiag 1.2 · Sběr dat · 1.3 MPI')
         root.configure(bg=BG)
         root.geometry('%dx%d'%(min(1040,root.winfo_screenwidth()-30),min(695,root.winfo_screenheight()-90)))
         root.minsize(760,525)
@@ -109,13 +115,15 @@ class Window:
             b.configure(anchor='w')
             b.pack(fill='x',padx=12,pady=3)
             self.nav[key]=b
-        self.label(left,'Felicia Log C3 1.0\nSIMOS 2P  •  KW1281',-13,MUTED).pack(side='bottom',anchor='w',padx=17,pady=19)
+        self.firmware=self.label(left,'Felicia Log C3 1.0\nSIMOS 2P  •  KW1281',-13,MUTED)
+        self.firmware.pack(side='bottom',anchor='w',padx=17,pady=19)
         self.side=self.label(left,'Připraveno',-14,MINT,True)
         self.side.configure(wraplength=181)
         self.side.pack(side='bottom',anchor='w',padx=17,pady=6)
         self.stopbutton=self.button(left,'Zastavit a uložit',self.stop,'#974020',INK)
         self.stopbutton.pack(side='bottom',fill='x',padx=12,pady=6)
         self.stopbutton.configure(state='disabled')
+        left.bind('<Configure>',self.size_menu)
         main=self.pages['Sběr dat']
         self.banner=tk.Frame(main,bg=PANEL)
         self.banner.pack(fill='x',pady=(0,12))
@@ -130,7 +138,7 @@ class Window:
         self.track.pack(fill='x',padx=17)
         self.percent=0
         self.track.bind('<Configure>',lambda e:self.bar(self.percent))
-        self.info=self.label(self.banner,'5 částí   •   přibližně 3 minuty po rozpoznání otáček',-13,MUTED)
+        self.info=self.label(self.banner,'VAG 409.1   •   11 skupin   •   přibližně 4 minuty po rozpoznání otáček',-13,MUTED)
         self.info.pack(anchor='w',padx=17,pady=(8,14))
         self.banner.bind('<Configure>',lambda e:self.explain.configure(wraplength=max(200,e.width-40)))
         tools=tk.Frame(main,bg=BG)
@@ -163,29 +171,35 @@ class Window:
         self.reveal.pack(anchor='w',pady=2)
         self.reveal.configure(state='disabled')
         self.plan=tk.Frame(main,bg=BG)
-        self.plan.grid_columnconfigure(1,weight=1)
-        self.lines=[]
-        for i,(p,secs,name) in enumerate(SCHEDULE,1):
-            desc='  ·  '.join('%03d'%g for g in PROFILES[p][1])
-            widgets=[]
-            for col,(s,fg) in enumerate([(str(i).zfill(2),SKY),(name,INK),(desc,MUTED),('čeká',MUTED)]):
-                lab=self.label(self.plan,s,-13,fg,col in (0,3))
-                lab.configure(bg=PANEL,anchor='e' if col==3 else 'w',padx=10,pady=5)
-                lab.grid(row=i,column=col,sticky='nsew',pady=(0,2))
-                widgets.append(lab)
-            self.lines.append(widgets)
+        self.tiles={}
+        for col in range(3):self.plan.grid_columnconfigure(col,weight=1,uniform='groups')
+        for j,g in enumerate((*ORDER,0)):
+            box=tk.Frame(self.plan,bg=PANEL)
+            box.grid(row=j//3,column=j%3,sticky='ew',padx=(0,4),pady=(0,3))
+            label=f'{g:03d}  {LABELS[g]}' if g else 'Celkem skupin'
+            value=self.label(box,'—' if g else '0 / 11',-13,SKY,True)
+            value.pack(side='right',padx=(0,9))
+            self.label(box,label,-13,INK,not g).pack(side='left',padx=(9,1),pady=6)
+            self.tiles[g]=value
         main.bind('<Configure>',self.size_plan)
         v=self.pages['Živá data (08)']
-        self.label(v,'Naposledy přijaté hodnoty · skupiny se měří postupně',-14,MUTED).pack(anchor='w',pady=(0,9))
+        self.label(v,'01 Motor   /   08 Měřené hodnoty   ·   VAG-COM 409.1 CZ',-14,SKY,True).pack(anchor='w',pady=(0,9))
+        self.address=self.label(v,'',-13,INK)
+        self.address.configure(wraplength=470)
+        self.address.pack(side='bottom',anchor='w',pady=(5,0))
+        self.note=self.label(v,'',-13,MUTED)
+        self.note.configure(wraplength=470)
+        self.note.pack(side='bottom',anchor='w',pady=(8,0))
+        v.bind('<Configure>',self.size_live)
         pane=tk.Frame(v,bg=BG)
         pane.pack(fill='both',expand=True)
-        columns=('g','name','value','unit','stamp')
+        columns=('g','name','value','unit','raw','stamp')
         self.table=ttk.Treeview(pane,show='headings',columns=columns,height=8,selectmode='browse')
         bar=ttk.Scrollbar(pane,command=self.table.yview)
         bar.pack(side='right',fill='y')
         self.table.configure(yscrollcommand=bar.set)
         self.table.pack(fill='both',expand=True)
-        for k,title,width in zip(columns,['Pole','Veličina','Hodnota','Jednotka','ESP · ms'],[60,158,92,77,92]):
+        for k,title,width in zip(columns,['Pole','Veličina','Simos','Jedn.','B hex','ESP · ms'],[55,159,78,66,54,80]):
             self.table.heading(k,text=title)
             self.table.column(k,width=width,minwidth=39,anchor='w' if k=='name' else 'center')
         st=ttk.Style(root)
@@ -193,11 +207,10 @@ class Window:
         st.configure('Treeview',background=PANEL,fieldbackground=PANEL,foreground=INK,rowheight=29,font=('Segoe UI',-14),borderwidth=0)
         st.configure('Treeview.Heading',background=NAV,foreground=SKY,font=('Segoe UI',-13,'bold'),padding=6)
         st.map('Treeview',background=[('selected',BLUE)])
-        self.note=self.label(v,'Žádná měření. Spusť sběr v první záložce.',-13,MUTED)
-        self.note.configure(wraplength=475)
-        self.note.pack(anchor='w',pady=9)
+        self.table.bind('<<TreeviewSelect>>',lambda e:self.describe_field())
+        self.reset_table()
         self.faults=self.detail('Paměť závad (02)','Výpis závad z ECU',
-            'Závady se načtou v první části sběru. Ukládají se jako kód VAG a stavový bajt. Paměť se nemaže.')
+            'Závady se načtou po skupině 017. Ukládají se jako kód VAG a stavový bajt. Paměť se nemaže.')
         self.ecu=self.detail('Informace o ECU','Identifikace motoru',
             'Program čeká na převodník Felicia Log C3 1.0. Po potvrzení 047 906 030 N může číst měřené hodnoty. ID samo neurčuje verzi čipu.')
         self.records=self.detail('Záznamy','Záznamy pro hlavní PC',
@@ -208,10 +221,20 @@ class Window:
         self.root.after(140,self.tick)
 
     def size_plan(self,event):
-        if event.height>=572 and event.width>=660:
+        if event.height>=545 and event.width>=500:
             if not self.plan.winfo_manager():self.plan.pack(fill='x',pady=(14,0))
         else:
             self.plan.pack_forget()
+
+    def size_menu(self,event):
+        compact=event.height<625
+        self.firmware.pack_configure(pady=4 if compact else 19)
+        for button in [*self.nav.values(),self.stopbutton]:
+            button.configure(pady=5 if compact else 10)
+
+    def size_live(self,event):
+        for label in (self.note,self.address):
+            label.configure(wraplength=max(200,event.width-10))
 
     def label(self,parent,text,size,color,bold=False):
         return tk.Label(parent,text=text,font=('Segoe UI',size,'bold' if bold else 'normal'),fg=color,
@@ -244,19 +267,50 @@ class Window:
         w=self.track.winfo_width()
         self.track.delete('all')
         self.percent=p
-        for i in range(5):
-            x=i*w/5
-            width=max(0,w/5-4)
+        parts=len(SCHEDULE)
+        for i in range(parts):
+            x=i*w/parts
+            width=max(0,w/parts-4)
             self.track.create_rectangle(x,0,x+width,9,fill='#40516a',outline='')
-            factor=min(1,max(0,p*5-i))
+            factor=min(1,max(0,p*parts-i))
             if factor:self.track.create_rectangle(x,0,x+width*factor,9,fill=MINT,outline='')
+
+    def reset_table(self):
+        self.latest={}
+        self.table.delete(*self.table.get_children())
+        for g in ORDER:
+            for i,name in enumerate(NAMES[g],1):
+                key=f'{g:03d}.{i}'
+                self.table.insert('','end',iid=key,values=(key,name,'—','—','—','—'))
+        self.table.selection_set('018.4')
+        self.table.yview_moveto(0)
+        self.describe_field()
+
+    def describe_field(self):
+        selection=self.table.selection()
+        if not selection:return
+        g,n=map(int,selection[0].split('.'))
+        i=n-1
+        key,source,reader,desc,typ,a=vag4091.describe(g,i)
+        row=self.latest.get(g)
+        self.note.configure(text=f'{key}  ·  reference F4   {source}   /   rutina {reader}   /   popis {desc}   /   typ {typ}, A {a}')
+        if not row:
+            info='Bez vzorku. Vyber pole pro zobrazení jeho zdroje v referenčním programu.'
+        elif row['type']!='F4':
+            info='Přijata odpověď E7 s vlastním popisem. Převod F4 se nepoužívá.'
+        else:
+            val,unit,note=vag4091.display(g,i,row['fields'][i]['b'])
+            basis='profil ROM' if row['basis']=='ROM' else 'hlavička 02'
+            if (g,n)==(18,4):note=row['note']+'.'
+            info=f'Model 409.1 CZ   {val} {unit}   ·   {basis}   ·   poslední vzorek.  {note}'
+        self.address.configure(text=info,fg=AMBER if g==18 and n==4 else INK)
 
     def go(self,sim):
         if (self.job and not self.job.done.is_set()) or (self.demo_only and not sim):return
         self.job=Trip(self.folder,sim,self.version.get())
         self.stop_requested=False
         self.rendered=False
-        self.table.delete(*self.table.get_children())
+        self.reset_table()
         self.show('Sběr dat')
         self.render()
         threading.Thread(target=self.job.run,args=(demo if sim else None,),daemon=False).start()
@@ -300,26 +354,25 @@ class Window:
         self.head.configure(text='Ukládám…' if self.stop_requested and not finished else x['title'],fg=color)
         self.explain.configure(text=x['detail'][:144])
         n=x['number']
-        self.kicker.configure(text=('VÝSLEDEK' if finished else f'ČÁST {n} / 5' if n else 'PŘIPOJENÍ')+'    •    '+lab)
-        for i,widgets in enumerate(self.lines,1):
-            state,count=x['phases'].get(i,('čeká',0))
-            if finished and state=='běží':state='neúplné'
-            for item in widgets:item.configure(bg='#233f61' if state=='běží' else PANEL)
-            widgets[-1].configure(text=state+('  ·  '+str(count) if count else ''),
-                                  fg={'uloženo':MINT,'běží':SKY,'neúplné':AMBER}.get(state,MUTED))
+        self.kicker.configure(text=('VÝSLEDEK' if finished else f'ČÁST {n} / {len(SCHEDULE)}' if n else 'PŘIPOJENÍ')+'    •    '+lab)
+        for g in ORDER:
+            count=x['main_counts'][g]
+            active=not finished and n and x['group']==f'{g:03d}'
+            self.tiles[g].configure(text=str(count) if count else ('chybí' if finished else '—'),
+                                    fg=SKY if active else MINT if count else AMBER if finished else MUTED)
+        self.tiles[0].configure(text=f"{len(x['main_counts'])} / {len(EXPECTED)}")
         p=min(.94,x['elapsed']/max(1,x['duration'])) if x['duration'] else 0
-        self.bar(1 if ok else max(0,n-1+p)/5)
+        self.bar(1 if ok else max(0,n-1+p)/len(SCHEDULE))
         self.info.configure(text=f"Vzorky  {x['samples']}    •    "+('Skupina '+x['group'] if x['group'] else 'SIMOS 2P')+'    •    '+x['ecu'])
         for key,b in self.cards.items():b.configure(text=number(x['reading'].get(key)))
-        for g,row in x['last'].items():
+        self.latest=x['last']
+        for g,row in self.latest.items():
             for i,f in enumerate(row['fields'],1):
                 key=f'{g:03d}.{i}'
-                values=(key,f['name'],number(f['v']),f['u'],row['ms'])
-                if self.table.exists(key):self.table.item(key,values=values)
-                else:self.table.insert('','end',iid=key,values=values)
-        rom=', '.join(f'{g:03d}' for g,r in x['last'].items() if r.get('basis')=='ROM')
-        note=('Podle profilu ROM bez vlastní hlavičky 02 · '+rom+'. ' if rom else 'Časy patří jednotlivým skupinám. ')
-        self.note.configure(text=note+'Pole 018.4 neudává absolutní předstih.' if x['samples'] else 'Zatím bez vzorků.')
+                name='Velikost adaptace' if key=='011.2' and row['type']=='F4' else f['name']
+                values=(key,name,number(f['v']),f['u'],f"{f['b']:02X}",row['ms'])
+                self.table.item(key,values=values)
+        self.describe_field()
         self.faults.configure(text=x['dtc'][:320])
         self.ecu.configure(text='\n'.join(x['identity'])[:360] or x['ecu'])
         self.records.configure(text=x['file'] or str(self.folder))

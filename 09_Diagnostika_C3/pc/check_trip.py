@@ -9,10 +9,11 @@ import zipfile
 import argparse
 
 from capture import cell
-from metrics import Decoder, PROFILES, TRIP_DECODER
+from metrics import ALLOWED, Decoder, PROFILES, TRIP_DECODER
+import vag4091
 
 
-def inspect(path, export=None):
+def inspect(path, export=None, vag_csv=None):
     counts=Counter()
     wot=0
     limits={}
@@ -38,6 +39,13 @@ def inspect(path, export=None):
             raise ValueError('Neznámý formát')
         if meta.get('decoder') not in (None,TRIP_DECODER):raise ValueError('Neznámý dekodér')
         current=meta.get('decoder')==TRIP_DECODER
+        has_vag='vag_format' in meta
+        if has_vag!=(vag4091.CSV_NAME in hashes):
+            raise ValueError('Chybí označení nebo soubor VAG')
+        if has_vag and (meta['vag_format']!=vag4091.FORMAT or not current or
+                        meta.get('planned_groups')!=sorted(ALLOWED)):
+            raise ValueError('Neznámý plán nebo formát VAG')
+        vag=vag4091.VagLog(meta['source']) if has_vag or vag_csv is not None else None
         for attempt,row in enumerate(meta['attempts'],1):
             name=row['folder']
             profile=row['profile']
@@ -75,6 +83,7 @@ def inspect(path, export=None):
                         raise ValueError('Chybí identifikace nebo nesouhlasí skupina v '+name)
                     if decoded['basis']=='ROM':rom[g]+=1
                     if data['status']=='RAW':recovered[g]+=1
+                    if vag:vag.add(attempt,stamp,decoded)
                     if export is not None:
                         rows.append((attempt,stamp,decoded,data['status']))
                 if data['status']=='RAW':raw_replies+=1
@@ -98,14 +107,23 @@ def inspect(path, export=None):
             if frames!=saved:raise ValueError('Neshoda TXT a CSV v '+name)
             if current and row['rom_samples']!=sum(rom.values())-before:
                 raise ValueError('Neshoda počtu převodů podle ROM v '+name)
+        if has_vag:
+            if z.read(vag4091.CSV_NAME)!=vag.data():
+                raise ValueError('Tabulka VAG nesouhlasí s přenosem')
+            missing=sorted(ALLOWED-main_groups)
+            if missing!=meta['missing'] or (missing and meta['result']=='OK'):
+                raise ValueError('Nesouhlasí chybějící skupiny VAG')
     if sum(counts.values())!=meta['samples'] or {str(k):v for k,v in counts.items()}!=meta['groups']:
         raise ValueError('Nesouhlasí počty vzorků.')
     if current and sum(rom.values())!=meta['rom_samples']:raise ValueError('Neshoda součtu podle ROM')
     if export is not None:
         export_csv(export,meta['source'],rows)
+    if vag_csv is not None:
+        with Path(vag_csv).open('xb') as f:f.write(vag.data())
     return dict(source=meta['source'],result=meta['result'],time=meta['started'],version=meta['version'],
                 samples=meta['samples'],groups=dict(counts),missing=meta['missing'],DTC=sorted(faults),
                 rom_groups=dict(rom),recovered_from_raw=dict(recovered),after_replay=dict(counts+recovered),
+                vag_csv_verified=has_vag,groups_outside_recording=sorted(ALLOWED-main_groups),
                 still_missing=sorted(set(meta['missing'])-main_groups),ecu_ids=identity,
                 dtc_state=meta['dtc'],WOT_007_4=wot,raw_only=raw_replies,observed_ranges=limits)
 
@@ -131,5 +149,6 @@ if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('zip',type=Path)
     p.add_argument('--csv',type=Path,help='Nové CSV včetně doložitelných starších odpovědí RAW')
+    p.add_argument('--vag-csv',type=Path,help='VAG 409.1 · samostatný soubor s jedním řádkem na pole')
     opt=p.parse_args()
-    print(json.dumps(inspect(opt.zip,opt.csv),indent=2,ensure_ascii=False))
+    print(json.dumps(inspect(opt.zip,opt.csv,opt.vag_csv),indent=2,ensure_ascii=False))
