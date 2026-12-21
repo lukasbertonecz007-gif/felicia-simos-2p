@@ -1,15 +1,15 @@
 # FeliciaDiag · Sběr dat na notebooku
 
-**[Stáhnout FeliciaDiag-Sber.exe](https://github.com/lukasbertonecz007-gif/felicia-simos-2p/raw/refs/heads/main/09_Diagnostika_C3/FeliciaDiag-Sber.exe)** · Windows x64 · verze 1.3 · 21. 12. 2026
+**[Stáhnout FeliciaDiag-Sber.exe](https://github.com/lukasbertonecz007-gif/felicia-simos-2p/raw/refs/heads/main/09_Diagnostika_C3/FeliciaDiag-Sber.exe)** · Windows x64 · verze 1.4 · 21. 12. 2026
 
-Na notebooku zavři starou aplikaci a vyměň pouze EXE. Název okna začíná **FeliciaDiag 1.3**. Firmware na desce zůstává Felicia Log C3 1.0. VAG-COM nech zavřený. ESP32 si vyžádá měřené hodnoty přímo od ECU. Předchozí ZIP zachovej.
+Na notebooku zavři starou aplikaci a vyměň pouze EXE. Název okna začíná **FeliciaDiag 1.4**. Firmware na desce zůstává Felicia Log C3 1.0. VAG-COM nech zavřený. ESP32 si vyžádá měřené hodnoty přímo od ECU. Předchozí ZIP zachovej.
 
 Na notebook stačí jediné EXE z privátního repozitáře. Aplikace běží bez internetu, Codexu, instalace Pythonu a bez dalšího přehrávání desky. Je to samostatná měřicí verze ve stylu [původní diagnostiky FeliciaDiag](https://github.com/lukasbertonecz007-gif/Diagnostika-Felicia-1.3MPI-arduino-/blob/77783b7e7a4066c4b408a469ce9657bc96559828/pc/FeliciaKLineDiagApp/FeliciaKLineDiagApp.cs). Používá již nahraný [Felicia Log C3 1.0](OVERENI.md). Původní program zůstal zachovaný.
 
 ## Celá jízda
 
 1. **Před odjezdem** připoj stávající ESP32-C3 k autu a datovým USB k notebooku. Notebook i kabel zajisti mimo pedály a prostor airbagů. Nech notebook otevřený s dostatečně nabitou baterií.
-2. Spusť EXE, nech výchozí **Celá jízda · plyn a vstřik** a klikni **Spustit jízdu**. Verze čipu je pouze tvá poznámka. Nastartuj, pokud motor ještě neběží. Počkej na **Nahrávám jízdu** a první vzorky. Od tohoto okamžiku sběr pokračuje automaticky.
+2. Spusť EXE, nech výchozí **Celá jízda · časování 018** a klikni **Spustit jízdu**. Verze čipu je pouze tvá poznámka. Nastartuj, pokud motor ještě neběží. Počkej na **Nahrávám jízdu** a první vzorky. Od tohoto okamžiku sběr pokračuje automaticky.
 3. Při jízdě se věnuj řízení. Stačí normální cesta, bez cílených zkoušek plného plynu. [Pokud je třeba obsluhovat notebook za jízdy, patří to spolujezdci.](https://www.ross-tech.com/vcds-lite/manual/datalogging.html)
 4. **Po zaparkování** klikni ideálně před vypnutím zapalování na **Zastavit a uložit**. Počkej na dokončení ZIPu. **Ukázat výsledný ZIP** označí soubor `Felicia_…zip`, který přenes na hlavní PC. Pokud se spojení přerušilo, přenes i neúplný ZIP. Žádné automatické odesílání dat.
 
@@ -17,12 +17,14 @@ Na notebook stačí jediné EXE z privátního repozitáře. Aplikace běží be
 |---|---|---|
 | **Plyn a vstřik** | Střídavě 004 (otáčky, tlak, vstřik) a 007 (klapka, provozní stav) | 10 minut |
 | **Střídání skupin** | Postupně 004/007, 018, 015/016, 011/012 a 005. Poté znovu od začátku. | 120, 60, 45, 30 a 15 sekund |
-| **Časování zážehu** | 018 včetně otáček, tlaku a interního povelu q | 10 minut |
+| **Časování 018** | 018 včetně otáček, tlaku, korekce 1/4 a interního údaje q | 10 minut |
 | **Teploty a napětí** | 005 včetně otáček, napětí a teplot vody a sání. Přímý stav ventilátoru chybí. | 10 minut |
 
 Stávající ESP32 přijímá příkaz na nejvýše 600 sekund. Po každém bloku se znovu naváže K-line a zkontroluje identifikace. Mezi bloky tak vznikají zpravidla několikasekundové mezery. Režimy celé jízdy se opakují do zastavení. Ukázka bez auta končí sama. Při dlouhém záznamu se paměť závad nečte. Úvodní 005 slouží k potvrzení otáček před zahájením první relace jízdy. Její konec STOP je očekávaný.
 
 ### Ukládání a výpadky
+
+- Režimy **časování 018** a **střídání skupin** přidávají do ZIPu `casovani_018.csv`. Pro platné F4 obsahuje možné hodnoty otáček a vnitřního povelu E2C5. Mezera mezi vzorky se počítá pouze uvnitř jedné relace. Starší ZIPy lze znovu převést přes `pc/check_trip.py` s volbou `--timing-csv novy.csv`. K-line neobsahuje nezávislou mechanickou referenci pístu. Pro samostatný výpočet ze souběžných signálů je určena záložka [G28 a horní úvrať](G28.md).
 
 - Program přidává každý vzorek do `prubeh.csv` a jeho pole do `vag_4091.csv`. Každá relace má samostatný přenos a tabulku. Soubory zapisuje průběžně na disk, při příjmu dat navíc přibližně po 15 sekundách vynutí zápis vyrovnávacích pamětí. Po každém bloku aktualizuje souhrn. Po ukončení záznamu vytvoří a zkontroluje **jeden ZIP**. Při náhlém vypnutí počítače uchovej celou složku pokusu, závěrečný ZIP nemusí existovat.
 - V `prubeh.csv` jsou na jednom řádku pouze údaje ze stejné odpovědi. Prázdné místo znamená, že daná skupina tuto veličinu neposlala. V časech používej číslo relace, čas UTC a milisekundy ESP společně. Po výpadku napájení může čítač ESP začít znovu. Mezeru od posledního přijatého vzorku počítá aplikace podle hodin notebooku a uvádí ji v `prehled.txt` i `jizda.json`.
@@ -91,5 +93,5 @@ Přidáním `--csv "novy_soubor.csv"` vznikne po kontrole samostatná tabulka. E
 
 - [Okno Windows](pc/autodiag.py) · [řízení měření](pc/trip.py) · [testy](tests/test_trip.py) · [sestavení](build_auto.ps1).
 - Sestavení z adresáře `09_Diagnostika_C3` přes `.\build_auto.ps1` používá Python, pyserial a PyInstaller. Nepřepisuje firmware ani soubory ECU.
-- Lokálně prošlo 42 testů včetně [testů jízdy](tests/test_road.py). V zabaleném EXE byly ověřeny ukázky všech pěti režimů. Ověřené jsou přechody mezi relacemi, zastavení za běhu, simulované výpadky USB a porovnání jízdního CSV a exportu VAG s přenosem. Nová verze 1.3 dosud nebyla vyzkoušena při skutečné jízdě.
-- SHA-256 vydaného EXE je `b94813a49aa52ddc40bad76ba0cea99c822ff3e4ffbb27977219a8a63b018bf5`.
+- Lokálně prošlo 50 testů včetně [testů jízdy](tests/test_road.py) a [výpočtu G28](tests/test_crank.py). V zabaleném EXE byly ověřeny ukázky všech pěti režimů. Ověřené jsou přechody mezi relacemi, zastavení za běhu, simulované výpadky USB a kontrola jízdních tabulek proti přenosu. Verze 1.4 dosud nebyla vyzkoušena na autě. Import G28 byl testován na syntetických časových průbězích.
+- SHA-256 vydaného EXE je `0edee95c9351e27afbbee7c32f2a293198bbfab9b2ae1b90cab947545c6915eb`.

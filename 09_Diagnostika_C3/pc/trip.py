@@ -246,6 +246,10 @@ class Trip:
         if self.driving:
             meta.update(road_format=road.FORMAT,road_mode=self.mode,
                         interruptions=self.interruptions,user_stop=self.stop.is_set())
+        timing=self.road_files and self.road_files.timing
+        if timing:
+            meta.update(timing_format=road.TIMING_FORMAT,timing_valid=timing.valid,
+                        timing_unknown=timing.unknown,mechanical_tdc=None,spark_btdc=None)
         msg=['FELICIA · '+('UKÁZKA BEZ AUTA' if self.kind=='DEMO' else 'ZÁZNAM K-LINE'),
              description,'Začátek UTC  '+self.started,'ECU  '+meta['ecu'],
              'Čip podle volby obsluhy  '+self.version,'Paměť závad  '+meta['dtc'],'Počet vzorků  '+str(meta['samples']),
@@ -263,6 +267,9 @@ class Trip:
         if self.driving:
             msg[1:1]=[road.MODES[self.mode],'Časový průběh je v '+road.CSV_NAME,
                      'Relace s výpadkem spojení  '+str(self.interruptions)]
+            if timing:
+                msg+=['',road.TIMING_NAME+f'  ·  E2C5 určeno jako interval u {timing.valid} vzorků, bez převodu {timing.unknown}.',
+                      'Časy ESP patří odpovědím ECU. Signály G28, mechanická HÚ a jiskra ve sběru chybí.']
             msg+=['','Mezery mezi relacemi podle času PC, od posledního po první vzorek']
             msg+=[f"{i}. relace   {r['gap_ms']} ms   {r['first_utc']}" for i,r in enumerate(self.records,1)
                   if r['gap_ms'] is not None]
@@ -280,6 +287,7 @@ class Trip:
         elif not self.road_files:raise OSError('Nepodařilo se vytvořit soubory jízdy.')
         paths=[self.path/'prehled.txt',self.path/'jizda.json',vag_path]
         if self.driving:paths.append(self.path/road.CSV_NAME)
+        if timing:paths.append(self.path/road.TIMING_NAME)
         for run in self.records:
             paths.extend(self.path/run['folder']/f for f in FILES)
         hashes={}
@@ -464,7 +472,7 @@ class Trip:
                 if self.kind=='DEMO' and not runner:
                     raise ValueError('Chybí zdroj ukázky.')
                 if self.kind!='DEMO' and runner:raise ValueError('Simulace se nesmí uložit jako měření.')
-                if self.driving:self.road_files=road.RoadFiles(self.path,self.kind)
+                if self.driving:self.road_files=road.RoadFiles(self.path,self.kind,18 in self.expected)
                 with road.stay_awake(self.driving and not runner) as awake:
                     if self.driving and not runner and not awake:
                         self.events.append('Windows nepotvrdily blokování automatického uspání.')

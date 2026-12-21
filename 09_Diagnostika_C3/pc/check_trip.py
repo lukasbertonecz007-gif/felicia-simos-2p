@@ -24,7 +24,7 @@ class CSVHash:
         return len(text)
 
 
-def inspect(path, export=None, vag_csv=None):
+def inspect(path, export=None, vag_csv=None, timing_csv=None):
     counts=Counter()
     wot=0
     limits={}
@@ -41,7 +41,7 @@ def inspect(path, export=None, vag_csv=None):
         cap=(1024 if long else 128)*1024*1024
         if (len(set(names))!=len(names) or sum(i.file_size for i in z.infolist())>cap
             or any(i.file_size>16*1024*1024 for i in z.infolist()
-                   if i.filename not in (vag4091.CSV_NAME,road.CSV_NAME))):
+                   if i.filename not in (vag4091.CSV_NAME,road.CSV_NAME,road.TIMING_NAME))):
             raise ValueError('Duplicitní položky nebo příliš velký archiv.')
         hashes=json.loads(z.read('sha256.json'))
         if set(names)!=set(hashes)|{'sha256.json'}:
@@ -62,6 +62,13 @@ def inspect(path, export=None, vag_csv=None):
         if long and (meta['road_format']!=road.FORMAT or mode not in road.PLANS or not has_vag):
             raise ValueError('Neznámý formát jízdy.')
         expected=road.groups(mode) if long else sorted(ALLOWED)
+        has_timing=road.TIMING_NAME in hashes
+        if has_timing!=('timing_format' in meta) or (has_timing and
+                (not long or 18 not in expected or meta['timing_format']!=road.TIMING_FORMAT or
+                 meta.get('mechanical_tdc') is not None or meta.get('spark_btdc') is not None)):
+            raise ValueError('Nesouhlasí popis časování 018')
+        target=io.StringIO(newline='') if timing_csv is not None else CSVHash()
+        timing=road.Timing(meta['source'],target) if has_timing or timing_csv is not None else None
         if has_vag!=(vag4091.CSV_NAME in hashes):
             raise ValueError('Chybí označení nebo soubor VAG')
         if has_vag and (meta['vag_format']!=vag4091.FORMAT or not current or
@@ -123,6 +130,7 @@ def inspect(path, export=None, vag_csv=None):
                     if decoded['basis']=='ROM':rom[g]+=1
                     if data['status']=='RAW':recovered[g]+=1
                     if vag:vag.add(attempt,stamp,decoded)
+                    if timing:timing.add(attempt,stamp,decoded)
                     if export is not None:
                         rows.append((attempt,stamp,decoded,data['status']))
                 if data['status']=='RAW':raw_replies+=1
@@ -158,6 +166,12 @@ def inspect(path, export=None, vag_csv=None):
                 if end:last=end
         if long and th.hash.hexdigest()!=hashes[road.CSV_NAME]:
             raise ValueError('Průběh jízdy nesouhlasí s přenosem')
+        if has_timing:
+            fingerprint=(target.hash.hexdigest() if timing_csv is None else
+                         hashlib.sha256(target.getvalue().encode('utf-8-sig')).hexdigest())
+            if (fingerprint!=hashes[road.TIMING_NAME] or timing.valid!=meta['timing_valid']
+                    or timing.unknown!=meta['timing_unknown']):
+                raise ValueError('Časování 018 nesouhlasí s přenosem')
         if has_vag:
             fingerprint=vh.hash.hexdigest() if vh else hashlib.sha256(vag.data()).hexdigest()
             if fingerprint!=hashes[vag4091.CSV_NAME]:
@@ -175,6 +189,8 @@ def inspect(path, export=None, vag_csv=None):
         export_csv(export,meta['source'],rows)
     if vag_csv is not None:
         with Path(vag_csv).open('xb') as f:f.write(vag.data())
+    if timing_csv is not None:
+        with Path(timing_csv).open('xb') as f:f.write(target.getvalue().encode('utf-8-sig'))
     result=dict(source=meta['source'],result=meta['result'],time=meta['started'],version=meta['version'],
                 samples=meta['samples'],groups=dict(counts),missing=meta['missing'],DTC=sorted(faults),
                 rom_groups=dict(rom),recovered_from_raw=dict(recovered),after_replay=dict(counts+recovered),
@@ -184,6 +200,9 @@ def inspect(path, export=None, vag_csv=None):
     if long:
         result.update(road_mode=mode,road_csv_verified=True,interruptions=meta['interruptions'],
                       session_gaps_ms=gaps,main_groups=sorted(main_groups))
+    if timing:
+        result.update(timing_csv_verified=has_timing,timing_valid=timing.valid,
+                      timing_unknown=timing.unknown,mechanical_tdc=None,spark_btdc=None)
     return result
 
 
@@ -209,5 +228,6 @@ if __name__=='__main__':
     p.add_argument('zip',type=Path)
     p.add_argument('--csv',type=Path,help='Nové CSV včetně doložitelných starších odpovědí RAW')
     p.add_argument('--vag-csv',type=Path,help='VAG 409.1 · samostatný soubor s jedním řádkem na pole')
+    p.add_argument('--timing-csv',type=Path,help='Intervaly E2C5 ze skupiny 018 bez odhadu HÚ')
     opt=p.parse_args()
-    print(json.dumps(inspect(opt.zip,opt.csv,opt.vag_csv),indent=2,ensure_ascii=False))
+    print(json.dumps(inspect(opt.zip,opt.csv,opt.vag_csv,opt.timing_csv),indent=2,ensure_ascii=False))

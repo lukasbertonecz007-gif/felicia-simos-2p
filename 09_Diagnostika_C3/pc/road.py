@@ -10,14 +10,16 @@ from pathlib import Path
 
 import capture
 import vag4091
-from metrics import PROFILES
+from metrics import PROFILES, command_range
 
 FORMAT='FeliciaRoad/1'
 CSV_NAME='prubeh.csv'
+TIMING_NAME='casovani_018.csv'
+TIMING_FORMAT='Simos018/1'
 MODES={
     'drive':'Celá jízda · plyn a vstřik',
     'mix':'Celá jízda · střídání skupin',
-    'spark':'Celá jízda · časování zážehu',
+    'spark':'Celá jízda · časování 018',
     'coolant':'Celá jízda · teploty a napětí',
     'test':'Krátký test · 11 skupin',
 }
@@ -30,7 +32,7 @@ PLANS={
 INFO={
     'drive':'Otáčky, tlak, vstřik, klapka a režim motoru. Skupiny 004 a 007 se střídají.',
     'mix':'Postupně plyn a vstřik, časování, korekce klepání, lambda a teploty.',
-    'spark':'Skupina 018 měří otáčky, tlak, korekci a interní časování bez reference HÚ.',
+    'spark':'Otáčky, tlak a povel zážehu. K-line neobsahuje mechanickou značku HÚ.',
     'coolant':'Skupina 005 měří otáčky, napětí a teplotu vody a sání. Stav ventilátoru chybí.',
     'test':'Všech 11 skupin v osmi částech. Po přibližně čtyřech minutách se záznam sám ukončí.',
 }
@@ -93,15 +95,48 @@ class Timeline:
             value('018.4 · bajt q') if g==18 and r['type']=='F4' else '',r['raw']]])
 
 
+class Timing:
+    """018 snapshots only. ESP timestamps mark replies, never crank edges."""
+    def __init__(self,source,stream):
+        self.source=source
+        self.last=None
+        self.valid=self.unknown=0
+        self.writer=csv.writer(stream,delimiter=';',lineterminator='\r\n')
+        self.writer.writerow(['zdroj','relace','čas UTC','ms ESP','od předchozí 018 v relaci [ms]',
+            'pořadí RX','odpověď','podklad','data hex','ot/min min dle E24E','ot/min max dle E24E',
+            'tlak ECU kPa','018.3 raw','018.4 q','E2C5 min','E2C5 max','stav reference'])
+
+    def add(self,attempt,stamp,r):
+        if r['g']!=18 or r['status']!='SAMPLE':return
+        delta=''
+        if self.last and self.last[0]==attempt:delta=(r['ms']-self.last[1])&0xffffffff
+        self.last=(attempt,r['ms'])
+        extra=['']*7
+        note='E7 bez převodu F4, HÚ nezměřena'
+        if r['type']=='F4':
+            n,p,trim,q=bytes.fromhex(r['raw'])
+            limits=command_range(q)
+            extra=[32*n,32*n+31 if n<255 else '',p/2,trim,q,*(limits or ['',''])]
+            note='HÚ nezměřena' if limits else 'q mimo model, HÚ nezměřena'
+            if limits:self.valid+=1
+            else:self.unknown+=1
+        else:self.unknown+=1
+        self.writer.writerow([capture.cell(v) for v in [self.source,attempt,stamp,r['ms'],delta,
+            r['seq'],r['type'],r['basis'],r['raw'],*extra,note]])
+
+
 class RoadFiles:
     """Keep long recordings on disk. Archive them once, after releasing the port."""
-    def __init__(self,folder,source):
+    def __init__(self,folder,source,timing=False):
         self.files=[]
         try:
-            for name in (vag4091.CSV_NAME,CSV_NAME):
+            names=[vag4091.CSV_NAME,CSV_NAME]
+            if timing:names.append(TIMING_NAME)
+            for name in names:
                 self.files.append((Path(folder)/name).open('x',encoding='utf-8-sig',newline='',buffering=1))
             self.vag=vag4091.VagLog(source,self.files[0])
             self.timeline=Timeline(source,self.files[1])
+            self.timing=Timing(source,self.files[2]) if timing else None
         except Exception:
             self.close()
             raise
@@ -109,6 +144,7 @@ class RoadFiles:
     def add(self,attempt,stamp,r):
         self.vag.add(attempt,stamp,r)
         self.timeline.add(attempt,stamp,r)
+        if self.timing:self.timing.add(attempt,stamp,r)
 
     def sync(self,extra=()):
         for handle in [*self.files,*extra]:

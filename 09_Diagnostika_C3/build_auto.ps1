@@ -9,6 +9,8 @@ python -B -X utf8 -m unittest discover -s tests -p test_trip.py
 Confirm-FeliciaStep
 python -B -X utf8 -m unittest discover -s tests -p test_road.py
 Confirm-FeliciaStep
+python -B -X utf8 -m unittest discover -s tests -p test_crank.py
+Confirm-FeliciaStep
 $assets=(Resolve-Path 'pc').Path
 $decoder=(Resolve-Path '../04_Skripty').Path
 $profile=(Resolve-Path '../03_Analyzy/RE_2026-12-16/profil_4091cz.json').Path
@@ -31,6 +33,7 @@ foreach ($mode in @('drive','mix','spark','coolant')) {
     Confirm-FeliciaStep
     $result=$report | ConvertFrom-Json
     if ($result.result -ne 'OK' -or $result.source -ne 'DEMO' -or $result.road_mode -ne $mode -or !$result.road_csv_verified -or !$result.vag_csv_verified) {throw "Chyba kontroly $mode"}
+    if ($mode -in @('spark','mix') -and (!$result.timing_csv_verified -or !$result.timing_valid)) {throw "Chybí časování $mode"}
     Write-Output "$mode OK · $($result.samples)"
 }
 (Get-FileHash -LiteralPath 'FeliciaDiag-Sber.exe').Hash

@@ -6,9 +6,10 @@ from pathlib import Path
 import sys
 import threading
 import tkinter as tk
-from tkinter import ttk, messagebox
+from tkinter import ttk, messagebox, filedialog
 
 import capture
+import crank
 import road
 import vag4091
 from metrics import frame, header, example, PROFILES, NAMES
@@ -97,7 +98,7 @@ class Window:
         self.stop_requested=False
         self.demo_only=demo_only
         self.rendered=False
-        root.title('FeliciaDiag 1.3 · Sběr dat · 1.3 MPI')
+        root.title('FeliciaDiag 1.4 · Sběr dat · 1.3 MPI')
         root.configure(bg=BG)
         root.geometry('%dx%d'%(min(1040,root.winfo_screenwidth()-30),min(695,root.winfo_screenheight()-90)))
         root.minsize(760,525)
@@ -107,7 +108,7 @@ class Window:
         left.pack(side='left',fill='y')
         left.pack_propagate(False)
         self.label(left,'FeliciaDiag',-27,SKY,True).pack(anchor='w',padx=18,pady=(20,0))
-        self.label(left,'1.3 MPI   /   ESP32-C3',-14,MUTED).pack(anchor='w',padx=19,pady=(0,30))
+        self.label(left,'1.3 MPI   /   ESP32-C3',-14,MUTED).pack(anchor='w',padx=19,pady=(0,12))
         self.label(left,'DIAGNOSTIKA',-12,MUTED,True).pack(anchor='w',padx=18,pady=(0,8))
         right=tk.Frame(root,bg=BG)
         right.pack(side='left',fill='both',expand=True)
@@ -120,7 +121,7 @@ class Window:
         self.pages={}
         self.nav={}
         self.active=''
-        for idx,key in enumerate(['Sběr dat','Živá data (08)','Paměť závad (02)','Informace o ECU','Záznamy']):
+        for idx,key in enumerate(['Sběr dat','Živá data (08)','G28 a horní úvrať','Paměť závad (02)','Informace o ECU','Záznamy']):
             self.pages[key]=tk.Frame(right,bg=BG)
             b=self.button(left,key,lambda name=key:self.show(name),PANEL,INK)
             b.configure(anchor='w')
@@ -141,7 +142,7 @@ class Window:
         self.label(modes,'Režim',-14,MUTED,True).pack(side='left',padx=(1,12))
         self.selector=ttk.Combobox(modes,state='readonly',values=list(road.MODES.values()),font=('Segoe UI',-15))
         self.selector.pack(side='left',fill='x',expand=True,ipady=4)
-        self.selector.current(0)
+        self.selector.current(list(road.MODES).index('spark'))
         self.selector.bind('<<ComboboxSelected>>',lambda e:self.choose())
         self.banner=tk.Frame(main,bg=PANEL)
         self.banner.pack(fill='x',pady=(0,12))
@@ -221,6 +222,7 @@ class Window:
         st.map('Treeview',background=[('selected',BLUE)])
         self.table.bind('<<TreeviewSelect>>',lambda e:self.describe_field())
         self.reset_table()
+        self.setup_crank()
         self.faults=self.detail('Paměť závad (02)','Výpis závad z ECU',
             'Závady čte jen Krátký test, po skupině 017. Jízdní režimy čtou pouze měřené hodnoty. Paměť se nemaže.')
         self.ecu=self.detail('Informace o ECU','Identifikace motoru',
@@ -232,6 +234,71 @@ class Window:
         self.choose()
         self.show('Sběr dat')
         self.root.after(140,self.tick)
+
+    def setup_crank(self):
+        page=self.pages['G28 a horní úvrať']
+        self.label(page,'Výpočet z externího měření',-21,INK,True).pack(anchor='w')
+        body=self.label(page,'K-line poskytuje povel ECU. Pro určení polohy G28 potřebuješ společný záznam s ověřenou značkou HÚ 1/4 nebo s jiskrou a nezávislým odečtem stroboskopu.',-14,MUTED)
+        body.pack(anchor='w',pady=(6,10))
+        files=tk.Frame(page,bg=BG)
+        files.pack(anchor='w')
+        self.load_button=self.button(files,'Načíst CSV',self.import_crank,BLUE,INK)
+        self.load_button.pack(side='left')
+        self.scope_open=self.button(files,'Otevřít výsledek',self.open_crank,PANEL,INK)
+        self.scope_open.pack(side='left',padx=8)
+        self.scope_open.configure(state='disabled')
+        self.scope_path=None
+        self.scope_title=self.label(page,'Bez reference HÚ',-17,AMBER,True)
+        self.scope_title.pack(anchor='w',pady=(12,3))
+        self.scope_values=self.label(page,'Samotný G28 umožní odhadnout šířku výřezu. Časy odpovědí ESP32 sem nepatří.',-14,INK)
+        self.scope_values.pack(anchor='w')
+        fmt=self.label(page,'CSV · time_us,g28,tdc14,spark14  (úrovně 0/1)\nHrany · time_us,event  nebo  time_us,event,strobe_btdc_deg\nUstálené otáčky, nejméně tři celé cykly G28.',-13,MUTED)
+        fmt.pack(anchor='w',pady=(12,0))
+        page.bind('<Configure>',lambda e:[w.configure(wraplength=max(200,e.width-10))
+                 for w in (body,self.scope_values,fmt)])
+
+    def import_crank(self):
+        if self.job and not self.job.done.is_set():return
+        path=filedialog.askopenfilename(parent=self.root,title='Současný záznam G28 a značky HÚ',
+                                        filetypes=[('Záznam CSV','*.csv')])
+        if path:self.read_crank(path)
+
+    def read_crank(self,path):
+        self.scope_open.configure(state='disabled')
+        self.scope_path=None
+        try:
+            result,cycles=crank.read_capture(path)
+            self.scope_path=crank.save_result(self.folder,result,cycles)
+        except (ValueError,OSError) as exc:
+            self.scope_title.configure(text='Záznam nelze vyhodnotit',fg=AMBER)
+            self.scope_values.configure(text=str(exc)[:155])
+            return
+        def pretty(k):
+            return f"{result[k]['median']:.2f}°".replace('.',',')
+        def relative(k):
+            if k not in result:return 'chybí měření'
+            v=result[k]['median']
+            if abs(v)<.005:return 'na úrovni značky'
+            return pretty(k).lstrip('-')+(' před HÚ' if v>0 else ' po HÚ')
+        edge='vzestup' if result['end_edge']=='rise' else 'sestup'
+        title={'strobe':'Odhad ze zadaného předstihu','tdc14':'Odhad podle dodané značky 1/4',
+               None:'Pouze G28 · chybí značka HÚ'}[result['reference']]
+        self.scope_title.configure(text=title,
+                                   fg=SKY if result['reference'] else AMBER)
+        self.scope_values.configure(text='\n'.join([
+            f"{len(cycles)} otáček  ·  {result['rpm']['median']:.0f} ot/min  ·  mediány",
+            'Šířka souvislého výřezu   '+pretty('width_deg'),
+            'Začátek výřezu   '+relative('start_before_deg'),
+            f'Konec výřezu ({edge})   '+relative('end_before_deg'),
+            ('Vstup ze stroboskopu   '+relative('input_strobe_deg') if result['reference']=='strobe'
+             else 'Jiskra 1/4   '+relative('spark_before_deg')),
+            'Přesnost mechanické značky nelze ověřit ze souboru.']))
+        self.scope_open.configure(state='normal')
+
+    def open_crank(self):
+        if self.scope_path:
+            try:os.startfile(str(self.scope_path))
+            except OSError as exc:messagebox.showerror('Složka výsledku',str(exc))
 
     def choose(self):
         if self.job and not self.job.done.is_set():return
@@ -277,10 +344,10 @@ class Window:
             self.plan.pack_forget()
 
     def size_menu(self,event):
-        compact=event.height<625
+        compact=event.height<650
         self.firmware.pack_configure(pady=4 if compact else 19)
         for button in [*self.nav.values(),self.stopbutton]:
-            button.configure(pady=5 if compact else 10)
+            button.configure(pady=3 if compact else 10)
 
     def size_live(self,event):
         for label in (self.note,self.address):
@@ -439,6 +506,7 @@ class Window:
         self.stopbutton.configure(state='normal' if not finished and not self.stop_requested else 'disabled')
         self.version.configure(state='readonly' if finished else 'disabled')
         self.selector.configure(state='readonly' if finished else 'disabled')
+        self.load_button.configure(state='normal' if finished else 'disabled')
 
     def tick(self):
         if self.job:
