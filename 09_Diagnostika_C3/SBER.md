@@ -1,15 +1,39 @@
 # FeliciaDiag · Sběr dat na notebooku
 
-**[Stáhnout FeliciaDiag-Sber.exe](https://github.com/lukasbertonecz007-gif/felicia-simos-2p/raw/refs/heads/main/09_Diagnostika_C3/FeliciaDiag-Sber.exe)** · Windows x64 · verze 1.2 · 21. 12. 2026
+**[Stáhnout FeliciaDiag-Sber.exe](https://github.com/lukasbertonecz007-gif/felicia-simos-2p/raw/refs/heads/main/09_Diagnostika_C3/FeliciaDiag-Sber.exe)** · Windows x64 · verze 1.3 · 21. 12. 2026
 
-Na notebooku zavři starou aplikaci a vyměň pouze EXE. Název okna začíná **FeliciaDiag 1.2**. Firmware na desce zůstává Felicia Log C3 1.0. VAG-COM nech zavřený. ESP32 si vyžádá měřené hodnoty přímo od ECU. Předchozí ZIP zachovej.
+Na notebooku zavři starou aplikaci a vyměň pouze EXE. Název okna začíná **FeliciaDiag 1.3**. Firmware na desce zůstává Felicia Log C3 1.0. VAG-COM nech zavřený. ESP32 si vyžádá měřené hodnoty přímo od ECU. Předchozí ZIP zachovej.
 
 Na notebook stačí jediné EXE z privátního repozitáře. Aplikace běží bez internetu, Codexu, instalace Pythonu a bez dalšího přehrávání desky. Je to samostatná měřicí verze ve stylu [původní diagnostiky FeliciaDiag](https://github.com/lukasbertonecz007-gif/Diagnostika-Felicia-1.3MPI-arduino-/blob/77783b7e7a4066c4b408a469ce9657bc96559828/pc/FeliciaKLineDiagApp/FeliciaKLineDiagApp.cs). Používá již nahraný [Felicia Log C3 1.0](OVERENI.md). Původní program zůstal zachovaný.
 
-## U auta
+## Celá jízda
+
+1. **Před odjezdem** připoj stávající ESP32-C3 k autu a datovým USB k notebooku. Notebook i kabel zajisti mimo pedály a prostor airbagů. Nech notebook otevřený s dostatečně nabitou baterií.
+2. Spusť EXE, nech výchozí **Celá jízda · plyn a vstřik** a klikni **Spustit jízdu**. Verze čipu je pouze tvá poznámka. Nastartuj, pokud motor ještě neběží. Počkej na **Nahrávám jízdu** a první vzorky. Od tohoto okamžiku sběr pokračuje automaticky.
+3. Při jízdě se věnuj řízení. Stačí normální cesta, bez cílených zkoušek plného plynu. [Pokud je třeba obsluhovat notebook za jízdy, patří to spolujezdci.](https://www.ross-tech.com/vcds-lite/manual/datalogging.html)
+4. **Po zaparkování** klikni ideálně před vypnutím zapalování na **Zastavit a uložit**. Počkej na dokončení ZIPu. **Ukázat výsledný ZIP** označí soubor `Felicia_…zip`, který přenes na hlavní PC. Pokud se spojení přerušilo, přenes i neúplný ZIP. Žádné automatické odesílání dat.
+
+| Režim | Co se v jízdě čte | Délka jednoho bloku |
+|---|---|---|
+| **Plyn a vstřik** | Střídavě 004 (otáčky, tlak, vstřik) a 007 (klapka, provozní stav) | 10 minut |
+| **Střídání skupin** | Postupně 004/007, 018, 015/016, 011/012 a 005. Poté znovu od začátku. | 120, 60, 45, 30 a 15 sekund |
+| **Časování zážehu** | 018 včetně otáček, tlaku a interního povelu q | 10 minut |
+| **Teploty a napětí** | 005 včetně otáček, napětí a teplot vody a sání. Přímý stav ventilátoru chybí. | 10 minut |
+
+Stávající ESP32 přijímá příkaz na nejvýše 600 sekund. Po každém bloku se znovu naváže K-line a zkontroluje identifikace. Mezi bloky tak vznikají zpravidla několikasekundové mezery. Režimy celé jízdy se opakují do zastavení. Ukázka bez auta končí sama. Při dlouhém záznamu se paměť závad nečte. Úvodní 005 slouží k potvrzení otáček před zahájením první relace jízdy. Její konec STOP je očekávaný.
+
+### Ukládání a výpadky
+
+- Program přidává každý vzorek do `prubeh.csv` a jeho pole do `vag_4091.csv`. Každá relace má samostatný přenos a tabulku. Soubory zapisuje průběžně na disk, při příjmu dat navíc přibližně po 15 sekundách vynutí zápis vyrovnávacích pamětí. Po každém bloku aktualizuje souhrn. Po ukončení záznamu vytvoří a zkontroluje **jeden ZIP**. Při náhlém vypnutí počítače uchovej celou složku pokusu, závěrečný ZIP nemusí existovat.
+- V `prubeh.csv` jsou na jednom řádku pouze údaje ze stejné odpovědi. Prázdné místo znamená, že daná skupina tuto veličinu neposlala. V časech používej číslo relace, čas UTC a milisekundy ESP společně. Po výpadku napájení může čítač ESP začít znovu. Mezeru od posledního přijatého vzorku počítá aplikace podle hodin notebooku a uvádí ji v `prehled.txt` i `jizda.json`.
+- Po krátkém výpadku USB nebo vypršení časového limitu K-line následují až tři pokusy o obnovu. Při opětovném připojení se vybírá stejný převodník podle USB identity, i kdyby se změnilo číslo portu. Změna identifikace ECU zastaví sběr. Při neúspěšné obnově nebo chybě protokolu program uloží dosažený výsledek. Pokud motor při běžícím sběru hlásí nulu a ECU dál odpovídá, jízdní režim dál zaznamenává.
+- Během měření jízdní režim žádá Windows o [potlačení automatického uspání při nečinnosti](https://learn.microsoft.com/en-us/windows/win32/api/winbase/nf-winbase-setthreadexecutionstate). Vypnutí obrazovky nevadí. Zavření víka nebo vybití baterie může záznam přerušit.
+- V režimu celé jízdy **Hotovo** znamená úspěšné uložení po zastavení s naměřenými daty. U střídání skupin lze skončit i před koncem prvního cyklu. Ve výsledku je uvedeno, které skupiny se stihly načíst. Při výpadku se záznam označí jako částečný.
+
+## Krátký test · 11 skupin
 
 1. Auto bezpečně odstav [venku mimo garáž](https://www.cdc.gov/carbon-monoxide/about/index.html). Připoj svůj stávající převodník K-line k autu a datovým USB k notebooku. Ostatní diagnostické programy zavři. Notebook nech otevřený a vzhůru.
-2. Spusť **FeliciaDiag-Sber.exe** a v první záložce **Sběr dat** klikni na **Spustit sběr**. Volba verze čipu je jen poznámka. Pokud si nejsi jistý, ponech „Neznámá“.
+2. Spusť **FeliciaDiag-Sber.exe** a v první záložce **Sběr dat** vyber **Krátký test · 11 skupin**. Klikni na **Spustit sběr**. Volba verze čipu je jen poznámka. Pokud si nejsi jistý, ponech „Neznámá“.
 3. Nastartuj a nech motor běžet na volnoběh. Pokud už běží, není potřeba startovat znovu. Program vybere převodník sám. Počítej přibližně se čtyřmi minutami po potvrzení otáček včetně navazování spojení. Pro první test není potřeba vyjíždět. Na hlavní stránce uvidíš počty vzorků po skupinách. Celkový počet vzorků zahrnuje i čekání na motor, přehled skupin pouze hlavní měření.
 4. Po zeleném **Hotovo** stiskni **Ukázat výsledný ZIP**. Přenes soubor `Felicia_…zip` na hlavní PC, například přes flashku. Vlož jej do tohoto chatu nebo do složky `09_Diagnostika_C3/Zaznamy`. Data se nikam automaticky neposílají.
 5. Pokud se měření přeruší, vezmi i neúplný ZIP. Při chybě zápisu uchovej celou složku pokusu. **Zastavit a uložit** ukončí záznam předčasně, dokončení aktuálního bloku může trvat několik sekund.
@@ -21,6 +45,8 @@ Na notebook stačí jediné EXE z privátního repozitáře. Aplikace běží be
 Po kliknutí vyčká až pět minut na jediný odpovídající převodník podle USB VID, PID a jeho sériového čísla. Nezáleží na čísle COM. Jiné porty nezkouší. Po USB ověří odpověď FL1. V každé relaci si firmware nejprve vyžádá identifikaci motoru na adrese 01 a měřené skupiny povolí jen pro 047 906 030 N. Při chybě komunikace nepoužívej jiný COM naslepo.
 
 Pro potvrzení běhu se čeká na dvě po sobě jdoucí hodnoty otáček alespoň 400 ot/min ve skupině 005, případně 004, pokud 005 není dostupná. Jde o kritérium záznamníku. Když před identifikací ECU neodpovídá, po krátké pauze zkusí spojení znovu. Toto čekání je časově omezené. Rychlý děj během samotného startování nemusí K-line zachytit.
+
+Následující pořadí platí pro krátký test.
 
 | Část | Skupiny | Doba sběru bez inicializace |
 |---|---|---:|
@@ -35,7 +61,7 @@ Pro potvrzení běhu se čeká na dvě po sobě jdoucí hodnoty otáček alespo�
 
 Program mezi částmi znovu navazuje relaci s ECU. Časy bloků jsou různé. Záložky Živá data, Paměť závad a Informace o ECU zobrazují údaje z aktuálního nebo posledního pokusu. Přepnutí záložky měření nezastaví. Aplikace neposílá příkazy k mazání chyb, základnímu nastavení, adaptacím ani programování.
 
-Výsledky jsou ve složce `Zaznamy` vedle EXE, při nemožnosti zápisu v `%LOCALAPPDATA%/FeliciaDiag/Zaznamy`. Po každé části se přepíše pouze průběžný ZIP stejného pokusu. Původní soubory se ukládají průběžně. **Hotovo** označuje přijetí plánovaných skupin a úspěšnou kontrolu archivu, nikoliv bezchybný stav motoru. Při chybě K-line nebo odpojení zařízení se ukládá důvod ukončení. Některé hodnoty mohou zůstat pouze v surovém tvaru.
+Výsledky jsou ve složce `Zaznamy` vedle EXE, při nemožnosti zápisu v `%LOCALAPPDATA%/FeliciaDiag/Zaznamy`. U krátkého testu se po každé části aktualizuje průběžný ZIP stejného pokusu. **Hotovo** u krátkého testu označuje přijetí všech plánovaných skupin a úspěšnou kontrolu archivu. Při chybě K-line nebo odpojení zařízení se ukládá důvod ukončení. Některé hodnoty mohou zůstat pouze v surovém tvaru.
 
 ## Měřené hodnoty VAG-COM 409.1
 
@@ -65,5 +91,5 @@ Přidáním `--csv "novy_soubor.csv"` vznikne po kontrole samostatná tabulka. E
 
 - [Okno Windows](pc/autodiag.py) · [řízení měření](pc/trip.py) · [testy](tests/test_trip.py) · [sestavení](build_auto.ps1).
 - Sestavení z adresáře `09_Diagnostika_C3` přes `.\build_auto.ps1` používá Python, pyserial a PyInstaller. Nepřepisuje firmware ani soubory ECU.
-- Lokálně prošlo 24 testů automatického sběru a 8 testů původního rozhraní. Zahrnují rozdělené zprávy, přerušení po 018 a 015/016, převod starších archivů a kontrolu exportu. U všech 44 podporovaných polí byly porovnány všechny hodnoty bajtu s dřívějším modelem 409.1 CZ. Ukázka v zabaleném EXE uložila 144 syntetických vzorků v 11 skupinách. Verze 1.2 dosud nebyla vyzkoušena na autě.
-- SHA-256 vydaného EXE je `ba2daf53049fcf2a2a74c7a64209e6dd79844eeafbc83a0cb8a59c31681949dc`.
+- Lokálně prošlo 42 testů včetně [testů jízdy](tests/test_road.py). V zabaleném EXE byly ověřeny ukázky všech pěti režimů. Ověřené jsou přechody mezi relacemi, zastavení za běhu, simulované výpadky USB a porovnání jízdního CSV a exportu VAG s přenosem. Nová verze 1.3 dosud nebyla vyzkoušena při skutečné jízdě.
+- SHA-256 vydaného EXE je `b94813a49aa52ddc40bad76ba0cea99c822ff3e4ffbb27977219a8a63b018bf5`.

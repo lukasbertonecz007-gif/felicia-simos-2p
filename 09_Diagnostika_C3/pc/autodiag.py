@@ -9,9 +9,10 @@ import tkinter as tk
 from tkinter import ttk, messagebox
 
 import capture
+import road
 import vag4091
 from metrics import frame, header, example, PROFILES, NAMES
-from trip import Trip, SCHEDULE, EXPECTED
+from trip import Trip, SCHEDULE
 
 BG='#0b1120'
 NAV='#131d31'
@@ -31,8 +32,9 @@ def demo(trip,quick=False):
     """Uses the same decoder, files, stop code and packaging as the hardware path."""
     if trip.kind!='DEMO':raise ValueError('Nesprávný zdroj ukázky')
     ms=100
+    blocks=0
     def simulate(s):
-        nonlocal ms
+        nonlocal ms,blocks
         s.line(f'FL1|BEGIN|{s.profile}|{s.seconds}')
         s.line(frame(ms,0,1,0xF6,b"047 906 030 N SIMOS 2P DEMO"))
         s.line(frame(ms+10,0,3,9,b''))
@@ -41,20 +43,29 @@ def demo(trip,quick=False):
             s.line(frame(ms+50,0,5,0xfc,bytes.fromhex("FFFF88")))
             s.line("FL1|DTC|DONE")
         seq=9
-        for g in PROFILES[s.profile][1]:
+        groups=PROFILES[s.profile][1]
+        for g in groups:
             ms+=70
             s.line(frame(ms,g,seq,2,header(g)));seq+=2
-            for i in range(10):
-                ms+=150
-                data=example(g,i)
-                if g==1:data=bytes([data[0],172,42 if i%2 else 8,0])
-                if g==3:data=data[:3]+bytes([160+i])
-                if g==12:data=data[:3]+bytes([42 if i%2 else 8])
-                if s.waiting and i<2:data=bytes([0])+data[1:]
-                s.line(frame(ms,g,seq,244,data));seq+=2
-                if s.stop.wait(0 if quick else .105):
-                    s.line('FL1|END|STOP')
-                    return 'STOP'
+        values=[(g,i) for i in range(10) for g in groups]
+        if s.profile==2:values=[(g,i) for g in groups for i in range(10)]
+        for g,i in values:
+            ms+=150
+            data=example(g,i)
+            if g==1:data=bytes([data[0],172,42 if i%2 else 8,0])
+            if g==3:data=data[:3]+bytes([160+i])
+            if g==12:data=data[:3]+bytes([42 if i%2 else 8])
+            if s.waiting and i<2:data=bytes([0])+data[1:]
+            s.line(frame(ms,g,seq,244,data));seq+=2
+            if s.stop.wait(0 if quick else .105):
+                s.line('FL1|END|STOP')
+                return 'STOP'
+        if trip.driving and not s.waiting:
+            blocks+=1
+            if blocks>=max(2,len(road.PLANS[trip.mode])):
+                trip.cancel()
+                s.line('FL1|END|STOP')
+                return 'STOP'
         s.line('FL1|END|OK')
         return 'OK'
     return trip.acquire(simulate,0 if quick else .25)
@@ -86,7 +97,7 @@ class Window:
         self.stop_requested=False
         self.demo_only=demo_only
         self.rendered=False
-        root.title('FeliciaDiag 1.2 · Sběr dat · 1.3 MPI')
+        root.title('FeliciaDiag 1.3 · Sběr dat · 1.3 MPI')
         root.configure(bg=BG)
         root.geometry('%dx%d'%(min(1040,root.winfo_screenwidth()-30),min(695,root.winfo_screenheight()-90)))
         root.minsize(760,525)
@@ -125,12 +136,20 @@ class Window:
         self.stopbutton.configure(state='disabled')
         left.bind('<Configure>',self.size_menu)
         main=self.pages['Sběr dat']
+        modes=tk.Frame(main,bg=BG)
+        modes.pack(fill='x',pady=(0,10))
+        self.label(modes,'Režim',-14,MUTED,True).pack(side='left',padx=(1,12))
+        self.selector=ttk.Combobox(modes,state='readonly',values=list(road.MODES.values()),font=('Segoe UI',-15))
+        self.selector.pack(side='left',fill='x',expand=True,ipady=4)
+        self.selector.current(0)
+        self.selector.bind('<<ComboboxSelected>>',lambda e:self.choose())
         self.banner=tk.Frame(main,bg=PANEL)
         self.banner.pack(fill='x',pady=(0,12))
         self.kicker=self.label(self.banner,'AUTOMATICKÉ MĚŘENÍ',-12,SKY,True)
         self.kicker.pack(anchor='w',padx=17,pady=(14,4))
         self.head=self.label(self.banner,'Připraveno ke sběru',-24,INK,True)
         self.head.pack(anchor='w',padx=17)
+        self.clock=self.label(self.banner,'',-22,MINT,True)
         self.explain=self.label(self.banner,'Připoj ESP32, klikni na Spustit sběr a nastartuj. Port vyberu automaticky.',-15,MUTED)
         self.explain.configure(wraplength=465)
         self.explain.pack(anchor='w',padx=17,pady=(4,9))
@@ -155,15 +174,16 @@ class Window:
         self.label(main,'POSLEDNÍ HODNOTY',-12,MUTED,True).pack(anchor='w',pady=(15,5))
         stats=tk.Frame(main,bg=BG)
         stats.pack(fill='x')
-        self.cards={}
+        self.cards=[]
         for i,(tag,title) in enumerate([('rpm','Otáčky · ot/min'),('water','Voda · °C'),('volts','Napětí · V'),('pulse','Vstřik · ms')]):
             stats.columnconfigure(i,weight=1,uniform='cells')
             box=tk.Frame(stats,bg=PANEL)
             box.grid(row=0,column=i,sticky='nsew',padx=(0,5 if i!=3 else 0))
-            self.label(box,title,-12,MUTED).pack(pady=(8,0))
+            caption=self.label(box,title,-12,MUTED)
+            caption.pack(pady=(8,0))
             lab=self.label(box,'—',-23,INK,True)
             lab.pack(pady=(0,7))
-            self.cards[tag]=lab
+            self.cards.append((caption,lab))
         self.file=self.label(main,'Na konci přenes jeden ZIP na hlavní PC. Data zůstávají na notebooku.',-13,MUTED)
         self.file.configure(wraplength=465)
         self.file.pack(anchor='w',pady=(13,4))
@@ -173,14 +193,6 @@ class Window:
         self.plan=tk.Frame(main,bg=BG)
         self.tiles={}
         for col in range(3):self.plan.grid_columnconfigure(col,weight=1,uniform='groups')
-        for j,g in enumerate((*ORDER,0)):
-            box=tk.Frame(self.plan,bg=PANEL)
-            box.grid(row=j//3,column=j%3,sticky='ew',padx=(0,4),pady=(0,3))
-            label=f'{g:03d}  {LABELS[g]}' if g else 'Celkem skupin'
-            value=self.label(box,'—' if g else '0 / 11',-13,SKY,True)
-            value.pack(side='right',padx=(0,9))
-            self.label(box,label,-13,INK,not g).pack(side='left',padx=(9,1),pady=6)
-            self.tiles[g]=value
         main.bind('<Configure>',self.size_plan)
         v=self.pages['Živá data (08)']
         self.label(v,'01 Motor   /   08 Měřené hodnoty   ·   VAG-COM 409.1 CZ',-14,SKY,True).pack(anchor='w',pady=(0,9))
@@ -210,18 +222,56 @@ class Window:
         self.table.bind('<<TreeviewSelect>>',lambda e:self.describe_field())
         self.reset_table()
         self.faults=self.detail('Paměť závad (02)','Výpis závad z ECU',
-            'Závady se načtou po skupině 017. Ukládají se jako kód VAG a stavový bajt. Paměť se nemaže.')
+            'Závady čte jen Krátký test, po skupině 017. Jízdní režimy čtou pouze měřené hodnoty. Paměť se nemaže.')
         self.ecu=self.detail('Informace o ECU','Identifikace motoru',
             'Program čeká na převodník Felicia Log C3 1.0. Po potvrzení 047 906 030 N může číst měřené hodnoty. ID samo neurčuje verzi čipu.')
         self.records=self.detail('Záznamy','Záznamy pro hlavní PC',
             'Každý pokus má vlastní složku a ZIP. Přenes soubor Felicia_…zip. Archivy UKAZKA_…zip jsou simulované. Pokud se měření přeruší, uschovej i částečný výsledek.')
         self.records.configure(text=str(folder))
         self.button(self.pages['Záznamy'],'Otevřít složku',self.open_folder,BLUE,INK).pack(anchor='w')
+        self.choose()
         self.show('Sběr dat')
         self.root.after(140,self.tick)
 
-    def size_plan(self,event):
-        if event.height>=545 and event.width>=500:
+    def choose(self):
+        if self.job and not self.job.done.is_set():return
+        self.mode=list(road.MODES)[self.selector.current()]
+        driving=self.mode!='test'
+        self.selected=tuple(dict.fromkeys(g for p,_ in road.PLANS[self.mode] for g in PROFILES[p][1])) if driving else ORDER
+        self.kicker.configure(text='ZÁZNAM DO ZASTAVENÍ' if driving else 'AUTOMATICKÉ MĚŘENÍ')
+        self.head.configure(text='Připraveno k jízdě' if driving else 'Připraveno ke sběru',fg=INK)
+        self.explain.configure(text=road.INFO[self.mode])
+        self.startbutton.configure(text='Spustit jízdu' if driving else 'Spustit sběr')
+        self.info.configure(text='Spusť před odjezdem. Po zaparkování zvol Zastavit a uložit.' if driving else 'VAG 409.1   •   11 skupin   •   přibližně 4 minuty')
+        self.clock.configure(text='00:00:00')
+        if driving:self.clock.place(relx=1,x=-17,y=30,anchor='ne')
+        else:self.clock.place_forget()
+        self.track.configure(height=1 if driving else 9)
+        self.bar(0)
+        for box in self.plan.winfo_children():box.destroy()
+        self.tiles.clear()
+        for j,g in enumerate((*self.selected,0)):
+            box=tk.Frame(self.plan,bg=PANEL)
+            box.grid(row=j//3,column=j%3,sticky='ew',padx=(0,4),pady=(0,3))
+            title=f'{g:03d}  {LABELS[g]}' if g else 'Celkem skupin'
+            value=self.label(box,'—' if g else f'0 / {len(self.selected)}',-13,SKY,True)
+            value.pack(side='right',padx=(0,9))
+            self.label(box,title,-13,INK,not g).pack(side='left',padx=(9,1),pady=5)
+            self.tiles[g]=value
+        self.keys={'drive':('rpm','map','pulse','throttle'),'mix':('rpm','map','pulse','throttle'),
+                   'spark':('rpm','map','q','trim'),'coolant':('rpm','volts','water','air')
+                   }.get(self.mode,('rpm','water','volts','pulse'))
+        names={'rpm':'Otáčky · ot/min','map':'Tlak · kPa','pulse':'Vstřik · ms','throttle':'Klapka · °',
+               'volts':'Napětí · V','water':'Voda · °C','air':'Sání · °C','q':'Časování · q','trim':'Korekce · 1/4'}
+        for key,(caption,value) in zip(self.keys,self.cards):
+            caption.configure(text=names[key])
+            value.configure(text='—')
+        self.size_plan()
+
+    def size_plan(self,event=None):
+        if not hasattr(self,'mode'):return
+        widget=self.pages['Sběr dat']
+        if widget.winfo_height()>=570 and widget.winfo_width()>=500:
             if not self.plan.winfo_manager():self.plan.pack(fill='x',pady=(14,0))
         else:
             self.plan.pack_forget()
@@ -267,6 +317,7 @@ class Window:
         w=self.track.winfo_width()
         self.track.delete('all')
         self.percent=p
+        if getattr(self,'mode','test')!='test':return
         parts=len(SCHEDULE)
         for i in range(parts):
             x=i*w/parts
@@ -307,7 +358,7 @@ class Window:
 
     def go(self,sim):
         if (self.job and not self.job.done.is_set()) or (self.demo_only and not sim):return
-        self.job=Trip(self.folder,sim,self.version.get())
+        self.job=Trip(self.folder,sim,self.version.get(),self.mode)
         self.stop_requested=False
         self.rendered=False
         self.reset_table()
@@ -354,17 +405,19 @@ class Window:
         self.head.configure(text='Ukládám…' if self.stop_requested and not finished else x['title'],fg=color)
         self.explain.configure(text=x['detail'][:144])
         n=x['number']
-        self.kicker.configure(text=('VÝSLEDEK' if finished else f'ČÁST {n} / {len(SCHEDULE)}' if n else 'PŘIPOJENÍ')+'    •    '+lab)
-        for g in ORDER:
+        phase=f'BLOK {n}' if job.driving else f'ČÁST {n} / {len(SCHEDULE)}'
+        self.kicker.configure(text=('VÝSLEDEK' if finished else phase if n else 'PŘIPOJENÍ')+'    •    '+lab)
+        self.clock.configure(text=road.duration(x['run_seconds']))
+        for g in self.selected:
             count=x['main_counts'][g]
             active=not finished and n and x['group']==f'{g:03d}'
-            self.tiles[g].configure(text=str(count) if count else ('chybí' if finished else '—'),
+            self.tiles[g].configure(text=str(count) if count else ('chybí' if finished and not job.driving else '—'),
                                     fg=SKY if active else MINT if count else AMBER if finished else MUTED)
-        self.tiles[0].configure(text=f"{len(x['main_counts'])} / {len(EXPECTED)}")
+        self.tiles[0].configure(text=f"{len(x['main_counts'])} / {len(self.selected)}")
         p=min(.94,x['elapsed']/max(1,x['duration'])) if x['duration'] else 0
         self.bar(1 if ok else max(0,n-1+p)/len(SCHEDULE))
         self.info.configure(text=f"Vzorky  {x['samples']}    •    "+('Skupina '+x['group'] if x['group'] else 'SIMOS 2P')+'    •    '+x['ecu'])
-        for key,b in self.cards.items():b.configure(text=number(x['reading'].get(key)))
+        for key,(_,b) in zip(self.keys,self.cards):b.configure(text=number(x['reading'].get(key)))
         self.latest=x['last']
         for g,row in self.latest.items():
             for i,f in enumerate(row['fields'],1):
@@ -377,13 +430,15 @@ class Window:
         self.ecu.configure(text='\n'.join(x['identity'])[:360] or x['ecu'])
         self.records.configure(text=x['file'] or str(self.folder))
         self.file.configure(text=('Přenes soubor  ' if job.kind=='AUTO' else 'Ukázka  ')+Path(x['file']).name if x['file'] else
-                            ('Soubor nebylo možné uložit.' if finished else 'Každý dokončený blok se průběžně zálohuje.'))
+                            ('Soubor nebylo možné uložit.' if finished else
+                             f"Ukládám průběžně na disk. Relace s výpadkem  {x['interruptions']}." if job.driving else 'Každý dokončený blok se průběžně zálohuje.'))
         self.reveal.configure(state='normal' if finished and x['file'] else 'disabled',
                               text='Otevřít složku' if x['status']=='FILE_ERROR' else 'Ukázat výsledný ZIP')
         self.startbutton.configure(state='normal' if finished and not self.demo_only else 'disabled')
         self.testbutton.configure(state='normal' if finished else 'disabled')
         self.stopbutton.configure(state='normal' if not finished and not self.stop_requested else 'disabled')
         self.version.configure(state='readonly' if finished else 'disabled')
+        self.selector.configure(state='readonly' if finished else 'disabled')
 
     def tick(self):
         if self.job:
@@ -401,15 +456,19 @@ def main():
     parser=argparse.ArgumentParser()
     parser.add_argument('--demo',action='store_true',help='Ukázka, fyzické porty jsou vypnuté.')
     parser.add_argument('--test-output',type=Path)
+    parser.add_argument('--mode',choices=road.MODES)
     opt=parser.parse_args()
     if opt.test_output is not None:
         if not opt.demo:parser.error('Vyžaduje --demo')
-        task=Trip(opt.test_output,True)
+        task=Trip(opt.test_output,True,mode=opt.mode or 'test')
         task.run(lambda job:demo(job,True))
         return 0 if task.snapshot()['status']=='OK' else 1
     if os.name=='nt':ctypes.windll.user32.SetProcessDPIAware()
     root=tk.Tk()
     w=Window(root,output_root(),opt.demo)
+    if opt.mode:
+        w.selector.current(list(road.MODES).index(opt.mode))
+        w.choose()
     if opt.demo:root.after(350,lambda:w.go(True))
     root.mainloop()
     return 0

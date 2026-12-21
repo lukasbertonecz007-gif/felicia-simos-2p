@@ -52,9 +52,9 @@ def display(g,i,b):
 
 class VagLog:
     """One row per received field. No interpolation between groups."""
-    def __init__(self,source):
+    def __init__(self,source,stream=None):
         self.source=source
-        self.buffer=io.StringIO(newline='')
+        self.buffer=io.StringIO(newline='') if stream is None else stream
         self.writer=csv.writer(self.buffer,delimiter=';',lineterminator='\r\n')
         self.writer.writerow(['zdroj','relace','čas UTC','ms ESP','pořadí','ECU','funkce','skupina.pole',
             'veličina','odpověď','podklad','B raw','hodnota Simos','jednotka Simos',

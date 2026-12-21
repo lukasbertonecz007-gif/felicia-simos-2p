@@ -1,10 +1,10 @@
 # Škoda Felicia 1.3 MPI · Simos 2P
 
-## Pokračování na notebooku · 20. 12. 2026
+## FeliciaDiag 1.3 na notebooku · 21. 12. 2026
 
 **[Stáhnout FeliciaDiag-Sber.exe](https://github.com/lukasbertonecz007-gif/felicia-simos-2p/raw/refs/heads/main/09_Diagnostika_C3/FeliciaDiag-Sber.exe)** · [Rychlý postup](09_Diagnostika_C3/SBER.md)
 
-Pro automatické měření stačí toto jedno EXE. V záložce **Sběr dat** klikni na **Spustit sběr** a po dokončení na **Ukázat výsledný ZIP**. ESP32-C3 už má potřebný firmware. Na hlavní PC přenes pouze nový archiv `Felicia_…zip`.
+Pro záznam celé cesty stačí toto jedno EXE a stávající ESP32-C3. Před odjezdem vyber **Celá jízda · plyn a vstřik** a klikni na **Spustit jízdu**. Po zaparkování zvol **Zastavit a uložit** a potom **Ukázat výsledný ZIP**. Na hlavní PC přenes pouze nový archiv `Felicia_…zip`. Původní čtyřminutový režim se teď jmenuje **Krátký test · 11 skupin**.
 
 ### Ruční diagnostika a podklady
 

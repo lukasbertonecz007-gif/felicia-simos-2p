@@ -24,6 +24,7 @@ ERRORS={
  'ACK_MISMATCH':'Nesouhlasí potvrzení bajtu.',
  'COUNTER':'Nesouhlasí pořadí bloků. Relace byla ukončena.',
  'USB_TIMEOUT':'Chybí potvrzování z počítače.',
+ 'USB_LOST':'Spojení s ESP přes USB vypadlo.',
  'OTHER_ECU':'Číslo 047906030N nepotvrzeno. Uložena pouze identifikace.',
  'HEADER_REPEAT':'Dvakrát přišla hlavička bez hodnot.',
  'OK':'Záznam dokončen.', 'STOP':'Záznam zastaven.',
