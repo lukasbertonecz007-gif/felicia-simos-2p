@@ -37,6 +37,7 @@ NAMES={
  18:['Otáčky','Tlak ECU','Korekce 1/4','018.4 · bajt q']}
 assert set(NAMES)==ALLOWED
 READY="FL1|READY|1.0|4|5|9600"
+TRIP_DECODER="Simos2P-chain-1"
 def spec(g):
     return DEFS["groups"][f"{g:03d}"]["fields"]
 
@@ -85,16 +86,71 @@ def standard(g,i,f,a,b):
     elif f==9 and g in (15,16) and i>=2: v,u=round((b-127)*.02*a,3),'°'
     return dict(name=name if u!='raw' else f'Pole {i+1} · typ {f:02X}',v=v,u=u,b=b)
 
+class DescriptorChain:
+    """Conservative exception for the C3 1.0 multi-group schedules.
+
+    19540 reads the current group. Once E40B is 7, 1981A/19848 select
+    the F4 value routine without sending another 02. The C3 tags each RX
+    with the requested group. Never apply the first group's units to it.
+    """
+    def __init__(self,profile):
+        self.profile=profile
+        self.groups=PROFILES[profile][1]
+        self.seq=1
+        self.ids=0
+        self.acked=False
+        self.anchor=False
+        self.position=-1
+        self.version=''
+
+    def accept(self,g,seq,kind,buf):
+        if seq!=self.seq:return False
+        self.seq=(seq+2)&255
+        if self.ids<4:
+            ids=((b'047906030N  ',),(b'SIMOS 2P    ',),
+                 (b'       7014',b'       7016'),(bytes(5),))
+            if g or kind!=0xF6 or buf not in ids[self.ids]:return False
+            if self.ids==2:self.version=buf[-4:].decode('ascii')
+            self.ids+=1
+            return True
+        if not g:
+            if self.anchor:return False
+            if kind==9 and not buf:
+                self.acked=True
+                return True
+            return self.acked and self.profile==2 and kind==0xFC and bool(buf) and len(buf)%3==0
+        if not self.acked or g not in self.groups:return False
+        i=self.groups.index(g)
+        if kind==2:
+            if buf!=header(g) or (not self.anchor and i!=0):return False
+            self.anchor=True
+            return True
+        if not self.anchor or kind!=0xF4 or len(buf)!=4:return False
+        if self.profile==2:
+            # One continuous block per group, in order.
+            if i<self.position or i>self.position+1:return False
+        elif i!=(self.position+1)%len(self.groups):return False
+        self.position=i
+        return True
+
+
 class Decoder:
-    def __init__(self):
+    def __init__(self,profile=None):
         self.headers={}
+        self.chain=DescriptorChain(profile) if profile in (2,3,4,5) else None
+        self.trip=profile is not None
         self.identity=[]
         self.match=False
         self.faults=[]
         self.dtc='nečteno'
 
     def process(self,line):
-        t,g,seq,kind,buf=read_frame(line)
+        try:t,g,seq,kind,buf=read_frame(line)
+        except ValueError:
+            self.chain=None
+            raise
+        if self.chain and not self.chain.accept(g,seq,kind,buf):
+            self.chain=None  # No inference after a gap, refusal or conflict.
         r=dict(ms=t,g=g,seq=seq,type=f"{kind:02X}",raw=buf.hex(' ').upper(),
                status="RAW",fields=[],note='')
         def outcome(status,note=''):
@@ -126,16 +182,28 @@ class Decoder:
             if buf!=header(g): return outcome("RAW","Jiná hlavička 02, převod vypnut")
             return outcome("HEADER")
         if kind==0xF4:
-            if self.headers.get(g)!=header(g): return outcome('RAW','F4 bez shodné hlavičky 02')
             if len(buf)!=4:return outcome('RAW','Neobvyklá délka F4')
+            if self.headers.get(g)==header(g):
+                r['basis']='02'
+            elif self.chain and g not in self.headers and self.chain.position>0:
+                r['basis']='ROM'
+                r['note']=f'Profil ROM {self.chain.version} · bez vlastní hlavičky 02'
+            else:return outcome('RAW','F4 bez shodné hlavičky 02')
             r['fields']=[scalar(g,i,b) for i,b in enumerate(buf)]
+            if self.trip and g==11:
+                # 19B80 XORs E1C2 with 8000h before returning the high byte.
+                # The generic display formula isn't the fuel multiplier.
+                r['fields'][1]['name']='Velikost adaptace volnoběhu'
+                r['fields'][2]=dict(name='Adaptace zátěže · bajt',v=buf[2],u='raw',b=buf[2])
         elif kind==0xE7:
             self.headers.pop(g,None)
+            r['basis']='E7'
             if len(buf)!=12:return outcome('RAW','Neobvyklá délka E7')
             r['fields']=[standard(g,i,*buf[3*i:3*i+3]) for i in range(4)]
             if any(f['u']=='raw' for f in r['fields']): r['note']='E7 obsahuje nepřevedená pole'
         else:return outcome('RAW','Neznámý typ odpovědi')
-        if g==7 and r['fields'][3]['v']=='0001':r['note']='Plná zátěž'
+        if g==7 and r['fields'][3]['v']=='0001':
+            r['note']=' · '.join(filter(None,[r['note'],'Plná zátěž']))
         if g==18 and kind==0xF4:
             limits=command_range(buf[3])
             r['note']=('E2C5 v rozsahu %d až %d'%tuple(limits) if limits else 'q mimo model')+' · bez reference HÚ'

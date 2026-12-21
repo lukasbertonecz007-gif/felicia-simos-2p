@@ -80,7 +80,7 @@ class Window:
         self.stop_requested=False
         self.demo_only=demo_only
         self.rendered=False
-        root.title('FeliciaDiag · Sběr dat · 1.3 MPI')
+        root.title('FeliciaDiag 1.1 · Sběr dat · 1.3 MPI')
         root.configure(bg=BG)
         root.geometry('%dx%d'%(min(1040,root.winfo_screenwidth()-30),min(695,root.winfo_screenheight()-90)))
         root.minsize(760,525)
@@ -317,7 +317,9 @@ class Window:
                 values=(key,f['name'],number(f['v']),f['u'],row['ms'])
                 if self.table.exists(key):self.table.item(key,values=values)
                 else:self.table.insert('','end',iid=key,values=values)
-        self.note.configure(text='Časy patří jednotlivým skupinám. Pole 018.4 neudává absolutní předstih.' if x['samples'] else 'Zatím bez vzorků.')
+        rom=', '.join(f'{g:03d}' for g,r in x['last'].items() if r.get('basis')=='ROM')
+        note=('Podle profilu ROM bez vlastní hlavičky 02 · '+rom+'. ' if rom else 'Časy patří jednotlivým skupinám. ')
+        self.note.configure(text=note+'Pole 018.4 neudává absolutní předstih.' if x['samples'] else 'Zatím bez vzorků.')
         self.faults.configure(text=x['dtc'][:320])
         self.ecu.configure(text='\n'.join(x['identity'])[:360] or x['ecu'])
         self.records.configure(text=x['file'] or str(self.folder))

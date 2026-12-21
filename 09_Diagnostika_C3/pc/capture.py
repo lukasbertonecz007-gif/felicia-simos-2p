@@ -86,6 +86,8 @@ class Session:
         self.last={}
         self.samples=0
         self.raw_count=0
+        self.rom_samples=0
+        self.usb_joined=0
         self.events=deque(maxlen=18)
         self.sparkline={}
         self.location=None
@@ -116,6 +118,7 @@ class Session:
                   profile_name=PROFILES[self.profile][0],port=self.port,seconds=self.seconds,
                   ecu=self.decoder.identity,id_matches=self.decoder.match,dtc_status=self.decoder.dtc,
                   dtc=self.decoder.faults,samples=self.samples,raw_only=self.raw_count,
+                  rom_samples=self.rom_samples,usb_joined=self.usb_joined,
                   result=self.reason or 'INCOMPLETE',message=self.message,events=list(self.events),
                   ended_utc=utc() if self.reason else None,reference_hashes=CAL['hashes'])
         (self.folder/'souhrn.json').write_text(json.dumps(info,ensure_ascii=False,indent=2),encoding='utf-8')
@@ -144,6 +147,7 @@ class Session:
                 g=r['g']
                 if r['status']=='SAMPLE':
                     self.samples+=1
+                    self.rom_samples+=int(r.get('basis')=='ROM')
                     self.last[g]=r
                     self.message=f'Měření · skupina {g:03d}'
                     f=r['fields']
@@ -211,13 +215,26 @@ class Session:
 
 def wire(session,port):
     """Only call with a manually selected enumerated port or an offline test double."""
+    pending=bytearray()
     def send(msg):
         data=(msg+'\n').encode('ascii')
         if port.write(data)!=len(data): raise OSError('Neúplný zápis do USB.')
     def read():
-        raw=port.read_until(b'\n',256)
-        if not raw:return ''
-        if not raw.endswith(b'\n'):raise OSError('Přerušená USB zpráva.')
+        # pySerial's timeout is for the whole read_until call. It may expire
+        # even mid-line. Keep the fragment local to this session and return
+        # control to the heartbeat, cancellation and inactivity deadlines.
+        part=port.read_until(b'\n',256-len(pending))
+        if not part:return ''
+        joined=bool(pending)
+        pending.extend(part)
+        if not pending.endswith(b'\n'):
+            if len(pending)>=256:raise OSError('USB zpráva překročila limit 256 bajtů.')
+            return ''
+        raw=bytes(pending)
+        pending.clear()
+        if b'FL1|' in raw[1:] or b'\n' in raw[:-1]:
+            raise OSError('V USB přenosu chybí hranice zpráv.')
+        if joined:session.usb_joined+=1
         return raw.decode('ascii','replace').strip()
     started=time.monotonic()
     next_query=0
@@ -241,7 +258,9 @@ def wire(session,port):
             if session.stop.is_set() and stopping is None:
                 send('!');stopping=now
             if stopping and now-stopping>9: raise TimeoutError('ESP nepotvrdilo zastavení.')
-            if now-last>12:raise TimeoutError('Žádná odpověď ESP po 12 s.')
+            if now-last>12:
+                if pending:raise TimeoutError(f'Za 12 s nepřišel konec USB zprávy ({len(pending)} bajtů).')
+                raise TimeoutError('Žádná odpověď ESP po 12 s.')
             if not stopping and now>=next_ping:
                 send('+');next_ping=now+0.9
             line=read()

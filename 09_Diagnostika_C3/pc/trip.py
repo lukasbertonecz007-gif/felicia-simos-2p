@@ -13,7 +13,7 @@ import time
 import zipfile
 
 import capture
-from metrics import PROFILES
+from metrics import Decoder, PROFILES, TRIP_DECODER
 
 # USB-Serial/JTAG serial of the verified converter, not a COM number.
 SERIAL_ID = "1CDBD4C3BEA8"
@@ -64,6 +64,7 @@ def open_adapter(name):
 class BlockSession(capture.Session):
     def __init__(self,owner,profile,seconds,waiting):
         super().__init__(owner.path,owner.kind,profile,owner.version,owner.port,seconds)
+        self.decoder=Decoder(profile)
         self.owner=owner
         self.waiting=waiting
         self.rpm_hits=0
@@ -180,14 +181,19 @@ class Trip:
     def save(self,status,description):
         missing=sorted(set(EXPECTED)-{g for r in self.records if not r['waiting']
                                         for g in r['groups']})
-        meta=dict(format='FeliciaAuto/1',source=self.kind,started=self.started,
+        rom_samples=sum(r['rom_samples'] for r in self.records)
+        joined=sum(r['usb_joined'] for r in self.records)
+        meta=dict(format='FeliciaAuto/1',decoder=TRIP_DECODER,source=self.kind,started=self.started,
                   saved=capture.utc(),result=status,detail=description,engine_seen=self.detected,
+                  rom_samples=rom_samples,usb_joined=joined,
                   port=self.port,ecu=self.state['ecu'],version=self.version,dtc=self.state['dtc'],
                   samples=sum(self.counts.values()),groups=dict(self.counts),missing=missing,
                   attempts=self.records,events=self.events)
         msg=['FELICIA · '+('UKÁZKA BEZ AUTA' if self.kind=='DEMO' else 'ZÁZNAM K-LINE'),
              description,'Začátek UTC  '+self.started,'ECU  '+meta['ecu'],
              'Čip podle volby obsluhy  '+self.version,'Paměť závad  '+meta['dtc'],'Počet vzorků  '+str(meta['samples']),
+             'Z toho podle profilu ROM bez vlastní hlavičky 02  '+str(rom_samples),
+             'USB zprávy složené z více čtení  '+str(joined),
              'Počty ve skupinách včetně čekání na motor']
         msg+=['%03d    %d'%(k,v) for k,v in sorted(self.counts.items())]
         if missing:msg+=['Chybějící skupiny hlavního měření  '+', '.join('%03d'%g for g in missing)]
@@ -227,6 +233,7 @@ class Trip:
         with self.lock:self.session=None
         self.records.append(dict(folder=s.folder.name,profile=p,name=PROFILES[p][0],waiting=waiting,
                                  samples=s.samples,raw_only=s.raw_count,groups=sorted(s.group_hits),
+                                 rom_samples=s.rom_samples,usb_joined=s.usb_joined,
                                  reason=s.reason,detail=s.message,ecu=s.decoder.identity,
                                  dtc=s.decoder.faults,events=list(s.events)))
         if s.motor:self.detected=True
@@ -276,7 +283,8 @@ class Trip:
             return 'PARTIAL','Některé odpovědi jsou pouze v surovém tvaru. Přenes ZIP.'
         if any(state!='uloženo' for state,count in self.state['phases'].values()):
             return 'PARTIAL','Jedna z částí je neúplná. Přenes ZIP.'
-        return 'OK','Všechny plánované skupiny obsahují data.'
+        n=sum(r['rom_samples'] for r in self.records)
+        return 'OK','Všechny plánované skupiny obsahují data.'+(f' Podle profilu ROM převedeno {n} vzorků.' if n else '')
 
     def auto(self):
         self.phase(0,'Čekám na ESP32-C3','Připoj svůj převodník přes USB. Jiná zařízení neotevírám.')

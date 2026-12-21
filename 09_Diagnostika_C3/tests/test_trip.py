@@ -1,4 +1,5 @@
 from pathlib import Path
+import hashlib
 import tempfile
 import unittest
 from unittest.mock import patch
@@ -82,6 +83,33 @@ class Link:
     def __exit__(self,*args):return False
 
 
+def simos_frames(p,version=b'7016',cycles=3):
+    """Synthetic SIMOS dialogue. Only the first group gets its own 02."""
+    groups=metrics.PROFILES[p][1]
+    blocks=[(0,246,x) for x in (b'047906030N  ',b'SIMOS 2P    ',b'       '+version,bytes(5))]
+    blocks.append((0,9,b''))
+    if p==2:blocks.extend([(0,252,b'\xff\xff\x88'),(0,9,b'')])
+    blocks.append((groups[0],2,metrics.header(groups[0])))
+    order=([g for g in groups for _ in range(cycles)] if p==2 else groups*cycles)
+    for i,g in enumerate(order):
+        body=metrics.example(g,i)
+        if g==7:body=body[:3]+b'\x04'
+        blocks.append((g,244,body))
+    return [metrics.frame(i*175,g,(i*2+1)&255,k,b) for i,(g,k,b) in enumerate(blocks)]
+
+
+class SingleHeaderLink(Link):
+    def write(self,data):
+        if not data.startswith(b'R'):return super().write(data)
+        self.commands.append(data.decode().strip())
+        p,seconds=map(int,data[1:].split(b':'))
+        self.rx=[f'FL1|BEGIN|{p}|{seconds}']+simos_frames(p)
+        self.rx.insert(6,'FL1|ID|MATCH')
+        if p==2:self.rx.insert(9,'FL1|DTC|DONE')
+        self.rx.append('FL1|END|OK')
+        return len(data)
+
+
 class TestTrip(unittest.TestCase):
     def setUp(self):
         td=tempfile.TemporaryDirectory()
@@ -116,6 +144,119 @@ class TestTrip(unittest.TestCase):
         self.assertEqual(r['DTC'],['00513 / 03'])
         self.assertEqual(self.link.stop_count,1)
         self.assertEqual(set(r['groups']),set(trip.EXPECTED))
+
+    def test_fragmented_reads_and_no_secondary_headers(self):
+        class Split(SingleHeaderLink):
+            def __init__(self):
+                super().__init__()
+                self.parts=[]
+            def read_until(self,term,size):
+                if not self.parts:
+                    b=super().read_until(term,size)
+                    if b.startswith(b'FL1|END|'):return b
+                    self.parts=[b[:2],b'',b[2:7],b[7:-1],b[-1:]]
+                part=self.parts.pop(0)
+                assert len(part)<=size
+                return part
+        self.link=Split()
+        r=self.simulate()
+        self.assertEqual((r['result'],r['raw_only'],r['missing']),('OK',0,[]))
+        self.assertEqual(r['rom_groups'],{4:3,7:6,11:3,12:3,16:3})
+        self.assertEqual(r['recovered_from_raw'],{})
+        self.assertEqual(r['WOT_007_4'],0)
+        self.assertTrue(all(x['usb_joined']>0 for x in self.job.records))
+        self.assertEqual(self.link.stop_count,1)
+        out=self.folder/'export.csv'
+        inspect(self.job.archive,out)
+        self.assertEqual(len(out.read_text(encoding='utf-8-sig').splitlines()),r['samples']+1)
+        with self.assertRaises(FileExistsError):inspect(self.job.archive,out)
+
+    def test_simulated_chain_and_rollover(self):
+        for p in (2,3,4,5):
+            for version in (b'7014',b'7016'):
+                d=metrics.Decoder(p)
+                rows=[d.process(x) for x in simos_frames(p,version,135)]
+                self.assertFalse(any(x['status']=='RAW' for x in rows))
+                self.assertEqual(rows[-1]['basis'],'ROM')
+                self.assertIn(version.decode(),rows[-1]['note'])
+                if p==2:
+                    f=next(x for x in rows if x['g']==11)
+                    self.assertEqual(f['fields'][2]['u'],'raw')
+
+    def test_old_archive_verify_first_then_recover(self):
+        self.link=SingleHeaderLink()
+        # Generate an old-style synthetic trip and strip only the new metadata.
+        with patch.object(trip,'Decoder',lambda p:metrics.Decoder()):
+            self.job.run(lambda j:j.acquire(lambda s:trip.capture.wire(s,self.link),0))
+        with zipfile.ZipFile(self.job.archive) as z:
+            files={name:z.read(name) for name in z.namelist() if name!='sha256.json'}
+        meta=json.loads(files['jizda.json'])
+        del meta['decoder']
+        files['jizda.json']=json.dumps(meta).encode()
+        def pack(path):
+            with zipfile.ZipFile(path,'x') as out:
+                for name,b in files.items():out.writestr(name,b)
+                out.writestr('sha256.json',json.dumps({k:hashlib.sha256(v).hexdigest() for k,v in files.items()}))
+        archive=self.folder/'legacy.zip'
+        pack(archive)
+        out=self.folder/'recovered.csv'
+        r=inspect(archive,out)
+        self.assertEqual(r['result'],'PARTIAL')
+        self.assertEqual(r['recovered_from_raw'],{4:3,7:6,11:3,12:3,16:3})
+        self.assertEqual((r['still_missing'],r['after_replay'][4]),([],6))
+        self.assertIn(';RAW;ROM;',out.read_text(encoding='utf-8-sig'))
+        table=meta['attempts'][1]['folder']+'/mereni.csv'
+        files[table]=files[table].replace(b';RAW;',b';SAMPLE;',1)
+        broken=self.folder/'different.zip'
+        pack(broken)
+        with self.assertRaisesRegex(ValueError,'Neshoda TXT a CSV'):
+            inspect(broken,self.folder/'wrong.csv')
+        self.assertFalse((self.folder/'wrong.csv').exists())
+
+    def test_unfinished_line_still_times_out(self):
+        link=Link()
+        pieces=iter([(metrics.READY+'\n').encode(),b'FL1|BEGIN|4|35\n',b'FL1|RX|'])
+        clock=SimpleNamespace(now=0)
+        def read(*args):
+            clock.now+=.2
+            if clock.now>16:raise AssertionError('No timeout')
+            return next(pieces,b'')
+        link.read_until=read
+        s=trip.capture.Session(self.folder,'DEMO',4,'DEMO','',35)
+        clock.monotonic=lambda:s.since+clock.now
+        with patch.object(trip.capture,'time',clock):
+            s.run(lambda a:trip.capture.wire(a,link))
+        self.assertEqual(s.reason,'ERROR')
+        self.assertIn('12 s',s.message)
+        self.assertEqual(link.stop_count,1)
+
+    def test_never_infer_on_conflicting_evidence(self):
+        def replay(lines,p=3):
+            d=metrics.Decoder(p)
+            return [d.process(x) for x in lines][-1]['status']
+        rows=simos_frames(3,cycles=1)
+        self.assertEqual(replay(rows),'SAMPLE')
+        self.assertEqual(replay(rows,None),'RAW')
+        self.assertEqual(replay(rows,4),'RAW')
+        self.assertEqual(replay(simos_frames(3,b'9999')),'RAW')
+        self.assertEqual(replay(rows[:5]+rows[6:]),'RAW')
+        self.assertEqual(replay(rows[:-1]+[rows[-1].replace('|15|F4','|17|F4')]),'RAW')
+        for k,b in [(2,metrics.header(4)),(9,b''),(10,b''),(244,bytes(3)),(231,bytes(12))]:
+            self.assertEqual(replay(rows[:-1]+[metrics.frame(1,7,15,k,b),metrics.frame(2,7,17,244,bytes(4))]),'RAW')
+        self.assertEqual(replay(rows[:5]+[metrics.frame(5,4,11,2,metrics.header(5))]+rows[6:]),'RAW')
+        self.assertEqual(replay(rows[:-1]+[metrics.frame(5,11,15,244,bytes(4))]),'RAW')
+
+    def test_truncated_or_merged_usb_line(self):
+        for bad in ([b'x'*256],[b'FL1|RX|19|',b'FL1|END|OK\n']):
+            link=Link()
+            parts=iter([(metrics.READY+'\n').encode(),b'FL1|BEGIN|4|35\n']+bad)
+            link.read_until=lambda *a:next(parts)
+            s=trip.capture.Session(self.folder,'DEMO',4,'Série','',35)
+            s.run(lambda a:trip.capture.wire(a,link))
+            self.assertEqual(s.reason,'ERROR')
+            self.assertIn('USB',s.message)
+            self.assertEqual(link.stop_count,1)
+            self.assertEqual(s.samples,0)
 
     def test_no_engine(self):
         self.link.missing_rpm=True

@@ -15,6 +15,7 @@ __pycache__/
 /08_Nastroje/RE_2026-10-22/rizin/*.zip
 
 # Vehicle-specific EEPROM snapshots and historical local notes
+/.codex-attachments/**/Felicia_*.zip
 /01_Originalni_dumpy/M93C56*.BIN
 /03_Analyzy/EEPROM/
 /06_Poznamky/poznamky_felicia_ecu.txt
