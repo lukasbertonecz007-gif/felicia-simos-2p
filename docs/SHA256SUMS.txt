@@ -1,0 +1,4 @@
+0edee95c9351e27afbbee7c32f2a293198bbfab9b2ae1b90cab947545c6915eb  09_Diagnostika_C3/FeliciaDiag-Sber.exe
+4304ad3734443040f9309f63f7522cc4422b6b57afada6de1eb5805226b25ddf  09_Diagnostika_C3/FeliciaLog-C3.zip
+2423fb19cb5d701d3d1850b435720b9373ba98cc38f60be36bd63b875a3eebdd  10_Simos2P_Map_Editor/Simos 2P Map Editor.exe
+7419d02df7ee63e7a1ac0ff7006cd722e7163ad9be0089feac722683ef997f77  10_Simos2P_Map_Editor/Simos-2P-Map-Editor-1.0-Windows-x64.zip

@@ -1,8 +1,8 @@
 # Rozsah repozitáře
 
-K 20. 12. 2026 je součástí repozitáře také virtuální V4, srovnání průběhů, podklady k ověření G28 a [Felicia Log C3](../09_Diagnostika_C3/README.md) včetně [balíčku pro Windows](../09_Diagnostika_C3/FeliciaLog-C3.zip). Složka `.codex-attachments` obsahuje devět fotografií motoru a značek pro rozbor. Samotná konverzace se předává v Codexu. Záloha celé flash převodníku, místní záznamy a sestavovací adresáře zůstávají mimo Git.
+Součástí repozitáře je virtuální V4, srovnání průběhů, podklady k ověření G28 a [Felicia Log C3](../09_Diagnostika_C3/README.md) včetně [balíčku pro Windows](../09_Diagnostika_C3/FeliciaLog-C3.zip). Složka `.codex-attachments` obsahuje devět fotografií motoru a značek pro rozbor. Záloha celé flash převodníku, místní záznamy a sestavovací adresáře zůstávají mimo Git.
 
-Repozitář ukládá zdrojové EPROM, referenční podklady, analýzy, skripty, vizualizace a kalibrační pokusy V1 až V3. Soubory zůstávají ve svých pracovních složkách, aby šly znovu spustit kontroly, které ověřují jejich konkrétní bajty a hashe.
+Repozitář ukládá zdrojové EPROM, referenční podklady, analýzy, skripty, vizualizace a kalibrační pokusy V1 až V5. V4 je pouze simulace. [Editor](../10_Simos2P_Map_Editor/README.md) obsahuje pět referenčních obrazů. Pro práci s vlastními jízdami vyberte místní soubor. Soubory zůstávají ve svých pracovních složkách, aby šly znovu spustit kontroly, které ověřují jejich konkrétní bajty a hashe.
 
 Lokálně jsou uložené stažené instalátory a rozbalené kopie Ghidry, JDK a Rizinu, jejich uživatelské profily a cache. Samostatně jsou lokálně uložené identifikační EEPROM, jejich porovnání, související historické poznámky a výpis BIOSu staré základní desky.
 

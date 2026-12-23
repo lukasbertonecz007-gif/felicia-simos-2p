@@ -1,26 +1,53 @@
-# Škoda Felicia 1.3 MPI · Simos 2P
+# Škoda Felicia 1.3 MPI · Siemens Simos 2P
 
-## Simos 2P Map Editor 1.0 · 23. 12. 2026
+Komunitní rozbor řídicí jednotky motoru **136M**. V projektu najdete editor map pro Windows, čtení diagnostiky přes K-line a důkazy z programu procesoru C167. Z **184 identifikovaných tabulek** má 172 doloženou softwarovou funkci pro referenční 5WP4326. [U zbývajících 12](03_Analyzy/RE_2026-12-15/audit_zbyvajicich_adres.md) popisujeme, co ještě chybí.
 
-**[Stáhnout editor pro Windows x64](https://github.com/lukasbertonecz007-gif/felicia-simos-2p/raw/refs/heads/main/10_Simos2P_Map_Editor/Simos%202P%20Map%20Editor.exe)** · **[ZIP pro notebook včetně definic XDF](https://github.com/lukasbertonecz007-gif/felicia-simos-2p/raw/refs/heads/main/10_Simos2P_Map_Editor/Simos-2P-Map-Editor-1.0-Windows-x64.zip)** · [Návod a náhled](10_Simos2P_Map_Editor/README.md)
+> [!WARNING]
+> **Experimentální kalibrace. Nenahrávejte BIN naslepo do auta.** Nesprávný obraz nebo nastavení může způsobit poruchu jednotky či poškození motoru. Shodné číslo dílu, platné CRC ani úspěšný zápis čipu nepotvrzují kompatibilitu nebo bezpečnost.
+>
+> Uchovejte původní čip a ověřenou zálohu. Změny na motoru patří na odborně vedenou zkoušku s kontrolou směsi, klepání a teplot. **Nárůst výkonu v kW ani Nm nebyl změřen.** Projekt je nezávislý a experimenty provádíte na vlastní riziko.
 
-Editor porovnává série 7014 a 7016, V3, V5 a 50.TUN. V katalogu je 184 tabulek, u 12 zůstává část funkce nedoložená. Pro zobrazení vlastní jízdy otevři místní ZIP z FeliciaDiag. Editor ukládá změny do nové kopie BIN s CRC a historií. Nezapisuje do auta ani do čipu.
+## Kde začít
 
-[Testovací V5 pro 4326/7014](07_Testy_programatoru/5WP4326_V5_MAP95/OVERENI.md) · [Rozbor 50.TUN](03_Analyzy/RE_2026-12-22/50TUN_souhrn.md) · [Stav výzkumu](06_Poznamky/RE_PREDANI.md)
+| Co chcete zjistit | První krok |
+|---|---|
+| Jak se liší základní dávka V5 od série | V editoru vyberte **V5 → 11EAC → Rozdíl → Série 7014**. Uvidíte devět odlišných buněk. Auto ani programátor nepotřebujete. |
+| Co znamená konkrétní adresa | Stáhněte [interaktivní katalog](docs/prehled-map.html), otevřete jej v prohlížeči a zadejte třeba `111BA`. |
+| Které oblasti odpovídají jízdě | Načtěte vlastní ZIP z FeliciaDiag přes **Jízda**. Zvýraznění ukazuje možné uzly interpolace. Skutečné použití závisí i na stavu ECU. |
+| Jak ověřit nebo doplnit výzkum | Projděte [kritéria inventáře](03_Analyzy/RE_2026-12-03/prehled_inventury.md) a [poslední výsledky](06_Poznamky/RE_PREDANI.md). |
 
-## FeliciaDiag 1.4 na notebooku · 21. 12. 2026
+## Podporované obrazy
 
-**[Stáhnout FeliciaDiag-Sber.exe](https://github.com/lukasbertonecz007-gif/felicia-simos-2p/raw/refs/heads/main/09_Diagnostika_C3/FeliciaDiag-Sber.exe)** · [Rychlý postup](09_Diagnostika_C3/SBER.md)
+| Jednotka | SW | Použití |
+|---|---|---|
+| 5WP4326 | 7014 | Referenční série pro rozbor, základ V1 až V3 a V5 |
+| 5WP4329 | 7016 | Druhá sériová reference s odlišnými kalibracemi |
+| 5WP4352 | 7014 | Konkrétní archivní `50.TUN` pro porovnání, původ úprav zůstává otevřený |
 
-Pro sledování časování nech výchozí režim **Celá jízda · časování 018** a před odjezdem klikni na **Spustit jízdu**. Po zaparkování zvol **Zastavit a uložit** a potom **Ukázat výsledný ZIP**. Na hlavní PC přenes archiv `Felicia_…zip`. Režimy pro palivo, střídání skupin, chlazení i krátký test zůstaly dostupné.
+Všechny tři obrazy uvádějí `047906030N` a mají 128 KiB. **7014 a 7016 nezaměňujte podle samotného čísla dílu.** [Rozdíly v datech a kódu](03_Analyzy/RE_2026-12-22/50TUN_souhrn.md) popisujeme zvlášť. Felicia 1.6 MPI s Magneti Marelli 1AV používá jiný systém.
 
-Ze stávajícího ESP32-C3 a K-line získáme vnitřní povel zážehu. Nová záložka [G28 a horní úvrať](09_Diagnostika_C3/G28.md) počítá polohu hran z externího záznamu s nezávislou referencí. Samotný jízdní ZIP mechanickou HÚ neobsahuje.
+## Simos 2P Map Editor 1.0 · Windows x64
 
-### Ruční diagnostika a podklady
+**[Stáhnout ZIP včetně XDF a návodu](https://github.com/lukasbertonecz007-gif/felicia-simos-2p/raw/refs/heads/main/10_Simos2P_Map_Editor/Simos-2P-Map-Editor-1.0-Windows-x64.zip)** · [Samostatné EXE](https://github.com/lukasbertonecz007-gif/felicia-simos-2p/raw/refs/heads/main/10_Simos2P_Map_Editor/Simos%202P%20Map%20Editor.exe) · [Návod a sestavení ze zdrojů](10_Simos2P_Map_Editor/README.md) · [SHA-256 ke stažení](docs/SHA256SUMS.txt)
 
-[Stav rozboru](06_Poznamky/RE_PREDANI.md) · [První měření přes K-line](06_Poznamky/Prvni_zaznam_K_line_4326.md) · [Felicia Log C3 pro Windows](09_Diagnostika_C3/FeliciaLog-C3.zip) · [Ověření převodníku](09_Diagnostika_C3/OVERENI.md)
+Editor obsahuje pět referenčních obrazů. Zobrazuje barevné tabulky, otočný 3D graf a rozdíly hodnot. Ukládá novou kopii s CRC a historií. Do jednotky ani do čipu nezapisuje. Vyžaduje .NET Framework 4.8 a WebView2 Runtime. EXE není digitálně podepsané. Struktura XDF prošla automatickou kontrolou, import v TunerPro zatím nemáme potvrzený.
 
-Na notebooku rozbal `09_Diagnostika_C3/FeliciaLog-C3.zip` do zapisovatelné složky a spusť `FeliciaLog.exe`. ESP32-C3 už má nahraný firmware 1.0 a odpovědělo přes USB. Číslo portu se může změnit. První krok u auta je pouze identifikace motorové jednotky. Spojení s autem zatím není ověřené.
+[![Simos 2P Map Editor se základní dávkou vstřiku a porovnáním pěti verzí](10_Simos2P_Map_Editor/Nahled.png)](10_Simos2P_Map_Editor/README.md)
+
+## FeliciaDiag 1.4 · diagnostika přes K-line
+
+**[Stáhnout FeliciaDiag-Sber.exe](https://github.com/lukasbertonecz007-gif/felicia-simos-2p/raw/refs/heads/main/09_Diagnostika_C3/FeliciaDiag-Sber.exe)** · [Postup měření](09_Diagnostika_C3/SBER.md) · [Zapojení a firmware ESP32-C3](09_Diagnostika_C3/README.md) · [G28 a horní úvrať](09_Diagnostika_C3/G28.md)
+
+Pro sběr dat potřebujete odpovídající převodník K-line s firmwarem Felicia Log C3. Nejdřív u stojícího auta ověřte identifikaci jednotky. Spojení přes K-line jsme vyzkoušeli na voze hlásícím SW 7016. **Za jízdy přenechte obsluhu spolujezdci.** [Doporučení pro záznam dat](https://www.ross-tech.com/vcds/tour/logging.php)
+
+> [!IMPORTANT]
+> Sériová [úzkopásmová lambda sonda](https://www.bosch-mobility.com/en/solutions/exhaust-gas-treatment/switching-type-lambda-sensor/) ukazuje přechod mezi chudou a bohatou směsí. Přesnou bohatost při plné zátěži z ní neurčíme. Skupina 018 neposkytuje mechanickou referenci horní úvrati. Hodnoty `111BA` proto v editoru zůstávají v interních jednotkách.
+
+## Jak přispět
+
+V [Issues](https://github.com/lukasbertonecz007-gif/felicia-simos-2p/issues) uvítáme opravy výkladu i chyby aplikace. Uveďte označení jednotky, verzi SW, adresu tabulky a stručný postup, jak výsledek zopakovat. Zvlášť pomůže oscilogram G28 pro 136M s nezávisle určenou horní úvratí a popisem měření.
+
+Před sdílením odstraňte VIN, registrační značky, osobní údaje a polohová data. Nevkládejte celé diagnostické archivy ani identifikační EEPROM. Sdílejte pouze podklady, ke kterým máte potřebná práva. U souborů třetích stran respektujte podmínky původních autorů.
 
 [Průjezd otáčkami](docs/prujezd-4326.html) · [Porovnání série, V3 a virtuální V4](docs/v4-4326.html) · [Poloha G28 vůči HÚ](03_Analyzy/RE_2026-12-19/G28_5V_HU.md) · [Ověření podkladů rusEFI](03_Analyzy/RE_2026-12-19/G28_rusEFI_motor_a_HU.md)
 
@@ -62,6 +89,7 @@ Ověřená položka znamená doloženou softwarovou větev. Důkaz o chování b
 | [**V2**](07_Testy_programatoru/5WP4326_WOT_V2/OVERENI.md) | Celá ověřená křivka přídavku `10C50` z `50.TUN`. | Ověřený soubor, kontrolní součet a výpočet. |
 | [**V3**](07_Testy_programatoru/5WP4326_WOT_V3/OVERENI.md) | V2 s upravenými 18 buňkami základu `11EAC` ve vysokém zatížení. | Zápis a zpětné čtení čipu ověřeny. Osazení čipu v autě a chování motoru nepotvrzené. |
 | [**V4**](03_Analyzy/RE_2026-12-19/virtualni_V4/V4.md) | Simulace změny zážehu a reakce na klapku při zachování paliva V3. | Pouze model. Bez BINu, bez ověření nárůstu výkonu a fyzické polohy HÚ. |
+| [**V5**](07_Testy_programatoru/5WP4326_V5_MAP95/OVERENI.md) | Devět buněk 11EAC ze souboru 50.TUN, sériový přídavek 10C50, zapalování i regulace klepání. | Ověřený soubor a model pro 4326/7014. Provoz na motoru neověřen. |
 
 [Srovnání map se sérií a 50.TUN](03_Analyzy/RE_2026-11-05/50TUN_rozbor.md)
 
@@ -81,4 +109,4 @@ python 04_Skripty/verify_c166_crc_2026_10_24.py
 python 04_Skripty/build_project_dashboard.py
 ```
 
-[Rozsah privátního repozitáře a lokální závislosti](docs/rozsah-repozitare.md)
+[Rozsah repozitáře a lokální závislosti](docs/rozsah-repozitare.md)
