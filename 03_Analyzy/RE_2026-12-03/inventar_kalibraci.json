@@ -26599,7 +26599,7 @@
       "axes": "106E3",
       "role": "Selector E3F7 pro druhou osu odpojovacích mezí 10F14/10F38.",
       "unit_and_formula": "Při normálním kontextu C11A počítá min(255,floor(E002/E251)). C532 vrací přesně nula pro každý výběr, všechny buňky mají 0.",
-      "selection_and_corrections": "16A18 při E002>0, E251>0 a FD18.15=1. 169F4 ukládá nulu při nevyhovění. 16A30 čte E3F7 před oběma otáčkovými mezemi.",
+      "selection_and_corrections": "16A18 při E002>0, E251>0 a FD18.15=0. 169F4 ukládá nulu při nevyhovění. 16A30 čte E3F7 před oběma otáčkovými mezemi.",
       "evidence": [
         "lookup calls 16A18",
         "../RE_2026-12-16/prirucky_a_rychlost.md",

@@ -33,7 +33,7 @@ Pokud by se funkce přesto zavolala, pro F674 < 3 uloží do E251 nulu. Jinak po
 | `9438–946A` | Nenulová větev přičítá navíc `ROM[1014F] × 256`. Konstanta je ve všech čtyřech obrazech nulová, takže samotná změna E251 v tomto místě součet nezmění. |
 | `9D80–9DE0` | Při nule se maže FD2E.5. Při nenulové hodnotě a splnění dalších podmínek se nastaví FD2E.5 rovnou nebo se založí F6E2 = 300. Index 2 banky F6DE má v `185CC` cíl `A1E4`, který zruší FD2E.6 a nastaví FD2E.5. Při 10 ms na krok jde nominálně o 3 s. Volí se meze E0BC. |
 | `A176–A19C` | Pokud E251 > 0, E24E > 0, E0D0 < 800 a FD18.15=0, program v tomto kroku zvedne E0D0 na 800 a E0DE na 3 200. Jde o mezivýsledek. |
-| `169E2–16A4C` | Výpočet poměru vyžaduje mimo jiné FD18.15=1. Křivka `10E45` je nulová a řádky `10F14/10F38` mají přes všech šest sloupců stejnou hodnotu. |
+| `169E2–16A4C` | Výpočet poměru vyžaduje mimo jiné FD18.15=0. Křivka `10E45` je nulová a řádky `10F14/10F38` mají přes všech šest sloupců stejnou hodnotu. |
 | Seznam `10404` | V AC4329 a 5WP4352 obsahuje `10446` E251 jako zdroj pro kopii bajtu na logickou adresu 2251. Obě 4326 mají délku seznamu nula. Kopie nevyrábí nový vzorek rychlosti. |
 
 Tři sekundy F6E2 se nesmí zaměnit s **`10D31`**. Ta nastavuje jiný čítač F6E8, index 5 a návratovou funkci `96F4`. Žádné prověřené zapojení ani příručka nedoložily, že FD30.0 po jeho doběhu něco ovládá mimo blokaci opakovaného založení. [Původní časový rozbor](../RE_2026-11-04/software_timers.md)

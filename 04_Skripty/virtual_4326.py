@@ -41,6 +41,10 @@ class C167(C166Path):
         elif fn==0x1C11A: v=min(255,(x<<8)//y)
         elif fn==0x1BF6A: v=sat_u16(x+y)
         elif fn==0x1C010: v=max(0,x-y)
+        elif fn==0x1C01E:
+            # Signed first factor, unsigned second. The ROM negates the
+            # high word after multiplying magnitudes (truncate toward zero).
+            v=(-1 if s16(x)<0 else 1)*((abs(s16(x))*y)>>16)
         elif fn==0x1C080: v=((x&255)*(y&255))>>8
         elif fn==0x1C0CA: v=sat_u16((x*y)>>12)
         elif fn==0x1BF46: v=sat_u16(x+s16(y))
@@ -67,18 +71,27 @@ class C167(C166Path):
             m=word(self.rom,pc+2)
             nxt=pc+2
             if op in (0xDA,0xEA,0x8A,0x9A,0xF2,0xF3,0xF6,0xF7,0xC2,0xD4,0xF4,0xE6,
-                      0xE7,0x06,0x07,0x26,0x42,0x43,0x46,0x47,0x12,0x16):
+                      0xE7,0x06,0x07,0x26,0x42,0x43,0x46,0x47,0x12,0x16,0x02,0x04,0x05,0x22):
                 nxt+=2
             if op==0xDA: self.call(pc,(arg<<16)+m)
             elif op==0xEA and arg==0: nxt=(pc&0x10000)+m
+            elif op==0xEA and arg in (0x20,0x30,0xE0):
+                a,b=self.flags
+                if {0x20:a==b,0x30:a!=b,0xE0:not self.carry and a!=b}[arg]:
+                    nxt=(pc&0x10000)+m
             elif op in (0x8A,0x9A):
                 bit=(self.get(0xFD00+2*arg)>>(m>>12))&1
                 if bit==int(op==0x8A): nxt+=2*signed_byte(m&255)
             elif op&15==13:
                 a,b=self.flags
                 take={0:True,2:a==b,3:a!=b,8:bool(self.carry),9:not self.carry,
-                      11:s16(a)<=s16(b),13:s16(a)>=s16(b),14:a>b,15:bool(self.carry) or a==b}[op>>4]
+                      10:s16(a)>s16(b),11:s16(a)<=s16(b),12:s16(a)<s16(b),13:s16(a)>=s16(b),
+                      14:not self.carry and a!=b,15:bool(self.carry) or a==b}[op>>4]
                 if take: nxt+=2*signed_byte(arg)
+            elif op==0x49 and lo<8:
+                a=self.byte(hi)
+                self.flags=signed_byte(a)&65535,lo
+                self.carry=int(a<lo)
             elif op in (0x42,0x46,0x47,0x48,0x40):
                 if op==0x40: a,b=r[hi],r[lo]
                 elif op==0x48: a,b=r[hi],lo
@@ -94,7 +107,9 @@ class C167(C166Path):
                 a,b=self.byte(lo),self.get(m)&255
                 self.flags=signed_byte(a)&65535,signed_byte(b)&65535
                 self.carry=int(a<b)
-            elif op==0xF3: self.put_byte(lo,self.get(m))
+            elif op==0xF3:
+                self.put_byte(lo,self.get(m))
+                self.flags=signed_byte(self.byte(lo))&65535,0
             elif op==0xF6: self.put(m,0 if arg==0x8E else r[lo])
             elif op==0xF7: self.memory[m]=0 if arg==0x8E else 255 if arg==0x8F else self.byte(lo)
             elif op==0xE6: r[lo]=m
@@ -121,6 +136,24 @@ class C167(C166Path):
             elif op==0xB1: self.put_byte(hi,255-self.byte(hi))
             elif op in (0x06,0x26): r[lo]=(r[lo]+(m if op==6 else -m))&65535
             elif op==0x07: self.put_byte(lo,self.byte(lo)+m)
+            elif op in (0x02,0x22,0x04,0x05):
+                if op in (0x04,0x05) and m<0x4000:raise ValueError("ROM destination")
+                if op==0x05:
+                    v=(self.get(m)&255)+self.byte(lo)
+                    self.memory[m]=v&255
+                    self.carry=int(v>255)
+                    self.flags=signed_byte(v&255)&65535,0
+                else:
+                    v=r[lo]+(-self.get(m) if op==0x22 else self.get(m))
+                    if op==0x04:self.put(m,v)
+                    else:r[lo]=v&65535
+                    self.carry=int(not 0<=v<=65535)
+                    self.flags=v&65535,0
+            elif op==0x29 and lo<8:
+                v=self.byte(hi)-lo
+                self.put_byte(hi,v)
+                self.carry=int(v<0)
+                self.flags=signed_byte(v&255)&65535,0
             elif op in (0x00,0x20):
                 v=r[hi]+(r[lo] if op==0 else -r[lo])
                 self.carry=int(not 0<=v<=65535)

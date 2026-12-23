@@ -1,0 +1,11 @@
+# Co z MagnetiMarelli1AVDisassembler pomáhá pro Simos 2P
+
+23. 12. 2026 · [Fido666, revize 9bfea09](https://github.com/Fido666/MagnetiMarelli1AVDisassembler/tree/9bfea096a47dc1b4d25d38d2c287dba2d32702ce) · [Přímá volání Simosu](../RE_2026-12-03/volani_lookup.csv) · [184 čtených rozsahů](../RE_2026-12-15/cteni_184.csv) · [Otevřené důkazy](../RE_2026-12-15/audit_zbyvajicich_adres.md)
+
+Projekt míří na Felicii 1.6 MPI. [Vstupní rutina](https://github.com/Fido666/MagnetiMarelli1AVDisassembler/blob/9bfea096a47dc1b4d25d38d2c287dba2d32702ce/mmarelli_1av.cpp#L129-L164) načítá 65 536 B a volí M68HC11F1. Naše 1.3 MPI používá C167 a obrazy 131 072 B. [Poznámka o předstihu](https://github.com/Fido666/MagnetiMarelli1AVDisassembler/blob/9bfea096a47dc1b4d25d38d2c287dba2d32702ce/decode.cpp#L391-L396) v cizím kódu není převod pro 111BA. [Volání exportu tabulek XDF](https://github.com/Fido666/MagnetiMarelli1AVDisassembler/blob/9bfea096a47dc1b4d25d38d2c287dba2d32702ce/decode.cpp#L442-L468) je zakomentované.
+
+Použil jsem myšlenku [rozpoznání čtecích rutin](https://github.com/Fido666/MagnetiMarelli1AVDisassembler/blob/9bfea096a47dc1b4d25d38d2c287dba2d32702ce/mmarelli_1av.cpp#L59-L105) a [sledování výsledku](https://github.com/Fido666/MagnetiMarelli1AVDisassembler/blob/9bfea096a47dc1b4d25d38d2c287dba2d32702ce/mmarelli_1av.cpp#L398-L465). Cizí kód nebyl spuštěn. V každém z pěti souborů OK4326, AC4329, archivní 50.TUN, V3 a V5 jsem přímo v bajtech vyhledal na sudých offsetech mimo 10000–125E9 sekvenci E6 FC ll hh DA 01 aa bb. Cíl volání 1: bbaa musí patřit do sedmi známých VALUE_HELPERS. Adresa dat při DPP0 = 4 je 10000h + hhllh.
+
+V každém obrazu řádně odpovídá všech 220 míst čtení hodnot, přesně 184 různých dvojic adresa dat a čtecí rutina. Shoduje se i prvních 16 bajtů po každém z těchto volání. Z toho 87 míst začíná hned za voláním přímým uložením výsledku přes F7 F8 nebo F6 F4. Například 10D29 se na 1598A čte a výsledek jde do E2CE. Tím není doložený další spotřebitel E2CE. U 10FA8 se na 763E výsledek rovnou porovnává s E019. Hledání samotných zápisů by tento případ minulo.
+
+Počet zůstává 172/184 podle kritérií softwarových funkcí. Kontrola nemůže vyloučit další nepřímá čtení, rozhodnout o dosažitelnosti každé větve ani stanovit mechanickou nulu G28. BINy zůstaly beze změny.

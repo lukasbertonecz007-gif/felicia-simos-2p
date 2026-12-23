@@ -1,0 +1,185 @@
+﻿offset;status_4326;tvar;formát;osy;počet_buněk;7016_Δ_buněk;TUN_Δ_buněk;V3_Δ_buněk;jiné_osy;čtení;funkce_4326
+10C28;plně ověřeno;3;u8;105E8;3;0;0;0;;0AEDC;Initial RPM threshold by E275 throttle-angle input, before later state modifiers
+10C2B;plně ověřeno;8;u8;105EC;8;0;0;0;;0D238;Battery-voltage gain on signed throttle actuator command
+10C33;plně ověřeno;16;u8;105F5;16;0;0;0;;1536E;Převod ADC vzorku teploty nasávaného vzduchu.
+10C43;plně ověřeno;5;u8;10606;5;0;0;0;;060B4, 06482;Převod stavového požadavku odvětrání E2B7 do prvního členu povelu CC1.
+10C50;plně ověřeno;16;u8;1099A;16;0;9;9;;0427A;RPM-indexed additive fuel multiplier term after E0FE ramp settles
+10C60;plně ověřeno;8×8;u8;1060C, 109BC;64;0;0;0;;156D8;Teplotně-časová váha E2C9 v zapalovacím režimu 2.
+10CA0;plně ověřeno;8×8;u8;10615, 109CE;64;0;0;0;;156B4;Teplotně-časová váha E2C8 pro stavovou korekci fázového povelu.
+10CE0;plně ověřeno;16;u8;1099A;16;0;0;0;;0CAD6;RPM-dependent large-throttle qualification for the additive fuel correction mode
+10CF0;plně ověřeno;8;u8;10627;8;0;0;0;;1588E;Teplotní váha E289 pro alternativní palivový násobitel.
+10CF8;plně ověřeno;8;u8;10627;8;0;0;0;;15882;Teplotní váha E288 pro alternativní palivový násobitel v konfiguraci FD18.15=0.
+10D00;plně ověřeno;8×3;u8;10630, 10639;24;0;0;0;;07424, 15846;Teplotní váha E287 pro větev E0FA.
+10D18;plně ověřeno;4;u8;10642;4;0;0;0;;0CBE0;Práh kladného pohybu klapky pro dočasnou změnu filtru regulace klepání.
+10D1C;plně ověřeno;4;u8;10647;4;0;0;0;;0CBA6;Otáčkový práh volby rychlého nebo menšího kladného pohybu klapky pro přechod zážehu.
+10D20;plně ověřeno;4;u8;10642;4;0;0;0;;0CBF0;Počet aktualizací zrychleného filtru regulace klepání po výrazném kladném pohybu klapky.
+10D24;částečně podloženo;5;u8;1064C;5;0;0;0;;169D4;Křivka podle diagnostické rychlosti E251. U sériové Felicie 1.3 MPI pravděpodobně nevyužitá.
+10D29;částečně podloženo;4;u8;10657;4;0;0;0;;1598A;Diskrétní výběr bytu E2CE podle teploty nasávaného vzduchu.
+10D31;částečně podloženo;4;u8;10652;4;4;0;0;;09734;Čas do nastavení FD30.0, který blokuje nové založení téhož čítače.
+10D35;plně ověřeno;3×8;u8;109E0, 10661;24;11;0;0;;0940C;Váha vnitřního požadavku klapky v režimech zastavení a roztáčení.
+10D55;plně ověřeno;4;u8;1067E;4;1;0;0;;155CC;Coolant-indexed speed threshold F68B
+10D59;plně ověřeno;8;u8;109E8;8;0;0;0;;09C76;Kandidát dynamického členu E0BA v regulátoru po ubrání plynu.
+10D61;plně ověřeno;4;u8;109FA;4;0;0;0;;092D8;Počáteční přechodový člen E0BE časované zátěže A/C pro požadavek klapky.
+10D65;plně ověřeno;6;u8;10683;6;0;0;0;;15972;Váha požadavku klapky podle teploty nasávaného vzduchu.
+10D6B;plně ověřeno;6;u8;10A04;6;0;0;0;;04584;Alternativní podepsaný člen místo přídavku z rampy plného zatížení.
+10D71;částečně podloženo;4;u8;1067E;4;0;0;0;;1567C;Alternativní požadavek fáze E2CD ve větvi 893A.
+10D75;plně ověřeno;4;u8;1067E;4;0;0;0;;15670;Váha E2C7 pro otáčkově-tlakový člen regulace zážehu 11494.
+10D87;plně ověřeno;5×5;u8;10693, 10A12;25;0;0;0;;15918;Studená váha aditivní adaptace lambda E13A do E13E.
+10DA0;plně ověřeno;5×5;u8;10693, 10A1E;25;0;0;0;;15930;Studená váha násobné adaptace lambda E142 do E144.
+10DB9;plně ověřeno;8;u8;10699;8;0;0;0;;158BE;Teplotní váha E2ED spodní meze korekce zážehu při klepání.
+10DC1;plně ověřeno;16;u8;106A2;16;0;5;0;;0A40E;Základní odečet adaptace při dosažení prahu klepání a v doložené chybové větvi.
+10DD1;plně ověřeno;16;u8;106A2;16;0;4;0;;0A41A;Zvýšený odečet adaptace při překročení dvojnásobku prahu klepání.
+10DE1;plně ověřeno;8;u8;105EC;8;0;0;0;;0B330, 0B354;Napěťový odpočet akumulátoru podmínek připravenosti lambda sondy.
+10E2D;plně ověřeno;6×4;u8;106CA, 106D1;24;0;0;0;;0CA0A;Základ prahu pro kvalifikaci pohybu klapky FD32.2.
+10E45;plně ověřeno;7;u8;106E3;7;0;0;0;;16A18;Selector E3F7 pro druhou osu odpojovacích mezí 10F14/10F38.
+10E4C;plně ověřeno;8;u8;10627;8;0;0;0;;15874;Teplotní váha E288 pro palivový násobitel ve větvi FD18.15=1.
+10E54;plně ověřeno;16;u8;106EB;16;0;0;0;;0A688;Práh dynamiky otáček při volbě filtru a aktualizace regulace klepání.
+10E64;plně ověřeno;6;u8;10A44;6;2;0;0;;08F50;Otáčkový příspěvek E0A2 k požadavku volnoběžné klapky v běžné variantě.
+10E6A;plně ověřeno;6;u8;10A44;6;0;0;0;;08F32;Alternativní otáčkový příspěvek E0A2 k požadavku volnoběžné klapky.
+10E70;plně ověřeno;6;u8;10673;6;0;0;0;;157C6;Teplotní rezerva požadavku klapky použitá v okně po roztočení.
+10E76;částečně podloženo;6;u8;10673;6;0;0;0;;15750;Alternativní teplotní složka požadavku klapky pro E0A0 (rezerva pro E09E).
+10E7C;plně ověřeno;16;u8;10A52;16;0;0;0;;15452;Převod ADC vzorku teploty chladicí kapaliny.
+10E8C;plně ověřeno;8;u8;105EC;8;0;0;0;;060CA, 06498;Napěťová korekce povelu odvětrání před přepočtem do CC1.
+10F14;plně ověřeno;6×6;u8;10673, 106FC;36;0;0;0;;16A3C;Teplotní základ otáčkové meze pro odpojení paliva a návrat při FD18.12=1.
+10F38;plně ověřeno;6×6;u8;10673, 106FC;36;0;0;0;;16A48;Teplotní základ otáčkové meze pro odpojení paliva a návrat při FD18.12=0.
+10F68;plně ověřeno;8×8;u8;10750, 10759;64;0;0;0;;0C6CE;Náhradní absolutní tlak v sání pro výpočet dávky a zážehu.
+10FA8;částečně podloženo;6;u8;10762;6;0;0;0;;0763E;Otáčkový práh proti tlakové hodnotě E019 při rychlém poklesu polohy klapky.
+10FAE;plně ověřeno;8;u8;10769;8;0;0;0;;0C5AE;Prahový úhel klapky pro povolení poklesu tlakové reference E25A.
+10FB6;plně ověřeno;4×2;u8;10A98, 10772;8;0;0;0;;0423C;Základní fázový povel volnoběhu a části návratu po roztočení.
+10FBE;plně ověřeno;2×8;u8;10AA2, 10775;16;0;0;0;;04218;Základní fázový povel při roztáčení motoru v režimu 1.
+10FCE;plně ověřeno;8×8;u8;1077E, 10787;64;0;0;0;;087CA;Horní mez předvzorkovaného povelu R6 ve zvolené korekční větvi zážehu.
+1100E;plně ověřeno;4×4;u8;10790, 10AA8;16;0;0;0;;04796;Počáteční čitatel polohy vstřiku při roztáčení.
+1101E;plně ověřeno;8;u8;10630;8;0;0;0;;1582E;Teplotní signed korekce čitatele F867 po opuštění startovacího stavu.
+11026;plně ověřeno;6×6;u8;10795, 10AB2;36;0;0;0;;047EE;Základ čitatele F867 v běžné větvi vstřiku.
+1104A;plně ověřeno;8;u8;107B2;8;0;0;0;;04142;Váha teploty sání pro výpočet E122/E291.
+11052;plně ověřeno;8;u8;105EC;8;0;0;0;;043EE, 07C64;Voltage-dependent additive timing term in injection compare duration path
+1105A;plně ověřeno;8;u8;107C6;8;0;0;0;;04BE0;Tlaková váha pomocného členu R8 do E0F2.
+11062;plně ověřeno;8;u8;10661;8;0;0;0;;04BF6;Teplotní váha pomocného členu R8 do E0F2.
+1106A;plně ověřeno;8;u8;10AD2;8;0;0;0;;04C0C;Historická váha pomocného členu R8 do E0F2.
+11072;plně ověřeno;8×8;u8;107CF, 107D8;64;0;0;0;;04C98, 04CC2;Tlakově-otáčkový příspěvek do E0FA a z něj do násobitele dávky.
+110B2;plně ověřeno;8×8;u8;107CF, 107D8;64;0;0;0;;04D44, 04D80;Tlakově-otáčkový příspěvek do alternativního základu E10A.
+110F2;plně ověřeno;4;u8;107E8;4;0;0;0;;085D6;Diskrétní váha teploty nasávaného vzduchu při rychlém otevření klapky.
+110F6;plně ověřeno;8;u8;10661;8;0;0;0;;04B60;Teplotní člen doplňkového vstřiku při kvalifikovaném otevření klapky.
+110FE;plně ověřeno;8×8;u8;107CF, 107D8;64;0;0;0;;04B4A;Diskrétní otáčková a tlaková váha pro doplňkový pulz F744.
+1113E;plně ověřeno;4;u8;107ED;4;0;0;0;;085F8;Diskrétní váha teploty chladicí kapaliny při rychlém otevření klapky.
+11142;plně ověřeno;16;u8;10803;16;0;0;0;;04E32, 04F0C;Otáčková váha aktuálního E102 při obousměrném kladném předchozím stavu nebo v kladné větvi.
+11152;plně ověřeno;16;u8;10803;16;0;0;0;;04E48, 04FDC;Otáčková váha E102 při obousměrném záporném předchozím stavu nebo v záporné větvi.
+11162;plně ověřeno;16;u8;10803;16;0;0;0;;04E52, 05002;Otáčková váha starého E102 uloženého jako E104 v záporné dvojici.
+11172;plně ověřeno;16;u8;10803;16;0;0;0;;04E3C, 04F3C;Otáčková váha starého E102 uloženého jako E104 v kladné dvojici.
+11182;plně ověřeno;16;u8;10803;16;0;0;0;;0508E;Otáčkový faktor zachování předchozího nezáporného E100.
+11192;plně ověřeno;16;u8;10803;16;0;0;0;;050B0;Otáčkový faktor zachování předchozího záporného E100.
+111A2;plně ověřeno;8;u8;10814;8;0;0;0;;04FA0;Teplotní váha kladné větve E102/E104 při FD28.3=0.
+111AA;plně ověřeno;8;u8;10814;8;0;0;0;;0504A;Teplotní váha záporné větve E102/E104.
+111B2;plně ověřeno;8;u8;10814;8;0;0;0;;04E92, 04EBC;Teplotní váha obousměrné změny z E102/E104.
+111BA;částečně podloženo;16×16;u8;10AF6, 1081D;256;0;0;0;;04260;Základ fázového výpočtu přes E2C4, E2C5 a sloty do CC4/CC5.
+112BA;plně ověřeno;8;u8;1082E;8;0;0;0;;0453C;RPM weighting of pressure/altitude-signal contribution from11448
+112C2;plně ověřeno;8×8;u8;107CF, 107D8;64;0;0;0;;04D28, 04D64;Alternativní tlaková matice pro přípravu základu E10A.
+11302;plně ověřeno;8;u8;10837;8;0;0;0;;04486;Otáčková váha E286 pro větev FD12.1=1.
+1130A;plně ověřeno;7×8;u8;10840, 10848;56;0;0;0;;0653E;Základní požadavek odvětrání E2B9 a vstup do brány korekce dávky.
+11342;plně ověřeno;7×8;u8;10840, 10848;56;0;0;0;;06162;Limit E2BA pro porovnání s aktuálním požadavkem odvětrání.
+1137A;plně ověřeno;8×4;u8;10859, 10862;32;0;0;0;;0A3DE;Minimální uložený absolutní tlak E2E2 pro kvalifikaci větve regulace klepání.
+1139A;plně ověřeno;8×4;u8;10859, 10867;32;0;0;0;;0AA28;Spodní mez per-slot fázového kandidáta regulace klepání.
+113BA;plně ověřeno;8;u8;1086C;8;0;0;0;;08C90;Diskrétní korekce horního bytu E1E8 do povelu E2C5.
+113C2;plně ověřeno;4;u8;10875;4;0;0;0;;08428;Otáčkový člen volnoběžného fázového povelu s teplotně-časovou vahou.
+113C6;plně ověřeno;8×8;u8;1087A, 10883;64;0;0;0;;084DA;Otáčkově-tlaková korekce průběžného fázového povelu E1E7.
+11406;částečně podloženo;4;u8;10B18;4;0;0;0;;08718;Podmíněná korekce interního součtu R6 podle otáček.
+1140A;plně ověřeno;16;u8;106EB;16;0;0;0;;0AB20;Dolní mez aktuálního MAP pro aktualizaci uložených buněk klepání.
+1141A;plně ověřeno;6;u8;10795;6;0;0;0;;047CC;Otáčkový čitatel druhého časovacího členu F868.
+11444;plně ověřeno;4;u8;1089A;4;0;0;0;;04B28;Velikost doplňkového požadavku podle kladného pohybu klapky.
+11448;plně ověřeno;8×8;u8;108A8, 108B1;64;0;0;0;;04524;Tlakový příspěvek do násobitele dávky vážený křivkou 112BA.
+11488;částečně podloženo;6;u8;10673;6;0;0;0;;15730;Alternativní teplotní složka požadavku klapky pro E08E (FD18 & 0x50 = 0x40).
+1148E;plně ověřeno;6;u8;10673;6;0;0;0;;157AE;Teplotní základ požadavku klapky pro stav A/C zapnuto v běžné variantě.
+11494;plně ověřeno;8×8;u8;10B46, 108BA;64;0;0;0;;083EC;Příspěvek odchylky volnoběžných otáček a MAP k fázovému povelu.
+114D4;plně ověřeno;8×8;u8;10B58, 108C3;64;0;0;0;;04168;Dvourozměrná pomocná korekce E122 pro teplotní člen vstřiku.
+11514;částečně podloženo;6;u8;10673;6;0;0;0;;15710;Alternativní teplotní složka požadavku klapky pro E08C (FD18 & 0x50 = 0).
+1151A;plně ověřeno;6;u8;10673;6;3;0;0;;1579E;Teplotní základ požadavku klapky při vypnutém A/C v běžné variantě.
+11520;plně ověřeno;4×6;u8;108CC, 108D1;24;0;0;0;;08A06;Jednorázový příspěvek při přechodu na částečné zatížení.
+11538;plně ověřeno;8×6;u8;10B6A, 108D8;48;0;0;0;;0882C;Časový práh pro opakovaný přechod obsluh CC4/CC5 s provozní spouští z CC15.
+11568;plně ověřeno;4;u8;10B18;4;0;0;0;;086E2;Fázová korekce v přípravě odpojení paliva, alternativa FD18.12=1.
+1156C;plně ověřeno;4;u8;10B18;4;0;0;0;;086D2;Fázová korekce v přípravě odpojení paliva, alternativa FD18.12=0.
+11570;plně ověřeno;4×4;u8;10B18, 1065C;16;9;0;0;;086FE;Otáčková a teplotní korekce fázového povelu při ubrání bez přípravného stavu FD42.2.
+11580;plně ověřeno;4×4;u8;109FA, 108DF;16;0;0;0;;0929C;Tlakově-otáčková váha časované kompenzace A/C v E086.
+11590;plně ověřeno;8;u8;10661;8;0;0;0;;043B0, 044A2;Teplotní váha E285 ve dvou vstřikovacích výpočtech.
+11598;plně ověřeno;4×4;u8;108EF, 108F4;16;0;0;0;;091DE;Cíl E080 časované kompenzace A/C podle IAT.
+115A8;plně ověřeno;4×4;u8;108F9, 108FE;16;0;0;0;;09364;Příspěvek tlakové reference a otáček k vnitřnímu požadavku klapky.
+115B8;plně ověřeno;6×8;u8;10903, 10B92;48;0;0;0;;0CD18;Náhradní hodnota polohy E275 po potvrzené klasifikaci snímače klapky.
+115E8;plně ověřeno;16×4;u8;106EB, 1090A;64;0;0;0;;0A4DC, 0A530;Začátek měřicího okna regulace klepání.
+11628;plně ověřeno;16×4;u8;106EB, 1090A;64;0;0;0;;0A4B2, 0A506;Začátek měřicího okna regulace klepání.
+11668;plně ověřeno;16×4;u8;106EB, 1090A;64;0;0;0;;0A4E8, 0A53C;Konec měřicího okna regulace klepání.
+116A8;plně ověřeno;16×4;u8;106EB, 1090A;64;0;0;0;;0A4BE, 0A512;Konec měřicího okna regulace klepání.
+116E8;plně ověřeno;4;u8;1090F;4;0;0;0;;0A5D2, 0A64A;Frekvenční index obou pásem HIP9010.
+116EC;plně ověřeno;4;u8;1090F;4;0;0;0;;0A596, 0A60E;Frekvenční index obou pásem HIP9010.
+116F0;plně ověřeno;16×4;u8;106EB, 1090A;64;0;0;0;;0A57E, 0A5F6;Časová konstanta integrátoru čipu HIP9010.
+11730;plně ověřeno;16×4;u8;106EB, 1090A;64;0;0;0;;0A5BA, 0A632;Časová konstanta integrátoru čipu HIP9010.
+11770;plně ověřeno;16×4;u8;106EB, 1090A;64;0;0;0;;0A572, 0A5EA;Relativní útlum pásma čipu HIP9010.
+117B0;plně ověřeno;16×4;u8;106EB, 1090A;64;0;0;0;;0A5AE, 0A626;Relativní útlum pásma čipu HIP9010.
+117F0;plně ověřeno;8×8;u8;10BA4, 10914;64;0;0;0;;0BCD4;Záporný skok živého lambda členu E130 při přechodu stavu sondy.
+11830;plně ověřeno;8×8;u8;10BA4, 10914;64;0;0;0;;0BD46;Kladný skok živého lambda členu E130 při přechodu stavu sondy.
+11870;plně ověřeno;8×8;u8;10BA4, 10914;64;0;0;0;;0BC82, 0BC94;Záporný krok živého lambda členu E130 pro shodný stav sondy 1/1.
+118B0;plně ověřeno;8×8;u8;10BA4, 10914;64;0;0;0;;0BCF4, 0BD06;Kladný krok živého lambda členu E130 pro shodný stav sondy 0/0.
+118F0;částečně podloženo;6;u8;10673;6;0;0;0;;15740;Alternativní teplotní složka požadavku klapky pro E092 (FD18 & 0x50 = 0x50).
+118F6;plně ověřeno;6;u8;10673;6;0;0;0;;15720;Alternativní teplotní základ požadavku klapky pro stav A/C zapnuto.
+118FC;plně ověřeno;6;u8;10673;6;0;0;0;;157F6;Snižující krok rampy požadavku při hraně zatížení.
+11902;plně ověřeno;6;u8;10673;6;0;0;0;;15804;Zvyšující krok rampy požadavku při hraně zatížení.
+11908;plně ověřeno;6;u8;1091D;6;0;0;0;;0743E;Teplotní práh počátečního povolení lambda regulace E2A8.
+1190E;plně ověřeno;6;u8;1091D;6;0;0;0;;07456;Alternativní teplotní práh počátečního povolení lambda regulace E2A9.
+11914;plně ověřeno;8;u8;10661;8;0;0;0;;094CE;Krok změny drženého požadavku E098 při přechodu po roztočení.
+1191C;plně ověřeno;6×8;u8;10BDA, 10924;48;0;0;0;;085C0;Základ krátkodobého fázového příspěvku při rychlém otevření klapky.
+1194C;plně ověřeno;4;u8;1092D;4;0;0;0;;08590;Tlaková váha zachycená při startu rychlé korekce zážehu.
+11950;plně ověřeno;16×4;u8;10932, 10943;64;0;8;0;;0A458, 0A470;Činitel digitálního prahu klepání pro sloty 0 a 2.
+11990;plně ověřeno;16×4;u8;10932, 10943;64;0;8;0;;0A464, 0A47C;Činitel digitálního prahu klepání pro sloty 1 a 3.
+11A10;plně ověřeno;6×6;u8;1095E, 10965;36;0;0;0;;0C4FE;Nenulová volba větve monitoru P8.4 se spotřebiteli v regulaci lambdy a klepání.
+11A34;plně ověřeno;12;u8;10BE8;12;0;0;0;;09E36;Proporcionální člen E0B8 regulátoru volnoběhu.
+11A40;plně ověřeno;6×6;u8;1096C, 10973;36;0;0;0;;15240;Záporná strana společné teplotně vážené korekce E2CC do povelu zážehu.
+11A64;plně ověřeno;6×6;u8;1096C, 10973;36;0;0;0;;15274;Kladná strana společné teplotně vážené korekce E2CC do povelu zážehu.
+11A88;plně ověřeno;8×8;u8;1097A, 10983;64;0;0;0;;1595A;Hodnota E2CA pro výběr znaménkové větve a váhy korekce fáze E2CC.
+11AC8;plně ověřeno;8;u8;1098C;8;0;0;0;;0868A;Přímý fázový příspěvek při menším kladném pohybu klapky.
+11AD0;plně ověřeno;4;u8;10C02;4;0;0;0;;15544;Přírůstek syntetické teploty chladicí kapaliny při náhradním výpočtu.
+11AD4;plně ověřeno;8;u8;10C0C;8;0;0;0;;0878A;Přechodový fázový příspěvek při překročení cílových volnoběžných otáček.
+11ADC;plně ověřeno;4;u8;10C1E;4;0;0;0;;09C00;Příspěvek E0C4 k volnoběžné korekci při krátkém přechodovém stavu FD2E.2.
+11AE0;plně ověřeno;8;u8;10814;8;0;0;0;;04F8A;Teplotní váha kladné větve E102/E104 při FD28.3=1.
+11AE8;plně ověřeno;10;u8;107BB;10;0;0;0;;04BB8;Teplotní váha hlavního členu 120AC pro E0F2.
+11AF2;plně ověřeno;8;u16le;1061E;8;0;0;0;;07A74;Délka hlavního časovače F702 pro stavové palivové okno.
+11B02;plně ověřeno;4;u16le;1063D;4;0;0;0;;08AA4;Obousměrný krok návratu fázového povelu při změně otáček.
+11B0A;plně ověřeno;4;u16le;10652;4;0;0;0;;08A6A;Vzestupný krok návratu fázového povelu v režimu částečného zatížení.
+11B12;plně ověřeno;4;u16le;1065C;4;0;0;0;;156F0;Teplotní člen kroku E1E2 pro relativní předstihovou rampu.
+11B1A;plně ověřeno;8;u16le;10661;8;0;0;0;;155B0;Inicializační podepsaná hodnota regulátoru volnoběhu E0CA.
+11B2A;plně ověřeno;6;u16le;10673;6;0;0;0;;15784;Alternativní základ cílových otáček volnoběhu pro masku FD18 & 0x50 = 0x50 před rampou a omezením.
+11B36;plně ověřeno;6;u16le;10673;6;0;0;0;;1576C;Alternativní základ cílových otáček volnoběhu pro masku FD18 & 0x50 = 0x40 před rampou a omezením.
+11B42;plně ověřeno;3;u16le;1067A;3;0;0;0;;05128;Časovač přípravy stavu A/C po přijmutí stavu kompresoru.
+11D88;plně ověřeno;8;u16le;105EC;8;0;0;0;;07CA4;Battery-dependent base pulse-width term in phase/ignition scheduling branch
+11D98;plně ověřeno;8;u16le;105EC;8;0;0;0;;07C88;Battery-dependent base pulse-width term in phase/ignition scheduling branch
+11DA8;plně ověřeno;16;u16le;106EB;16;0;6;0;;0A758;Vratný krok interní korekce klepání a tolerance pro převzetí vyšší uložené hodnoty.
+11DE0;plně ověřeno;6;u16le;10673;6;0;0;0;;157D6;intended idle target RPM before later ramp/limits/modifiers
+11DEC;plně ověřeno;6;u16le;10673;6;0;0;0;;157E6;intended idle target RPM before later ramp/limits/modifiers
+11E18;plně ověřeno;6;u16le;1071C;6;0;0;0;;0A138;"intended minimum idle RPM; E0D0 assignment disabled by stock temperature threshold zero"
+11E24;plně ověřeno;6;u16le;10673;6;0;0;0;;15760;Alternativní základ cílových otáček volnoběhu pro masku FD18 & 0x50 = 0x00 před rampou a omezením.
+11E30;plně ověřeno;6;u16le;10673;6;0;0;0;;15778;Alternativní základ cílových otáček volnoběhu pro masku FD18 & 0x50 = 0x10 před rampou a omezením.
+11E3C;plně ověřeno;8;u16le;10747;8;0;0;0;;06510;Délka aktivního časového okna odvětrání při opakovaném vypršení F6FE.
+11E4C;plně ověřeno;8;u16le;10A74;8;0;0;0;;0665E, 06696;Omezení změny korekce odvětrání E1B2 směrem k vypočtenému cíli.
+11E5C;plně ověřeno;8;u16le;10A86;8;0;0;0;;09524;Převod vnitřního požadavku klapky na programovaný úhlový cíl E028.
+11E6C;plně ověřeno;4×4;u16le;10652, 1079C;16;0;0;0;;152B6;Tlakový a otáčkový člen kroku fázové rampy před odpojením.
+11E8C;plně ověřeno;8;u16le;105EC;8;0;0;0;;07D06;Repeated-transition interval in phase/ignition scheduling branch
+11E9C;plně ověřeno;8;u16le;10661;8;0;0;0;;043C2;Teplotní základ počátečního vstřikovacího příspěvku F73E.
+11EAC;plně ověřeno;16×16;u16le;1099A, 107A1;256;0;36;18;;041D4;Základní tabulka dávky vstřiku podle otáček a tlaku v sání.
+120AC;plně ověřeno;10×8;u16le;107BB, 10AC0;80;0;0;0;;04BAE;Primární člen historie pro E0F2 přičítaný do čitatele s bází 2048.
+1214C;plně ověřeno;8×8;u16le;10627, 10AE4;64;0;0;0;;158A6;Základ E0FC pro časově podmíněný palivový násobitel.
+121CC;plně ověřeno;6;u16le;107E1;6;0;0;0;;08B1A;Vzestupný krok obnovy fázového povelu po doběhu rychlé korekce.
+121D8;plně ověřeno;16×16;u16le;1099A, 107F2;256;0;0;0;;04DE6;Základový stav přechodové korekce. Buňka upraví E106 a změna mezi dvěma výpočty vytvoří E102.
+123D8;plně ověřeno;8;u16le;10A74;8;0;0;0;;067CA, 06ADC, 06AF4;Růst E1C4 při náběhu povelu odvětrání.
+123E8;plně ověřeno;8;u16le;10A74;8;0;0;0;;06780, 067AA;Pokles E1C4 při potlačení či snížení požadavku odvětrání.
+123F8;plně ověřeno;7×8;u16le;10851, 10848;56;0;0;0;;06232, 0680A;Referenční váha E1D6 pro cílovou korekci odvětrání v dávce.
+12468;plně ověřeno;8;u16le;1089F;8;0;0;0;;07A94;Délka sekundárního palivového okna F6FA.
+12478;plně ověřeno;8;u16le;10B22;8;0;0;0;;0D18C;Throttle PI integrator increment
+12488;plně ověřeno;8;u16le;10B34;8;0;0;0;;0D16C;Throttle PI proportional command
+12498;plně ověřeno;10×10;u16le;10B7C, 108E4;100;4;0;0;10B7C;0446E;Matice E0F8 ve výpočtu dávky FD12.1=1.
+12560;plně ověřeno;8;u16le;10BB6;8;0;0;0;;09D6A;Přírůstek integračního stavu E0BC pro nezápornou změnu velikosti odchylky otáček.
+12570;plně ověřeno;8;u16le;10BC8;8;0;0;0;;09D3E;Přírůstek integračního stavu E0BC pro zápornou změnu velikosti odchylky otáček.
+12580;plně ověřeno;8;u16le;10814;8;0;0;0;;15624;Teplotní krok E126 pro přiblížení přechodového stavu E124 k F742.
+12590;plně ověřeno;16;u8;106EB;16;0;0;0;;0A82A;Podepsaná korekce pozadí před výpočtem digitálního prahu klepání.
+125A0;plně ověřeno;6;u8;10703;6;0;0;0;;158EC;Teplotní signed posun prahu pohybu klapky.
+125A6;plně ověřeno;4;u8;10995;4;0;0;0;;0AC80;Podmíněná tlaková korekce zážehu pro všechny čtyři sloty. Při běžné inicializaci se třemi dostupnými výpisy EEPROM je vypnutá.
+125AA;plně ověřeno;8;u16le;10713;8;0;0;0;;04934, 04A0E;Teplotní příspěvek při návratu z potlačeného plánování vstřiku.
+125BA;plně ověřeno;8;u16le;10713;8;0;0;0;;04A28;Teplotní příspěvek při návratu z potlačeného plánování vstřiku.
+125CA;plně ověřeno;8;u16le;10713;8;0;0;0;;04902, 049F0;Teplotní příspěvek při návratu z potlačeného plánování vstřiku.
+125DA;částečně podloženo;8;u16le;10713;8;0;0;0;;048D0, 049D2;Teplotní příspěvek při návratu z potlačeného plánování vstřiku.

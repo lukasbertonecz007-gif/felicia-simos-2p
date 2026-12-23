@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Felicia 136M · Klepání a předstih při jízdě</title>
+<style>
+:root{--ink:#152e32;--muted:#51696e;--line:#d6e2e0;--blue:#12649e;--rust:#b6451d;--teal:#007264;--back:#eff4f1}
+*{box-sizing:border-box}
+body{margin:0;background:var(--back);font:16px/1.5 "Segoe UI",sans-serif;color:var(--ink);font-variant-numeric:tabular-nums}
+main{width:min(1120px,100%);margin:auto;padding:28px 22px 50px}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(28px,4vw,43px);line-height:1.16;letter-spacing:-.04em;margin:10px 0}
+h2{font-size:clamp(21px,3vw,26px);letter-spacing:-.022em;line-height:1.2}h3{font-size:17px}
+p{max-width:85ch;color:var(--muted)}b{color:var(--ink)}
+small,.small{font-size:13px;color:var(--muted)}
+a{color:var(--blue)}.top,.bar,.legend,.controls,.modes,footer{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.top{justify-content:space-between;border-bottom:1px solid #c8d7d2;padding-bottom:13px}
+.tag{color:var(--teal);font-size:12px;font-weight:750;letter-spacing:.11em;text-transform:uppercase}
+.top .tag{display:flex;gap:9px;align-items:center}.top svg{width:37px}
+header{margin:21px 0}
+.box{background:white;border:1px solid var(--line);border-radius:18px;margin:17px 0;padding:24px;box-shadow:0 3px 8px #18342a04}
+.bar{justify-content:space-between;margin-bottom:8px}.box h2{margin:5px 0 0}.legend{gap:15px;font-size:13px;font-weight:600}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.key{display:inline-block;width:22px;border-bottom:3px solid currentColor}.key.tun{border-bottom-style:dashed}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--ink)}
+.stock{color:var(--blue)}.tun{color:var(--rust)}.ok{color:var(--teal)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.result{display:grid;grid-template-columns:160px 1fr;gap:14px;align-items:center;margin-top:18px;border:1px solid #c7dfd7;background:#e4f1eb;border-radius:14px;padding:12px 18px}
+.result strong{font-size:29px;display:block;letter-spacing:-.03em}.result p{font-size:15px;max-width:none;color:#214843}
+#linked{margin-top:12px}#linked p{margin:6px 0;max-width:96ch}#linked .grid{margin:10px 0}
+.num{padding:10px 15px;border-radius:10px;background:#f3f7f6}
+.num strong{display:block;font-size:23px;line-height:1.3}
+.guide{background:#e8f5f0;padding:12px 16px;border-radius:10px;color:#1b534a;font-size:14px;max-width:none}
+.chart{width:100%;display:block;touch-action:pan-y;margin:9px 0}#impulse{height:250px}#trip{height:344px;cursor:crosshair}#sweep{height:202px;cursor:crosshair}
+.legend{margin-top:14px}.section{padding:17px 0 5px}
+button,input,select{font:inherit;color:var(--ink)}button,select{background:white;border:1px solid #b1c6c4;border-radius:9px;min-height:40px;padding:5px 11px;font-size:14px;cursor:pointer}
+button:hover,select:hover{border-color:var(--teal);background:#f0f8f6}button[aria-pressed=true]{color:white;background:#12534e;border-color:#12534e}
+button:disabled{opacity:.42;cursor:default}
+button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #119481;outline-offset:3px}
+.controls{margin:14px 0}.controls input{flex:1;min-width:80px;margin:0}input[type=range]{accent-color:var(--teal);cursor:pointer;height:28px}
+#where{font-size:15px;font-weight:650}#episode{max-width:100%}
+.modes{margin:16px 0 9px}.modes button{min-width:48px}
+.row{border-top:1px solid var(--line);padding-top:16px;margin-top:16px}
+#detail{display:grid;grid-template-columns:1fr 1.15fr;gap:26px;margin:14px 0}
+#detail[hidden]{display:none}
+label{display:flex;justify-content:space-between;align-items:center;font-size:14px;font-weight:600}
+output{color:var(--teal);font-size:18px;font-weight:750}
+.sliders input{width:100%;margin:1px 0 8px}.sliders{padding:15px;background:#f5f8f7;border-radius:12px}
+table{width:100%;border-collapse:collapse;font-size:15px;text-align:right}
+td,th{padding:8px 4px;border-bottom:1px solid var(--line)}
+td:first-child,th:first-child{text-align:left}th{font-size:14px}td:not(:first-child){font-weight:600}
+#delta{font-size:32px;font-weight:700;letter-spacing:-.02em;color:var(--rust)}
+#insight{margin-top:12px}#binnote{margin-top:8px}
+details{padding:12px 0}details p{font-size:14px;margin:8px 0;max-width:100ch}
+summary{cursor:pointer;font-weight:600}
+footer{gap:18px;font-size:14px}
+@media(max-width:720px){
+ .result{grid-template-columns:1fr;gap:6px;padding:11px 14px}.result strong{display:inline;margin-right:8px;font-size:23px}
+ main{padding:17px 11px 32px}.box{padding:14px;border-radius:14px}.top{gap:4px}p{font-size:15px}.grid{gap:5px}.num{padding:9px}.num strong{font-size:18px}.small,small{font-size:12px}.num small{display:block;line-height:1.35}
+ #detail{grid-template-columns:1fr;gap:14px}.legend{gap:10px;font-size:12px}.key{width:17px}
+ .controls,.modes{gap:6px}button,select{min-height:42px}
+ td,th{font-size:13px;padding:8px 3px}.chart{margin:6px 0}
+ #impulse{height:230px}.bar{gap:5px}.tag{font-size:11px}
+}
+</style>
+</head>
+<body>
+<main>
+<div class="top">
+<span class="tag"><svg viewBox="0 0 42 17" aria-hidden="true"><path d="M1 10H9L13 3L18 15L23 2L27 10H41" stroke="currentColor" fill="none" stroke-width="2.5"/></svg>Felicia 1.3 MPI · 136M</span>
+<span class="small">Simos 2P &nbsp; / &nbsp; 21. 12. 2026 &nbsp; / &nbsp; skupina 018</span>
+</div>
+<header>
+<h1>Kdy by 50.TUN ubrala méně předstihu?</h1>
+<p>Všechny tři verze mají shodnou základní mapu <b>111BA</b>. Při stejném vstupu a stavu regulace klepání se série a V3 překrývají. Ve vyšších otáčkách se 50.TUN může lišit velikostí zásahu, prahem i rychlostí návratu.</p>
+<div class="result"><div><strong class="ok">303 z 317</strong><small>vzorků od 90 kPa</small></div>
+<p><b>Při shodném výchozím stavu vychází u 303 bodů stejná korekce.</b> U zbývajících 14 mohla 50.TUN při návratu ponechat o 0,35° větší zpoždění. Výpočet porovnává poslední krok podle sériového odečtu a aktuálních otáček. Následující graf ukazuje jinou situaci se záměrně přidaným impulzem.</p></div>
+</header>
+<section class="box" id="hero">
+<div class="bar"><div><div class="tag">01 &nbsp; Model na úseku jízdy &nbsp; / &nbsp; #330–333</div>
+<h2>Jeden impulz při 4 320 ot/min</h2></div><b class="small">95 kPa &nbsp; · &nbsp; 4 320 → 4 672 ot/min</b></div>
+<p>Do průběhu otáček jsem na začátku vložil zkušební signál 100 při pozadí 56. Další hodnoty zůstávají pod prahem. <b>Čtyři skutečné odečty měly korekci nula.</b></p>
+<div class="legend"><span class="stock"><i class="key"></i>Série 7016 + V3</span><span class="tun"><i class="key tun"></i>50.TUN</span><span><i class="dot"></i>Odečet 018.3</span></div>
+<canvas class="chart" id="impulse" role="img" aria-label="Modelová změna předstihu po jednom impulzu. 50.TUN se vrací na nulu při jedenáctém dalším vyhodnocení, série a V3 zůstávají na konci o šest kroků níž."></canvas>
+<div class="grid">
+<div class="num"><small>První zásah série a V3</small><strong class="stock">−3,52°</strong></div>
+<div class="num"><small>První zásah 50.TUN</small><strong class="tun">−1,41°</strong></div>
+<div class="num"><small>Rozdíl po 11 vyhodnoceních</small><strong>+2,81°</strong></div>
+</div>
+<p class="small" style="margin-top:12px">Úhly jsou změny interního povelu vůči stavu bez zásahu. Čas je modelový při jednom vyhodnocení stejné pozice na 720° kliky. Od 4 704 ot/min se mění paměťová buňka, proto tam průběh neprodlužuji.</p>
+</section>
+<div class="grid">
+<div class="num"><strong>4 795</strong><small>vzorků série před vypnutím</small></div>
+<div class="num"><strong>155</strong><small>záporných hodnot ve 29 úsecích</small></div>
+<div class="num"><strong>1 ze 155</strong><small>v pásmu jiných tabulek 50.TUN</small></div>
+</div>
+<section class="box">
+<div class="tag">02 &nbsp; Měření z auta &nbsp; / &nbsp; pouze série</div>
+<h2>Najdi si místo v jízdě</h2>
+<p style="margin-top:7px">Při tlaku od 90 kPa je 121 záporných odečtů. Všechny jsou pod pásmem změn. Záporná hodnota může zachycovat i dobu po zásahu. Počet skutečných klepnutí z ní nelze určit.</p>
+<div class="modes" id="ranges">
+<button data-go="334">4 736 ot/min</button><button data-go="335">Pokles tlaku</button><button data-go="1735">Největší korekce</button><button data-go="512">3 136 ot/min</button><button data-go="all">Celá jízda</button>
+<select aria-label="Vybrat úsek se zápornou korekcí" id="episode"><option value="">29 úseků korekce</option></select>
+</div>
+<canvas class="chart" id="trip" role="img" aria-label="Zaznamenané otáčky, tlak v sání a korekce jedné pozice. Dotykem nebo posuvníkem vyberte vzorek."></canvas>
+<div class="small">Světlé podbarvení ukazuje jiné tabulkové hodnoty 50.TUN při splnění tlakové podmínky modelu. Jsou tu i rozdíly, které ovlivňují pouze návrat.</div>
+<div class="controls"><button id="prev" aria-label="Předchozí vzorek">←</button><input id="pos" type="range" min="1" max="4795" aria-label="Vzorek jízdy"><button id="next" aria-label="Další vzorek">→</button></div>
+<div id="where" aria-live="polite"></div>
+<p id="observed"></p><p id="binnote" class="guide"></p>
+<div class="row" id="linked" hidden>
+<h3>Jaká korekce odpovídá odečtu ze série?</h3>
+<p class="small">Pro poslední vyhodnocení jsem ponechal jen vstupy a stavy, které vysvětlují sériový odečet. Stejný signál, pozadí i předchozí stav jsem pak použil pro V3 a 50.TUN. Předpokládám běžnou aktivní větev bez právě probíhajícího přechodu mezi buňkami.</p>
+<div class="grid">
+<div class="num"><small>Série · záznam</small><strong id="meas" class="stock"></strong></div>
+<div class="num"><small>V3 · model</small><strong id="v3" class="stock"></strong></div>
+<div class="num"><small>50.TUN · model</small><strong id="tun" class="tun"></strong></div>
+</div>
+<p id="explain"></p>
+</div>
+</section>
+<section class="box" id="test">
+<div class="bar"><div><div class="tag">03 &nbsp; Co kdyby &nbsp; / &nbsp; nezávislý pokus</div><h2 id="testtitle"></h2></div><button id="reset">Obnovit příklad</button></div>
+<p>Pro vybraný bod začínají všechny verze s nulovou korekcí, ve stejné paměťové buňce jako při předchozím vyhodnocení. Vyzkoušej jeden nový impulz. Vstup i pozadí jsou v interních jednotkách ADC, obě hodnoty v záznamu chybí.</p>
+<p id="blocked" class="guide" hidden></p>
+<div id="detail">
+<div>
+<div class="sliders">
+<label for="adc">Síla impulzu <output id="adcval"></output></label>
+<input type="range" min="0" max="255" value="92" id="adc">
+<label for="bg">Pozadí pro výpočet prahu <output id="bgval"></output></label>
+<input type="range" min="35" max="115" value="56" id="bg">
+<div class="modes" id="levels"><button data-a="0">0</button><button data-a="92">92</button><button data-a="100">100</button><button data-a="200">200</button></div>
+</div>
+<div class="legend"><span class="stock"><i class="key"></i>Série + V3</span><span class="tun"><i class="key tun"></i>50.TUN</span></div>
+<canvas id="sweep" class="chart" role="img" aria-label="Změna povelu podle velikosti impulzu. Dotykem změňte vstup."></canvas>
+</div>
+<div>
+<div id="delta"></div><b>50.TUN vůči sérii a V3</b>
+<p id="verdict" class="small"></p>
+<table><thead><tr><th>Výpočet</th><th class="stock">Série</th><th class="stock">V3</th><th class="tun">50.TUN</th></tr></thead><tbody id="results"></tbody></table>
+<p class="small" id="insight"></p>
+</div>
+</div>
+<div class="row"><h3>Co do výsledku ještě vstupuje</h3>
+<p id="fuel"></p>
+<p style="margin-top:10px">Odlišná dávka může změnit průběh spalování. Jak by pak vypadal signál čidla, z této jízdy určit nejde. Větší předstih v modelu nedokazuje vyšší výkon ani bezpečnou rezervu.</p></div>
+</section>
+<details><summary>Jak je srovnání omezené a jak ho ověřit</summary>
+<p>Z auta je pouze záznam originálního čipu se SW 7016. Pro výpočet série používám dostupný obraz 5WP4329/7016. V3 vychází z 5WP4326/7014 a 50.TUN se hlásí jako 5WP4352/7014. Shoda verze nepotvrzuje shodu každého bajtu s autem.</p>
+<p>018.3 − 128 je korekce jedné ze čtyř pozic. 018.4 kóduje povel ještě před touto korekcí. Úhel uvádím jen relativně podle větve D při rovnoměrném otáčení, 45/128° na krok. Volba mechanické nuly 0° či 6° na rozdíl nemá vliv.</p>
+<p>Jednorázový pokus předpokládá teplý motor s povolenou běžnou větví, pracovní otáčky a tlak rovné aktuálním, shodné předchozí podmínky, nulovou historii a průměr 128. Při tlaku pod 58 kPa tuto větev nezobrazuji. Vynechaný výsledek neznamená nulovou korekci. Počítání do návratu drží vybraný bod a předpokládá další vyhodnocení pod prahem.</p>
+<p>Pro srovnání vázané na odečet připouštím všechny předchozí hodnoty E1F8 od 85 × 256 do 128 × 256 a průměr 85 až 128. Nenavazuji mezi odečty neznámou historii. Při povolení držených indexů zůstane ze 317 vysokotlakých vzorků 301 shodných a u 16 připadá v úvahu zpoždění o jeden krok. Všechny záporné hodnoty od 90 kPa zůstávají ve shodné oblasti.</p>
+<p>Při změně otáček a tlaku mohou být interní indexy zpožděné a může se načíst jiná naučená hodnota. Mezery mezi relacemi jsou ponechané. Citlivost na držené indexy, exporty, použité adresy a přesné předpoklady jsou v místním rozboru.</p>
+</details>
+<footer><a href="Rozbor.md">Postup a omezení</a><a href="Vzorky.csv">Všechny vzorky</a><a href="Epizody.csv">29 úseků</a><a href="Impulz.csv">Průběh impulzu</a><a href="Overeni.json">Kontrolní data</a></footer>
+</main>
+<script>
+"use strict";
+const D=/*DATA*/{}, P=D.points, $=id=>document.getElementById(id);
+const ink='#152e32', blue='#12649e', rust='#b6451d', green='#007264', gray='#52696c', grid='#dce6e5', step=45/128;
+const fmt=(x,k=0)=>x.toLocaleString('cs-CZ',{minimumFractionDigits:k,maximumFractionDigits:k}).replace('-','−');
+const angle=(v,plus=false)=>(plus&&v>0?'+':'')+fmt(v*step,2)+'°';
+const between=(a,b)=>a===b?fmt(a):fmt(a)+'–'+fmt(b);
+const valP=v=>fmt(v,v%1?1:0);
+function ctx(id,l=44,r=14){
+ const c=$(id),w=c.clientWidth,h=c.clientHeight,d=window.devicePixelRatio||1;
+ c.width=Math.round(w*d);c.height=Math.round(h*d);
+ const g=c.getContext('2d');g.scale(d,d);g.lineCap='round';g.lineJoin='round';
+ const label=(s,x,y,align='left',color=gray,bold=false)=>{g.fillStyle=color;g.textAlign=align;g.font=(bold?'600 ':'')+(w<500?'11px':'12px')+' "Segoe UI",sans-serif';g.fillText(s,x,y)};
+ const line=(x,y,x2,y2,c=grid,z=1,dash=[])=>{g.beginPath();g.strokeStyle=c;g.lineWidth=z;g.setLineDash(dash);g.moveTo(x,y);g.lineTo(x2,y2);g.stroke();g.setLineDash([])};
+ const dot=(x,y,color,size=4)=>{g.beginPath();g.arc(x,y,size,0,Math.PI*2);g.fillStyle=color;g.fill()};
+ const curve=(a,c,z=2,dash=[],stair=false)=>{g.beginPath();g.strokeStyle=c;g.setLineDash(dash);g.lineWidth=z;let prev;
+  for(const p of a){if(!p){prev=null;continue}if(!prev)g.moveTo(...p);else{if(stair)g.lineTo(p[0],prev[1]);g.lineTo(...p)}prev=p}
+  g.stroke();g.setLineDash([])};
+ return {g,w,h,l,end:w-r,label,line,dot,curve}
+}
+function drawPulse(){
+ const {g,w,h,l,end,label,line,dot,curve}=ctx('impulse',44,16);
+ const a=D.trace,x=t=>l+(end-l)*t/520,y=k=>31-(h-68)*k/11;
+ label('Změna povelu (°)',0,12,'left',gray,true);
+ for(const k of [0,-1,-2,-3]){const v=y(k/step);line(l,v,end,v);label(fmt(k)+'°',l-9,v+4,'right')}
+ for(const t of [0,100,200,300,400,500]){if(w<440&&t%200)continue;const u=x(t);label(fmt(t),u,h-19,'center')}
+ label('Čas od impulzu (ms)',(end+l)/2,h-1,'center');
+ const t11=x(a[11][1]);line(t11,25,t11,h-40,'#b5765e',1,[3,4]);
+ label(w>480?'11. další vyhodnocení  ·  298 ms':'298 ms',t11,14,'center',rust,true);
+ for(const [j,col,dash] of [[9,blue,[]],[11,rust,[7,4]]]){
+  const pts=a.map(r=>[x(r[1]),y(r[j])]);curve(pts,col,3,dash,true);
+  dot(...pts[0],col);dot(...pts.at(-1),col);
+ }
+ for(const p of P.slice(329,333)){const u=x(p.s-P[329].s);dot(u,y(p.tr), '#fff',6);dot(u,y(p.tr),ink,4)}
+ dot(t11,y(0),rust,4);dot(t11,y(-8),blue,4);
+ label('50.TUN',end-5,y(0)+20,'right',rust,true);
+ label(w>440?'Série a V3   −2,11°':'−2,11°',end-5,y(-6)-10,'right',blue,true);
+}
+
+let selected=334,start=316,stop=354;
+function drawTrip(){
+ const {g,w,h,l,end,label,line,dot,curve}=ctx('trip',42,17);
+ const left=P[start-1].s,right=P[stop-1].s,arr=P.slice(start-1,stop),x=r=>l+(r.s-left)/(right-left)*(end-l);
+ const active=P[selected-1],sx=x(active);
+ const bands=[['n','Otáčky (ot/min)',0,5200,[0,2500,5000],blue],['p','Tlak v sání (kPa)',0,105,[0,50,100],green],['tr','Korekce 018.3 − 128 (kroky)',-20,1,[-20,-10,0],ink]];
+ for(const [i,[name,title,lo,hi,ticks,col]] of bands.entries()){
+  const top=25+i*103,y=v=>top+68*(hi-v)/(hi-lo);
+  label(title,0,top-11,'left',col,true);
+  label((i===1?valP:fmt)(active[name]),end,top-11,'right',col,true);
+  g.fillStyle='#ffeedc';
+  const span=Math.max(1,(end-l)/(stop-start)*.96);
+  for(const z of arr)if(z.changes.length&&z.p>=58)g.fillRect(Math.max(l,x(z)-span/2),top,Math.min(span,end+span/2-x(z)),68);
+  for(const t of ticks){line(l,y(t),end,y(t));label(fmt(t),l-7,y(t)+4,'right')}
+  let linepts=[];
+  for(const [j,z] of arr.entries()){
+   if(j&&arr[j-1].r!==z.r)linepts.push(null);
+   linepts.push([x(z),y(z[name])]);
+  }
+  curve(linepts,col,w>500?2:1.55);
+  if(arr.length<70)for(const z of arr)dot(x(z),y(z[name]),col,w>500?2.45:1.4);
+  line(sx,top,sx,top+68,rust,1.2,[3,3]);dot(sx,y(active[name]),'#fff',5.5);dot(sx,y(active[name]),rust);
+ }
+ const mm=t=>Math.floor(t/60000)+':'+String(Math.floor(t/1000)%60).padStart(2,'0');
+ for(const z of [arr[0],arr[Math.floor(arr.length/2)],arr.at(-1)]){
+  label(arr.length>200?mm(z.s):z.time.slice(0,8),x(z),h-14,z===arr[0]?'left':z===arr.at(-1)?'right':'center')
+ }
+ label(arr.length>200?'Minuty od začátku':'Hodiny notebooku',(l+end)/2,h-1,'center')
+}
+function threshold(k,b){return Math.min(255,Math.floor(Math.min(255,Math.max(0,b+k[5]))*k[3]/32))}
+function response(k,a,b){const t=threshold(k,b);return a<t?0:-Math.min(11,a>2*t?k[1]:k[0])}
+function drawSweep(keys,a,b){
+ const {w,h,l,end,label,line,curve,dot}=ctx('sweep',37,16);
+ const x=t=>l+(end-l)*t/255,y=k=>27-(h-70)*k/11;
+ label('Změna povelu (°)',0,13,'left',gray,true)
+ for(const i of [0,-1,-2,-3]){line(l,y(i/step),end,y(i/step));label(fmt(i)+'°',l-8,y(i/step)+4,'right')}
+ for(const i of [0,64,128,192,255])label(fmt(i),x(i),h-19,'center');
+ label('Síla impulzu (ADC)',(l+end)/2,h-1,'center');
+ for(const [j,col,dash] of [[0,blue,[]],[2,rust,[6,4]]]){
+  const k=keys[j];curve(Array.from({length:256},(_,i)=>[x(i),y(response(k,i,b))]),col,2.7,dash,true);
+ }
+ line(x(a),18,x(a),h-39,ink,1,[3,3]);dot(x(a),y(response(keys[0],a,b)),blue,5);dot(x(a),y(response(keys[2],a,b)),rust,3.8)
+}
+function test(){
+ const p=P[selected-1],a=+$('adc').value,b=+$('bg').value,ks=D.keys[p.j],allowed=p.p>=58;
+ $('testtitle').textContent='#'+selected+'  ·  '+fmt(p.n)+' ot/min  ·  '+valP(p.p)+' kPa';
+ $('blocked').hidden=allowed;$('detail').hidden=!allowed;
+ $('blocked').textContent='V tomto bodě je tlak pod 58 kPa. Při přímém výběru a modelové teplotě se běžná větev nepovolí. Zkus třeba vzorek #334.';
+ const [t1,t2,v1,v2,g1,g2]=p.fuel;
+ $('fuel').textContent='Rozdíl základní dávky 11EAC vůči sérii je u V3 '+between(v1,v2)+' a u 50.TUN '+between(t1,t2)+' interních kroků. Při plně zapojené korekci 10C50 se obě liší od série o '+between(g1,g2)+' kroků z 256. Poloha plynu a aktivace této větve nejsou u vzorku doložené.';
+ if(!allowed)return;
+ $('adcval').textContent=a;$('bgval').textContent=b;
+ document.querySelectorAll('[data-a]').forEach(z=>z.setAttribute('aria-pressed',+z.dataset.a===a));
+ const resp=ks.map(k=>response(k,a,b)),diff=resp[2]-resp[0],ts=ks.map(k=>threshold(k,b));
+ $('delta').textContent=angle(diff,true);
+ $('verdict').textContent=diff>0?(resp[2]===0?'Série a V3 by zasáhly, 50.TUN zůstává pod prahem.':'50.TUN by ubrala méně předstihu.'):(resp[0]===0?'Signál zůstává pod všemi třemi prahy.':'V tomto pokusu vychází první zásah shodně.');
+ const data=[['Práh ADC',ts],['Korekce v krocích',resp.map(x=>fmt(x))],['Změna povelu',resp.map(x=>angle(x))],
+  ['Povel po zásahu¹',resp.map(x=>between(Math.max(0,p.u+x),Math.min(255,p.v+x)))],
+  ['Krok obnovy',ks.map(k=>k[2])],['Do nuly²',ks.map((k,i)=>Math.ceil(-resp[i]*256/k[2]))]];
+ $('results').innerHTML=data.map(([n,v])=>'<tr><td>'+n+'</td>'+v.map(z=>'<td>'+z+'</td>').join('')+'</tr>').join('');
+ $('insight').textContent='¹ Rozsah interního povelu při společném vstupu z 018.4, bez dalších místních korekcí. ² Počet dalších vyhodnocení při pevných otáčkách a tlaku, pokud každý další signál zůstane pod prahem. Krok obnovy se přičítá po 1/256 kroku povelu.';
+ drawSweep(ks,a,b)
+}
+function refresh(){
+ const z=P[selected-1];
+ $('pos').value=selected;$('prev').disabled=selected===start;$('next').disabled=selected===stop;
+ $('where').textContent='#'+selected+'   ·   '+z.time+'   ·   '+between(z.n,z.n+31)+' ot/min   ·   '+valP(z.p)+' kPa';
+ $('observed').textContent='Záznam 018.3 po odečtení 128 je '+fmt(z.tr)+' kroků ('+angle(z.tr)+' v modelu D). Společná 111BA má hodnotu '+between(z.lo,z.hi)+'. Z 018.4 = '+z.q+' vychází před korekcí '+between(z.u,z.v)+'.';
+ let note=z.changes.length?'50.TUN má v tomto bodě odlišné hodnoty v '+z.changes.join(', ')+'.':'V pěti porovnaných tabulkách regulace klepání se zde hodnoty shodují.';
+ if(selected===335)note='Jediná záporná hodnota v pásmu změn. Tlak spadl z 95 na 72,5 kPa a při aktualizaci indexů se buňka mění z 31 na 29. Z hodnoty −6 nejde určit sílu ani okamžik původního podnětu.';
+ else if(selected>=1735&&selected<=1737)note='Největší zaznamenaná korekce −19. Zde se všech pět tabulek shoduje. Opakované odečty mohou zachytit tutéž korekci. Samostatný modelový zásah z nuly ji nevysvětluje.';
+ else if(selected===334)note='Poslední vzorek při 95 kPa před poklesem tlaku. V logu je nula. Prohlédni si níž, co se stane při vloženém impulzu 92 a pozadí 56.';
+ else if(selected===512)note='První pásmo změny návratu. 50.TUN má při přímém výběru krok 56 proti 60 v sérii. Zde by se při stejném zásahu vracela pomaleji.';
+ $('binnote').textContent=note;
+ const [lo,hi,x,y]=z.linked;
+ $('linked').hidden=lo===null;
+ if(lo!==null){
+   $('meas').textContent=$('v3').textContent=angle(z.tr);
+   $('tun').textContent=lo===hi?angle(lo):angle(lo)+' až '+angle(hi);
+   let explanation=lo===hi?'Při přímém výběru dostávám pro tento odečet stejnou korekci u všech tří verzí.':'Při stejném předchozím stavu se může poslední krok návratu lišit o 0,35°. Záleží na dolním bajtu vnitřního čítače.';
+   if(x!==lo||y!==hi)explanation+=' Pokud ECU ještě drží starší index, připadá u 50.TUN v úvahu také '+angle(x)+' až '+angle(y)+'.';
+   if(selected===335)explanation='Odhad platí, jen pokud už doběhl přechod do nové buňky. Kdyby všechny tři verze začínaly na pozorovaných −6 krocích a podmínky se dál neměnily, trval by návrat 22–26 dalších vyhodnocení u série a V3 a 10–12 u 50.TUN. Tlak ale vzápětí klesl na 25,5 kPa.';
+   $('explain').textContent=explanation
+ }
+ drawTrip();test()
+}
+function choose(v){
+
+ if(v==='all'){start=1;stop=P.length}
+ else{
+  selected=+v;
+  [start,stop]=selected===334||selected===335?[316,354]:[Math.max(1,selected-17),Math.min(P.length,selected+22)];
+ }
+ $('pos').min=start;$('pos').max=stop;
+ document.querySelectorAll('[data-go]').forEach(o=>o.setAttribute('aria-pressed',o.dataset.go===v));
+ if(!$('episode').querySelector('option[value="'+v+'"]'))$('episode').value='';else $('episode').value=v;
+ refresh();
+}
+let cnt=0;
+for(const [i,z] of P.entries()){
+ if(z.tr<0&&(i===0||P[i-1].tr===0||P[i-1].r!==z.r)){
+  $('episode').add(new Option((++cnt)+'.  '+z.time.slice(0,8)+'  ·  #'+z.i,z.i))
+ }
+}
+$('episode').onchange=e=>{if(e.target.value)choose(e.target.value)};
+document.querySelectorAll('[data-go]').forEach(el=>el.onclick=()=>choose(el.dataset.go));
+document.querySelectorAll('[data-a]').forEach(el=>el.onclick=()=>{$('adc').value=el.dataset.a;test()});
+$('prev').onclick=()=>{selected=Math.max(start,selected-1);refresh()};
+$('next').onclick=()=>{selected=Math.min(stop,selected+1);refresh()};
+$('pos').oninput=e=>{selected=+e.target.value;refresh()};
+$('adc').oninput=$('bg').oninput=test;
+$('reset').onclick=()=>{$('adc').value=92;$('bg').value=56;choose('334')};
+function pointAt(canvas,l,r,fn){
+ const c=$(canvas);
+ function move(e){const rect=c.getBoundingClientRect();const f=Math.max(0,Math.min(1,(e.clientX-rect.left-l)/(rect.width-l-r)));fn(f)}
+ c.onpointerdown=e=>{c.setPointerCapture(e.pointerId);move(e)};
+ c.onpointermove=e=>{if(c.hasPointerCapture(e.pointerId))move(e)};
+}
+pointAt('sweep',37,16,f=>{$('adc').value=Math.round(f*255);test()});
+pointAt('trip',42,17,f=>{
+ const time=P[start-1].s+f*(P[stop-1].s-P[start-1].s);
+ let i=start,j=stop;
+ while(i<j){const m=(i+j)>>1;if(P[m-1].s<time)i=m+1;else j=m}
+ selected=i>start&&time-P[i-2].s<P[i-1].s-time?i-1:i;
+ refresh()
+});
+window.addEventListener('resize',()=>{drawPulse();refresh()});
+drawPulse();choose('334');
+</script>
+</body>
+</html>

@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="cs"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Felicia 7016 • předstih 0° a 6°</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#eaf0f3;background:#10171d;font:16px/1.48 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(1120px,94%);margin:0 auto;padding:24px 0 42px}
+h1,h2,p{margin:0 0 .6rem}h1{font-size:clamp(1.6rem,3.8vw,2.4rem);line-height:1.13;letter-spacing:-.03em}
+h2{font-size:1.24rem}a{color:#8eddec;text-underline-offset:3px}p{color:#c3d0d6;max-width:95ch}
+.micro{font:600 .85rem ui-monospace,monospace;color:#eabb77;letter-spacing:.08em;margin-bottom:.7rem}
+.board{background:#1b2630;border-radius:13px;padding:17px;margin:17px 0}
+.legend,.controls,.flex{display:flex;align-items:center;gap:8px 18px;flex-wrap:wrap}
+.flex{justify-content:space-between}
+.controls{margin:13px 0 6px;gap:10px;align-items:end}
+.legend{font-size:.92rem;margin:6px 0}
+label{color:#becdd6;font-size:.88rem}label select{display:block;margin-top:3px;max-width:100%}
+button,select{color:#eaf3f7;background:#15202a;border:1px solid #536674;font:500 .96rem system-ui;min-height:44px;border-radius:8px;padding:8px 11px;cursor:pointer}
+button:hover{background:#264051}*:focus-visible{outline:2px solid #ffc474;outline-offset:3px}
+input[type=range]{accent-color:#80eeed;width:100%;margin:0;height:34px}
+#pick{flex:1;min-width:100px}
+.teal{color:#80eeed}.gold{color:#ffc474}strong{font-weight:650}
+svg{display:block;width:100%;overflow:visible}
+.note{padding:14px 18px;border-left:3px solid #ffc474;background:#16232b;margin:14px 0}
+.note p{margin:0}
+.hint{font-size:.91rem;margin:8px 0 0}table{width:100%;border-collapse:collapse;font-size:.96rem}
+td,th{text-align:right;padding:8px 4px;border-bottom:1px solid #374450}td:first-child,th:first-child{text-align:left}
+th{font-size:.83rem;color:#c3d0d6}
+#active strong{color:#fff}#active{font-size:.96rem;color:#cddeea}
+details{border-top:1px solid #34424a;padding:15px 0}
+summary{cursor:pointer;font-size:1.13rem;font-weight:650}
+#map{display:grid;grid-template-columns:repeat(16,1fr);gap:3px;margin:10px 0;max-width:810px}
+#map button{font-size:12px;padding:0;min-height:30px;border:0;border-radius:3px;line-height:1.05}
+#map button[aria-pressed=true]{box-shadow:0 0 0 2px #ffc474}
+#map button:hover{outline:1px solid #fff}
+@media(max-width:720px){.board{padding:11px}td,th{font-size:.84rem;padding:8px 2px}label,select{width:100%}.legend{font-size:.83rem}#map{gap:2px}#map button{font-size:0;min-height:19px}#active{font-size:.88rem}.controls{gap:6px}}
+</style>
+<main>
+<div class="micro">FELICIA 136M &nbsp; / &nbsp; SIMOS 2P 7016 &nbsp; / &nbsp; 21. 12. 2026</div>
+<h1>0° nebo 6° před horní úvratí?</h1>
+<p>Obě hypotézy odpovídají stejným vzorkům. Vůči HÚ se posune celý výpočet včetně pásma odvozeného z diagnostiky. Vzdálenost mezi mapou a tímto pásmem zůstává stejná.</p>
+<div class="board">
+<div class="flex"><h2>Jízda na původním čipu</h2><span class="micro">4 795 vzorků · skupina 018</span></div>
+<div class="controls">
+<label>Úsek<select id="part">
+<option value="1735">Největší korekce · 07:56:00</option>
+<option value="330">Zrychlení · 1 792 až 4 736 ot/min</option>
+<option value="1540">2 464 ot/min · bez korekce</option>
+<option value="2341">2 464 ot/min · korekce −8</option>
+<option value="2509">Nízké otáčky · 07:58:15</option>
+<option value="all">Celý záznam po vzorcích</option>
+</select></label>
+<label>Výpočet mapy<select id="stage"><option value="4">Teploty T0 a korekce 018.3</option><option value="1">Jen teploty T0</option><option value="0">Samotná 111BA</option></select></label>
+</div>
+<div class="legend"><strong class="teal">━ 0°</strong><strong class="gold">━ 6° před HÚ</strong><span>Čára = střed rozsahu modelu</span><span>Stínované pásmo = odhad podle diagnostiky</span></div>
+<svg id="plot" role="img" aria-label="Časování modelu a interval z diagnostiky pro obě polohy koncové hrany" height="255"></svg>
+<div class="controls" style="align-items:center;margin-top:0"><button id="prev" aria-label="Předchozí vzorek">←</button><input id="pick" type="range" min="1" max="4795" value="1735" aria-label="Vzorek jízdy"><button id="next" aria-label="Další vzorek">→</button></div>
+<div id="active" aria-live="polite"></div>
+<table><thead><tr><th>Úhel podle větve D</th><th class="teal">0°</th><th class="gold">6° před HÚ</th></tr></thead><tbody id="results"></tbody></table>
+<p class="hint" id="status"></p><p class="hint">Čísla jsou modelové stupně kliky. Kladné hodnoty leží před HÚ. Předpokládáme 48° mezi hranami, rovnoměrné otáčení a nulovou další lokální korekci. Chybí měření skutečné jiskry.</p>
+</div>
+<details open><summary>Shoda s diagnostickým bajtem před korekcí konkrétního výstupu</summary>
+<table><thead><tr><th>111BA s teplotami T0</th><th>0°</th><th>6° před HÚ</th></tr></thead><tbody id="totals"></tbody></table>
+<p class="hint">Shoda znamená, že alespoň jedna z 32 možných hodnot otáček dá odpovídající bajt q. Klidný výběr používá 28 až méně než 58 kPa, od 992 ot/min a malé změny ve třech odečtech. T0 drží vstupní teploty vody 57,75 °C a sání 27,75 °C po celou jízdu. Je to zkušební scénář.</p></details>
+<details><summary>Mapa 111BA · všech 256 uzlů</summary>
+<p class="hint">Zleva doprava roste tlak od 14 do 104 kPa, shora dolů otáčky od 448 do 5 856 ot/min. Světlejší barva znamená vyšší hodnotu. Vyber buňku pro přepočet bez korekcí.</p><div id="map"></div><p id="cell" aria-live="polite"></p>
+</details>
+<div class="note"><p><strong>Proč se liší jen výška křivek?</strong> Diagnostika čte interní povel. Ani tento bajt, ani jeho korekce neobsahují měřenou polohu pístu. Samotný posun o šest stupňů proto nelze touto jízdou otestovat.</p></div>
+<div class="legend"><a href="Rozbor.md">Postup a omezení</a><a href="Mapa_111BA.csv">Všechny uzly CSV</a><a href="Jizda_0_6.csv">Celá jízda CSV</a><a href="Overeni.json">Kontroly</a></div>
+</main>
+<script>
+const data=/*DATA*/[],[axis,press,grid]=/*MAP*/[];
+const el=id=>document.getElementById(id);
+const fmt=(x,n=1)=>x.toLocaleString("cs-CZ",{minimumFractionDigits:n,maximumFractionDigits:n});
+const ang=(a,o)=>a*45/128-42+o;
+const scale=(v,o)=>v.map(x=>ang(x,o));
+const asText=(v,o)=>{const a=scale(v,o);return fmt(a[0])+(a[0]===a[1]?"":" až "+fmt(a[1]))+"°"};
+const ranges={"1735":[1730,1741],"330":[307,334],"1540":[1533,1546],"2341":[2335,2349],"2509":[2502,2523]};
+function draw(){
+ const i=+el('pick').value,choice=el('part').value,stage=+el('stage').value;
+ const n=stage===4?3:stage,q=stage===4?4:2;
+ const [time,rpm,map,trim,raw,sets,ok,early,session]=data[i-1];
+ let [lo,hi]=ranges[choice]||[Math.max(1,i-24),Math.min(data.length,i+24)];
+ while (data[lo-1][8]!==session)lo++;
+ while (data[hi-1][8]!==session)hi--;
+ const vals=data.slice(lo-1,hi),svg=el('plot'),W=svg.clientWidth,H=255,pad=42;
+ const X=j=>pad+(W-pad-16)*(j-lo)/Math.max(1,hi-lo);
+ const ys=vals.flatMap(a=>[...a[5][n],...a[5][q]]);
+ const ymin=Math.floor((ang(Math.min(...ys),0)-1)/5)*5,ymax=Math.ceil((ang(Math.max(...ys),6)+1)/5)*5;
+ const Y=v=>15+(H-53)*(ymax-v)/(ymax-ymin);
+ let html="";
+ const txt=(x,y,label,anchor='middle')=>'<text x="'+x+'" y="'+y+'" text-anchor="'+anchor+'" font-size="12" fill="#c6d5de">'+label+'</text>';
+ for(let v=ymin;v<=ymax;v+=(ymax-ymin>30?10:5)){
+  html+='<path d="M'+pad+' '+Y(v)+'H'+(W-16)+'" stroke="#394952"/>'+txt(pad-7,Y(v)+4,v+'°','end');
+ }
+ for(const o of [0,6]){
+  const color=o===0?'#80eeed':'#ffc474';
+  const point=(j,y)=>X(j+lo).toFixed(2)+','+Y(ang(y,o)).toFixed(2);
+  const a=vals.map((r,j)=>point(j,r[5][q][1])),b=vals.map((r,j)=>point(j,r[5][q][0])).reverse();
+  const model=vals.map((r,j)=>point(j,(r[5][n][0]+r[5][n][1])/2));
+  html+='<polygon points="'+a.concat(b).join(' ')+'" fill="'+color+'" opacity=".22"/><polyline fill="none" stroke="'+color+'" stroke-width="2.2" stroke-linejoin="round" points="'+model.join(' ')+'"/>';
+  html+='<circle fill="'+color+'" cx="'+X(i)+'" cy="'+Y(ang((sets[n][0]+sets[n][1])/2,o))+'" r="4"/>';
+ }
+ html+='<path d="M'+X(i)+' 9V'+(H-33)+'" stroke="#ebeff0" stroke-dasharray="3 4"/>';
+ html+=txt(pad,H-11,lo,'start')+txt(W-16,H-11,hi,'end')+txt((W+pad-16)/2,H-11,'Číslo vzorku');
+ svg.innerHTML=html;svg.onclick=e=>{const x=e.clientX-svg.getBoundingClientRect().left;el('pick').value=Math.max(lo,Math.min(hi,Math.round((x-pad)/(W-pad-16)*(hi-lo)+lo)));draw()};
+ el('active').innerHTML='<strong>#'+i+' · '+time+'</strong> &nbsp; '+rpm+'–'+(rpm+31)+' ot/min · '+fmt(map)+' kPa · q = '+raw+' · korekce '+trim+' kroků';
+ let entries=[['Samotná 111BA',0],['Mapa s T0',1],['Z diagnostiky 018.4',2],['Mapa s T0 a 018.3',3],['018.4 s korekcí 018.3',4]];
+ el('results').innerHTML=entries.map(([key,u])=>'<tr><td>'+(u===n||u===q?'<strong>'+key+'</strong>':key)+'</td><td>'+asText(sets[u],0)+'</td><td>'+asText(sets[u],6)+'</td></tr>').join('');
+ const isMatch=ok[stage===0?0:1];
+ el('status').textContent=(isMatch?'Shoda s q v obou modelech.':'Rozdíl vůči q v obou modelech.')+' Změna od 018.3 je '+fmt(trim*45/128,2)+'° v obou modelech. '+(early==='ano'?'':'Pozor, alespoň část intervalu zasahuje za konec výřezu. Další větev může povel přepsat.');
+ el('prev').disabled=i<=+el('pick').min;el('next').disabled=i>=+el('pick').max
+}
+function reset(){
+ const k=el('part').value;
+ const [a,b]=ranges[k]||[1,data.length],r=el('pick'),old=r.value;
+ r.max=data.length;r.min=a;r.max=b;r.value=k==="all"?old:k;draw()
+}
+el('prev').onclick=()=>{el('pick').stepDown();draw()};el('next').onclick=()=>{el('pick').stepUp();draw()};
+el('pick').oninput=draw;el('part').onchange=reset;el('stage').onchange=draw;
+const quiet=(r,j)=>{
+ if(!j||j===data.length-1||r[1]<992||r[2]<28||r[2]>=58)return false;
+ const a=data.slice(j-1,j+2),range=k=>Math.max(...a.map(v=>v[k]))-Math.min(...a.map(v=>v[k]));
+ return a[0][8]===a[2][8]&&range(1)<=96&&range(2)<=2
+};
+el('totals').innerHTML=[['Všechny vzorky',data],['Klidný výběr',data.filter(quiet)],['Od 90 kPa',data.filter(r=>r[2]>=90)],['Od 90 kPa a 3 000 ot/min',data.filter(r=>r[2]>=90&&r[1]>=3000)]].map(([label,rows])=>{const val=j=>rows.filter(v=>v[9][j][1]).length+' / '+rows.length;return '<tr><td>'+label+'</td><td>'+val(0)+'</td><td>'+val(1)+'</td></tr>'}).join('');
+grid.forEach((row,i)=>row.forEach((v,j)=>{
+ const b=document.createElement('button');b.textContent=v;
+ const name=axis[i]+' ot/min · '+fmt(press[j]/2)+' kPa · raw '+v;
+ b.setAttribute('aria-label',name);b.style.background='hsl(184 48% '+(16+(v-104)*.45)+'%)';b.style.color=v<167?'white':'#10171d';
+ b.onclick=()=>{for(const t of el('map').children)t.setAttribute('aria-pressed',String(t===b));el('cell').textContent=name+' · 0° → '+asText([v,v],0)+' · 6° → '+asText([v,v],6)};
+ el('map').appendChild(b)
+}));
+el('map').children[205].click();
+window.addEventListener("resize",draw);reset();
+</script></html>

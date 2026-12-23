@@ -1,0 +1,6 @@
+build/
+*.exe
+*.bin
+*.BIN
+*.history.json
+*.zip

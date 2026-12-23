@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Felicia 136M · MAP95 V5 · Porovnání a kontrola souboru</title>
+<style>
+:root{--ink:#122f34;--muted:#495f67;--teal:#007466;--blue:#346bc1;--amber:#ae4d19;--line:#d5e0df;--paper:#f0f4f3}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.5 "Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(1080px,100%);margin:auto;padding:26px 22px 48px}
+header,.row,.keys,.choices,footer{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header,.row{justify-content:space-between}
+header{border-bottom:1px solid #cad6d4;padding-bottom:15px}
+small,.small{font-size:13px;color:var(--muted)}
+.kicker{font-size:12px;letter-spacing:.11em;text-transform:uppercase;font-weight:720;color:var(--teal)}
+.badge{border-radius:8px;color:#88420f;background:#ffedcf;padding:5px 10px;font-size:13px;font-weight:650}
+h1,h2,p{margin:0}
+h1{font-size:clamp(28px,4.4vw,44px);line-height:1.16;letter-spacing:-.043em;margin:19px 0 8px}h2{font-size:clamp(21px,3vw,25px);line-height:1.28;letter-spacing:-.024em}
+p{color:var(--muted);max-width:90ch}b{color:var(--ink)}
+section{padding:22px 24px;border-radius:17px;border:1px solid var(--line);background:#fff;margin-top:18px}
+#drop{display:grid;grid-template-columns:1fr auto;align-items:center;gap:15px}
+#drop p{margin-top:5px;font-size:14px}
+#drop.drag{outline:2px dashed var(--teal)}
+button, .file{font:600 14px "Segoe UI",sans-serif;border:1px solid #bacbc9;border-radius:9px;padding:8px 13px;background:white;color:var(--ink);cursor:pointer;min-height:42px}
+button[aria-pressed=true],.file{background:var(--teal);color:white;border-color:var(--teal)}
+button:hover,.file:hover{box-shadow:0 0 0 2px #1a766d42}
+button:focus-visible,input:focus-visible,.file:focus-within{outline:3px solid #1978a4;outline-offset:3px}
+#file{position:absolute;width:1px;height:1px;opacity:0}
+#identity{grid-column:1/-1;background:#edf6f1;border-radius:10px;padding:12px;font-size:14px;overflow-wrap:anywhere}
+#identity.problem{background:#fff0dd}
+#identity strong{display:block;color:#115549;font-size:16px}#identity.problem strong{color:#88420f}
+#hash{display:block;margin-top:7px;word-break:break-all;font-size:12px}
+#numbers{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:18px}
+.tile{border-radius:11px;padding:11px 15px;background:#f2f5f5;border-top:3px solid var(--tone)}
+.tile.main{background:#e5f6ef}.tile b{color:var(--tone);font-size:14px}.tile strong{font-size:28px;display:block;letter-spacing:-.025em}
+.keys{margin:16px 0 6px;font-size:13px;font-weight:650;gap:16px}
+.keys span{display:inline-flex;align-items:center;gap:6px}.keys i{display:inline-block;width:20px;border-top:3px solid currentColor}
+canvas{display:block;width:100%;height:265px;cursor:crosshair;touch-action:pan-y}
+.choices{gap:6px}
+#speed{width:100%;height:26px;margin:0;accent-color:var(--teal);cursor:pointer}
+#headline{padding:9px 14px;border-radius:8px;background:#eff5f5;margin:12px 0;font-weight:600}
+#point{color:var(--teal);font-size:20px;font-weight:700}
+.rule{margin:16px 0 12px;border-top:1px solid var(--line);padding-top:12px}
+footer{padding:16px 2px 0;font-size:14px;gap:18px}a{color:var(--teal);font-weight:600}
+summary{font-weight:650;cursor:pointer}details p{font-size:14px;margin-top:10px}
+@media(max-width:680px){
+ main{padding:16px 11px 32px}section{padding:15px;border-radius:14px}#numbers{grid-template-columns:1fr 1fr;gap:8px}
+ #drop{grid-template-columns:1fr;gap:10px}.file{text-align:center}.tile{padding:8px 10px}.tile strong{font-size:23px}
+ .keys{gap:10px}.keys i{width:14px}canvas{height:225px}p{font-size:15px}.small,small{font-size:12px}#headline{font-size:14px}
+}
+</style>
+</head>
+<body>
+<main>
+<header><span class="kicker">Škoda Felicia 1.3 MPI &nbsp; / &nbsp; Simos 2P</span><span class="badge">Pouze k ověření na brzdě</span></header>
+<h1>MAP95 &nbsp;·&nbsp; V5 pro 5WP4326</h1>
+<p>SW <b>7014</b> &nbsp;·&nbsp; 047 906 030 N &nbsp;·&nbsp; 128 KiB &nbsp;·&nbsp; CRC <b>DF05</b></p>
+<p style="margin-top:8px">Z 50.TUN jsem převzal devět hodnot hlavní palivové mapy. Zapalování, regulace klepání, přídavek při plné zátěži i omezovač zůstávají sériové. Měření výkonu a směsi s tvým kuželovým filtrem zatím nemáme.</p>
+<section id="drop">
+<div><h2>Co je na starším čipu?</h2>
+<p>Vyber nebo sem přetáhni BIN přečtený z čipu před změnou. Ověřím jeho velikost, označení a shodu celého souboru. Vše probíhá lokálně v prohlížeči. Tato stránka nekomunikuje s autem ani programátorem.</p></div>
+<label class="file">Vybrat soubor z čipu<input aria-label="Vybrat místní čtení čipu" type="file" id="file"></label>
+<div id="identity" hidden aria-live="polite"><strong id="status"></strong><span id="reason"></span><code id="hash"></code></div>
+</section>
+<section>
+<div class="row"><div><div class="kicker">Ustálený model při 95 kPa</div><h2>Délka povelu vstřiku</h2></div>
+<div class="choices" aria-label="Modelová teplota sání"><small>Vzduch</small><button data-iat="15">15 °C</button><button data-iat="30">30 °C</button><button data-iat="60">60 °C</button></div></div>
+<div class="keys"><span style="color:#536873"><i></i>Série</span><span style="color:#346bc1"><i></i>V3</span><span style="color:#007466"><i></i>V5</span><span style="color:#ae4d19"><i style="border-top-style:dashed"></i>50.TUN</span></div>
+<canvas id="chart" role="img" aria-label="Procentní změna délky pulzu vůči sérii dle otáček. Konkrétní modelové hodnoty jsou dostupné posuvníkem."></canvas>
+<div class="row"><label for="speed" id="point"></label><small>Vyber otáčky v grafu nebo posuvníkem</small></div>
+<input type="range" id="speed" min="0" max="17" step="1" value="10" aria-label="Bod modelu">
+<div id="numbers"></div><div id="headline" aria-live="polite"></div>
+<p class="small">Hodnoty jsou v počtech časovače T1 včetně napěťové korekce. Procenta ukazují délku povelu vůči sérii. Nárůst výkonu z nich určit nelze. Spojnice vedou mezi modelovými body. Výpočet předpokládá klapku 80°, vodu 80,25 °C, 13,8 V, neutrální adaptace, nulovou korekci klepání a doběhlou rampu.</p>
+<details class="rule"><summary>Rozsah změn a hranice testu</summary>
+<p>Uzly 3 488, 4 000 a 4 448 ot/min při 92, 98 a 104 kPa. Kvůli interpolaci vyšla změna základu v rozsahu 3 171 až 5 213 ot/min, od 86,5 kPa podle konkrétního bodu. Může se projevit i pod prahem plného plynu. U původního 10C50 zůstává všech 16 hodnot na 23.</p>
+<p>Teplotu lze přepnout pro porovnání sériového přepočtu. Průtok vzduchu s filtrem a jeho vliv proti původnímu sání nebyly změřené. Sériová lambda přesnou bohatost při plné zátěži neprokáže.</p>
+<p>Soubor V5 vychází z úplné reference 4326. Před případným použitím ověř původní obraz i skutečný typ jednotky a zachovej původní čip. Při nejasné identitě, neznámých změnách nebo u 7016 tento obraz nepoužívej. Ověření motoru vyžaduje měření směsi širokopásmovou sondou, klepání a momentu pod řízenou zátěží.</p>
+</details>
+</section>
+<footer><a href="OVERENI.md">Zpráva</a><a href="Bunky.csv">9 buněk</a><a href="Model.csv">Výpočty</a><a href="Overeni.json">Kontrolní údaje</a></footer>
+</main>
+<script>
+'use strict';
+const data=/*DATA*/{}, $=id=>document.getElementById(id);
+const fmt=(x,n=0)=>x.toLocaleString('cs-CZ',{minimumFractionDigits:n,maximumFractionDigits:n});
+const percent=(v,s)=>((v>s?'+':'')+fmt(100*(v/s-1),2)+' %').replace('-','−');
+let serial=0;
+function result(title,body,sha='',warn=true){
+ $('status').textContent=title;$('reason').textContent=body;$('hash').textContent=sha?'SHA-256  '+sha:'';
+ $('identity').className=warn?'problem':'';$('identity').hidden=false
+}
+async function inspect(file){
+ const id=++serial;
+ if(!file)return;
+ if(file.size!==131072)return result('Nesouhlasí velikost',fmt(file.size)+' B. Očekávám celý obraz 131 072 B. Tento soubor nepoužívej jako základ.');
+ try {
+  const b=await file.arrayBuffer(),bytes=new Uint8Array(b);
+  const ascii=(o,l)=>String.fromCharCode(...bytes.slice(o,o+l)).replace(/[^A-Z0-9]/g,'?');
+  const label=ascii(0x18000,7)+' / '+ascii(0x1007f,4)+' / '+ascii(0x18014,10);
+  const sha=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',b)),v=>v.toString(16).padStart(2,'0')).join('');
+  if(id!==serial)return;
+  const name=Object.keys(data.hash).find(k=>data.hash[k]===sha);
+  if(name==='4329_7016')return result('Jiná verze · '+label,'Shoda s místní 4329/7016. V5 je pro 4326/7014. Nepoužívej ji na této jednotce.',sha);
+  if(name==='4326_incomplete')return result('Neúplná kopie · '+label,'Stejná jako starší výpis s chybějícími částmi programu. Úplnost zálohy není potvrzená.',sha);
+  if(name==='50.TUN')return result('Zdroj 50.TUN · '+label,'Archivní 4352 je jiná varianta a nedokládá typ starší jednotky.',sha);
+  if(name==='V5')return result('Soubor V5 je shodný · '+label,'Obsah odpovídá výstupu tohoto projektu. Pro určení původní verze je potřeba čtení před změnou.',sha,false);
+  if(name)return result('Shodný obraz '+(name==='serie'?'série 4326':name)+' · '+label,'Shoda všech 131 072 B s uloženou verzí. Ověř i fyzický typ jednotky. Shoda souboru sama nepotvrzuje kompatibilitu ani bezpečnost.',sha,false);
+  result('Neznámý obraz · '+label,'Obsah se liší od všech porovnávaných verzí. Samotný text v souboru nestačí. Nepřepisuj původní čip.',sha)
+ }catch(e){if(id===serial)result('Porovnání se nezdařilo','Otevři stránku v aktuálním Chromu nebo Edge a vyber celý soubor znovu.')}
+}
+$('file').onchange=e=>inspect(e.target.files[0]);
+for(const name of ['dragenter','dragover','drop','dragleave']){
+ window.addEventListener(name,e=>{e.preventDefault();$('drop').classList.toggle('drag',name==='dragover'||name==='dragenter');if(name==='drop')inspect(e.dataTransfer.files[0])});
+}
+const colors=['#536873','#346bc1','#007466','#ae4d19'],names=['Série','V3','V5','50.TUN'];
+let air=30,idx=10,xx=[];
+function draw(){
+ const pts=data.points.filter(r=>r[1]===air),r=pts[idx],values=r.slice(2);
+ const cv=$('chart'),w=cv.clientWidth,h=cv.clientHeight,scale=window.devicePixelRatio||1,g=cv.getContext('2d');
+ cv.width=Math.round(w*scale);cv.height=Math.round(h*scale);g.scale(scale,scale);
+ const left=39,right=w-15,y=v=>h-32-(h-62)*v/15,x=n=>left+(right-left)*(n-2240)/(5856-2240);
+ xx=pts.map(v=>x(v[0]));
+ function label(t,u,v,align='left',c='#4a636a'){g.textAlign=align;g.fillStyle=c;g.font=(w<480?'11':'12')+'px Segoe UI,sans-serif';g.fillText(t,u,v)}
+ function line(a,b,c,d,ink){g.strokeStyle=ink;g.lineWidth=1;g.beginPath();g.moveTo(a,b);g.lineTo(c,d);g.stroke()}
+ label('Změna délky pulzu vůči sérii',0,13);
+ g.fillStyle='#e8f6f1';g.fillRect(x(3168),y(15),x(5216)-x(3168),y(0)-y(15));
+ for(let k=0;k<=15;k+=3){line(left,y(k),right,y(k),'#d9e3e3');label(k+' %',left-6,y(k)+3,'right')}
+ for(const n of w<480?[2240,3488,4448,5856]:[2240,2880,3488,4000,4448,5216,5856])label(fmt(n),x(n),h-10,n===5856?'right':n===2240?'left':'center');
+ line(xx[idx],y(15),xx[idx],y(0),'#678088');
+ for(const k of [0,1,3,2]){
+  g.strokeStyle=colors[k];g.lineJoin='round';g.lineWidth=k===2?3.5:2;g.setLineDash(k===3?[6,4]:[]);g.beginPath();
+  pts.forEach((v,i)=>{const a=xx[i],b=y(100*(v[k+2]/v[2]-1));if(!i)g.moveTo(a,b);else g.lineTo(a,b)});
+  g.stroke();g.setLineDash([]);
+  g.beginPath();g.arc(xx[idx],y(100*(values[k]/values[0]-1)),k===2?5:3,0,Math.PI*2);g.fillStyle=colors[k];g.fill();
+ }
+ $('point').textContent=fmt(r[0])+' ot/min';$('speed').max=pts.length-1;$('speed').value=idx;$('speed').setAttribute('aria-valuetext',$('point').textContent);
+ $('numbers').innerHTML=values.map((v,k)=>'<div class="tile '+(k===2?'main':'')+'" style="--tone:'+colors[k]+'"><b>'+names[k]+'</b><strong>'+fmt(v)+'</strong><small>'+(k?percent(v,values[0]):'T1 · reference')+'</small></div>').join('');
+ $('headline').textContent='Rozdíl délky pulzu V5 oproti V3 při '+fmt(r[0])+' ot/min a '+air+' °C je '+percent(values[2],values[1])+'.';
+ document.querySelectorAll('[data-iat]').forEach(e=>e.setAttribute('aria-pressed',+e.dataset.iat===air))
+}
+$('speed').oninput=e=>{idx=+e.target.value;draw()};
+document.querySelectorAll('[data-iat]').forEach(e=>e.onclick=()=>{air=+e.dataset.iat;draw()});
+$('chart').onclick=e=>{const x=e.clientX-e.target.getBoundingClientRect().left;idx=xx.reduce((j,u,i)=>Math.abs(u-x)<Math.abs(xx[j]-x)?i:j,0);draw()};
+window.addEventListener('resize',draw);draw();
+</script>
+</body></html>

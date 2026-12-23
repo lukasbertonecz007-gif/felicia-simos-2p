@@ -1,5 +1,13 @@
 # Škoda Felicia 1.3 MPI · Simos 2P
 
+## Simos 2P Map Editor 1.0 · 23. 12. 2026
+
+**[Stáhnout editor pro Windows x64](https://github.com/lukasbertonecz007-gif/felicia-simos-2p/raw/refs/heads/main/10_Simos2P_Map_Editor/Simos%202P%20Map%20Editor.exe)** · **[ZIP pro notebook včetně definic XDF](https://github.com/lukasbertonecz007-gif/felicia-simos-2p/raw/refs/heads/main/10_Simos2P_Map_Editor/Simos-2P-Map-Editor-1.0-Windows-x64.zip)** · [Návod a náhled](10_Simos2P_Map_Editor/README.md)
+
+Editor porovnává série 7014 a 7016, V3, V5 a 50.TUN. V katalogu je 184 tabulek, u 12 zůstává část funkce nedoložená. Pro zobrazení vlastní jízdy otevři místní ZIP z FeliciaDiag. Editor ukládá změny do nové kopie BIN s CRC a historií. Nezapisuje do auta ani do čipu.
+
+[Testovací V5 pro 4326/7014](07_Testy_programatoru/5WP4326_V5_MAP95/OVERENI.md) · [Rozbor 50.TUN](03_Analyzy/RE_2026-12-22/50TUN_souhrn.md) · [Stav výzkumu](06_Poznamky/RE_PREDANI.md)
+
 ## FeliciaDiag 1.4 na notebooku · 21. 12. 2026
 
 **[Stáhnout FeliciaDiag-Sber.exe](https://github.com/lukasbertonecz007-gif/felicia-simos-2p/raw/refs/heads/main/09_Diagnostika_C3/FeliciaDiag-Sber.exe)** · [Rychlý postup](09_Diagnostika_C3/SBER.md)

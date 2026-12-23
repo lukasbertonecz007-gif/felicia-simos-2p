@@ -1,0 +1,192 @@
+[Palivo]
+11EAC Základní dávka vstřiku
+10C50 Přídavek při plné zátěži
+10CE0 Práh plného zatížení
+121D8 Přechodová korekce dávky
+11052 Zpoždění podle napětí
+11448 Příspěvek tlaku
+112BA Váha tlaku podle otáček
+11026 Poloha vstřiku
+1141A Druhý člen časování
+1104A Váha teploty sání
+114D4 Teplotní člen dávky
+120AC Historie dávky
+1105A Tlaková váha historie
+11062 Teplotní váha historie
+1106A Paměťový člen historie
+11AE8 Váha historie E0F2
+11072 Příspěvek do E0FA
+110B2 Alternativní základ E10A
+112C2 Tlakový člen E10A
+10D6B Náhrada přídavku zátěže
+10CF0 Váha násobitele E289
+10CF8 Váha násobitele E288
+10D00 Teplotní váha E287
+10E4C Alternativní váha E288
+1214C Časový násobitel E0FC
+11590 Teplotní váha dávky
+12580 Přechodový člen E124
+125AA Návrat dávky · FD12.3
+125BA Návrat dávky · výchozí
+125CA Návrat dávky · FD32.2
+125DA Návrat dávky · FD1A.2
+[Zapalování]
+111BA Základní předstih
+10FB6 Zážeh na volnoběhu
+10FBE Zážeh při roztáčení
+11A88 Výběr teplotní korekce
+11A40 Záporná korekce E2CC
+11A64 Kladná korekce E2CC
+10C60 Teplotní váha E2C9
+10CA0 Teplotní váha E2C8
+10D71 Náhradní povel zážehu
+10D75 Váha regulace zážehu
+10FCE Horní mez povelu
+113BA Korekce povelu E2C5
+113C2 Volnoběžný člen zážehu
+113C6 Korekce dle otáček a MAP
+11406 Podmíněný posun fáze
+11494 Vliv odchylky volnoběhu
+11538 Časový práh CC4 / CC5
+11568 Před odpojením · A
+1156C Před odpojením · B
+11570 Korekce při ubrání
+11B02 Návrat při změně otáček
+11B0A Návrat v částečné zátěži
+11B12 Teplotní člen rampy
+11D88 Délka pulzu · A
+11D98 Délka pulzu · B
+11E6C Rampa před odpojením
+11E8C Interval opakování
+125A6 Podmíněná korekce zážehu
+[Klepání]
+11950 Práh klepání · 0 / 2
+11990 Práh klepání · 1 / 3
+10DC1 Základní zásah
+10DD1 Silný zásah
+11DA8 Rychlost návratu
+12590 Korekce pozadí
+1137A Povolení podle tlaku
+1139A Dolní mez korekce
+10DB9 Teplotní váha meze
+1140A Tlakový práh učení
+10D18 Práh pohybu klapky
+10D20 Trvání rychlého filtru
+10E54 Dynamika otáček
+115E8 Začátek okna · A
+11628 Začátek okna · B
+11668 Konec okna · A
+116A8 Konec okna · B
+116E8 Pásmo HIP9010 · A
+116EC Pásmo HIP9010 · B
+116F0 Integrace HIP9010 · A
+11730 Integrace HIP9010 · B
+11770 Útlum HIP9010 · A
+117B0 Útlum HIP9010 · B
+[Klapka a přechody]
+10C2B Napěťová váha pohonu
+10D1C Volba rychlosti otevření
+10D31 Časovač zavřené klapky
+10D65 Váha dle teploty sání
+10E2D Kvalifikace pohybu
+10FA8 Tlak po zavření klapky
+10FAE Práh změny tlaku
+110F2 Rychlé otevření · sání
+110F6 Teplota doplňkového vstřiku
+110FE Doplňkový pulz F744
+1113E Rychlé otevření · voda
+11142 Kladná větev E102
+11152 Záporná větev E102
+11162 Záporná větev E104
+11172 Kladná větev E104
+11182 Zachování kladného E100
+11192 Zachování záporného E100
+111A2 Kladná váha E102 / E104
+111AA Záporná váha E102 / E104
+111B2 Váha změny E102 / E104
+11444 Přídavek při otevření
+11520 Částečné zatížení
+115B8 Náhradní poloha klapky
+1191C Zážeh při otevření
+1194C Váha rychlé korekce
+11AC8 Menší otevření klapky
+11AE0 Alternativní váha E102
+11E5C Cílový úhel klapky
+121CC Obnova po rychlé korekci
+12478 Regulátor klapky · I
+12488 Regulátor klapky · P
+125A0 Prahový posun pohybu
+[Volnoběh a zátěž]
+11DE0 Cílové otáčky · A
+11DEC Cílové otáčky · B
+11E18 Minimum podle napětí
+10D59 Dynamika po ubrání
+10D61 Počáteční člen klimatizace
+10E64 Klapka podle otáček
+10E6A Alternativní člen klapky
+10E70 Rezerva po roztočení
+10E76 Alternativní rezerva
+10F14 Mez odpojení paliva · A
+10F38 Mez odpojení paliva · B
+11488 Alternativní člen E08E
+1148E Klapka s klimatizací
+11514 Alternativní člen E08C
+1151A Klapka bez klimatizace
+11580 Kompenzace klimatizace
+11598 Cíl E080 dle sání
+115A8 Vliv tlakové reference
+118F0 Alternativní člen E092
+118F6 Alternativní člen klimatizace
+118FC Snižování požadavku
+11902 Zvyšování požadavku
+11914 Změna drženého E098
+11A34 Regulátor volnoběhu · P
+11AD4 Přechod do volnoběhu
+11ADC Člen regulátoru E0C4
+11B1A Inicializace E0CA
+11B2A Alternativní cíl · A
+11B36 Alternativní cíl · B
+11B42 Časovač klimatizace
+11E24 Alternativní cíl · C
+11E30 Alternativní cíl · D
+12560 Změna odchylky · růst
+12570 Změna odchylky · pokles
+[Start a zahřívání]
+10C28 Počáteční práh otáček
+10D35 Klapka při roztáčení
+10D55 Teplotní práh otáček
+1100E Časování při roztáčení
+1101E Posun po startu
+11302 Otáčková váha E286
+11AF2 Délka okna F702
+11E9C První vstřik
+12468 Délka okna F6FA
+12498 Startovací dávka E0F8
+[Lambda a odvětrání]
+10C43 Povel odvětrání
+10D87 Aditivní adaptace
+10DA0 Násobná adaptace
+10DE1 Připravenost sondy
+10E8C Napětí odvětrání
+1130A Požadavek E2B9
+11342 Limit E2BA
+117F0 Záporný skok lambda
+11830 Kladný skok lambda
+11870 Záporný krok lambda
+118B0 Kladný krok lambda
+11908 Teplota povolení lambda
+1190E Alternativní povolení
+11E3C Doba odvětrání
+11E4C Mez korekce E1B2
+123D8 Náběh odvětrání
+123E8 Pokles odvětrání
+123F8 Váha odvětrání v dávce
+[Snímače a stavy]
+10C33 Teplota nasávaného vzduchu
+10E7C Teplota chladicí kapaliny
+10F68 Náhradní tlak sání
+10D24 Rychlost vozidla
+10D29 Vliv teploty sání
+10E45 Volba podle poměru
+11A10 Monitor P8.4
+11AD0 Náhradní teplota vody

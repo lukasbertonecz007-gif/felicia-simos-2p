@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="cs"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>Simos 2P Map Editor</title>
+<style>@@STYLE@@</style>
+</head>
+<body>
+<header>
+ <div class="brand"><svg class="logo" viewBox="0 0 42 39" fill="none"><path d="M2 25 21 16 40 25 21 35Z" fill="#148592"/><path d="M2 18 21 9 40 18 21 28Z" fill="#18bcad" stroke="#101721" stroke-width="2"/><path d="M2 11 21 2 40 11 21 21Z" fill="#62efd1"/><path d="m13 12 5-3 5 2 6-4" stroke="#12212e" stroke-width="2"/></svg><span>Simos <b>2P</b><small>MAP EDITOR</small></span></div>
+ <button id="library" title="Načíst vestavěný obraz nebo vybrat soubor" class="fileBtn"><i data-i="Layers"></i><span id="filename">Načítám knihovnu…</span><i data-i="ChevronDown"></i></button>
+ <button id="open" title="Otevřít BIN · Ctrl+O"><i data-i="FolderOpen"></i><span>Otevřít BIN</span></button>
+ <div class="grow"></div>
+ <div class="toolset">
+ <button class="plain" id="undo" title="Zpět · Ctrl+Z"><i data-i="Undo2"></i></button><button class="plain" id="redo" title="Znovu · Ctrl+Y"><i data-i="Redo2"></i></button>
+ <button class="plain" id="history" title="Historie úprav · Ctrl+H"><i data-i="History"></i><span class="wide">Historie</span></button></div>
+ <button id="xdf" title="Vytvořit definici XDF pro TunerPro"><i data-i="FileCode2"></i><span>Export XDF</span></button>
+ <button id="save" class="primary" title="Uložit novou kopii BIN · Ctrl+S"><i data-i="Save"></i><span>Uložit kopii</span></button>
+</header>
+<div id="space">
+ <aside id="left">
+  <div class="leftTop">
+   <div class="row"><h2>Katalog map</h2><span class="pill" id="total">184</span><button class="plain mini closeSide" title="Zavřít"><i data-i="X"></i></button></div>
+   <div class="search"><i data-i="Search"></i><input id="search" type="search" placeholder="Název nebo adresa" aria-label="Vyhledat mapu"><kbd>/</kbd></div>
+   <div class="seg" id="filters"><button data-filter="all">Vše</button><button data-filter="star" title="Oblíbené"><i data-i="Star"></i></button><button data-filter="diff" title="Odlišné od srovnávacího souboru">Rozdíly</button><button data-filter="edit" title="Změny od otevření"><i data-i="Pencil"></i></button></div>
+  </div>
+  <div id="catalog"></div>
+  <button id="partial" title="Ukázat jen částečně doložené tabulky"><span><i data-i="CircleCheck"></i>172 ověřeno</span><span><i data-i="TriangleAlert"></i>12 částečně</span></button>
+  <button id="about" class="plain"><i data-i="CircleHelp"></i> Průvodce editorem <kbd>F1</kbd></button>
+ </aside>
+ <main>
+  <div class="sectionHead">
+   <div class="row"><button id="menu" class="plain mini" title="Katalog map"><i data-i="PanelLeft"></i></button><span id="breadcrumb" class="eyebrow"></span><span class="grow"></span>
+    <button class="plain mini" id="fav" title="Přepnout oblíbenou mapu"></button>
+    <button class="plain mini" id="info" title="Popis, osy a důkazy z programu"><i data-i="Info"></i></button>
+    <button id="inspector" class="plain mini" title="Upravit hodnotu"><i data-i="PanelRight"></i></button></div>
+   <div class="mapTitle"><h1 id="title"></h1><span id="address"></span></div>
+   <div id="meta"></div>
+  </div>
+  <div class="controls">
+   <div class="seg" id="tabs">
+    <button data-view="grid" title="Tabulka · 1"><i data-i="Grid2X2"></i>Tabulka</button>
+    <button data-view="3d" title="Otočná plocha · 2"><i data-i="Box"></i>3D</button>
+    <button data-view="diff" title="Rozdíl vůči referenci · 3"><i data-i="ArrowLeftRight"></i>Rozdíl</button>
+    <button data-view="trip" title="Pokrytí jízdou · 4"><i data-i="Route"></i>Jízda</button>
+   </div>
+   <div class="row refBox"><label for="ref">Porovnat s</label><select id="ref" aria-label="Reference"></select></div>
+  </div>
+  <div id="notice"></div>
+  <div class="pane">
+    <div id="axisTop" class="row"></div>
+    <div id="stage" tabindex="0" aria-label="Hodnoty tabulky, pohyb šipkami, Enter pro úpravu">
+     <div id="table"></div>
+     <canvas id="surface" hidden></canvas>
+    </div>
+    <div id="legend"></div>
+  </div>
+  <div id="tripBar" hidden></div>
+  <div class="under"><span id="note"></span><button class="plain" id="importTrip"><i data-i="FileUp"></i><span>Načíst jízdu</span></button></div>
+ </main>
+ <aside id="right">
+  <div class="row panelTitle"><h2>Detail buňky</h2><span id="location" class="pill"></span><button class="plain mini closeSide" title="Zavřít"><i data-i="X"></i></button></div>
+  <div id="detail"></div>
+  <div id="edit">
+    <div class="row opHead"><label for="amount" id="valueLabel">Hodnota RAW</label><select id="method" aria-label="Způsob úpravy"><option value="set">Nastavit</option><option value="add">Posun ±</option><option value="percent">Změna %</option></select></div>
+    <div class="numeric"><button id="dec" title="Ubrat jeden krok"><i data-i="Minus"></i></button><input id="amount" type="text" inputmode="decimal" aria-label="Hodnota"><button id="inc" title="Přidat jeden krok"><i data-i="Plus"></i></button></div>
+    <div class="row applyRow"><button id="apply" class="primary"><i data-i="Check"></i>Použít</button><button id="revert" title="Vrátit výběr na hodnoty při otevření"><i data-i="RotateCcw"></i>Vrátit</button></div>
+  </div>
+  <div id="comparePanel"><div class="row"><h3>Porovnání verzí</h3><span class="small">RAW</span></div><div id="bars"></div></div>
+  <div class="preview"><div class="row"><h3 id="viewTitle">Náhled 3D</h3><button class="plain mini" id="expand" title="Přepnout zobrazení"><i data-i="Maximize2"></i></button></div><canvas id="mini" aria-label="Náhled mapy"></canvas></div>
+ </aside>
+</div>
+<footer><button id="identity" title="Verze a integrita souboru"><i data-i="Layers"></i><span id="rom"></span></button><span id="crc"></span><span id="unsaved"></span><div class="grow"></div><span class="footHelp" id="pos"></span><span class="online"><b></b> Offline</span></footer>
+<div id="shade" hidden></div>
+<div id="toast" role="status" hidden></div>
+<dialog id="modal"><div class="row modalHead"><h2 id="modalTitle"></h2><button class="plain mini" id="close" title="Zavřít"><i data-i="X"></i></button></div><div id="content"></div></dialog>
+<script>const ICONS=@@ICONS@@,CATALOG=@@CATALOG@@;</script>
+<script>@@CORE@@</script>
+<script>@@UI@@</script>
+</body></html>
