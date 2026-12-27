@@ -45,6 +45,16 @@ function classify(b){
  }
  return {model,sw,pn,key,stored:read(b,CRC),computed:crc(b),different,locked:different!==0};
 }
+// A pinned file is a separate, read-only overlay. No new public reference or map layout.
+function privateReference(bytes,name){
+ const id=classify(bytes);
+ if(id.stored!==id.computed)throw Error('Místní reference nemá platné CRC.');
+ const b=refs[id.key];
+ for(let i=0;i<65536;i++)if(bytes[i]!==b[i])throw Error('Neshoda v programové části. Neúplné čtení nelze připnout.');
+ if(typeof name!=='string'||!name.trim()||name.trim().length>32)throw Error('Název musí mít 1 až 32 znaků.');
+ return {bytes:bytes.slice(),name:name.trim(),id,local:true}
+}
+function sameImage(a,b){return a.length===b.length&&a.every((v,i)=>v===b[i])}
 function axes(b,m){
  return m.axes.map(([id,w,n,unit,gain,offset])=>{
    const a=parseInt(id,16);
@@ -57,8 +67,10 @@ const sameAxes=(a,b,m)=>m.axes.every(([id,w,n])=>{
 });
 function diffCount(a,b,m){let n=0;for(let i=0;i<m.len;i++)if(value(a,m,i)!==value(b,m,i))n++;return n}
 class ImageFile{
- constructor(b,title,journal=null){
+ constructor(b,title,journal=null,local=false){
    this.id=classify(b);this.bytes=b.slice();this.name=title;this.source=title;this.base=b.slice();this.saved=b.slice();
+   this.local=local;
+   if(local){this.id.locked=true;journal=null}
    this.actions=[];this.index=0;this.journalError=false;
    if(journal)try{this.restore(JSON.parse(journal))}catch{this.journalError=true}
  }
@@ -103,6 +115,7 @@ class ImageFile{
 function signed(v){return (v>0?'+':'')+String(v).replace('-', '−')}
 function deltaPct(a,b){return b===0?(a===0?'0 %':'—'):(a>b?'+':'')+fmt(100*(a/b-1),2)+' %'}
 function xdf(image){
+ if(image.id.locked)throw Error('Export je u obrazů pouze pro čtení vypnutý.');
  const ascii=s=>escapeText(flat(s).replaceAll('°','deg').replaceAll('×','x').replaceAll('−','-').replaceAll('Δ','d').replace(/[^\x20-\x7E]/g,' '));
  const groups=[...new Set(catalog.map(m=>m.group))];
  const v=image.id.model+' '+image.id.sw;

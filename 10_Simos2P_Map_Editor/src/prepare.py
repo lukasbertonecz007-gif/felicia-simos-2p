@@ -1,4 +1,4 @@
-"""Assemble the private, offline catalogue. No personal captures in the executable."""
+"""Assemble only the published catalogue and explicitly pinned distribution images."""
 import json, sys, base64, hashlib, math
 from pathlib import Path
 from PIL import Image, ImageDraw
@@ -22,6 +22,14 @@ broken,(stock,ac,tun,v3)=sources()
 v5=(ROOT/'07_Testy_programatoru/5WP4326_V5_MAP95/5WP4326_7014_V5_MAP95_TEST.BIN').read_bytes()
 assert sha(v5)=='f4d9cb52e3753b58c76b901d8e81278a79e8257649facc6c0eb7d9f58231fc08'
 refs={'7014':stock,'7016':ac,'V3':v3,'V5':v5,'50.TUN':tun}
+expected={
+    '7014':'c852f0d413a6c8b5bdb2dda33b7c1fd7010ce78a486fbec67e8ca70bec179fa7',
+    '7016':'5016ee83ee804a98d2bba5feab3d0c9e0c6f65e5fae411e61bfeb1291b278056',
+    'V3':'bfc9ea9e417cdd61b6a832918dbfc59bde6d7d86f999e017cb54512cb6c21898',
+    'V5':'f4d9cb52e3753b58c76b901d8e81278a79e8257649facc6c0eb7d9f58231fc08',
+    '50.TUN':'268ff44e09c289ed3a6f39ba6a553b568f96aef7ebbee24053702d86d609b762',
+}
+assert {k:sha(b) for k,b in refs.items()}==expected
 assert all(len(b)==131072 and verify_crc(b)==stored_crc(b) for b in refs.values())
 catalog=json.loads((ROOT/'03_Analyzy/RE_2026-12-03/inventar_kalibraci.json').read_text(encoding='utf-8'))
 assert catalog['counts']=={'plně ověřeno':172,'částečně podloženo':12}

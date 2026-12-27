@@ -15,7 +15,7 @@ using Microsoft.Web.WebView2.WinForms;
 
 [assembly: AssemblyTitle("Simos 2P Map Editor")]
 [assembly: AssemblyProduct("Simos 2P Map Editor")]
-[assembly: AssemblyVersion("1.0.0.0")]
+[assembly: AssemblyVersion("1.1.0.0")]
 
 static class Boot {
     public static string Home=AppDomain.CurrentDomain.BaseDirectory;
@@ -64,10 +64,12 @@ sealed class EditorForm: Form {
     readonly Dictionary<string,byte[]> library;
     readonly bool[] free=new bool[131072];
     readonly string smoke, first, lastZip;
+    string pendingPath, pendingHash, localHash;
+    string LocalLink => Path.Combine(smoke??Boot.Cache,"local-reference.json");
     CoreWebView2 core;
     bool dirty,closing;
     const int CrcPos=0x125EA;
-    const string title="Simos 2P Map Editor";
+    const string title="Simos 2P Map Editor 1.1";
     public EditorForm(string[] args){
         var res=json.Deserialize<Dictionary<string,string>>(Boot.Text("refs"));
         library=res.ToDictionary(p=>p.Key,p=>Convert.FromBase64String(p.Value));
@@ -189,10 +191,54 @@ sealed class EditorForm: Form {
             throw new IOException("V ZIPu chybí prubeh.csv nebo měření FeliciaDiag.");
         }
     }
+    // This file is a user setting, never an embedded application resource.
+    byte[] ReadReference(string path,string digest=null){
+        if(!Path.IsPathRooted(path)||path.StartsWith(@"\\")||new DriveInfo(Path.GetPathRoot(path)).DriveType==DriveType.Network)
+            throw new IOException("Pro místní referenci zvol soubor na místním disku.");
+        var b=Small(path,131072);
+        if(b.Length!=131072||Crc(b)!=BitConverter.ToUInt16(b,CrcPos))
+            throw new IOException("Neshoda délky nebo CRC místní reference.");
+        if(digest!=null&&Boot.Hash(b)!=digest)throw new IOException("Obsah místního souboru se změnil. Zvol jej znovu.");
+        return b;
+    }
+    void RestoreReference(){
+        localHash=null;
+        if(!File.Exists(LocalLink))return;
+        try{
+            var link=json.Deserialize<Dictionary<string,string>>(Encoding.UTF8.GetString(Small(LocalLink,16384)).TrimStart('\uFEFF'));
+            if(string.IsNullOrEmpty(link["sha256"]))throw new IOException();
+            var bytes=ReadReference(link["path"],link["sha256"]);
+            localHash=Boot.Hash(bytes);
+            Send(new{op="pinned",name=link["name"],bytes=Convert.ToBase64String(bytes)});
+        }catch{Send(new{op="pinUnavailable"});}
+    }
+    void OfferReference(string path){
+        pendingPath=pendingHash=null;
+        var bytes=ReadReference(path);
+        pendingPath=path;pendingHash=Boot.Hash(bytes);
+        Send(new{op="inspectPin",name=Path.GetFileNameWithoutExtension(path),bytes=Convert.ToBase64String(bytes)});
+    }
+    void Pin(string name){
+        if(pendingPath==null||pendingHash==null)throw new InvalidOperationException("Nejdřív vyber soubor.");
+        name=name.Trim();
+        if(name.Length==0||name.Length>32||name.Any(char.IsControl))throw new IOException("Název musí mít 1 až 32 znaků.");
+        ReadReference(pendingPath,pendingHash);
+        var record=json.Serialize(new{path=pendingPath,name,sha256=pendingHash});
+        string tmp=LocalLink+"."+Guid.NewGuid().ToString("N")+".tmp";
+        try{
+            NewFile(tmp,Encoding.UTF8.GetBytes(record));
+            if(File.Exists(LocalLink))File.Replace(tmp,LocalLink,null);else File.Move(tmp,LocalLink);
+        }finally{if(File.Exists(tmp))File.Delete(tmp);}
+        pendingPath=pendingHash=null;
+        RestoreReference();
+    }
     void LoadFile(string path,string kind){
         var name=Path.GetFileName(path);
         if(kind=="trip"){Send(new {op="trip",name,text=Trip(path)});return;}
         var data=Small(path,4*1024*1024);
+        if(localHash!=null&&Boot.Hash(data)==localHash){
+            Send(new{op="usePinned",asMain=kind=="open"});return;
+        }
         string history=null;
         if(kind=="open"&&File.Exists(path+".history.json")){
             try{
@@ -250,8 +296,19 @@ sealed class EditorForm: Form {
             switch(op){
                 case "ready":
                     core.PostWebMessageAsJson("{\"op\":\"start\",\"demo\":"+(lastZip!=null?"true":"false")+",\"qa\":"+(smoke!=null?"true":"false")+",\"refs\":"+Boot.Text("refs")+"}");
+                    if(smoke==null)RestoreReference();
                     if(first!=null)LoadFile(first,"open");
                     break;
+                case "pickPin":
+                    if(smoke!=null)break;
+                    string selected=Choose(false);
+                    if(selected!=null)OfferReference(selected);
+                    break;
+                case "pin":Pin((string)m["name"]);break;
+                case "unpin":
+                    if(File.Exists(LocalLink))File.Delete(LocalLink);
+                    localHash=pendingHash=pendingPath=null;
+                    Send(new{op="unpinned"});break;
                 case "dirty":dirty=(bool)m["value"];Text=title+(dirty?"  •":"");break;
                 case "open":case "compare":case "trip":
                     if(smoke!=null)break;
@@ -263,6 +320,16 @@ sealed class EditorForm: Form {
                 case "qa":
                     if(smoke==null)break;
                     var stage=(string)m["stage"];
+                    if(stage=="testPin"){
+                        string fixture=Path.Combine(smoke,"reference.bin");
+                        NewFile(fixture,library["V3"]);
+                        OfferReference(fixture);break;
+                    }
+                    if(stage=="testRestore"){RestoreReference();break;}
+                    if(stage=="testMissing"){
+                        File.Move(Path.Combine(smoke,"reference.bin"),Path.Combine(smoke,"moved.bin"));
+                        RestoreReference();break;
+                    }
                     if(stage=="reload"){LoadFile(Path.Combine(smoke,"kontrola.bin"),"open");break;}
                     if(stage=="end"||stage=="fail"){
                         File.WriteAllText(Path.Combine(smoke,stage+".txt"),(string)m["info"]);

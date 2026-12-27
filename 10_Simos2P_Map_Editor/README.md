@@ -1,4 +1,4 @@
-# Simos 2P Map Editor 1.0
+# Simos 2P Map Editor 1.1
 
 Český offline editor pro Škodu Felicia 1.3 MPI, Siemens Simos 2P. Spusť **Simos 2P Map Editor.exe** na 64bitových Windows 10 nebo 11 s .NET Framework 4.8 a Microsoft Edge WebView2 Runtime. Většina aktuálních instalací Windows je už obsahuje. Pokud WebView2 chybí, je k dispozici [instalátor od Microsoftu](https://developer.microsoft.com/microsoft-edge/webview2/). K běžnému spuštění není potřeba Python, Node.js ani TunerPro.
 
@@ -10,6 +10,26 @@
 4. **Otevřít BIN** načte vlastní soubor podle obsahu. Lze také přetáhnout soubor na ikonu EXE v Průzkumníku. V rozevírací nabídce **Porovnat s** lze přes položku **Jiný BIN** načíst vlastní porovnávací soubor. Kliknutí na pruh verze vpravo přepne na rozdíly.
 
 ![Editor](Nahled.png)
+
+## Co zbývá ověřit
+
+Tlačítko **12 adres** nad mapou zobrazí všechny otevřené položky a ukáže, u kterých se liší právě porovnávané obrazy. Hodnota Δ je počet odlišných buněk. Klikni na požadovanou adresu a potom na žlutý řádek s chybějícím důkazem. Dostaneš přesný popis os, čtení a podmínek větve. Přes spodní počítadlo v katalogu lze všech 12 položek také vyfiltrovat.
+
+- **111BA** vyžaduje fyzickou referenci G28 vůči horní úvrati.
+- **10D24, 10D29 a 10D31** mají nejasný navazující účinek.
+- **10D71, 125DA, 10FA8 a 11406** mají nedoloženou aktivaci větve.
+- **11514, 11488, 118F0 a 10E76** patří k alternativní sadě požadavku klapky.
+
+[Podrobný veřejný přehled](https://github.com/lukasbertonecz007-gif/felicia-simos-2p/blob/main/docs/otevrene-adresy.md)
+
+## Soukromé porovnání
+
+1. Přes **Místní BIN → Připnout BIN** vyber jeden vlastní soubor na místním disku a pojmenuj ho. Vyžaduje podporované rozložení, známou první programovou polovinu a správné CRC. Připnutý obraz slouží pouze ke čtení.
+2. Horní tlačítko s vybraným názvem otevře obraz jako hlavní a zvýrazní rozdíly proti jeho referenci. Přes **Vše** přejdeš na celý katalog. V pohledu **Tabulka** vidíš uložené hodnoty, v **Rozdílu** vidíš hlavní obraz minus referenci. U 4352 je referencí archivní 50.TUN.
+3. Opačný směr porovnání získáš otevřením jiného obrazu a výběrem místního souboru v **Porovnat s**. Převzetí buněk ze soukromé reference je vypnuté. Soukromý hlavní obraz má vypnuté úpravy, kopírování buněk, uložení a export.
+4. V knihovně vlevo nahoře lze odkaz změnit nebo odpojit. Odpojení původní BIN nemaže. Když se soubor přesune nebo změní, aplikace požádá o opětovný výběr.
+
+V profilu Windows pod `%LOCALAPPDATA%\Simos2PMapEditor\local-reference.json` zůstává pouze místní cesta, název a kontrolní otisk. Tento odkaz ani připojený soubor se do distribuce nepřidávají. Na jiném PC musíš soubor znovu vybrat. Při pořizování snímků obrazovky dávej pozor na soukromé hodnoty.
 
 ## Katalog a úpravy
 

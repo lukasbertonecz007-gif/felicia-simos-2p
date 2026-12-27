@@ -2,7 +2,7 @@
 <html lang="cs"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
-<title>Simos 2P Map Editor</title>
+<title>Simos 2P Map Editor 1.1</title>
 <style>@@STYLE@@</style>
 </head>
 <body>
@@ -10,6 +10,7 @@
  <div class="brand"><svg class="logo" viewBox="0 0 42 39" fill="none"><path d="M2 25 21 16 40 25 21 35Z" fill="#148592"/><path d="M2 18 21 9 40 18 21 28Z" fill="#18bcad" stroke="#101721" stroke-width="2"/><path d="M2 11 21 2 40 11 21 21Z" fill="#62efd1"/><path d="m13 12 5-3 5 2 6-4" stroke="#12212e" stroke-width="2"/></svg><span>Simos <b>2P</b><small>MAP EDITOR</small></span></div>
  <button id="library" title="Načíst vestavěný obraz nebo vybrat soubor" class="fileBtn"><i data-i="Layers"></i><span id="filename">Načítám knihovnu…</span><i data-i="ChevronDown"></i></button>
  <button id="open" title="Otevřít BIN · Ctrl+O"><i data-i="FolderOpen"></i><span>Otevřít BIN</span></button>
+ <button id="linked" title="Místní soubor pro porovnání"><i data-i="Layers"></i><span id="linkedTitle">Místní BIN</span></button>
  <div class="grow"></div>
  <div class="toolset">
  <button class="plain" id="undo" title="Zpět · Ctrl+Z"><i data-i="Undo2"></i></button><button class="plain" id="redo" title="Znovu · Ctrl+Y"><i data-i="Redo2"></i></button>
@@ -25,12 +26,13 @@
    <div class="seg" id="filters"><button data-filter="all">Vše</button><button data-filter="star" title="Oblíbené"><i data-i="Star"></i></button><button data-filter="diff" title="Odlišné od srovnávacího souboru">Rozdíly</button><button data-filter="edit" title="Změny od otevření"><i data-i="Pencil"></i></button></div>
   </div>
   <div id="catalog"></div>
-  <button id="partial" title="Ukázat jen částečně doložené tabulky"><span><i data-i="CircleCheck"></i>172 ověřeno</span><span><i data-i="TriangleAlert"></i>12 částečně</span></button>
+  <button id="partial" title="Filtrovat otevřené adresy"><span><i data-i="CircleCheck"></i>172 ověřeno</span><span><i data-i="TriangleAlert"></i>12 otevřených</span></button>
   <button id="about" class="plain"><i data-i="CircleHelp"></i> Průvodce editorem <kbd>F1</kbd></button>
  </aside>
  <main>
   <div class="sectionHead">
    <div class="row"><button id="menu" class="plain mini" title="Katalog map"><i data-i="PanelLeft"></i></button><span id="breadcrumb" class="eyebrow"></span><span class="grow"></span>
+    <button class="plain" id="research" title="Co zbývá doložit u všech 12 adres"><i data-i="ListTree"></i>12 adres</button>
     <button class="plain mini" id="fav" title="Přepnout oblíbenou mapu"></button>
     <button class="plain mini" id="info" title="Popis, osy a důkazy z programu"><i data-i="Info"></i></button>
     <button id="inspector" class="plain mini" title="Upravit hodnotu"><i data-i="PanelRight"></i></button></div>
@@ -47,6 +49,7 @@
    <div class="row refBox"><label for="ref">Porovnat s</label><select id="ref" aria-label="Reference"></select></div>
   </div>
   <div id="notice"></div>
+  <button id="proof" hidden></button>
   <div class="pane">
     <div id="axisTop" class="row"></div>
     <div id="stage" tabindex="0" aria-label="Hodnoty tabulky, pohyb šipkami, Enter pro úpravu">

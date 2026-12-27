@@ -5,6 +5,7 @@ const sandbox={atob,btoa,CATALOG:JSON.parse(text('build/catalog.json'))};
 vm.createContext(sandbox);
 vm.runInContext(text('src/engine.js')+'\nObject.assign(this,{catalog,refs,initRefs,ImageFile,xdf,axes,byId,crc,value,sameAxes,tripCsv,footprint,diffCount,classify})',sandbox);
 const {catalog,refs,initRefs,ImageFile,xdf,axes,byId,crc,value,sameAxes,tripCsv,footprint,diffCount,classify}=sandbox;
+const privateReference=vm.runInContext('privateReference',sandbox);
 initRefs(JSON.parse(text('build/refs.json')));
 const base=refs['7014'],m=byId['11EAC'];
 A.equal(catalog.length,184);
@@ -17,6 +18,16 @@ const foreign=base.slice();foreign[0x4100]^=1;const ro=new ImageFile(foreign,'ro
 A.throws(()=>ro.makeCopy());A.throws(()=>ro.apply([[1,333]],'invalid',m.id));
 const badAxis=base.slice();badAxis[0x1099c]^=1;A.throws(()=>classify(badAxis));
 const badCRC=base.slice();badCRC[0x125ea]^=1;
+const external=base.slice();external[0x125ef]^=1;
+const ext=privateReference(external,'Test');
+A.equal(ext.local,true);A.ok(ext.id.locked);
+A.throws(()=>privateReference(badCRC,'crc'));
+A.throws(()=>privateReference(badAxis,'axis'));
+A.throws(()=>privateReference(foreign,'code'));
+A.throws(()=>privateReference(base,''));
+const pinned=new ImageFile(base,'Pinned',null,true);
+A.throws(()=>pinned.apply([[1,444]],'no',m.id));A.throws(()=>pinned.makeCopy());A.throws(()=>xdf(pinned));
+A.equal(Object.keys(refs).length,5);
 const img=new ImageFile(badCRC,'badcrc');A.notEqual(img.id.computed,img.id.stored);A.ok(img.makeCopy().every((v,k)=>v===base[k]));
 const ch=new ImageFile(base,'A');
 for(const invalid of [[[0,0],[1,-1]],[[1,1.3]],[[1,65536]],[[3,12],[3,12]],[[256,0]]]){

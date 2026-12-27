@@ -11,8 +11,9 @@ const catIcons=['Droplet','Zap','Activity','SlidersHorizontal','Gauge','Thermome
 let file,ref='V5',other,trip,couldLoad=false,mode='grid',filter='all',mid='11EAC',selected=13*16+13,anchor=selected;
 let openGroups=new Set(),fav=new Set(['11EAC','111BA','10C50','121D8','11950']),coords,coverage,frame=0,playing,timer,dragging=false,mouse3d=null,rot=-.65,tilt=.60,zoom=1,hotspots=[];
 let testMode=false,busy=false,dirty=false;
-const M=()=>byId[mid],comp=()=>ref==='self'?file.base:ref==='other'?other.bytes:refs[ref];
-const compName=()=>ref==='self'?'Při otevření':ref==='other'?other.name:refLabels[ref];
+let linked=null,linkError=false;
+const M=()=>byId[mid],comp=()=>ref==='local'?linked.bytes:ref==='self'?file.base:ref==='other'?other.bytes:refs[ref];
+const compName=()=>ref==='local'?linked.name:ref==='self'?'Při otevření':ref==='other'?other.name:refLabels[ref];
 const A=(m=M())=>axes(file.bytes,m);
 function toast(t,bad=false){
  clearTimeout(timer);const el=$('toast');el.hidden=false;el.classList.toggle('err',bad);el.textContent=t;
@@ -32,13 +33,19 @@ function choice(title,description,ok,fn){
  modal(title,'<p>'+esc(description)+'</p><div class="row"><button id="cancelAction">Zrušit</button><button class="primary" id="confirmAction">'+esc(ok)+'</button></div>');
  $('cancelAction').onclick=closeModal;$('confirmAction').onclick=()=>{closeModal();guard(fn)}
 }
-function openFile(bytes,name,journal){
- const candidate=new ImageFile(bytes,name,journal);
+function openFile(bytes,name,journal,local=false){
+ const candidate=new ImageFile(bytes,name,journal,local);
  const finish=()=>{
   stopPlay();closeModal();side(null);file=candidate;filter='all';$('search').value='';ref=file.id.key==='7014'&&diffCount(file.bytes,refs['7014'],byId['11EAC'])===0?'V5':'7014';
   if(file.id.sw==='7016')ref='7014';
   if(file.name==='V5')ref='7014';
-  openGroups=new Set(fav.has(mid)?[]:[M().group]);mode='grid';setList();refresh(true);
+  if(local){
+   ref=file.id.key;filter='diff';
+   const first=catalog.find(m=>diffCount(file.bytes,comp(),m));
+   if(!first)filter='all';
+   mid=first?.id||'11EAC';selected=anchor=mid==='11EAC'?221:Math.floor(M().len/2);
+  }
+  openGroups=new Set(fav.has(mid)?[]:[M().group]);mode=local?'diff':'grid';setList();refresh(true);
   if(file.journalError)toast('Historii nelze ověřit, načten pouze BIN.',true)
  };
  if(dirty)choice('Zahodit neuložené úpravy?','Načtením dalšího obrazu se zavřou změny v paměti. Původní soubor zůstane zachovaný.','Otevřít obraz',finish);
@@ -47,12 +54,14 @@ function openFile(bytes,name,journal){
 function library(){
  modal('Otevřít obraz','<p>Vestavěné obrazy se otevírají jako pracovní kopie. Verze se vybírá podle obsahu souboru.</p>'+
  refKeys.map(k=>'<button class="item" data-lib="'+k+'"><span>'+esc(refLabels[k])+'<small>'+byteText(refs[k],0x18000,7)+' · SW '+byteText(refs[k],0x1007f,4)+' · CRC '+hex(read(refs[k],CRC),4)+'</small></span>'+icon('ChevronRight')+'</button>').join('')+
- '<div class="row"><button id="browse">'+icon('FolderOpen')+'Otevřít vlastní BIN</button></div>');
+ '<h3>Místní reference</h3>'+pinControls()+'<div class="row"><button id="browse">'+icon('FolderOpen')+'Otevřít vlastní BIN</button></div>');
+ bindPinControls();
  for(const el of $$('[data-lib]'))el.onclick=()=>guard(()=>openFile(refs[el.dataset.lib],refLabels[el.dataset.lib]));
  $('browse').onclick=()=>{closeModal();send('open')}
 }
 function setList(){
  const opts={...refLabels,self:'Při otevření'};if(other)opts.other=other.name;
+ if(linked&&!file.local)opts.local=linked.name+' · místní';
  $('ref').innerHTML=Object.entries(opts).map(([v,n])=>'<option value="'+v+'">'+esc(n)+'</option>').join('')+'<option value="+">＋ Jiný BIN…</option>';
  $('ref').value=ref
 }
@@ -133,6 +142,7 @@ function renderDetail(){
     const b=k==='other'?other.bytes:refs[k];
     return {k,v:value(b,m,i),ok:sameAxes(file.bytes,b,m),label:k==='other'?other.name:refLabels[k],color:['#879ab1','#a6b0d7','#649cfd','#54dfc2','#f6af65','#df92d9'][j]}
  });
+ if(linked&&!file.local)items.push({k:'local',v:value(linked.bytes,m,i),ok:sameAxes(file.bytes,linked.bytes,m),label:linked.name,color:'#ec95a9'});
  const max=Math.max(1,...items.filter(x=>x.ok).map(x=>x.v));
  $('bars').innerHTML=items.map(o=>'<button data-cmp="'+o.k+'" class="'+(ref===o.k?'sel':'')+'" title="'+esc(o.label+(o.ok?' · zobrazit rozdíly':' · jiné uzly osy'))+'"><span>'+esc(o.label)+'</span><span class="track"><i style="--tone:'+o.color+';width:'+(o.ok?100*o.v/max:0)+'%"></i></span><b>'+(o.ok?o.v:'—')+'</b></button>').join('');
  $('viewTitle').textContent=mode==='3d'?'Náhled 2D':'Náhled 3D'
@@ -160,7 +170,16 @@ function refresh(scroll=false){
  $('fav').innerHTML=icon('Star');$('fav').classList.toggle('teal',fav.has(mid));$('fav').querySelector('svg').style.fill=fav.has(mid)?'currentColor':'none';
  $('meta').innerHTML='<span>'+m.axes.map(a=>a[2]).join(' × ')+'</span><span>'+(m.w===2?'U16 LE':'U8')+'</span><span>'+(m.discrete?'Diskrétní':'Interpolace')+'</span><span class="'+(m.ok?'teal':'warn')+'" title="Stav důkazů pro funkci sériové 4326">'+icon(m.ok?'CircleCheck':'TriangleAlert')+(m.ok?'Ověřeno · 4326':'Částečně doloženo')+'</span>';
  let info=[];
- if(file.id.locked)info.push('Pouze čtení · '+fmt(file.id.different)+' rozdílných bajtů mimo podporované tabulky a CRC.');
+ if(file.local||ref==='local'){
+   const id=file.local?file.id:linked.id;
+   info.push('Místní BIN · pouze čtení · '+id.model+' / '+id.sw+' · '+fmt(id.different)+' B mimo tabulky a CRC.');
+ }
+ if(file.id.locked&&!file.local)info.push('Pouze čtení · '+fmt(file.id.different)+' rozdílných bajtů mimo podporované tabulky a CRC.');
+ $('linkedTitle').textContent=linked?linked.name:'Místní BIN';
+ $('linked').classList.toggle('attached',!!linked);
+ $('linked').title=linked?'Zobrazit místní BIN · '+linked.name:'Připnout soukromý BIN';
+ $('proof').hidden=m.ok;
+ $('proof').textContent=m.ok?'':'Chybí důkaz · '+gaps[mid][1]+'  ›';
  if(file.id.stored!==file.id.computed)info.push('CRC na vstupu nesouhlasí. Zkontroluj původ obrazu.');
  if(!sameAxes(file.bytes,comp(),m))info.push('Reference má jiné uzly osy. Rozdíl buněk je vypnutý.');
  if(mode==='diff'&&!sameAxes(file.bytes,comp(),m))mode='grid';
@@ -292,7 +311,7 @@ function plot3(el,small=false){
 }
 function curve(el){
  const target=canvas(el);if(!target)return;
- const {w,h,path,label,dot}=target,m=M(),a=rawValues(file.bytes,m),b=rawValues(comp(),m);
+ const {w,h,path,label,dot}=target,m=M(),a=rawValues(file.bytes,m),b=sameAxes(file.bytes,comp(),m)?rawValues(comp(),m):[];
  const lo=Math.min(...a,...b),hi=Math.max(...a,...b);
  const x=i=>52+(w-75)*i/(a.length-1),y=v=>hi===lo?h/2:20+(h-53)*(hi-v)/(hi-lo);
  for(let i=0;i<=4;i++){const v=lo+i*(hi-lo)/4;path([[45,y(v)],[w-10,y(v)]],'#2b394a');label(fmt(v,1),[40,y(v)],'right')}
@@ -348,6 +367,7 @@ function timeStep(redo){
  if(op){setMap(op.map,op.cells[0][0]);toast((redo?'Znovu · ':'Zpět · ')+op.label)}
 }
 function copy(){
+ if(file.local)throw Error('Kopírování ze soukromé reference je vypnuté.');
  const m=M(),list=range(),width=Math.abs(anchor%m.cols-selected%m.cols)+1;
  const text=list.map((i,k)=>(k?k%width?'\t':'\r\n':'')+value(file.bytes,m,i)).join('');
  send('copy',{text});toast('Zkopírováno '+list.length+' hodnot')
@@ -375,6 +395,85 @@ function historyView(){
  $('back').onclick=()=>{timeStep(false);historyView()};$('forward').onclick=()=>{timeStep(true);historyView()};
  for(const el of $$('[data-jump]'))el.onclick=()=>{const a=file.actions[+el.dataset.jump];closeModal();setMap(a.map,a.cells[0][0])}
 }
+const gapGroups=['Mechanická reference','Navazující účinek','Aktivace větve','Alternativní sada klapky'];
+const gaps={
+ '111BA':[0,'Chybí nezávislé přiřazení hrany G28 k horní úvrati 136M.'],
+ '10D24':[1,'Ve Felicii pravděpodobně nevyužito. Chybí zdroj rychlosti, volání a čtenář F690.'],
+ '10D29':[1,'Neznáme funkci, která využije uloženou hodnotu E2CE.'],
+ '10D31':[1,'Další účinek FD30.0 po doběhu časovače není doložen.'],
+ '10D71':[2,'Není doložen dosažitelný zdroj FD1A.2 pro náhradní povel zážehu.'],
+ '125DA':[2,'Není doložen dosažitelný zdroj FD1A.2 při návratu dávky.'],
+ '10FA8':[2,'V sérii jsou testy tlaku pro tuto větev nesplnitelné.'],
+ '11406':[2,'Chybí dostupná cesta k nastavení FD42.5 přes FD1A.3 nebo jiný zdroj.'],
+ '11514':[3,'Neprokázaný výběr FD18.15 pro hodnotu E08C.'],
+ '11488':[3,'Neprokázaný výběr FD18.15 pro hodnotu E08E.'],
+ '118F0':[3,'Neprokázaný výběr FD18.15 pro hodnotu E092.'],
+ '10E76':[3,'Neprokázaný výběr FD18.15 pro rezervu E0A0.']
+};
+function research(){
+ const open=catalog.filter(m=>!m.ok);
+ const changed=open.filter(m=>sameAxes(file.bytes,comp(),m)&&diffCount(file.bytes,comp(),m));
+ let text='<p>Ze 184 tabulek známe u 172 softwarovou funkci pro 4326. U těchto 12 známe adresu i rozměry. Volbou řádku otevřeš příslušnou mapu.</p>'+
+ '<p><b>'+esc(file.name)+'</b> vůči <b>'+esc(compName())+'</b> · odlišné hodnoty u '+changed.length+' z 12 tabulek. Rozdíl neprokazuje použití za jízdy.</p>';
+ gapGroups.forEach((g,j)=>{
+  text+='<h3>'+g+'</h3>';
+  for(const id of ['111BA','10D24','10D29','10D31','10D71','125DA','10FA8','11406','11514','11488','118F0','10E76']){
+   const [ix,note]=gaps[id];
+   if(ix!==j)continue;
+   const m=byId[id],num=diffCount(file.bytes,comp(),m);
+   text+='<button class="item gapItem" data-gap="'+id+'"><span><code>'+id+'</code> &nbsp; '+esc(m.title)+'<small>'+esc(note)+'</small></span><span class="'+(num?'teal':'dim')+'">'+(num?'Δ '+num:'=')+'</span></button>';
+  }
+ });
+ modal('12 otevřených adres',text);
+ for(const el of $$('[data-gap]'))el.onclick=()=>{
+  closeModal();filter='partial';$('search').value='';mode='grid';setMap(el.dataset.gap);
+ };
+}
+function useLocal(asMain=true){
+ if(!linked)throw Error('Místní odkaz není dostupný. Vyber soubor znovu.');
+ closeModal();
+ if(asMain){openFile(linked.bytes,linked.name,null,true);return}
+ if(file.local)throw Error('Nejdřív otevři jiný hlavní obraz.');
+ ref='local';setList();refresh();changeView('diff')
+}
+function pinControls(){
+ const primary=linked?'<button class="item" id="localOpen"><span>'+esc(linked.name)+'<small>'+linked.id.model+' / '+linked.id.sw+' · zobrazit rozdíly proti sérii</small></span>'+icon('Eye')+'</button>':'';
+ return primary+(linkError?'<p class="warn">Soubor chybí, změnil se nebo neprošel kontrolou. Vyber ho znovu.</p>':'')+
+ '<p>Soukromý BIN můžeš prohlížet a porovnat. Zůstává na svém místě. Tento počítač si uloží jen cestu, název a kontrolní otisk.</p>'+
+ '<div class="row"><button id="pickPin">'+icon('FileUp')+(linked||linkError?'Změnit soubor':'Připnout BIN')+'</button>'+
+ (linked||linkError?'<button id="forgetPin">Odpojit odkaz</button>':'')+'</div>'
+}
+function bindPinControls(){
+ if($('localOpen'))bind('localOpen',()=>useLocal(true));
+ bind('pickPin',()=>{closeModal();send('pickPin')});
+ if($('forgetPin'))bind('forgetPin',()=>choice('Odpojit místní referenci?','Odstraní se pouze odkaz z nastavení aplikace. Soubor BIN zůstane beze změny.','Odpojit',()=>send('unpin')))
+}
+function managePin(){modal('Místní reference',pinControls());bindPinControls()}
+function inspectPin(m){
+ const b=b64decode(m.bytes),probe=privateReference(b,'BIN');
+ const id=probe.id;
+ modal('Připnout místní BIN','<p>'+id.model+' / '+id.sw+' · CRC '+hex(id.stored,4)+' · pouze pro čtení</p><p>'+id.different+' odlišných bajtů mimo tabulky a CRC vůči '+esc(refLabels[id.key])+'. Ověř původ souboru.</p><label for="pinName">Název v editoru</label><input id="pinName" maxlength="32" autocomplete="off"><div class="row"><button class="primary" id="pinConfirm">Připnout</button></div>');
+ $('pinName').value=m.name.slice(0,32);
+ bind('pinConfirm',()=>{const name=$('pinName').value.trim();if(!name){$('pinName').focus();return}closeModal();send('pin',{name})});
+ if(testMode) $('pinConfirm').click()
+}
+function updatePin(item,error=false){
+ const wasLocal=file.local;
+ linked=item;linkError=error;
+ if(ref==='local')ref=file.id.key;
+ if(item&&other&&sameImage(item.bytes,other.bytes)){if(ref==='other')ref=file.id.key;other=null}
+ if(item&&!dirty&&sameImage(item.bytes,file.bytes)){
+   openFile(item.bytes,item.name,null,true)
+ }else if(wasLocal){
+   const key=file.id.key;
+   openFile(refs[key],refLabels[key])
+ }else{setList();refresh()}
+ if(error)toast('Místní BIN není dostupný nebo neprošel kontrolou. Zkontroluj odkaz v knihovně.',true)
+}
+function transferReference(){
+ if(ref==='local'||file.id.locked||!sameAxes(file.bytes,comp(),M()))throw Error('Tuto referenci nelze přenést.');
+ submit(range().map(j=>[j,value(comp(),M(),j)]),'Převzato z '+compName())
+}
 function mapInfo(){
  const m=M();
  const meta=[['Funkce',m.role],['Osy · '+m.axes.map(a=>a[0]).join(' / '),m.axisInfo],['Hodnota a převod',m.conversion],['Podmínky a korekce',m.condition],['Volání ve firmwaru',m.calls],['Co chybí',m.missing]];
@@ -382,7 +481,7 @@ function mapInfo(){
  meta.filter(x=>x[1]).map(([a,b])=>'<h3>'+a+'</h3><p>'+esc(b)+'</p>').join('')+'<p>Úpravy probíhají v uložených číslech RAW. Osy jsou jen pro čtení. Důkaz o funkci mapy nepotvrzuje bezpečnost upravených hodnot.</p>')
 }
 function howto(){
- modal('Simos 2P Map Editor · 1.0','<h3>Pracovní kopie</h3><p>Vlevo nahoře vyber jednu z pěti referencí nebo otevři vlastní obraz o velikosti 128 KiB. Podporované profily jsou 5WP4326 / 7014, 5WP4329 / 7016 a známé rozložení 5WP4352 / 7014 pro 047906030N. Změny mimo katalog znamenají jen čtení.</p><h3>Výběr a změny</h3><p>Táhni myší nebo drž Shift a vyber obdélník. Dvojklik nebo Enter otevře číselné pole. Posun se zadává v RAW, u změny v % se výsledek zaokrouhluje na celé kroky. Ctrl+C a Ctrl+V přenášejí hodnoty, Ctrl+A vybere celou mapu. Zlatý roh značí úpravu vůči začátku historie.</p><h3>Porovnání a jízda</h3><p>Rozdíl je aktuální hodnota minus reference. Jízda promítá společné vzorky otáček a MAP na vhodné osy. Číslo v buňce je počet možných zásahů do uzlu. Neprokazuje, že jej ECU opravdu použila.</p><h3>Klávesnice</h3><p>1–4 přepíná pohledy, / hledá, F1 otevře průvodce, Ctrl+O načte soubor, Ctrl+S uloží kopii a Ctrl+H zobrazí historii.</p><h3>Ověření</h3><p>172 z 184 adres má doloženou softwarovou funkci pro sérii 4326. Trojúhelník označuje chybějící důkaz. Hodnoty 111BA nejsou stupně před HÚ. CRC pokrývá kalibrační blok, nikoli celý obsah. Editor neprogramuje čip a nepotvrzuje vhodnost změn pro motor.</p>')
+ modal('Simos 2P Map Editor · 1.1','<h3>Otevřené adresy</h3><p>Tlačítko <b>12 adres</b> zobrazí chybějící důkaz a počet odlišných buněk pro každý otevřený případ. Kliknutím na řádek přejdeš do mapy.</p><h3>Místní BIN</h3><p>Připni jeden vlastní obraz pouze pro čtení. Horní tlačítko s jeho názvem ukáže rozdíl vůči odpovídající sérii. Pro změnu nebo odpojení odkazu otevři knihovnu vlevo nahoře. Připnutý soubor není zahrnut do exportu nebo historie jiného obrazu.</p><h3>Pracovní kopie</h3><p>Vlevo nahoře vyber jednu z pěti referencí nebo otevři vlastní obraz o velikosti 128 KiB. Podporované profily jsou 5WP4326 / 7014, 5WP4329 / 7016 a známé rozložení 5WP4352 / 7014 pro 047906030N. Změny mimo katalog znamenají jen čtení.</p><h3>Výběr a změny</h3><p>Táhni myší nebo drž Shift a vyber obdélník. Dvojklik nebo Enter otevře číselné pole. Posun se zadává v RAW, u změny v % se výsledek zaokrouhluje na celé kroky. Ctrl+C a Ctrl+V přenášejí hodnoty, Ctrl+A vybere celou mapu. Zlatý roh značí úpravu vůči začátku historie.</p><h3>Porovnání a jízda</h3><p>Rozdíl je aktuální hodnota minus reference. Jízda promítá společné vzorky otáček a MAP na vhodné osy. Číslo v buňce je počet možných zásahů do uzlu. Neprokazuje, že jej ECU opravdu použila.</p><h3>Klávesnice</h3><p>1–4 přepíná pohledy, / hledá, F1 otevře průvodce, Ctrl+O načte soubor, Ctrl+S uloží kopii a Ctrl+H zobrazí historii.</p><h3>Ověření</h3><p>172 z 184 adres má doloženou softwarovou funkci pro sérii 4326. Trojúhelník označuje chybějící důkaz. Hodnoty 111BA nejsou stupně před HÚ. CRC pokrývá kalibrační blok, nikoli celý obsah. Editor neprogramuje čip a nepotvrzuje vhodnost změn pro motor.</p>')
 }
 function stopPlay(){clearInterval(playing);playing=null;if($('play'))$('play').innerHTML=icon('Play')}
 function pickTrip(){
@@ -446,6 +545,8 @@ function sendXdf(){
  choice('Definice pro TunerPro','Export zahrne všech 184 tabulek s pevnými popisky os této verze. Hodnoty Z budou v RAW. Dvanáct částečně podložených map má označení [partial]. XDF neobsahuje BIN ani algoritmus CRC. Po případné úpravě v TunerPro ověř CRC samostatně.','Exportovat XDF',fn)
 }
 function bind(id,fn){$(id).onclick=e=>guard(()=>fn(e))}
+bind('linked',()=>linked?useLocal():managePin());
+bind('research',research);bind('proof',mapInfo);
 bind('library',library);bind('open',()=>send('open'));bind('close',closeModal);
 bind('save',save);bind('xdf',sendXdf);bind('identity',identity);
 bind('apply',apply);bind('inc',()=>nudge(1));bind('dec',()=>nudge(-1));bind('revert',restore);
@@ -481,9 +582,10 @@ $('table').ondblclick=e=>{const b=e.target.closest('.cell');if(b)revealCell(+b.d
 $('table').oncontextmenu=e=>{e.preventDefault();const b=e.target.closest('.cell');if(!b)return;
  const i=+b.dataset.cell;if(!range().includes(i))select(i);
  modal('Výběr · '+range().length+' buněk','<button class="item" id="copyBlock">Kopírovat hodnoty</button><button class="item" id="pasteBlock">Vložit ze schránky</button><button class="item" id="fromRef">Převzít z '+esc(compName())+'</button><button class="item" id="resetBlock">Vrátit původní hodnoty</button>');
- $('fromRef').disabled=!sameAxes(file.bytes,comp(),M())||file.id.locked;
+ $('fromRef').disabled=!sameAxes(file.bytes,comp(),M())||file.id.locked||ref==='local';
+ $('copyBlock').disabled=!!file.local;
  $('pasteBlock').disabled=$('resetBlock').disabled=file.id.locked;
- for(const [id,fn] of Object.entries({copyBlock:copy,pasteBlock:()=>send('paste'),fromRef:()=>submit(range().map(j=>[j,value(comp(),M(),j)]),'Převzato z '+compName()),resetBlock:restore}))bind(id,()=>{closeModal();fn()})
+ for(const [id,fn] of Object.entries({copyBlock:copy,pasteBlock:()=>send('paste'),fromRef:transferReference,resetBlock:restore}))bind(id,()=>{closeModal();fn()})
 };
 window.addEventListener('keydown',e=>{
  if(!file||$('modal').open||busy)return;
@@ -512,6 +614,15 @@ new ResizeObserver(()=>requestAnimationFrame(draw)).observe($('stage'));
 window.addEventListener('resize',()=>{if(innerWidth>1080)side(null);requestAnimationFrame(draw)});
 function receive(m){
  switch(m.op){
+ case 'inspectPin':inspectPin(m);break;
+ case 'pinned':{
+  try{updatePin(privateReference(b64decode(m.bytes),m.name))}
+  catch(e){updatePin(null,true);throw e}
+  if(testMode)qa('pinned');break
+ }
+ case 'usePinned':useLocal(m.asMain);break;
+ case 'unpinned':updatePin(null);toast('Odkaz byl odpojen. BIN zůstal na disku.');if(testMode)qa('unpinned');break;
+ case 'pinUnavailable':updatePin(null,true);if(testMode)qa('missing');break;
  case 'start':
    testMode=m.qa;couldLoad=m.demo;initRefs(m.refs);openFile(refs['7014'],refLabels['7014']);if(testMode)qa();break;
  case 'open':
@@ -560,7 +671,29 @@ function qa(stage='init'){
  }
  if(stage==='saved'){check(!dirty,'clean');send('qa',{stage:'reload'})}
  if(stage==='reloaded'){check(file.index===1&&!file.journalError,'load log');timeStep(false);check(file.makeCopy().every((v,i)=>v===refs['7014'][i]),'undo after reload');timeStep(true);sendXdf();$('confirmAction').click()}
- if(stage==='exported'){send('qa',{stage:'end',info:'PASS: native, CRC, V5 round-trip, sidecar history, 7016 axes, XDF, frames '+(trip?.data.length||0)})}
+ if(stage==='exported'){
+   $('research').click();check($$('[data-gap]').length===12,'open list');
+   check(catalog.every(m=>m.ok!==Object.hasOwn(gaps,m.id)),'all states');
+   document.querySelector('[data-gap="10D24"]').click();
+   check(mid==='10D24'&&!$('proof').hidden,'map evidence');
+   $('proof').click();check($('content').innerText.includes('F690'),'proof');closeModal();
+   setMap('111BA');$('research').click();$('toast').hidden=true;shot('gaps',1366,720)
+ }
+ if(stage==='gaps'){closeModal();send('qa',{stage:'testPin'})}
+ if(stage==='pinned'){
+   if(!window.pinTested){
+    check(linked.name==='reference','local alias');window.pinTested=true;
+    send('qa',{stage:'testRestore'});return
+   }
+   useLocal(false);check(ref==='local','reference');
+   let blocked=false;try{transferReference()}catch{blocked=true}check(blocked&&!dirty,'private transfer');
+   $('linked').click();check(file.local&&file.id.locked&&$('save').disabled&&$('xdf').disabled&&ref==='7014','read-only');
+   check(mode==='diff'&&filter==='diff'&&mid==='11EAC','local comparison');
+   shot('privateFixture',1280,720)
+ }
+ if(stage==='privateFixture')send('qa',{stage:'testMissing'});
+ if(stage==='missing'){check(!file.local&&!linked&&linkError,'missing reference');send('unpin')}
+ if(stage==='unpinned'){check(!linked&&!linkError,'disconnect');send('qa',{stage:'end',info:'PASS: native, private link, 12 open items, CRC, V5 round-trip, sidecar history, 7016 axes, XDF, frames '+(trip?.data.length||0)})}
 }
 function reportError(e){
  if(testMode)send('qa',{stage:'fail',info:String(e.stack||e)});else toast(e.message||String(e),true)

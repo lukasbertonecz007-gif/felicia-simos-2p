@@ -174,3 +174,33 @@ dialog::backdrop,#shade{background:#030911ae;backdrop-filter:blur(4px)}
 }
 @media(max-width:1080px){#space main{grid-row:1}}
 @media(max-width:925px){#space:has(.open) main{pointer-events:none}}
+#research{font-size:12px;padding:4px 7px;min-height:28px;color:var(--amber)}
+#content .gapItem small{color:#bbccde}
+#linked{max-width:145px}
+#linked.attached{background:#263244;border-color:#485877;color:#c2d6ff}
+#linkedTitle{overflow:hidden;text-overflow:ellipsis}
+#pinName{display:block;width:100%;margin-top:5px}
+#proof{justify-content:flex-start;background:#2e281f;border-color:#504533;color:var(--amber);font-size:12px;white-space:normal;text-align:left;line-height:1.35;padding:6px 10px;margin-bottom:8px}
+#proof:hover{background:#49381a}
+.gapItem>span:first-child{min-width:0;overflow-wrap:anywhere}
+.gapItem>span+span{font:13px var(--mono);flex-shrink:0}
+#content .gapItem small{font-size:12px}
+#bars button[data-cmp=local] span:first-child{color:#f5acc0}
+#bars button[data-cmp=local]{background:#372635}
+@media(max-width:1210px){#linked{max-width:115px}#partial{font-size:10px;padding-inline:7px}}
+@media(max-width:1080px){#linked{max-width:40px}.fileBtn{max-width:30vw}}
+@media(max-width:690px){
+ header #open{grid-column:1}
+ header #linked{grid-column:2;max-width:none}
+ header .toolset button{padding:5px;min-width:27px}
+ #linkedTitle{display:none}
+ header{grid-template-columns:1fr 1fr 2.8fr 1fr 1fr}
+ .brand{margin-right:0}
+ .brand small{font-size:8px}
+ header .brand{grid-column:span 3}
+ header .fileBtn{grid-column:span 2}
+ header .fileBtn>svg:first-child{display:none}
+ header .fileBtn{padding-inline:6px;max-width:100%}
+ header .toolset{padding:0;justify-content:space-evenly;gap:0}
+}
+@media(max-width:400px){header .fileBtn{font-size:11px;gap:3px}#research svg{display:none}}

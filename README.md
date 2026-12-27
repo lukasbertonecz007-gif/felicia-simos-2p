@@ -26,9 +26,11 @@ Komunitní rozbor řídicí jednotky motoru **136M**. V projektu najdete editor 
 
 Všechny tři obrazy uvádějí `047906030N` a mají 128 KiB. **7014 a 7016 nezaměňujte podle samotného čísla dílu.** [Rozdíly v datech a kódu](03_Analyzy/RE_2026-12-22/50TUN_souhrn.md) popisujeme zvlášť. Felicia 1.6 MPI s Magneti Marelli 1AV používá jiný systém.
 
-## Simos 2P Map Editor 1.0 · Windows x64
+## Simos 2P Map Editor 1.1 · Windows x64
 
-**[Stáhnout ZIP včetně XDF a návodu](https://github.com/lukasbertonecz007-gif/felicia-simos-2p/raw/refs/heads/main/10_Simos2P_Map_Editor/Simos-2P-Map-Editor-1.0-Windows-x64.zip)** · [Samostatné EXE](https://github.com/lukasbertonecz007-gif/felicia-simos-2p/raw/refs/heads/main/10_Simos2P_Map_Editor/Simos%202P%20Map%20Editor.exe) · [Návod a sestavení ze zdrojů](10_Simos2P_Map_Editor/README.md) · [SHA-256 ke stažení](docs/SHA256SUMS.txt)
+**[Stáhnout ZIP včetně XDF a návodu](https://github.com/lukasbertonecz007-gif/felicia-simos-2p/raw/refs/heads/main/10_Simos2P_Map_Editor/Simos-2P-Map-Editor-1.1-Windows-x64.zip)** · [Samostatné EXE](https://github.com/lukasbertonecz007-gif/felicia-simos-2p/raw/refs/heads/main/10_Simos2P_Map_Editor/Simos%202P%20Map%20Editor.exe) · [Návod a sestavení ze zdrojů](10_Simos2P_Map_Editor/README.md) · [SHA-256 ke stažení](docs/SHA256SUMS.txt)
+
+**Nově ve verzi 1.1** lze přes tlačítko **12 adres** otevřít [přehled chybějících důkazů](docs/otevrene-adresy.md) a z něj přejít přímo na konkrétní tabulku. Přes **Místní BIN** můžete připojit vlastní referenci pouze pro čtení. Soubor zůstane na vašem počítači.
 
 Editor obsahuje pět referenčních obrazů. Zobrazuje barevné tabulky, otočný 3D graf a rozdíly hodnot. Ukládá novou kopii s CRC a historií. Do jednotky ani do čipu nezapisuje. Vyžaduje .NET Framework 4.8 a WebView2 Runtime. EXE není digitálně podepsané. Struktura XDF prošla automatickou kontrolou, import v TunerPro zatím nemáme potvrzený.
 
